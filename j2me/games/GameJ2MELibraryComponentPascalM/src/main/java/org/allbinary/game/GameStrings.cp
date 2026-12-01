@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game*)
+
+(*jclass GameStrings extends Object*)
+TYPE
+  GameStrings* = POINTER TO GameStringsDesc;
+  GameStringsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_PROCESS_TICK*: Object;
+    f_ON_GAME_INITIALIZED*: Object;
+    f_UPDATESURFACE*: Object;
+    f_ON_SET_DISPLAYABLE*: Object;
+    f_UNPAUSE*: Object;
+    f_TOGGLE_MENU*: Object;
+    f_SET_GAME_OVER*: Object;
+    f_GAME_STATE*: Object;
+    f_SET_GAME_STATE*: Object;
+    f_STOP_GAME_CANVAS_RUNNABLE_INTERFACE*: Object;
+  END;
+VAR
+  GameStrings__sinit: BOOLEAN;
+  GameStrings__sv_instance*: Object;
+PROCEDURE GameStrings__sget_instance*(): Object; BEGIN GameStrings__clinit(); RETURN GameStrings__sv_instance END GameStrings__sget_instance;
+PROCEDURE GameStrings__sset_instance*(v: Object): Object; BEGIN GameStrings__clinit(); GameStrings__sv_instance := v; RETURN v END GameStrings__sset_instance;
+PROCEDURE GameStrings__clinit*();
+BEGIN
+    IF GameStrings__sinit THEN RETURN END;
+    GameStrings__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameStrings__sv_instance := GameStrings__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameStrings__clinit;
+PROCEDURE GameStrings__initFields*(this: GameStrings);
+BEGIN
+    this.f_PROCESS_TICK := jr_str("processTick");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ON_GAME_INITIALIZED := jr_str("onGameInitialized");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UPDATESURFACE := jr_str("updateSurface");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ON_SET_DISPLAYABLE := jr_str("onSetDisplayable");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UNPAUSE := jr_str("unPause");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TOGGLE_MENU := jr_str("toggleMenu");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SET_GAME_OVER := jr_str("setGameOver");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_STATE := jr_str("Game State: ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SET_GAME_STATE := jr_str("setGameState");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_STOP_GAME_CANVAS_RUNNABLE_INTERFACE := jr_str("stopGameCanvasRunnableInterface");
+    IF jr_exc # NIL THEN RETURN END;
+END GameStrings__initFields;
+PROCEDURE GameStrings__init_0__p*(this: GameStrings);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameStrings__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameStrings__init_0__p;
+PROCEDURE GameStrings__new_0__p*(): Object;
+  VAR this: GameStrings;
+BEGIN
+    GameStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameStrings__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameStrings__new_0__p;
+PROCEDURE GameStrings__s_getInstance_0__p*(): Object;
+BEGIN
+    GameStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameStrings__sget_instance();
+    RETURN NIL;
+END GameStrings__s_getInstance_0__p;
+

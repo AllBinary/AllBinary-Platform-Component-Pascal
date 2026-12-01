@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.shipping.modules*)
+
+(*jinterface ShippingInterface*)
+(*jabstract ShippingInterface m_getCost_1__pO_rO*)
+(*jabstract ShippingInterface m_getName_0__p_rT*)
+(*jabstract ShippingInterface m_getDescription_0__p_rT*)
+VAR
+  ShippingInterface__sinit: BOOLEAN;
+PROCEDURE ShippingInterface__clinit*();
+BEGIN
+    IF ShippingInterface__sinit THEN RETURN END;
+    ShippingInterface__sinit := TRUE;
+END ShippingInterface__clinit;
+

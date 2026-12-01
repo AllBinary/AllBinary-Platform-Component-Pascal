@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.thread*)
+
+(*jinterface PriorityRunnable extends Runnable*)
+(*jabstract PriorityRunnable m_getPriority_0__p_rI*)
+(*jabstract PriorityRunnable m_isDone_0__p_rZ*)
+(*jabstract PriorityRunnable m_reset_0__p_rV*)
+VAR
+  PriorityRunnable__sinit: BOOLEAN;
+PROCEDURE PriorityRunnable__clinit*();
+BEGIN
+    IF PriorityRunnable__sinit THEN RETURN END;
+    PriorityRunnable__sinit := TRUE;
+END PriorityRunnable__clinit;
+

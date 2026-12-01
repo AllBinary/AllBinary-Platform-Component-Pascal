@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom.document*)
+
+(*jinterface DomDocumentQueueInterface*)
+(*jabstract DomDocumentQueueInterface m_offer_1__pO_rZ*)
+(*jabstract DomDocumentQueueInterface m_remove_0__p_rO*)
+VAR
+  DomDocumentQueueInterface__sinit: BOOLEAN;
+PROCEDURE DomDocumentQueueInterface__clinit*();
+BEGIN
+    IF DomDocumentQueueInterface__sinit THEN RETURN END;
+    DomDocumentQueueInterface__sinit := TRUE;
+END DomDocumentQueueInterface__clinit;
+

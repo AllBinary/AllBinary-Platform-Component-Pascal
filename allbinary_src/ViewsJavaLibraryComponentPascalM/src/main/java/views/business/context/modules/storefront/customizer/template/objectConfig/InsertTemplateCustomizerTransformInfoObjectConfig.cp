@@ -1,0 +1,131 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.business.context.modules.storefront.customizer.template.objectConfig*)
+
+(*jclass InsertTemplateCustomizerTransformInfoObjectConfig extends NoTemplateTransformInfoObjectConfig*)
+TYPE
+  InsertTemplateCustomizerTransformInfoObjectConfig* = POINTER TO InsertTemplateCustomizerTransformInfoObjectConfigDesc;
+  InsertTemplateCustomizerTransformInfoObjectConfigDesc* = EXTENSIBLE RECORD (NoTemplateTransformInfoObjectConfigDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  InsertTemplateCustomizerTransformInfoObjectConfig__sinit: BOOLEAN;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__clinit*();
+BEGIN
+    IF InsertTemplateCustomizerTransformInfoObjectConfig__sinit THEN RETURN END;
+    InsertTemplateCustomizerTransformInfoObjectConfig__sinit := TRUE;
+    NoTemplateTransformInfoObjectConfig__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END InsertTemplateCustomizerTransformInfoObjectConfig__clinit;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__initFields*(this: InsertTemplateCustomizerTransformInfoObjectConfig);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InsertTemplateCustomizerTransformInfoObjectConfig__initFields;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__init_1__pO*(this: InsertTemplateCustomizerTransformInfoObjectConfig; l_transformInfoInterface: Object);
+BEGIN
+        NoTemplateTransformInfoObjectConfig__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        InsertTemplateCustomizerTransformInfoObjectConfig__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END InsertTemplateCustomizerTransformInfoObjectConfig__init_1__pO;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: InsertTemplateCustomizerTransformInfoObjectConfig;
+BEGIN
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InsertTemplateCustomizerTransformInfoObjectConfig__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InsertTemplateCustomizerTransformInfoObjectConfig__new_1__pO;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__init_2__pOO*(this: InsertTemplateCustomizerTransformInfoObjectConfig; l_transformInfoInterface: Object; l_document: Object);
+BEGIN
+        NoTemplateTransformInfoObjectConfig__init_2__hOO(this, l_transformInfoInterface, l_document);
+        IF jr_exc # NIL THEN RETURN END;
+        InsertTemplateCustomizerTransformInfoObjectConfig__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        InsertTemplateCustomizerTransformInfoObjectConfig__u_setDocument_1__hO(this, InsertTemplateCustomizerTransformInfoObjectConfig__u_generate_1__hO(this, InsertTemplateCustomizerTransformInfoObjectConfig__u_toXmlDoc_0__h(this)));
+        IF jr_exc # NIL THEN RETURN END;
+END InsertTemplateCustomizerTransformInfoObjectConfig__init_2__pOO;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__new_2__pOO*(l_transformInfoInterface: Object; l_document: Object): Object;
+  VAR this: InsertTemplateCustomizerTransformInfoObjectConfig;
+BEGIN
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InsertTemplateCustomizerTransformInfoObjectConfig__init_2__pOO(this, l_transformInfoInterface, l_document);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InsertTemplateCustomizerTransformInfoObjectConfig__new_2__pOO;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__init_3__pOTT*(this: InsertTemplateCustomizerTransformInfoObjectConfig; l_transformInfoInterface: Object; l_name: Object; l_type: Object);
+BEGIN
+        NoTemplateTransformInfoObjectConfig__init_3__hOTT(this, l_transformInfoInterface, l_name, l_type);
+        IF jr_exc # NIL THEN RETURN END;
+        InsertTemplateCustomizerTransformInfoObjectConfig__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        InsertTemplateCustomizerTransformInfoObjectConfig__u_setDocument_1__hO(this, InsertTemplateCustomizerTransformInfoObjectConfig__u_generate_1__hO(this, InsertTemplateCustomizerTransformInfoObjectConfig__u_toXmlDoc_0__h(this)));
+        IF jr_exc # NIL THEN RETURN END;
+END InsertTemplateCustomizerTransformInfoObjectConfig__init_3__pOTT;
+PROCEDURE InsertTemplateCustomizerTransformInfoObjectConfig__new_3__pOTT*(l_transformInfoInterface: Object; l_name: Object; l_type: Object): Object;
+  VAR this: InsertTemplateCustomizerTransformInfoObjectConfig;
+BEGIN
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InsertTemplateCustomizerTransformInfoObjectConfig__init_3__pOTT(this, l_transformInfoInterface, l_name, l_type);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InsertTemplateCustomizerTransformInfoObjectConfig__new_3__pOTT;
+PROCEDURE (VAR this: InsertTemplateCustomizerTransformInfoObjectConfigDesc) m_set_1__pT_rV*(l_aParentViewName: Object), EXTENSIBLE;
+  VAR
+    l_document: Object;
+    l_parentComponentsNodeList: Object;
+    l_objectConfigNode: Object;
+    l_parentComponentsNode: Object;
+    l_transformInfoDomNodeView: Object;
+    l_componentNode: Object;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Setting: "), l_aParentViewName), this.jself, jr_str("set()"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_document := InsertTemplateCustomizerTransformInfoObjectConfig__u_toXmlDoc_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        l_parentComponentsNodeList := jm_getElementsByTagName_1__hT__cDocument(l_document, jgetf_NAME__cTransformInfosData(TransformInfosData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        IF ((l_parentComponentsNodeList # NIL) & (jm_getLength_0__h__cNodeList(l_parentComponentsNodeList) > 0)) THEN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Replacing"), this.jself, jr_str("set()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_componentNode := jm_item_1__hI(jm_getChildNodes_0__h(jm_item_1__hI__cNodeList(l_parentComponentsNodeList, 0)), 0);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_componentNode # NIL) THEN
+                jm_removeChild_1__hO__cDocument(l_document, l_componentNode);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO(jm_item_1__hI__cNodeList(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO__cTransformInfoDomNodeView(TransformInfoDomNodeView__new_1__hT(l_aParentViewName), l_document));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Setting"), this.jself, jr_str("set()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_objectConfigNode := jm_item_1__hI(jm_getElementsByTagName_1__hT__cDocument(l_document, jgetf_NAME__cTransformInfoObjectConfigData(TransformInfoObjectConfigData__s_getInstance_0__h())), 0);
+            IF jr_exc # NIL THEN RETURN END;
+            l_parentComponentsNode := jm_createElement_1__hT__cDocument(l_document, jgetf_NAME__cTransformInfosData(TransformInfosData__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_objectConfigNode, l_parentComponentsNode);
+            IF jr_exc # NIL THEN RETURN END;
+            l_transformInfoDomNodeView := TransformInfoDomNodeView__new_1__hT(l_aParentViewName);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_parentComponentsNode, jm_toXmlNode_1__hO__cTransformInfoDomNodeView(l_transformInfoDomNodeView, l_document));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_set_1__pT_rV;
+

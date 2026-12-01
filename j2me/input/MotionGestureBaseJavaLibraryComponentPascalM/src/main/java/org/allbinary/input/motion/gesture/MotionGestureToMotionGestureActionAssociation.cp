@@ -1,0 +1,85 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.gesture*)
+
+(*jclass MotionGestureToMotionGestureActionAssociation extends Object*)
+TYPE
+  MotionGestureToMotionGestureActionAssociation* = POINTER TO MotionGestureToMotionGestureActionAssociationDesc;
+  MotionGestureToMotionGestureActionAssociationDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_list*: Object;
+    f_motionGestureAction*: Object;
+  END;
+VAR
+  MotionGestureToMotionGestureActionAssociation__sinit: BOOLEAN;
+PROCEDURE MotionGestureToMotionGestureActionAssociation__clinit*();
+BEGIN
+    IF MotionGestureToMotionGestureActionAssociation__sinit THEN RETURN END;
+    MotionGestureToMotionGestureActionAssociation__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END MotionGestureToMotionGestureActionAssociation__clinit;
+PROCEDURE MotionGestureToMotionGestureActionAssociation__initFields*(this: MotionGestureToMotionGestureActionAssociation);
+BEGIN
+END MotionGestureToMotionGestureActionAssociation__initFields;
+PROCEDURE MotionGestureToMotionGestureActionAssociation__init_2__pOO*(this: MotionGestureToMotionGestureActionAssociation; l_list: Object; l_commandAction: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MotionGestureToMotionGestureActionAssociation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_list := l_list;
+        this.f_motionGestureAction := l_commandAction;
+END MotionGestureToMotionGestureActionAssociation__init_2__pOO;
+PROCEDURE MotionGestureToMotionGestureActionAssociation__new_2__pOO*(l_list: Object; l_commandAction: Object): Object;
+  VAR this: MotionGestureToMotionGestureActionAssociation;
+BEGIN
+    MotionGestureToMotionGestureActionAssociation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MotionGestureToMotionGestureActionAssociation__init_2__pOO(this, l_list, l_commandAction);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MotionGestureToMotionGestureActionAssociation__new_2__pOO;
+PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m_getMotionGesture_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_list;
+    RETURN NIL;
+END m_getMotionGesture_0__p_rO;
+PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m_setMotionGestures_1__pO_rV*(l_list: Object), EXTENSIBLE;
+BEGIN
+        this.f_list := l_list;
+END m_setMotionGestures_1__pO_rV;
+PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m_getCommandAction_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_motionGestureAction;
+    RETURN NIL;
+END m_getCommandAction_0__p_rO;
+PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m_setMotionGestureAction_1__pO_rV*(l_commandAction: Object), EXTENSIBLE;
+BEGIN
+        this.f_motionGestureAction := l_commandAction;
+END m_setMotionGestureAction_1__pO_rV;
+PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m_isMotionGestureArrayEquals_1__pO_rZ*(l_aList: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_i: INTEGER;
+BEGIN
+        l_size := jm_size_0__h__cBasicArrayList(l_aList);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (jm_size_0__h__cBasicArrayList(this.f_list) # l_size) THEN
+            RETURN FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_i := (l_size - 1);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        WHILE (l_i >= 0) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF (jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_aList), l_i) # jr_elemObjArray(jgetf_objectArray__cBasicArrayList(this.f_list), l_i)) THEN
+                RETURN FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_i := l_i - 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN TRUE;
+    RETURN FALSE;
+END m_isMotionGestureArrayEquals_1__pO_rZ;
+

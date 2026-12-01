@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai.scroller*)
+
+(*jinterface TimeFiredInterface*)
+(*jabstract TimeFiredInterface m_getLastFireTime_0__p_rJ*)
+VAR
+  TimeFiredInterface__sinit: BOOLEAN;
+PROCEDURE TimeFiredInterface__clinit*();
+BEGIN
+    IF TimeFiredInterface__sinit THEN RETURN END;
+    TimeFiredInterface__sinit := TRUE;
+END TimeFiredInterface__clinit;
+

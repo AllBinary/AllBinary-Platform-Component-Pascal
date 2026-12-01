@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.api19*)
+
+(*jclass ActivityFractureUtilAPI19 extends ActivityFractureUtilAPI5*)
+TYPE
+  ActivityFractureUtilAPI19* = POINTER TO ActivityFractureUtilAPI19Desc;
+  ActivityFractureUtilAPI19Desc* = EXTENSIBLE RECORD (ActivityFractureUtilAPI5Desc)
+  END;
+VAR
+  ActivityFractureUtilAPI19__sinit: BOOLEAN;
+  ActivityFractureUtilAPI19__sv_instance19*: Object;
+PROCEDURE ActivityFractureUtilAPI19__sget_instance19*(): Object; BEGIN ActivityFractureUtilAPI19__clinit(); RETURN ActivityFractureUtilAPI19__sv_instance19 END ActivityFractureUtilAPI19__sget_instance19;
+PROCEDURE ActivityFractureUtilAPI19__sset_instance19*(v: Object): Object; BEGIN ActivityFractureUtilAPI19__clinit(); ActivityFractureUtilAPI19__sv_instance19 := v; RETURN v END ActivityFractureUtilAPI19__sset_instance19;
+PROCEDURE ActivityFractureUtilAPI19__clinit*();
+BEGIN
+    IF ActivityFractureUtilAPI19__sinit THEN RETURN END;
+    ActivityFractureUtilAPI19__sinit := TRUE;
+    ActivityFractureUtilAPI5__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ActivityFractureUtilAPI19__sv_instance19 := ActivityFractureUtilAPI19__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ActivityFractureUtilAPI19__clinit;
+PROCEDURE ActivityFractureUtilAPI19__initFields*(this: ActivityFractureUtilAPI19);
+BEGIN
+END ActivityFractureUtilAPI19__initFields;
+PROCEDURE ActivityFractureUtilAPI19__init_0__p*(this: ActivityFractureUtilAPI19);
+BEGIN
+    ActivityFractureUtilAPI5__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ActivityFractureUtilAPI19__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ActivityFractureUtilAPI19__init_0__p;
+PROCEDURE ActivityFractureUtilAPI19__new_0__p*(): Object;
+  VAR this: ActivityFractureUtilAPI19;
+BEGIN
+    ActivityFractureUtilAPI19__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ActivityFractureUtilAPI19__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ActivityFractureUtilAPI19__new_0__p;
+PROCEDURE ActivityFractureUtilAPI19__s_getInstance_0__p*(): Object;
+BEGIN
+    ActivityFractureUtilAPI19__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ActivityFractureUtilAPI19__sget_instance19();
+    RETURN NIL;
+END ActivityFractureUtilAPI19__s_getInstance_0__p;
+PROCEDURE (VAR this: ActivityFractureUtilAPI19Desc) m_setFullScreen_1__pO_rV*(l_activity: Object), EXTENSIBLE;
+  VAR
+    l_decorView: Object;
+    l_visibility: INTEGER;
+BEGIN
+        l_decorView := jm_getDecorView_0__h(jm_getWindow_0__h__cActivity(l_activity));
+        IF jr_exc # NIL THEN RETURN END;
+        l_visibility := jr_borI(jr_borI(View__sget_SYSTEM_UI_FLAG_IMMERSIVE_STICKY(), View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION()), View__sget_SYSTEM_UI_FLAG_FULLSCREEN());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSystemUiVisibility_1__hI__cView(l_decorView, l_visibility);
+        IF jr_exc # NIL THEN RETURN END;
+END m_setFullScreen_1__pO_rV;
+

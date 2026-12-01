@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.event.modules.log*)
+
+(*jclass LogUserEmailEventListenerModule extends Object implements UserEmailEventListenerInterface*)
+TYPE
+  LogUserEmailEventListenerModule* = POINTER TO LogUserEmailEventListenerModuleDesc;
+  LogUserEmailEventListenerModuleDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  LogUserEmailEventListenerModule__sinit: BOOLEAN;
+PROCEDURE LogUserEmailEventListenerModule__clinit*();
+BEGIN
+    IF LogUserEmailEventListenerModule__sinit THEN RETURN END;
+    LogUserEmailEventListenerModule__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LogUserEmailEventListenerModule__clinit;
+PROCEDURE LogUserEmailEventListenerModule__initFields*(this: LogUserEmailEventListenerModule);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LogUserEmailEventListenerModule__initFields;
+PROCEDURE LogUserEmailEventListenerModule__init_0__p*(this: LogUserEmailEventListenerModule);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LogUserEmailEventListenerModule__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LogUserEmailEventListenerModule__init_0__p;
+PROCEDURE LogUserEmailEventListenerModule__new_0__p*(): Object;
+  VAR this: LogUserEmailEventListenerModule;
+BEGIN
+    LogUserEmailEventListenerModule__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogUserEmailEventListenerModule__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogUserEmailEventListenerModule__new_0__p;
+PROCEDURE (VAR this: LogUserEmailEventListenerModuleDesc) m_onEmailSendRequest_1__pO_rV*(l_userEmailInfoEvent: Object), EXTENSIBLE;
+  VAR
+    l_message: Object;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            l_message := jr_concat(jr_strx("Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0__h__cEmailEvent(l_userEmailInfoEvent));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_message, this.jself, jr_str("onEmailSendRequest"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_onEmailSendRequest_1__pO_rV;
+

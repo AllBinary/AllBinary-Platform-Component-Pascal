@@ -1,0 +1,93 @@
+(* Generated Code Do Not Modify *)
+(*jpackage workflows.template.data*)
+
+(*jclass BasicWorkFlow extends Object implements WorkFlowInterface*)
+TYPE
+  BasicWorkFlow* = POINTER TO BasicWorkFlowDesc;
+  BasicWorkFlowDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_abeClientInformation*: Object;
+    f_validationDomNodeInterface*: Object;
+    f_propertiesHashMap*: Object;
+    f_pageContext*: Object;
+  END;
+VAR
+  BasicWorkFlow__sinit: BOOLEAN;
+PROCEDURE BasicWorkFlow__clinit*();
+BEGIN
+    IF BasicWorkFlow__sinit THEN RETURN END;
+    BasicWorkFlow__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__clinit;
+PROCEDURE BasicWorkFlow__initFields*(this: BasicWorkFlow);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_abeClientInformation := ServiceClientInformationInterfaceFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__initFields;
+PROCEDURE BasicWorkFlow__init_2__pOO*(this: BasicWorkFlow; l_propertiesHashMap: Object; l_pageContext: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicWorkFlow__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Properties: "), jm_toString_0__h__cHashMap(l_propertiesHashMap)), this, jr_str("BasicWorkFlow()"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_propertiesHashMap := l_propertiesHashMap;
+        this.f_pageContext := l_pageContext;
+        this.f_validationDomNodeInterface := jcast_ValidationComponentInterface(jm_getInstance_3__hOOO__cTransformFactory(TransformFactory__s_getInstance_0__h(), this.f_abeClientInformation, l_propertiesHashMap, l_pageContext));
+        IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__init_2__pOO;
+PROCEDURE BasicWorkFlow__new_2__pOO*(l_propertiesHashMap: Object; l_pageContext: Object): Object;
+  VAR this: BasicWorkFlow;
+BEGIN
+    BasicWorkFlow__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicWorkFlow__init_2__pOO(this, l_propertiesHashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicWorkFlow__new_2__pOO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(BasicWorkFlow__u_getPropertiesHashMap_0__h(this.jself), jgetf_NAME__cWorkFlowData(WorkFlowData__s_getInstance_0__h())));
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_getPropertiesHashMap_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_propertiesHashMap;
+    RETURN NIL;
+END m_getPropertiesHashMap_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_getPageContext_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_pageContext;
+    RETURN NIL;
+END m_getPageContext_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_process_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PROCESS__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_booleanValue_0__h(jm_isValid_0__h__cValidationComponentInterface(this.f_validationDomNodeInterface)) THEN
+            jm_print_1__hT(jm_getOut_0__h__cPageContext(this.f_pageContext), jm_view_0__h__cValidationComponentInterface(this.f_validationDomNodeInterface));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN Integer__s_valueOf_1__hU(TagSupport__sget_EVAL_BODY_INCLUDE());
+        ELSE
+            jm_print_1__hT(jm_getOut_0__h__cPageContext(this.f_pageContext), jm_validationInfo_0__h__cValidationComponentInterface(this.f_validationDomNodeInterface));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN Integer__s_valueOf_1__hU(TagSupport__sget_SKIP_BODY());
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_process_0__p_rO;
+

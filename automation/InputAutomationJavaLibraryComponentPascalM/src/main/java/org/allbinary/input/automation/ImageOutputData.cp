@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation*)
+
+(*jclass ImageOutputData extends Object*)
+TYPE
+  ImageOutputData* = POINTER TO ImageOutputDataDesc;
+  ImageOutputDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ImageOutputData__sinit: BOOLEAN;
+  ImageOutputData__sv_SAVE_PATH*: Object;
+PROCEDURE ImageOutputData__sget_SAVE_PATH*(): Object; BEGIN ImageOutputData__clinit(); RETURN ImageOutputData__sv_SAVE_PATH END ImageOutputData__sget_SAVE_PATH;
+PROCEDURE ImageOutputData__sset_SAVE_PATH*(v: Object): Object; BEGIN ImageOutputData__clinit(); ImageOutputData__sv_SAVE_PATH := v; RETURN v END ImageOutputData__sset_SAVE_PATH;
+PROCEDURE ImageOutputData__clinit*();
+BEGIN
+    IF ImageOutputData__sinit THEN RETURN END;
+    ImageOutputData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageOutputData__sv_SAVE_PATH := jm_toString_0__h__cStringMaker(jm_appendchar_1__hC__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendchar_1__hC__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), System__s_getProperty_1__hT(jr_str("user.dir"))), jgetf_SEPARATORCHAR__cFilePathData(FilePathData__s_getInstance_0__h())), jr_str("saves")), jgetf_SEPARATORCHAR__cFilePathData(FilePathData__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+END ImageOutputData__clinit;
+PROCEDURE ImageOutputData__initFields*(this: ImageOutputData);
+BEGIN
+END ImageOutputData__initFields;
+PROCEDURE ImageOutputData__init_0__p*(this: ImageOutputData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageOutputData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageOutputData__init_0__p;
+PROCEDURE ImageOutputData__new_0__p*(): Object;
+  VAR this: ImageOutputData;
+BEGIN
+    ImageOutputData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageOutputData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageOutputData__new_0__p;
+

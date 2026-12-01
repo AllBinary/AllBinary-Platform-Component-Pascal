@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score*)
+
+(*jinterface HighScoresInterface*)
+(*jabstract HighScoresInterface m_getList_0__p_rO*)
+(*jabstract HighScoresInterface m_addHighScore_1__pO_rV*)
+(*jabstract HighScoresInterface m_getTotal_0__p_rI*)
+(*jabstract HighScoresInterface m_isBestScore_1__pO_rZ*)
+VAR
+  HighScoresInterface__sinit: BOOLEAN;
+PROCEDURE HighScoresInterface__clinit*();
+BEGIN
+    IF HighScoresInterface__sinit THEN RETURN END;
+    HighScoresInterface__sinit := TRUE;
+END HighScoresInterface__clinit;
+

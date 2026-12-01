@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics*)
+
+(*jinterface ResizableListenerInterface*)
+(*jabstract ResizableListenerInterface m_onResizable_1__pZ_rV*)
+VAR
+  ResizableListenerInterface__sinit: BOOLEAN;
+PROCEDURE ResizableListenerInterface__clinit*();
+BEGIN
+    IF ResizableListenerInterface__sinit THEN RETURN END;
+    ResizableListenerInterface__sinit := TRUE;
+END ResizableListenerInterface__clinit;
+

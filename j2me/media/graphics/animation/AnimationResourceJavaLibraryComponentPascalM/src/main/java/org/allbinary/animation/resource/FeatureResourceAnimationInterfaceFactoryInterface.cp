@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.resource*)
+
+(*jinterface FeatureResourceAnimationInterfaceFactoryInterface extends ResourceAnimationInterfaceFactoryInterface RectangleResourceFactoryInterface GameFeatureControlledInterface*)
+(*jabstract FeatureResourceAnimationInterfaceFactoryInterface m_getHashtable_0__p_rO*)
+VAR
+  FeatureResourceAnimationInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE FeatureResourceAnimationInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF FeatureResourceAnimationInterfaceFactoryInterface__sinit THEN RETURN END;
+    FeatureResourceAnimationInterfaceFactoryInterface__sinit := TRUE;
+END FeatureResourceAnimationInterfaceFactoryInterface__clinit;
+

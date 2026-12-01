@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator*)
+
+(*jinterface TransformInfoObjectConfigGeneratorInterface*)
+(*jabstract TransformInfoObjectConfigGeneratorInterface m_process_1__pT_rT*)
+VAR
+  TransformInfoObjectConfigGeneratorInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoObjectConfigGeneratorInterface__clinit*();
+BEGIN
+    IF TransformInfoObjectConfigGeneratorInterface__sinit THEN RETURN END;
+    TransformInfoObjectConfigGeneratorInterface__sinit := TRUE;
+END TransformInfoObjectConfigGeneratorInterface__clinit;
+

@@ -1,0 +1,71 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.collision*)
+
+(*jclass LayerCollisionUtil extends Object*)
+TYPE
+  LayerCollisionUtil* = POINTER TO LayerCollisionUtilDesc;
+  LayerCollisionUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_collisionProcessor*: Object;
+  END;
+VAR
+  LayerCollisionUtil__sinit: BOOLEAN;
+  LayerCollisionUtil__sv_instance*: Object;
+PROCEDURE LayerCollisionUtil__sget_instance*(): Object; BEGIN LayerCollisionUtil__clinit(); RETURN LayerCollisionUtil__sv_instance END LayerCollisionUtil__sget_instance;
+PROCEDURE LayerCollisionUtil__sset_instance*(v: Object): Object; BEGIN LayerCollisionUtil__clinit(); LayerCollisionUtil__sv_instance := v; RETURN v END LayerCollisionUtil__sset_instance;
+PROCEDURE LayerCollisionUtil__clinit*();
+BEGIN
+    IF LayerCollisionUtil__sinit THEN RETURN END;
+    LayerCollisionUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LayerCollisionUtil__sv_instance := LayerCollisionUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LayerCollisionUtil__clinit;
+PROCEDURE LayerCollisionUtil__initFields*(this: LayerCollisionUtil);
+BEGIN
+END LayerCollisionUtil__initFields;
+PROCEDURE LayerCollisionUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    LayerCollisionUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LayerCollisionUtil__sget_instance();
+    RETURN NIL;
+END LayerCollisionUtil__s_getInstance_0__p;
+PROCEDURE LayerCollisionUtil__init_0__p*(this: LayerCollisionUtil);
+  VAR
+    l_features: Object;
+    l_gameFeatureFactory: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LayerCollisionUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_features := Features__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_gameFeatureFactory := GameFeatureFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_isAnyThreed_0__h__cOpenGLFeatureUtil(OpenGLFeatureUtil__s_getInstance_0__h()) & (~jm_isFeature_1__hO__cFeatures(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL__cGameFeatureFactory(l_gameFeatureFactory)))) THEN
+            this.f_collisionProcessor := CollisionThreedProcessor__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            this.f_collisionProcessor := Collision2DProcessor__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END LayerCollisionUtil__init_0__p;
+PROCEDURE LayerCollisionUtil__new_0__p*(): Object;
+  VAR this: LayerCollisionUtil;
+BEGIN
+    LayerCollisionUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LayerCollisionUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LayerCollisionUtil__new_0__p;
+PROCEDURE (VAR this: LayerCollisionUtilDesc) m_isCollision_2__pOO_rZ*(l_myLayer: Object; l_myLayer2: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isCollision_2__hOO__cCollisionProcessor(this.f_collisionProcessor, l_myLayer, l_myLayer2);
+    RETURN FALSE;
+END m_isCollision_2__pOO_rZ;
+

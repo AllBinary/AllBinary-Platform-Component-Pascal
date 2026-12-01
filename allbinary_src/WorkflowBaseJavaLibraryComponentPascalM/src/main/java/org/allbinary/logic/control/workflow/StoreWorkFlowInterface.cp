@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.workflow*)
+
+(*jinterface StoreWorkFlowInterface extends WorkFlowInterface*)
+(*jabstract StoreWorkFlowInterface m_getStoreName_0__p_rT*)
+VAR
+  StoreWorkFlowInterface__sinit: BOOLEAN;
+PROCEDURE StoreWorkFlowInterface__clinit*();
+BEGIN
+    IF StoreWorkFlowInterface__sinit THEN RETURN END;
+    StoreWorkFlowInterface__sinit := TRUE;
+END StoreWorkFlowInterface__clinit;
+

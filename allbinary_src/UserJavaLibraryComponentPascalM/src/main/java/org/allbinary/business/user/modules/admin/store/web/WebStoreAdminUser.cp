@@ -1,0 +1,67 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.modules.admin.store.web*)
+
+(*jclass WebStoreAdminUser extends User*)
+TYPE
+  WebStoreAdminUser* = POINTER TO WebStoreAdminUserDesc;
+  WebStoreAdminUserDesc* = EXTENSIBLE RECORD (UserDesc)
+  END;
+VAR
+  WebStoreAdminUser__sinit: BOOLEAN;
+PROCEDURE WebStoreAdminUser__clinit*();
+BEGIN
+    IF WebStoreAdminUser__sinit THEN RETURN END;
+    WebStoreAdminUser__sinit := TRUE;
+    User__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END WebStoreAdminUser__clinit;
+PROCEDURE WebStoreAdminUser__initFields*(this: WebStoreAdminUser);
+BEGIN
+END WebStoreAdminUser__initFields;
+PROCEDURE WebStoreAdminUser__init_0__p*(this: WebStoreAdminUser);
+BEGIN
+        User__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        WebStoreAdminUser__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END WebStoreAdminUser__init_0__p;
+PROCEDURE WebStoreAdminUser__new_0__p*(): Object;
+  VAR this: WebStoreAdminUser;
+BEGIN
+    WebStoreAdminUser__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WebStoreAdminUser__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WebStoreAdminUser__new_0__p;
+PROCEDURE WebStoreAdminUser__init_1__pO*(this: WebStoreAdminUser; l_userHashMap: Object);
+BEGIN
+        User__init_1__hO(this, l_userHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+        WebStoreAdminUser__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END WebStoreAdminUser__init_1__pO;
+PROCEDURE WebStoreAdminUser__new_1__pO*(l_userHashMap: Object): Object;
+  VAR this: WebStoreAdminUser;
+BEGIN
+    WebStoreAdminUser__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WebStoreAdminUser__init_1__pO(this, l_userHashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WebStoreAdminUser__new_1__pO;
+PROCEDURE (VAR this: WebStoreAdminUserDesc) m_validateSession_1__pO_rV*(l_weblisketSession: Object), EXTENSIBLE;
+BEGIN
+        WebStoreAdminUser__super_validateSession_1__hO(this.jself, l_weblisketSession);
+        IF jr_exc # NIL THEN RETURN END;
+        WebStoreAdminUser__u_updateSession_1__hO(this.jself, l_weblisketSession);
+        IF jr_exc # NIL THEN RETURN END;
+END m_validateSession_1__pO_rV;
+PROCEDURE (VAR this: WebStoreAdminUserDesc) m_updateSession_1__pO_rV*(l_weblisketSession: Object), EXTENSIBLE;
+BEGIN
+        jm_setStoreName_1__hT__cWeblisketSessionInterface(l_weblisketSession, WebStoreAdminUser__u_getPermissions_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+END m_updateSession_1__pO_rV;
+

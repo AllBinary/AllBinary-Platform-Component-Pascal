@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jclass LinesGraphicItemFactory extends Object implements GraphicsItemInterfaceFactoryInterface*)
+TYPE
+  LinesGraphicItemFactory* = POINTER TO LinesGraphicItemFactoryDesc;
+  LinesGraphicItemFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  LinesGraphicItemFactory__sinit: BOOLEAN;
+PROCEDURE LinesGraphicItemFactory__clinit*();
+BEGIN
+    IF LinesGraphicItemFactory__sinit THEN RETURN END;
+    LinesGraphicItemFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LinesGraphicItemFactory__clinit;
+PROCEDURE LinesGraphicItemFactory__initFields*(this: LinesGraphicItemFactory);
+BEGIN
+END LinesGraphicItemFactory__initFields;
+PROCEDURE LinesGraphicItemFactory__init_0__p*(this: LinesGraphicItemFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItemFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LinesGraphicItemFactory__init_0__p;
+PROCEDURE LinesGraphicItemFactory__new_0__p*(): Object;
+  VAR this: LinesGraphicItemFactory;
+BEGIN
+    LinesGraphicItemFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LinesGraphicItemFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LinesGraphicItemFactory__new_0__p;
+PROCEDURE (VAR this: LinesGraphicItemFactoryDesc) m_getInstance_1__pO_rO*(l_canvasJPanel: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN LinesGraphicItem__new_0__h();
+    RETURN NIL;
+END m_getInstance_1__pO_rO;
+

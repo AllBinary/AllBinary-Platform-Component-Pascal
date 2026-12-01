@@ -1,0 +1,100 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoProperties extends Object*)
+TYPE
+  TransformInfoProperties* = POINTER TO TransformInfoPropertiesDesc;
+  TransformInfoPropertiesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_name*: Object;
+    f_label*: Object;
+    f_description*: Object;
+    f_objectFileName*: Object;
+    f_objectConfigFileName*: Object;
+    f_templateFileName*: Object;
+  END;
+VAR
+  TransformInfoProperties__sinit: BOOLEAN;
+PROCEDURE TransformInfoProperties__clinit*();
+BEGIN
+    IF TransformInfoProperties__sinit THEN RETURN END;
+    TransformInfoProperties__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoProperties__clinit;
+PROCEDURE TransformInfoProperties__initFields*(this: TransformInfoProperties);
+BEGIN
+END TransformInfoProperties__initFields;
+PROCEDURE TransformInfoProperties__init_6__pTTTTTT*(this: TransformInfoProperties; l_name: Object; l_label: Object; l_description: Object; l_objectFileName: Object; l_objectConfigFileName: Object; l_templateFileName: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_name := l_name;
+        this.f_label := l_label;
+        this.f_description := l_description;
+        this.f_objectFileName := l_objectFileName;
+        this.f_templateFileName := l_templateFileName;
+        this.f_objectConfigFileName := l_objectConfigFileName;
+END TransformInfoProperties__init_6__pTTTTTT;
+PROCEDURE TransformInfoProperties__new_6__pTTTTTT*(l_name: Object; l_label: Object; l_description: Object; l_objectFileName: Object; l_objectConfigFileName: Object; l_templateFileName: Object): Object;
+  VAR this: TransformInfoProperties;
+BEGIN
+    TransformInfoProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoProperties__init_6__pTTTTTT(this, l_name, l_label, l_description, l_objectFileName, l_objectConfigFileName, l_templateFileName);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoProperties__new_6__pTTTTTT;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_setName_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_name := l_value;
+END m_setName_1__pT_rV;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_setDescription_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_description := l_value;
+END m_setDescription_1__pT_rV;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_setViewFile_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_objectFileName := l_value;
+END m_setViewFile_1__pT_rV;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_setTemplateFile_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_templateFileName := l_value;
+END m_setTemplateFile_1__pT_rV;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_setObjectConfigFile_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_objectConfigFileName := l_value;
+END m_setObjectConfigFile_1__pT_rV;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_getLabel_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_label;
+    RETURN NIL;
+END m_getLabel_0__p_rT;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_getDescription_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_description;
+    RETURN NIL;
+END m_getDescription_0__p_rT;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_getViewFile_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_objectFileName;
+    RETURN NIL;
+END m_getViewFile_0__p_rT;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_getTemplateFile_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_templateFileName;
+    RETURN NIL;
+END m_getTemplateFile_0__p_rT;
+PROCEDURE (VAR this: TransformInfoPropertiesDesc) m_getObjectConfigFile_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_objectConfigFileName;
+    RETURN NIL;
+END m_getObjectConfigFile_0__p_rT;
+

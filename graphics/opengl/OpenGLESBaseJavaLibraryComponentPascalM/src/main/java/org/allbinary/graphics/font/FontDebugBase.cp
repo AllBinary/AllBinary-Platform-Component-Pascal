@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.font*)
+
+(*jclass FontDebugBase extends Object*)
+TYPE
+  FontDebugBase* = POINTER TO FontDebugBaseDesc;
+  FontDebugBaseDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_SET_FONT*: Object;
+  END;
+VAR
+  FontDebugBase__sinit: BOOLEAN;
+  FontDebugBase__sv_instanceBase*: Object;
+PROCEDURE FontDebugBase__sget_instanceBase*(): Object; BEGIN FontDebugBase__clinit(); RETURN FontDebugBase__sv_instanceBase END FontDebugBase__sget_instanceBase;
+PROCEDURE FontDebugBase__sset_instanceBase*(v: Object): Object; BEGIN FontDebugBase__clinit(); FontDebugBase__sv_instanceBase := v; RETURN v END FontDebugBase__sset_instanceBase;
+PROCEDURE FontDebugBase__clinit*();
+BEGIN
+    IF FontDebugBase__sinit THEN RETURN END;
+    FontDebugBase__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    FontDebugBase__sv_instanceBase := FontDebugBase__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END FontDebugBase__clinit;
+PROCEDURE FontDebugBase__initFields*(this: FontDebugBase);
+BEGIN
+    this.f_SET_FONT := jr_str("setFont");
+    IF jr_exc # NIL THEN RETURN END;
+END FontDebugBase__initFields;
+PROCEDURE FontDebugBase__init_0__p*(this: FontDebugBase);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FontDebugBase__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END FontDebugBase__init_0__p;
+PROCEDURE FontDebugBase__new_0__p*(): Object;
+  VAR this: FontDebugBase;
+BEGIN
+    FontDebugBase__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FontDebugBase__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FontDebugBase__new_0__p;
+PROCEDURE FontDebugBase__s_getInstance_0__p*(): Object;
+BEGIN
+    FontDebugBase__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN FontDebugBase__sget_instanceBase();
+    RETURN NIL;
+END FontDebugBase__s_getInstance_0__p;
+PROCEDURE (VAR this: FontDebugBaseDesc) m_debugMetrics_4__pOFOO_rV*(l_currentFont: Object; l_convertedTextSize: SHORTREAL; l_displayMetrics: Object; l_stringBuffer: Object), EXTENSIBLE;
+BEGIN
+END m_debugMetrics_4__pOFOO_rV;
+PROCEDURE (VAR this: FontDebugBaseDesc) m_debugDpi_2__pIO_rV*(l_densityDpi: INTEGER; l_stringBuffer: Object), EXTENSIBLE;
+BEGIN
+END m_debugDpi_2__pIO_rV;
+PROCEDURE (VAR this: FontDebugBaseDesc) m_debugDimension_4__pOFIO_rV*(l_currentFont: Object; l_convertedTextSize: SHORTREAL; l_longestDimensionTotalPixels: INTEGER; l_stringBuffer: Object), EXTENSIBLE;
+BEGIN
+END m_debugDimension_4__pOFIO_rV;
+

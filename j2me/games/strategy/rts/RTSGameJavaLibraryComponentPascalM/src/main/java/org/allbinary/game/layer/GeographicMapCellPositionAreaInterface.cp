@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface GeographicMapCellPositionAreaInterface*)
+(*jabstract GeographicMapCellPositionAreaInterface m_getNextSurroundingGeographicMapCellPosition_0__p_rO*)
+(*jabstract GeographicMapCellPositionAreaInterface m_getOccupyingGeographicMapCellPositionList_0__p_rO*)
+(*jabstract GeographicMapCellPositionAreaInterface m_getSurroundingGeographicMapCellPositionList_0__p_rO*)
+(*jabstract GeographicMapCellPositionAreaInterface m_update_1__pO_rV*)
+VAR
+  GeographicMapCellPositionAreaInterface__sinit: BOOLEAN;
+PROCEDURE GeographicMapCellPositionAreaInterface__clinit*();
+BEGIN
+    IF GeographicMapCellPositionAreaInterface__sinit THEN RETURN END;
+    GeographicMapCellPositionAreaInterface__sinit := TRUE;
+END GeographicMapCellPositionAreaInterface__clinit;
+

@@ -1,0 +1,26 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category*)
+
+(*jinterface CategoryInterface extends TableMappingInterface ValidationInterface*)
+(*jabstract CategoryInterface m_getChildNodes_0__p_rO*)
+(*jabstract CategoryInterface m_addChildProperty_1__pO_rZ*)
+(*jabstract CategoryInterface m_addChild_1__pO_rZ*)
+(*jabstract CategoryInterface m_removeChild_1__pO_rZ*)
+(*jabstract CategoryInterface m_isLeaf_0__p_rZ*)
+(*jabstract CategoryInterface m_getProperties_0__p_rO*)
+(*jabstract CategoryInterface m_setProperties_1__pO_rV*)
+(*jabstract CategoryInterface m_getHierarchy_0__p_rO*)
+(*jabstract CategoryInterface m_setHierarchy_1__pO_rV*)
+(*jabstract CategoryInterface m_getPath_0__p_rO*)
+(*jabstract CategoryInterface m_getFilePath_0__p_rO*)
+(*jabstract CategoryInterface m_getWebAppPath_0__p_rO*)
+(*jabstract CategoryInterface m_getRootFilePath_0__p_rO*)
+(*jabstract CategoryInterface m_log_0__p_rV*)
+VAR
+  CategoryInterface__sinit: BOOLEAN;
+PROCEDURE CategoryInterface__clinit*();
+BEGIN
+    IF CategoryInterface__sinit THEN RETURN END;
+    CategoryInterface__sinit := TRUE;
+END CategoryInterface__clinit;
+

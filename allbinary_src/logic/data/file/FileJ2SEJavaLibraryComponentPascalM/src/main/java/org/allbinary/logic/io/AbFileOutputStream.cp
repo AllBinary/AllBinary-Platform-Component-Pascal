@@ -1,0 +1,66 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.io*)
+
+(*jclass AbFileOutputStream extends FileOutputStream*)
+TYPE
+  AbFileOutputStream* = POINTER TO AbFileOutputStreamDesc;
+  AbFileOutputStreamDesc* = EXTENSIBLE RECORD (FileOutputStreamDesc)
+  END;
+VAR
+  AbFileOutputStream__sinit: BOOLEAN;
+PROCEDURE AbFileOutputStream__clinit*();
+BEGIN
+    IF AbFileOutputStream__sinit THEN RETURN END;
+    AbFileOutputStream__sinit := TRUE;
+    FileOutputStream__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END AbFileOutputStream__clinit;
+PROCEDURE AbFileOutputStream__initFields*(this: AbFileOutputStream);
+BEGIN
+END AbFileOutputStream__initFields;
+PROCEDURE AbFileOutputStream__s_createFromAbFile_1__pO*(l_file: Object): Object;
+BEGIN
+    AbFileOutputStream__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbFileOutputStream__new_2__hTZ(jm_getPath_0__h__cAbFile(l_file), FALSE);
+    RETURN NIL;
+END AbFileOutputStream__s_createFromAbFile_1__pO;
+PROCEDURE AbFileOutputStream__s_createFromAbFileAppend_2__pOZ*(l_file: Object; l_append: BOOLEAN): Object;
+BEGIN
+    AbFileOutputStream__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbFileOutputStream__new_2__hTZ(jm_getPath_0__h__cAbFile(l_file), l_append);
+    RETURN NIL;
+END AbFileOutputStream__s_createFromAbFileAppend_2__pOZ;
+PROCEDURE AbFileOutputStream__s_createFromFilePath_1__pT*(l_name: Object): Object;
+BEGIN
+    AbFileOutputStream__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbFileOutputStream__new_2__hTZ(l_name, FALSE);
+    RETURN NIL;
+END AbFileOutputStream__s_createFromFilePath_1__pT;
+PROCEDURE AbFileOutputStream__s_createFromFilePathAppend_2__pTZ*(l_name: Object; l_append: BOOLEAN): Object;
+BEGIN
+    AbFileOutputStream__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbFileOutputStream__new_2__hTZ(l_name, l_append);
+    RETURN NIL;
+END AbFileOutputStream__s_createFromFilePathAppend_2__pTZ;
+PROCEDURE AbFileOutputStream__init_2__pTZ*(this: AbFileOutputStream; l_name: Object; l_append: BOOLEAN);
+BEGIN
+        FileOutputStream__init_2__hTZ(this, l_name, l_append);
+        IF jr_exc # NIL THEN RETURN END;
+        AbFileOutputStream__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END AbFileOutputStream__init_2__pTZ;
+PROCEDURE AbFileOutputStream__new_2__pTZ*(l_name: Object; l_append: BOOLEAN): Object;
+  VAR this: AbFileOutputStream;
+BEGIN
+    AbFileOutputStream__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbFileOutputStream__init_2__pTZ(this, l_name, l_append);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbFileOutputStream__new_2__pTZ;
+

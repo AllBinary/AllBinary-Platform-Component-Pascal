@@ -1,0 +1,66 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.info*)
+
+(*jclass StoreEmailInfo extends BasicEmailInfo*)
+TYPE
+  StoreEmailInfo* = POINTER TO StoreEmailInfoDesc;
+  StoreEmailInfoDesc* = EXTENSIBLE RECORD (BasicEmailInfoDesc)
+    f_logUtil*: Object;
+    f_storeFrontInterface*: Object;
+  END;
+VAR
+  StoreEmailInfo__sinit: BOOLEAN;
+PROCEDURE StoreEmailInfo__clinit*();
+BEGIN
+    IF StoreEmailInfo__sinit THEN RETURN END;
+    StoreEmailInfo__sinit := TRUE;
+    BasicEmailInfo__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreEmailInfo__clinit;
+PROCEDURE StoreEmailInfo__initFields*(this: StoreEmailInfo);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreEmailInfo__initFields;
+PROCEDURE StoreEmailInfo__init_3__pOTT*(this: StoreEmailInfo; l_storeFrontInterface: Object; l_subject: Object; l_textBody: Object);
+  VAR
+    l_commonStrings: Object;
+BEGIN
+        BasicEmailInfo__init_2__hTT(this, l_subject, l_textBody);
+        IF jr_exc # NIL THEN RETURN END;
+        StoreEmailInfo__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_storeFrontInterface := l_storeFrontInterface;
+        StoreEmailInfo__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END StoreEmailInfo__init_3__pOTT;
+PROCEDURE StoreEmailInfo__new_3__pOTT*(l_storeFrontInterface: Object; l_subject: Object; l_textBody: Object): Object;
+  VAR this: StoreEmailInfo;
+BEGIN
+    StoreEmailInfo__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreEmailInfo__init_3__pOTT(this, l_storeFrontInterface, l_subject, l_textBody);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreEmailInfo__new_3__pOTT;
+PROCEDURE (VAR this: StoreEmailInfoDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_contextConfigurationInterface: Object;
+    l_emailServerConfigurationInterface: Object;
+BEGIN
+        l_contextConfigurationInterface := jm_getContextConfigurationInterface_0__h__cStoreFrontInterface(this.f_storeFrontInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        l_emailServerConfigurationInterface := jm_getEmailServerConfigurationInterface_0__h__cContextConfigurationInterface(l_contextConfigurationInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        StoreEmailInfo__u_setEmailServerConfigurationInterface_1__hO(this.jself, l_emailServerConfigurationInterface);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+

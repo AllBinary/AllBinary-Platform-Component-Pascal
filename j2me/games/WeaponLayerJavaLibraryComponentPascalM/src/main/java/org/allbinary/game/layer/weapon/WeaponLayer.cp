@@ -1,0 +1,316 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.weapon*)
+
+(*jclass WeaponLayer extends MultiPlayerGameLayer implements TickableInterface*)
+TYPE
+  WeaponLayer* = POINTER TO WeaponLayerDesc;
+  WeaponLayerDesc* = EXTENSIBLE RECORD (MultiPlayerGameLayerDesc)
+    f_animationInterface*: Object;
+    f_initAnimationInterface*: Object;
+    f_destroyedAnimationInterface*: Object;
+    f_sourceLayerInterface*: Object;
+    f_totalDamage*: INTEGER;
+    f_initDamage*: INTEGER;
+    f_destroyed*: BOOLEAN;
+    f_scoreableInterface*: Object;
+    f_movement*: Object;
+    f_weaponProperties*: Object;
+    f_multiPlayerType*: INTEGER;
+    f_collidableWeaponBehavior*: Object;
+  END;
+VAR
+  WeaponLayer__sinit: BOOLEAN;
+PROCEDURE WeaponLayer__clinit*();
+BEGIN
+    IF WeaponLayer__sinit THEN RETURN END;
+    WeaponLayer__sinit := TRUE;
+    MultiPlayerGameLayer__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END WeaponLayer__clinit;
+PROCEDURE WeaponLayer__initFields*(this: WeaponLayer);
+BEGIN
+    this.f_animationInterface := jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_sourceLayerInterface := AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_destroyed := TRUE;
+    this.f_scoreableInterface := NoScoreable__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_weaponProperties := WeaponProperties__sget_NULL_WEAPON_PROPERTIES();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_collidableWeaponBehavior := CollidableWeaponBehavior__s_getNullInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END WeaponLayer__initFields;
+PROCEDURE WeaponLayer__init_8__pTOIOOOOO*(this: WeaponLayer; l_name: Object; l_remoteInfo: Object; l_multiPlayerType: INTEGER; l_movement: Object; l_animationInterface: Object; l_destroyedAnimationInterface: Object; l_rectangle: Object; l_viewPosition: Object);
+BEGIN
+        MultiPlayerGameLayer__init_5__hOAOTOO(this, l_remoteInfo, jgetf_NONE_ARRAY__cBasicGroupFactory(BasicGroupFactory__s_getInstance_0__h()), l_name, l_rectangle, l_viewPosition);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponLayer__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_initAnimationInterface := l_animationInterface;
+        WeaponLayer__u_setAnimationInterface_1__hO(this, l_animationInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_destroyedAnimationInterface := l_destroyedAnimationInterface;
+        this.f_movement := l_movement;
+        this.f_multiPlayerType := l_multiPlayerType;
+END WeaponLayer__init_8__pTOIOOOOO;
+PROCEDURE WeaponLayer__new_8__pTOIOOOOO*(l_name: Object; l_remoteInfo: Object; l_multiPlayerType: INTEGER; l_movement: Object; l_animationInterface: Object; l_destroyedAnimationInterface: Object; l_rectangle: Object; l_viewPosition: Object): Object;
+  VAR this: WeaponLayer;
+BEGIN
+    WeaponLayer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WeaponLayer__init_8__pTOIOOOOO(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WeaponLayer__new_8__pTOIOOOOO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setCollidableInferface_1__pO_rV*(l_collidableInferface: Object), EXTENSIBLE;
+BEGIN
+        WeaponLayer__super_setCollidableInferface_1__hO(this.jself, l_collidableInferface);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_collidableWeaponBehavior := jcast_CollidableWeaponBehavior(WeaponLayer__u_getCollidableInferface_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+END m_setCollidableInferface_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_initXYZ_3__pIII_rV*(l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_x := l_x;
+        this.f_y := l_y;
+        this.f_z := l_z;
+END m_initXYZ_3__pIII_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_init_5__pOIIOO_rV*(l_sourceLayerInterface: Object; l_angle: INTEGER; l_otherAngle: INTEGER; l_weaponProperties: Object; l_scoreable: Object), EXTENSIBLE;
+BEGIN
+        WeaponLayer__u_setWeaponPropertiesP_1__hO(this.jself, l_weaponProperties);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponLayer__u_setReadyForExplosion_1__hZ(this.jself, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponLayer__u_setAnimationInterface_1__hO(this.jself, WeaponLayer__u_getInitAnimationInterfaceP_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponLayer__u_setOwnerLayerInterface_1__hO(this.jself, l_sourceLayerInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_init_1__hO__cCollidableWeaponBehavior(this.f_collidableWeaponBehavior, l_sourceLayerInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponLayer__u_setGroupInterfaces_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_scoreable # NIL) THEN
+            this.f_scoreableInterface := l_scoreable;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_totalDamage := 0;
+        this.f_initDamage := jm_getDamage_0__h__cWeaponProperties(l_weaponProperties);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponLayer__u_setDestroyed_1__hZ(this.jself, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_init_3__hOII__cMovement(this.f_movement, jm_getSpeed_0__h__cWeaponProperties(l_weaponProperties), l_angle, l_otherAngle);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_5__pOIIOO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setGroupInterfaces_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_basicGroupFactory: Object;
+BEGIN
+        l_basicGroupFactory := BasicGroupFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jr_elemObjArray(jm_getGroupInterface_0__h__cAllBinaryLayer(this.f_sourceLayerInterface), 0) = jgetf_ENEMY__cBasicGroupFactory(l_basicGroupFactory)) THEN
+            WeaponLayer__u_setGroupInterface_1__hAO(this.jself, jgetf_ENEMY_ARRAY__cBasicGroupFactory(l_basicGroupFactory));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            WeaponLayer__u_setGroupInterface_1__hAO(this.jself, jm_getGroupInterface_0__h__cAllBinaryLayer(this.f_sourceLayerInterface));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_setGroupInterfaces_0__p_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_processTick_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
+  VAR
+    l_collidableWeaponBehavior: Object;
+    l_indexedAnimationInterface: Object;
+    l_currentFrame: INTEGER;
+BEGIN
+        IF (WeaponLayer__u_isExhausted_0__h(this.jself) & (~WeaponLayer__u_isDestroyed_0__h(this.jself))) THEN
+            IF WeaponLayer__u_isReadyForExplosion_0__h(this.jself) THEN
+                l_indexedAnimationInterface := jcast_IndexedAnimation(WeaponLayer__u_getAnimationInterface_0__h(this.jself));
+                IF jr_exc # NIL THEN RETURN END;
+                l_currentFrame := jm_getFrame_0__h__cIndexedAnimation(l_indexedAnimationInterface);
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_currentFrame < (jm_getAnimationSize_0__h__cIndexedAnimation(l_indexedAnimationInterface) - 1)) THEN
+                    jm_nextFrame_0__h__cIndexedAnimation(l_indexedAnimationInterface);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    WeaponLayer__u_setDestroyed_1__hZ(this.jself, TRUE);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                l_collidableWeaponBehavior := jcast_CollidableWeaponBehavior(WeaponLayer__u_getCollidableInferface_0__h(this.jself));
+                IF jr_exc # NIL THEN RETURN END;
+                IF jm_isCollided_0__h__cCollidableWeaponBehavior(l_collidableWeaponBehavior) THEN
+                    WeaponLayer__u_setAnimationInterface_1__hO(this.jself, this.f_destroyedAnimationInterface);
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_stop_0__h__cMovement(WeaponLayer__u_getMovement_0__h(this.jself));
+                    IF jr_exc # NIL THEN RETURN END;
+                    WeaponLayer__u_setReadyForExplosion_1__hZ(this.jself, TRUE);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    WeaponLayer__u_setDestroyed_1__hZ(this.jself, TRUE);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_process_1__hO__cMovement(this.f_movement, this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_totalDamage := (this.f_totalDamage + jm_getDissipation_0__h__cWeaponProperties(this.f_weaponProperties));
+        IF jr_exc # NIL THEN RETURN END;
+END m_processTick_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_isDestroyed_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN this.f_destroyed;
+    RETURN FALSE;
+END m_isDestroyed_0__p_rZ;
+PROCEDURE (VAR this: WeaponLayerDesc) m_damage_2__pII_rV*(l_damage: INTEGER; l_damageType: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_totalDamage := (this.f_totalDamage + (l_damage * l_damage));
+        IF jr_exc # NIL THEN RETURN END;
+END m_damage_2__pII_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_givePoints_1__pI_rV*(l_total: INTEGER), EXTENSIBLE;
+BEGIN
+        jm_addPoints_1__hI__cScoreableInterface(this.f_scoreableInterface, (jm_getCompetitionValue_0__h__cGameConfigurationUtil(GameConfigurationUtil__s_getInstance_0__h()) * l_total));
+        IF jr_exc # NIL THEN RETURN END;
+END m_givePoints_1__pI_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_isExhausted_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF ((this.f_totalDamage > WeaponLayer__u_getInitDamage_0__h(this.jself)) OR (this.f_totalDamage < 0)) THEN
+            RETURN TRUE;
+        ELSE
+            RETURN FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+    RETURN FALSE;
+END m_isExhausted_0__p_rZ;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getDamage_1__pI_rI*(l_damageType: INTEGER): INTEGER, EXTENSIBLE;
+  VAR
+    l_total: INTEGER;
+BEGIN
+        IF (~WeaponLayer__u_isExhausted_0__h(this.jself)) THEN
+            l_total := (WeaponLayer__u_getInitDamage_0__h(this.jself) - this.f_totalDamage);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            WeaponLayer__u_givePoints_1__hI(this.jself, l_total);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN l_total;
+        END;
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN 0;
+    RETURN 0;
+END m_getDamage_1__pI_rI;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setDestroyed_1__pZ_rV*(l_destroyed: BOOLEAN), EXTENSIBLE;
+BEGIN
+        this.f_destroyed := l_destroyed;
+        IF WeaponLayer__u_isDestroyed_0__h(this.jself) THEN
+            this.f_scoreableInterface := NoScoreable__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_add_1__hO__cBasicLayerProcessor(DestroyedLayerProcessor__s_getInstance_0__h(), this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_setDestroyed_1__pZ_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getInitDamage_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_initDamage;
+    RETURN 0;
+END m_getInitDamage_0__p_rI;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setAnimationInterface_1__pO_rV*(l_animationInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_animationInterface := l_animationInterface;
+END m_setAnimationInterface_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getAnimationInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_animationInterface;
+    RETURN NIL;
+END m_getAnimationInterface_0__p_rO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getInitAnimationInterfaceP_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_initAnimationInterface;
+    RETURN NIL;
+END m_getInitAnimationInterfaceP_0__p_rO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setInitAnimationInterfaceP_1__pO_rV*(l_initAnimationInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_initAnimationInterface := l_initAnimationInterface;
+END m_setInitAnimationInterfaceP_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getDestroyedAnimationInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_destroyedAnimationInterface;
+    RETURN NIL;
+END m_getDestroyedAnimationInterface_0__p_rO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getOwnerLayerInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_sourceLayerInterface;
+    RETURN NIL;
+END m_getOwnerLayerInterface_0__p_rO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setOwnerLayerInterface_1__pO_rV*(l_sourceLayerInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_sourceLayerInterface := l_sourceLayerInterface;
+END m_setOwnerLayerInterface_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+  VAR
+    l_viewPosition: Object;
+BEGIN
+        l_viewPosition := WeaponLayer__u_getViewPosition_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_paintXY_3__hOII__cAnimation(this.f_animationInterface, l_graphics, (jm_getX_0__h__cViewPositionBase(l_viewPosition) - WeaponLayer__u_getHalfWidth_0__h(this.jself)), (jm_getY_0__h__cViewPositionBase(l_viewPosition) - WeaponLayer__u_getHalfHeight_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+END m_paint_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_paintThreed_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+  VAR
+    l_viewPosition: Object;
+BEGIN
+        l_viewPosition := WeaponLayer__u_getViewPosition_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_paintThreedXYZ_4__hOIII__cAnimation(this.f_animationInterface, l_graphics, (jm_getX_0__h__cViewPositionBase(l_viewPosition) - WeaponLayer__u_getHalfWidth_0__h(this.jself)), (jm_getY_0__h__cViewPositionBase(l_viewPosition) - WeaponLayer__u_getHalfHeight_0__h(this.jself)), (jm_getZ_0__h__cViewPositionBase(l_viewPosition) - WeaponLayer__u_getHalfDepth_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+END m_paintThreed_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getMovement_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_movement;
+    RETURN NIL;
+END m_getMovement_0__p_rO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setMovement_1__pO_rV*(l_movement: Object), EXTENSIBLE;
+BEGIN
+        this.f_movement := l_movement;
+END m_setMovement_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getType_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN WeaponLayer__s_getStaticType_0__h();
+    RETURN 0;
+END m_getType_0__p_rI;
+PROCEDURE WeaponLayer__s_getStaticType_0__p*(): INTEGER;
+BEGIN
+    WeaponLayer__clinit();
+    IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN 0;
+    RETURN 0;
+END WeaponLayer__s_getStaticType_0__p;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getMultiPlayerType_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_multiPlayerType;
+    RETURN 0;
+END m_getMultiPlayerType_0__p_rI;
+PROCEDURE (VAR this: WeaponLayerDesc) m_setWeaponPropertiesP_1__pO_rV*(l_weaponProperties: Object), EXTENSIBLE;
+BEGIN
+        this.f_weaponProperties := l_weaponProperties;
+END m_setWeaponPropertiesP_1__pO_rV;
+PROCEDURE (VAR this: WeaponLayerDesc) m_getWeaponPropertiesP_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_weaponProperties;
+    RETURN NIL;
+END m_getWeaponPropertiesP_0__p_rO;
+PROCEDURE (VAR this: WeaponLayerDesc) m_implmentsTickableInterface_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN TRUE;
+    RETURN FALSE;
+END m_implmentsTickableInterface_0__p_rZ;
+PROCEDURE (VAR this: WeaponLayerDesc) m_set_1__pO_rV*(l_gl: Object), EXTENSIBLE;
+BEGIN
+        jm_set_1__hO__cAnimation(this.f_initAnimationInterface, l_gl);
+        IF jr_exc # NIL THEN RETURN END;
+END m_set_1__pO_rV;
+

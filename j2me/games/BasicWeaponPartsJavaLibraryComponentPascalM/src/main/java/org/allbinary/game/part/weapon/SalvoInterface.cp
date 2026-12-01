@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.part.weapon*)
+
+(*jinterface SalvoInterface*)
+(*jabstract SalvoInterface m_process_3__pOII_rV*)
+(*jabstract SalvoInterface m_processScore_5__pOIIOO_rV*)
+VAR
+  SalvoInterface__sinit: BOOLEAN;
+PROCEDURE SalvoInterface__clinit*();
+BEGIN
+    IF SalvoInterface__sinit THEN RETURN END;
+    SalvoInterface__sinit := TRUE;
+END SalvoInterface__clinit;
+

@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.shipping*)
+
+(*jclass ShippingMethodData extends Object*)
+TYPE
+  ShippingMethodData* = POINTER TO ShippingMethodDataDesc;
+  ShippingMethodDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ShippingMethodData__sinit: BOOLEAN;
+  ShippingMethodData__sv_DESCRIPTION*: Object;
+  ShippingMethodData__sv_DEFAULT*: Object;
+  ShippingMethodData__sv_NAME*: Object;
+  ShippingMethodData__sv_GROUP*: Object;
+  ShippingMethodData__sv_COST*: Object;
+PROCEDURE ShippingMethodData__sget_DESCRIPTION*(): Object; BEGIN ShippingMethodData__clinit(); RETURN ShippingMethodData__sv_DESCRIPTION END ShippingMethodData__sget_DESCRIPTION;
+PROCEDURE ShippingMethodData__sset_DESCRIPTION*(v: Object): Object; BEGIN ShippingMethodData__clinit(); ShippingMethodData__sv_DESCRIPTION := v; RETURN v END ShippingMethodData__sset_DESCRIPTION;
+PROCEDURE ShippingMethodData__sget_DEFAULT*(): Object; BEGIN ShippingMethodData__clinit(); RETURN ShippingMethodData__sv_DEFAULT END ShippingMethodData__sget_DEFAULT;
+PROCEDURE ShippingMethodData__sset_DEFAULT*(v: Object): Object; BEGIN ShippingMethodData__clinit(); ShippingMethodData__sv_DEFAULT := v; RETURN v END ShippingMethodData__sset_DEFAULT;
+PROCEDURE ShippingMethodData__sget_NAME*(): Object; BEGIN ShippingMethodData__clinit(); RETURN ShippingMethodData__sv_NAME END ShippingMethodData__sget_NAME;
+PROCEDURE ShippingMethodData__sset_NAME*(v: Object): Object; BEGIN ShippingMethodData__clinit(); ShippingMethodData__sv_NAME := v; RETURN v END ShippingMethodData__sset_NAME;
+PROCEDURE ShippingMethodData__sget_GROUP*(): Object; BEGIN ShippingMethodData__clinit(); RETURN ShippingMethodData__sv_GROUP END ShippingMethodData__sget_GROUP;
+PROCEDURE ShippingMethodData__sset_GROUP*(v: Object): Object; BEGIN ShippingMethodData__clinit(); ShippingMethodData__sv_GROUP := v; RETURN v END ShippingMethodData__sset_GROUP;
+PROCEDURE ShippingMethodData__sget_COST*(): Object; BEGIN ShippingMethodData__clinit(); RETURN ShippingMethodData__sv_COST END ShippingMethodData__sget_COST;
+PROCEDURE ShippingMethodData__sset_COST*(v: Object): Object; BEGIN ShippingMethodData__clinit(); ShippingMethodData__sv_COST := v; RETURN v END ShippingMethodData__sset_COST;
+PROCEDURE ShippingMethodData__clinit*();
+BEGIN
+    IF ShippingMethodData__sinit THEN RETURN END;
+    ShippingMethodData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ShippingMethodData__sv_DESCRIPTION := jr_str("SHIPPINGMETHOD_DESCRIPTION");
+    IF jr_exc # NIL THEN RETURN END;
+    ShippingMethodData__sv_DEFAULT := jr_str("SHIPPINGMETHOD_DEFAULT");
+    IF jr_exc # NIL THEN RETURN END;
+    ShippingMethodData__sv_NAME := jr_str("SHIPPINGMETHOD_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    ShippingMethodData__sv_GROUP := jr_str("SHIPPINGMETHOD_GROUP");
+    IF jr_exc # NIL THEN RETURN END;
+    ShippingMethodData__sv_COST := jr_str("SHIPPINGMETHOD_COST");
+    IF jr_exc # NIL THEN RETURN END;
+END ShippingMethodData__clinit;
+PROCEDURE ShippingMethodData__initFields*(this: ShippingMethodData);
+BEGIN
+END ShippingMethodData__initFields;
+PROCEDURE ShippingMethodData__init_0__p*(this: ShippingMethodData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ShippingMethodData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ShippingMethodData__init_0__p;
+PROCEDURE ShippingMethodData__new_0__p*(): Object;
+  VAR this: ShippingMethodData;
+BEGIN
+    ShippingMethodData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ShippingMethodData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ShippingMethodData__new_0__p;
+

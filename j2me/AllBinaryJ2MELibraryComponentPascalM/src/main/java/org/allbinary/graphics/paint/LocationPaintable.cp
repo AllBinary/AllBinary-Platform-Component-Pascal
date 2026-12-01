@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.paint*)
+
+(*jclass LocationPaintable extends Object implements LocationPaintableInterface*)
+TYPE
+  LocationPaintable* = POINTER TO LocationPaintableDesc;
+  LocationPaintableDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  LocationPaintable__sinit: BOOLEAN;
+  LocationPaintable__sv_instance*: Object;
+PROCEDURE LocationPaintable__sget_instance*(): Object; BEGIN LocationPaintable__clinit(); RETURN LocationPaintable__sv_instance END LocationPaintable__sget_instance;
+PROCEDURE LocationPaintable__sset_instance*(v: Object): Object; BEGIN LocationPaintable__clinit(); LocationPaintable__sv_instance := v; RETURN v END LocationPaintable__sset_instance;
+PROCEDURE LocationPaintable__clinit*();
+BEGIN
+    IF LocationPaintable__sinit THEN RETURN END;
+    LocationPaintable__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LocationPaintable__sv_instance := LocationPaintable__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LocationPaintable__clinit;
+PROCEDURE LocationPaintable__initFields*(this: LocationPaintable);
+BEGIN
+END LocationPaintable__initFields;
+PROCEDURE LocationPaintable__init_0__p*(this: LocationPaintable);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LocationPaintable__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LocationPaintable__init_0__p;
+PROCEDURE LocationPaintable__new_0__p*(): Object;
+  VAR this: LocationPaintable;
+BEGIN
+    LocationPaintable__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LocationPaintable__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LocationPaintable__new_0__p;
+PROCEDURE LocationPaintable__s_getInstance_0__p*(): Object;
+BEGIN
+    LocationPaintable__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LocationPaintable__sget_instance();
+    RETURN NIL;
+END LocationPaintable__s_getInstance_0__p;
+PROCEDURE (VAR this: LocationPaintableDesc) m_paintXY_3__pOII_rV*(l_graphics: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+BEGIN
+END m_paintXY_3__pOII_rV;
+

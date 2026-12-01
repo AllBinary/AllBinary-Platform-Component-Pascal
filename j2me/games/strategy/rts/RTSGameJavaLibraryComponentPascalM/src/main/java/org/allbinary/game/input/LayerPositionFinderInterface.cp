@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface LayerPositionFinderInterface*)
+(*jabstract LayerPositionFinderInterface m_getLayerInterface_1__pO_rO*)
+VAR
+  LayerPositionFinderInterface__sinit: BOOLEAN;
+PROCEDURE LayerPositionFinderInterface__clinit*();
+BEGIN
+    IF LayerPositionFinderInterface__sinit THEN RETURN END;
+    LayerPositionFinderInterface__sinit := TRUE;
+END LayerPositionFinderInterface__clinit;
+

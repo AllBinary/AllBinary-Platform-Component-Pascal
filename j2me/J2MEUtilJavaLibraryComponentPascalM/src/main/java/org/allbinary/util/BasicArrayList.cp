@@ -1,0 +1,473 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.util*)
+
+(*jclass BasicArrayList extends Object*)
+TYPE
+  BasicArrayList* = POINTER TO BasicArrayListDesc;
+  BasicArrayListDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_arrayUtil*: Object;
+    f_objectArray*: JObjArray;
+    f_currentIndex*: INTEGER;
+  END;
+VAR
+  BasicArrayList__sinit: BOOLEAN;
+  BasicArrayList__sv_SIZE*: Object;
+PROCEDURE BasicArrayList__sget_SIZE*(): Object; BEGIN BasicArrayList__clinit(); RETURN BasicArrayList__sv_SIZE END BasicArrayList__sget_SIZE;
+PROCEDURE BasicArrayList__sset_SIZE*(v: Object): Object; BEGIN BasicArrayList__clinit(); BasicArrayList__sv_SIZE := v; RETURN v END BasicArrayList__sset_SIZE;
+PROCEDURE BasicArrayList__clinit*();
+BEGIN
+    IF BasicArrayList__sinit THEN RETURN END;
+    BasicArrayList__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BasicArrayList__sv_SIZE := jr_str(", Size: ");
+    IF jr_exc # NIL THEN RETURN END;
+END BasicArrayList__clinit;
+PROCEDURE BasicArrayList__initFields*(this: BasicArrayList);
+BEGIN
+    this.f_arrayUtil := ArrayUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_currentIndex := 0;
+END BasicArrayList__initFields;
+PROCEDURE BasicArrayList__init_1__pAO*(this: BasicArrayList; l_objectArray: JObjArray);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicArrayList__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_objectArray := l_objectArray;
+END BasicArrayList__init_1__pAO;
+PROCEDURE BasicArrayList__new_1__pAO*(l_objectArray: JObjArray): Object;
+  VAR this: BasicArrayList;
+BEGIN
+    BasicArrayList__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicArrayList__init_1__pAO(this, l_objectArray);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicArrayList__new_1__pAO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_addAt_2__pIO_rV*(l_index: INTEGER; l_element: Object), EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        IF ((l_index > this.f_currentIndex) OR (l_index < 0)) THEN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_INDEX_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, l_index);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, BasicArrayList__sget_SIZE());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, this.f_currentIndex);
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(IndexOutOfBoundsException__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        BasicArrayList__u_ensureCapacity_1__hI(this.jself, (this.f_currentIndex + 1));
+        IF jr_exc # NIL THEN RETURN END;
+        System__s_arraycopy_5__hAOIAOII(this.f_objectArray, l_index, this.f_objectArray, (l_index + 1), (this.f_currentIndex - l_index));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_objectArray.a[l_index] := l_element;
+        this.f_currentIndex := this.f_currentIndex + 1;
+END m_addAt_2__pIO_rV;
+PROCEDURE (VAR this: BasicArrayListDesc) m_add_1__pO_rZ*(l_anyType: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        BasicArrayList__u_ensureCapacity_1__hI(this.jself, (this.f_currentIndex + 1));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        this.f_objectArray.a[jr_postincI(this.f_currentIndex)] := l_anyType;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN TRUE;
+    RETURN FALSE;
+END m_add_1__pO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_removeAt_1__pI_rO*(l_index: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_oldValue: Object;
+    l_numMoved: INTEGER;
+BEGIN
+        IF (l_index >= this.f_currentIndex) THEN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_INDEX_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, BasicArrayList__sget_SIZE());
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, this.f_currentIndex);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(IndexOutOfBoundsException__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_oldValue := this.f_objectArray.a[l_index];
+        l_numMoved := ((this.f_currentIndex - l_index) - 1);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_numMoved > 0) THEN
+            System__s_arraycopy_5__hAOIAOII(this.f_objectArray, (l_index + 1), this.f_objectArray, l_index, l_numMoved);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        this.f_objectArray.a[jr_predecI(this.f_currentIndex)] := NIL;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_oldValue;
+    RETURN NIL;
+END m_removeAt_1__pI_rO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_remove_1__pO_rZ*(l_anyType: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_numMoved: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        IF (l_anyType = NIL) THEN
+            l_index := 0;
+            WHILE (l_index < this.f_currentIndex) DO
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                IF (this.f_objectArray.a[l_index] = NIL) THEN
+                    l_numMoved := ((this.f_currentIndex - l_index) - 1);
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                    IF (l_numMoved > 0) THEN
+                        System__s_arraycopy_5__hAOIAOII(this.f_objectArray, (l_index + 1), this.f_objectArray, l_index, l_numMoved);
+                        IF jr_exc # NIL THEN RETURN FALSE END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                    this.f_objectArray.a[jr_predecI(this.f_currentIndex)] := NIL;
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                    RETURN TRUE;
+                END;
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        ELSE
+            l_index := 0;
+            WHILE (l_index < this.f_currentIndex) DO
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                IF ((l_anyType = this.f_objectArray.a[l_index]) OR jm_equals_1__hO__cObject(l_anyType, this.f_objectArray.a[l_index])) THEN
+                    l_numMoved := ((this.f_currentIndex - l_index) - 1);
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                    IF (l_numMoved > 0) THEN
+                        System__s_arraycopy_5__hAOIAOII(this.f_objectArray, (l_index + 1), this.f_objectArray, l_index, l_numMoved);
+                        IF jr_exc # NIL THEN RETURN FALSE END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                    this.f_objectArray.a[jr_predecI(this.f_currentIndex)] := NIL;
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                    RETURN TRUE;
+                END;
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_remove_1__pO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_removeAll2_1__pO_rZ*(l_list: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_result: BOOLEAN;
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_result := TRUE;
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF BasicArrayList__u_remove_1__hO(this.jself, jm_get_1__hI__cBasicArrayList(l_list, l_index)) THEN
+            ELSE
+                l_result := FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN l_result;
+    RETURN FALSE;
+END m_removeAll2_1__pO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_addAll2_1__pO_rZ*(l_list: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_listSize: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        BasicArrayList__u_ensureCapacity_1__hU(this.jself, (this.f_currentIndex + jgetf_currentIndex__cBasicArrayList(l_list)));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_listSize := jgetf_currentIndex__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_index := 0;
+        WHILE (l_index < l_listSize) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            this.f_objectArray.a[jr_postincI(this.f_currentIndex)] := jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN TRUE;
+    RETURN FALSE;
+END m_addAll2_1__pO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_addAllList_1__pO_rZ*(l_list: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_newObjectArray: JObjArray;
+BEGIN
+        l_newObjectArray := jm_toArray_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN BasicArrayList__u_addAll_1__hAO(this.jself, l_newObjectArray);
+    RETURN FALSE;
+END m_addAllList_1__pO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_addAll_1__pAO_rZ*(l_newObjectArray: JObjArray): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_numSize: INTEGER;
+BEGIN
+        l_numSize := jr_alen(l_newObjectArray);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        BasicArrayList__u_ensureCapacity_1__hI(this.jself, (this.f_currentIndex + l_numSize));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        System__s_arraycopy_5__hAOIAOII(l_newObjectArray, 0, this.f_objectArray, this.f_currentIndex, l_numSize);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        this.f_currentIndex := (this.f_currentIndex + l_numSize);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN (l_numSize # 0);
+    RETURN FALSE;
+END m_addAll_1__pAO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_ensureCapacity_1__pI_rV*(l_minSize: INTEGER), EXTENSIBLE;
+  VAR
+    l_oldCapacity: INTEGER;
+    l_newCapacity: INTEGER;
+BEGIN
+        l_oldCapacity := jr_alen(this.f_objectArray);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_minSize > l_oldCapacity) THEN
+            l_newCapacity := ((jr_ishr(((l_oldCapacity * 3)), 1)) + 1);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_newCapacity < l_minSize) THEN
+                l_newCapacity := l_minSize;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_objectArray := jm_copyOf_2__hAOI__cArrayUtil(this.f_arrayUtil, this.f_objectArray, l_newCapacity);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_ensureCapacity_1__pI_rV;
+PROCEDURE (VAR this: BasicArrayListDesc) m_trimToSize_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_oldCapacity: INTEGER;
+BEGIN
+        l_oldCapacity := jr_alen(this.f_objectArray);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (this.f_currentIndex < l_oldCapacity) THEN
+            this.f_objectArray := jm_copyOf_2__hAOI__cArrayUtil(this.f_arrayUtil, this.f_objectArray, this.f_currentIndex);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_trimToSize_0__p_rV;
+PROCEDURE (VAR this: BasicArrayListDesc) m_indexOf_1__pO_rI*(l_anyType: Object): INTEGER, EXTENSIBLE;
+  VAR
+    l_i: INTEGER;
+BEGIN
+        IF (l_anyType = NIL) THEN
+            l_i := 0;
+            WHILE (l_i < this.f_currentIndex) DO
+                IF jr_exc # NIL THEN RETURN 0 END;
+                IF (this.f_objectArray.a[l_i] = NIL) THEN
+                    RETURN l_i;
+                END;
+                IF jr_exc # NIL THEN RETURN 0 END;
+                l_i := l_i + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        ELSE
+            l_i := 0;
+            WHILE (l_i < this.f_currentIndex) DO
+                IF jr_exc # NIL THEN RETURN 0 END;
+                IF jm_equals_1__hO__cObject(l_anyType, this.f_objectArray.a[l_i]) THEN
+                    RETURN l_i;
+                END;
+                IF jr_exc # NIL THEN RETURN 0 END;
+                l_i := l_i + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        END;
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN (-1);
+    RETURN 0;
+END m_indexOf_1__pO_rI;
+PROCEDURE (VAR this: BasicArrayListDesc) m_lastIndexOf_1__pO_rI*(l_anyType: Object): INTEGER, EXTENSIBLE;
+  VAR
+    l_i: INTEGER;
+BEGIN
+        IF (l_anyType = NIL) THEN
+            l_i := (this.f_currentIndex - 1);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            WHILE (l_i >= 0) DO
+                IF jr_exc # NIL THEN RETURN 0 END;
+                IF (this.f_objectArray.a[l_i] = NIL) THEN
+                    RETURN l_i;
+                END;
+                IF jr_exc # NIL THEN RETURN 0 END;
+                l_i := l_i - 1;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        ELSE
+            l_i := (this.f_currentIndex - 1);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            WHILE (l_i >= 0) DO
+                IF jr_exc # NIL THEN RETURN 0 END;
+                IF jm_equals_1__hO__cObject(l_anyType, this.f_objectArray.a[l_i]) THEN
+                    RETURN l_i;
+                END;
+                IF jr_exc # NIL THEN RETURN 0 END;
+                l_i := l_i - 1;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        END;
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN (-1);
+    RETURN 0;
+END m_lastIndexOf_1__pO_rI;
+PROCEDURE (VAR this: BasicArrayListDesc) m_get_1__pI_rO*(l_index: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        IF (l_index >= this.f_currentIndex) THEN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_INDEX_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, BasicArrayList__sget_SIZE());
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, this.f_currentIndex);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(IndexOutOfBoundsException__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN this.f_objectArray.a[l_index];
+    RETURN NIL;
+END m_get_1__pI_rO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_set_2__pIO_rO*(l_index: INTEGER; l_element: Object): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_oldValue: Object;
+BEGIN
+        IF (l_index >= this.f_currentIndex) THEN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_INDEX_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, BasicArrayList__sget_SIZE());
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, this.f_currentIndex);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(IndexOutOfBoundsException__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_oldValue := this.f_objectArray.a[l_index];
+        this.f_objectArray.a[l_index] := l_element;
+        RETURN l_oldValue;
+    RETURN NIL;
+END m_set_2__pIO_rO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_clear_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_i: INTEGER;
+BEGIN
+        l_i := 0;
+        WHILE (l_i < this.f_currentIndex) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_objectArray.a[l_i] := NIL;
+            l_i := l_i + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_currentIndex := 0;
+END m_clear_0__p_rV;
+PROCEDURE (VAR this: BasicArrayListDesc) m_size_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_currentIndex;
+    RETURN 0;
+END m_size_0__p_rI;
+PROCEDURE (VAR this: BasicArrayListDesc) m_isEmpty_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN (this.f_currentIndex = 0);
+    RETURN FALSE;
+END m_isEmpty_0__p_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_contains_1__pO_rZ*(l_anyType: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN (BasicArrayList__u_indexOf_1__hO(this.jself, l_anyType) >= 0);
+    RETURN FALSE;
+END m_contains_1__pO_rZ;
+PROCEDURE (VAR this: BasicArrayListDesc) m_toArray_0__p_rAO*(): JObjArray, EXTENSIBLE;
+BEGIN
+        RETURN jm_copyOf_2__hAOI__cArrayUtil(this.f_arrayUtil, this.f_objectArray, this.f_currentIndex);
+    RETURN NIL;
+END m_toArray_0__p_rAO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_toArrayType_1__pAO_rAO*(l_objectArray: JObjArray): JObjArray, EXTENSIBLE;
+BEGIN
+        IF (jr_alen(l_objectArray) < this.f_currentIndex) THEN
+            RETURN jm_copyOfType_3__hAOIU__cArrayUtil(this.f_arrayUtil, this.f_objectArray, this.f_currentIndex, jr_classOf(l_objectArray));
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        System__s_arraycopy_5__hAOIAOII(this.f_objectArray, 0, l_objectArray, 0, this.f_currentIndex);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (jr_alen(l_objectArray) > this.f_currentIndex) THEN
+            l_objectArray.a[this.f_currentIndex] := NIL;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_objectArray;
+    RETURN NIL;
+END m_toArrayType_1__pAO_rAO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_clone_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_list: Object;
+    l_anyType: Object;
+    l_index: INTEGER;
+BEGIN
+        l_size := BasicArrayList__u_size_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_list := BasicArrayListS__new_1__hI(l_size);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_anyType := this.f_objectArray.a[l_index];
+            jm_add_1__hO__cBasicArrayList(l_list, l_anyType);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_list;
+    RETURN NIL;
+END m_clone_0__p_rO;
+PROCEDURE (VAR this: BasicArrayListDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_COMMA_SEP: Object;
+    l_stringBuffer: Object;
+    l_index: INTEGER;
+BEGIN
+        l_COMMA_SEP := jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < this.f_currentIndex) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h(this.f_objectArray.a[l_index]));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_COMMA_SEP);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

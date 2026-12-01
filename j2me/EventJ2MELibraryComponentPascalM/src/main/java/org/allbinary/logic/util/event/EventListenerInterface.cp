@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.event*)
+
+(*jinterface EventListenerInterface*)
+(*jabstract EventListenerInterface m_onEvent_1__pO_rV*)
+VAR
+  EventListenerInterface__sinit: BOOLEAN;
+PROCEDURE EventListenerInterface__clinit*();
+BEGIN
+    IF EventListenerInterface__sinit THEN RETURN END;
+    EventListenerInterface__sinit := TRUE;
+END EventListenerInterface__clinit;
+

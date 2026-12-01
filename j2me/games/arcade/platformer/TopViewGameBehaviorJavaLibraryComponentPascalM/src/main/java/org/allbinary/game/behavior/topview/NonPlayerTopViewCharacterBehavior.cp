@@ -1,0 +1,86 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.behavior.topview*)
+
+(*jclass NonPlayerTopViewCharacterBehavior extends TopViewCharacterBehavior*)
+TYPE
+  NonPlayerTopViewCharacterBehavior* = POINTER TO NonPlayerTopViewCharacterBehaviorDesc;
+  NonPlayerTopViewCharacterBehaviorDesc* = EXTENSIBLE RECORD (TopViewCharacterBehaviorDesc)
+    f_geographicMapBehavior*: Object;
+    f_CLIFF*: Object;
+  END;
+VAR
+  NonPlayerTopViewCharacterBehavior__sinit: BOOLEAN;
+PROCEDURE NonPlayerTopViewCharacterBehavior__clinit*();
+BEGIN
+    IF NonPlayerTopViewCharacterBehavior__sinit THEN RETURN END;
+    NonPlayerTopViewCharacterBehavior__sinit := TRUE;
+    TopViewCharacterBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END NonPlayerTopViewCharacterBehavior__clinit;
+PROCEDURE NonPlayerTopViewCharacterBehavior__initFields*(this: NonPlayerTopViewCharacterBehavior);
+BEGIN
+    this.f_geographicMapBehavior := MultiGeographicMapBehavior__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CLIFF := BasicTerrainInfo__new_1__hO(jgetf_DOWN__cAngleFactory(AngleFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END NonPlayerTopViewCharacterBehavior__initFields;
+PROCEDURE NonPlayerTopViewCharacterBehavior__init_0__p*(this: NonPlayerTopViewCharacterBehavior);
+BEGIN
+    TopViewCharacterBehavior__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NonPlayerTopViewCharacterBehavior__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NonPlayerTopViewCharacterBehavior__init_0__p;
+PROCEDURE NonPlayerTopViewCharacterBehavior__new_0__p*(): Object;
+  VAR this: NonPlayerTopViewCharacterBehavior;
+BEGIN
+    NonPlayerTopViewCharacterBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NonPlayerTopViewCharacterBehavior__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NonPlayerTopViewCharacterBehavior__new_0__p;
+PROCEDURE (VAR this: NonPlayerTopViewCharacterBehaviorDesc) m_terrainEvent_7__pOOIIAOAOO_rV*(l_layer: Object; l_direction: Object; l_x: INTEGER; l_y: INTEGER; l_geographicMapInterfaceArray: JObjArray; l_geographicMapCellTypeArray: JObjArray; l_geographicMapCellPosition: Object), EXTENSIBLE;
+  VAR
+    l_maxColumns: INTEGER;
+    l_nextTerrainGeographicMapCellPosition: Object;
+    l_geographicMapCellPositionFactory: Object;
+    l_hasSolidBlock: BOOLEAN;
+    l_terrainEvent: Object;
+BEGIN
+        l_maxColumns := jm_getColumns_0__h(jm_getAllBinaryTiledLayer_0__h(l_geographicMapInterfaceArray.a[0]));
+        IF jr_exc # NIL THEN RETURN END;
+        IF ((jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) > 0) & (jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) < l_maxColumns)) THEN
+            l_nextTerrainGeographicMapCellPosition := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+            IF jr_exc # NIL THEN RETURN END;
+            l_geographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h(l_geographicMapInterfaceArray.a[0]);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_direction = jgetf_LEFT__cDirectionFactory(DirectionFactory__s_getInstance_0__h())) THEN
+                l_nextTerrainGeographicMapCellPosition := jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) - 1), jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_direction = jgetf_RIGHT__cDirectionFactory(DirectionFactory__s_getInstance_0__h())) THEN
+                l_nextTerrainGeographicMapCellPosition := jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) + 1), jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_getCellTypeAt_3__hAOAOO__cMultiGeographicMapBehavior(this.f_geographicMapBehavior, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition);
+            IF jr_exc # NIL THEN RETURN END;
+            l_hasSolidBlock := NonPlayerTopViewCharacterBehavior__u_hasSolidBlock_2__hAOAO(this.jself, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~l_hasSolidBlock) THEN
+                l_terrainEvent := jm_getNext_1__hO__cTerrainEventCircularStaticPool(TerrainEventCircularStaticPool__s_getInstance_0__h(), this.f_CLIFF);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cTerrainEventHandler(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_terrainEvent_7__pOOIIAOAOO_rV;
+PROCEDURE (VAR this: NonPlayerTopViewCharacterBehaviorDesc) m_terrainMove_4__pOAOII_rV*(l_layer: Object; l_geographicMapInterfaceArray: JObjArray; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+BEGIN
+        jm_moveDXY_2__hII__cAllBinaryLayer(l_layer, l_x, l_y);
+        IF jr_exc # NIL THEN RETURN END;
+END m_terrainMove_4__pOAOII_rV;
+

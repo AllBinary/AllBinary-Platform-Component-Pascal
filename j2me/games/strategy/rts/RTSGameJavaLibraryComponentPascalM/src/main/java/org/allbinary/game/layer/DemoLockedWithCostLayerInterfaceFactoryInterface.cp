@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface DemoLockedWithCostLayerInterfaceFactoryInterface extends CostLayerInterfaceFactoryInterface*)
+(*jabstract DemoLockedWithCostLayerInterfaceFactoryInterface m_isDemoLocked_0__p_rZ*)
+VAR
+  DemoLockedWithCostLayerInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE DemoLockedWithCostLayerInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF DemoLockedWithCostLayerInterfaceFactoryInterface__sinit THEN RETURN END;
+    DemoLockedWithCostLayerInterfaceFactoryInterface__sinit := TRUE;
+END DemoLockedWithCostLayerInterfaceFactoryInterface__clinit;
+

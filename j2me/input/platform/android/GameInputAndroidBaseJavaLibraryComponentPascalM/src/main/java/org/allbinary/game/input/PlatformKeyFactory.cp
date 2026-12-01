@@ -1,0 +1,103 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass PlatformKeyFactory extends Object*)
+TYPE
+  PlatformKeyFactory* = POINTER TO PlatformKeyFactoryDesc;
+  PlatformKeyFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_androidKeyFactory*: Object;
+  END;
+VAR
+  PlatformKeyFactory__sinit: BOOLEAN;
+  PlatformKeyFactory__sv_instance*: Object;
+PROCEDURE PlatformKeyFactory__sget_instance*(): Object; BEGIN PlatformKeyFactory__clinit(); RETURN PlatformKeyFactory__sv_instance END PlatformKeyFactory__sget_instance;
+PROCEDURE PlatformKeyFactory__sset_instance*(v: Object): Object; BEGIN PlatformKeyFactory__clinit(); PlatformKeyFactory__sv_instance := v; RETURN v END PlatformKeyFactory__sset_instance;
+PROCEDURE PlatformKeyFactory__clinit*();
+BEGIN
+    IF PlatformKeyFactory__sinit THEN RETURN END;
+    PlatformKeyFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    PlatformKeyFactory__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END PlatformKeyFactory__clinit;
+PROCEDURE PlatformKeyFactory__initFields*(this: PlatformKeyFactory);
+BEGIN
+    this.f_androidKeyFactory := ActivityFractureControllerUtilFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PlatformKeyFactory__initFields;
+PROCEDURE PlatformKeyFactory__init_0__p*(this: PlatformKeyFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PlatformKeyFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PlatformKeyFactory__init_0__p;
+PROCEDURE PlatformKeyFactory__new_0__p*(): Object;
+  VAR this: PlatformKeyFactory;
+BEGIN
+    PlatformKeyFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PlatformKeyFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PlatformKeyFactory__new_0__p;
+PROCEDURE PlatformKeyFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    PlatformKeyFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (PlatformKeyFactory__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(PlatformKeyFactory__sget_instance(), PlatformKeyFactory__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_PlatformKeyFactory(PlatformKeyFactory__sget_instance());
+    RETURN NIL;
+END PlatformKeyFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_getString_1__pI_rT*(l_keyCode: INTEGER): Object, EXTENSIBLE;
+BEGIN
+        RETURN AndroidGameKey__s_getString_1__hI(l_keyCode);
+    RETURN NIL;
+END m_getString_1__pI_rT;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isSubmission_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isSubmission_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isSubmission_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isDelete_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isDelete_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isDelete_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isBackSpace_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isBackSpace_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isBackSpace_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isLeft_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isLeft_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isLeft_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isRight_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isRight_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isRight_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isUp_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isUp_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isUp_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isDown_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isDown_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isDown_1__pO_rZ;
+PROCEDURE (VAR this: PlatformKeyFactoryDesc) m_isEnter_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isEnter_1__hO__cAndroidKeyFactory(this.f_androidKeyFactory, l_input);
+    RETURN FALSE;
+END m_isEnter_1__pO_rZ;
+

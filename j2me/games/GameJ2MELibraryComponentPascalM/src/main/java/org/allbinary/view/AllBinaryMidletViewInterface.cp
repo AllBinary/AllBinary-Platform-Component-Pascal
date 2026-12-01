@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.view*)
+
+(*jinterface AllBinaryMidletViewInterface extends MidletCompositeInterface EmulatorViewInterface DemoGameMidletEventListener GameInitializedListenerInterface*)
+(*jabstract AllBinaryMidletViewInterface m_onResume_0__p_rV*)
+(*jabstract AllBinaryMidletViewInterface m_onPause_0__p_rV*)
+(*jabstract AllBinaryMidletViewInterface m_onDestroy_0__p_rV*)
+VAR
+  AllBinaryMidletViewInterface__sinit: BOOLEAN;
+PROCEDURE AllBinaryMidletViewInterface__clinit*();
+BEGIN
+    IF AllBinaryMidletViewInterface__sinit THEN RETURN END;
+    AllBinaryMidletViewInterface__sinit := TRUE;
+END AllBinaryMidletViewInterface__clinit;
+

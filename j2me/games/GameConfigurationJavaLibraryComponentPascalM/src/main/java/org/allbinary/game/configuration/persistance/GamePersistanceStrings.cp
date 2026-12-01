@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.persistance*)
+
+(*jclass GamePersistanceStrings extends Object*)
+TYPE
+  GamePersistanceStrings* = POINTER TO GamePersistanceStringsDesc;
+  GamePersistanceStringsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_SAVED_GAME_RECORD_ID*: Object;
+    f_SAVED_GAME_CONFIGURATION_RECORD_ID*: Object;
+    f_DEFAULT_INPUT_MAPPING_RECORD_ID*: Object;
+    f_SAVED_INPUT_CONFIGURATION_RECORD_ID*: Object;
+  END;
+VAR
+  GamePersistanceStrings__sinit: BOOLEAN;
+  GamePersistanceStrings__sv_instance*: Object;
+PROCEDURE GamePersistanceStrings__sget_instance*(): Object; BEGIN GamePersistanceStrings__clinit(); RETURN GamePersistanceStrings__sv_instance END GamePersistanceStrings__sget_instance;
+PROCEDURE GamePersistanceStrings__sset_instance*(v: Object): Object; BEGIN GamePersistanceStrings__clinit(); GamePersistanceStrings__sv_instance := v; RETURN v END GamePersistanceStrings__sset_instance;
+PROCEDURE GamePersistanceStrings__clinit*();
+BEGIN
+    IF GamePersistanceStrings__sinit THEN RETURN END;
+    GamePersistanceStrings__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GamePersistanceStrings__sv_instance := GamePersistanceStrings__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GamePersistanceStrings__clinit;
+PROCEDURE GamePersistanceStrings__initFields*(this: GamePersistanceStrings);
+BEGIN
+    this.f_SAVED_GAME_RECORD_ID := jr_str("_SG");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SAVED_GAME_CONFIGURATION_RECORD_ID := jr_str("_SGC");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DEFAULT_INPUT_MAPPING_RECORD_ID := jr_str("_DIM");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SAVED_INPUT_CONFIGURATION_RECORD_ID := jr_str("_SIC");
+    IF jr_exc # NIL THEN RETURN END;
+END GamePersistanceStrings__initFields;
+PROCEDURE GamePersistanceStrings__init_0__p*(this: GamePersistanceStrings);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GamePersistanceStrings__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GamePersistanceStrings__init_0__p;
+PROCEDURE GamePersistanceStrings__new_0__p*(): Object;
+  VAR this: GamePersistanceStrings;
+BEGIN
+    GamePersistanceStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GamePersistanceStrings__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GamePersistanceStrings__new_0__p;
+PROCEDURE GamePersistanceStrings__s_getInstance_0__p*(): Object;
+BEGIN
+    GamePersistanceStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GamePersistanceStrings__sget_instance();
+    RETURN NIL;
+END GamePersistanceStrings__s_getInstance_0__p;
+

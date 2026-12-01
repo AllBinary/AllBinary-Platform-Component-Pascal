@@ -1,0 +1,227 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.os.android*)
+
+(*jclass AndroidOS extends GenericOperatingSystem*)
+TYPE
+  AndroidOS* = POINTER TO AndroidOSDesc;
+  AndroidOSDesc* = EXTENSIBLE RECORD (GenericOperatingSystemDesc)
+    f_stringBuffer*: Object;
+    f_DEVICE_ID*: Object;
+    f_DEVICE_SOFTWARE_VERSION*: Object;
+    f_LINE_1_NUMBER*: Object;
+    f_OUYA*: Object;
+  END;
+VAR
+  AndroidOS__sinit: BOOLEAN;
+PROCEDURE AndroidOS__clinit*();
+BEGIN
+    IF AndroidOS__sinit THEN RETURN END;
+    AndroidOS__sinit := TRUE;
+    GenericOperatingSystem__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END AndroidOS__clinit;
+PROCEDURE AndroidOS__initFields*(this: AndroidOS);
+BEGIN
+    this.f_stringBuffer := StringMaker__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DEVICE_ID := jr_str("DeviceId");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DEVICE_SOFTWARE_VERSION := jr_str("DeviceSoftwareVersion");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LINE_1_NUMBER := jr_str("Line1Number");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OUYA := jr_str("ouya");
+    IF jr_exc # NIL THEN RETURN END;
+END AndroidOS__initFields;
+PROCEDURE AndroidOS__init_0__p*(this: AndroidOS);
+  VAR
+    l_SDK_VERSION: INTEGER;
+    l_properties: Object;
+    l_commonStrings: Object;
+BEGIN
+    GenericOperatingSystem__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AndroidOS__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_SDK_VERSION := jm_getVersion_0__h__cAndroidInfoFactory(AndroidInfoFactory__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_SDK_VERSION > 10) THEN
+            this.f_scalable := TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_properties := AndroidSystemProperties__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_commonStrings := CommonSeps__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, this.f_DEVICE_ID);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getDeviceId_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, this.f_DEVICE_SOFTWARE_VERSION);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getDeviceSoftwareVersion_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, this.f_LINE_1_NUMBER);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getLine1Number_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("NetworkCountryIso"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getNetworkCountryIso_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("NetworkOperator"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getNetworkOperator_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("NetworkOperatorName"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getNetworkOperatorName_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("NetworkType"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_appendint_1__hI__cStringMaker(this.f_stringBuffer, jm_getNetworkType_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("PhoneType"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_appendint_1__hI__cStringMaker(this.f_stringBuffer, jm_getPhoneType_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("SimCountryIso"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getSimCountryIso_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("SimOperator"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getSimOperator_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("SimOperatorName"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getSimOperatorName_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("SimSerialNumber"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getSimSerialNumber_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("SubscriberId"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getSubscriberId_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("VoiceMailAlphaTag"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getVoiceMailAlphaTag_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jr_str("VoiceMailNumber"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_EQUALS__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jm_getVoiceMailNumber_0__h__cAndroidSystemProperties(l_properties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(this.f_stringBuffer, jgetf_SPACE__cCommonSeps(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+END AndroidOS__init_0__p;
+PROCEDURE AndroidOS__new_0__p*(): Object;
+  VAR this: AndroidOS;
+BEGIN
+    AndroidOS__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AndroidOS__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AndroidOS__new_0__p;
+PROCEDURE (VAR this: AndroidOSDesc) m_isOverScan_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_properties: Object;
+BEGIN
+        l_properties := AndroidSystemProperties__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (jm_indexOf_1__hT__cString(jm_toLowerCase_0__h__cString(jm_getDevice_0__h__cAndroidSystemProperties(l_properties)), this.f_OUYA) >= 0) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isOverScan_0__p_rZ;
+PROCEDURE (VAR this: AndroidOSDesc) m_getOverScanXPercent_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN 90;
+    RETURN 0;
+END m_getOverScanXPercent_0__p_rI;
+PROCEDURE (VAR this: AndroidOSDesc) m_getOverScanYPercent_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN 90;
+    RETURN 0;
+END m_getOverScanYPercent_0__p_rI;
+PROCEDURE (VAR this: AndroidOSDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_osBuffer: Object;
+BEGIN
+        l_osBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_osBuffer, AndroidOS__super_toString_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_osBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_osBuffer, jr_strx("Other System Info: \n"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_osBuffer, jm_toString_0__h__cStringMaker(this.f_stringBuffer));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_osBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

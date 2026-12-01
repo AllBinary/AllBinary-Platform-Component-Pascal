@@ -1,0 +1,135 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.canvas.event*)
+
+(*jclass MyCanvasEventService extends Object*)
+TYPE
+  MyCanvasEventService* = POINTER TO MyCanvasEventServiceDesc;
+  MyCanvasEventServiceDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  MyCanvasEventService__sinit: BOOLEAN;
+  MyCanvasEventService__sv_listenerList*: Object;
+  MyCanvasEventService__sv_DELETE*: Object;
+  MyCanvasEventService__sv_DUPLICATE*: Object;
+  MyCanvasEventService__sv_SELECT*: Object;
+  MyCanvasEventService__sv_ROTATE*: Object;
+  MyCanvasEventService__sv_EXPLODE*: Object;
+  MyCanvasEventService__sv_AUTOEXPLODE*: Object;
+  MyCanvasEventService__sv_CENTER*: Object;
+PROCEDURE MyCanvasEventService__sget_listenerList*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_listenerList END MyCanvasEventService__sget_listenerList;
+PROCEDURE MyCanvasEventService__sset_listenerList*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_listenerList := v; RETURN v END MyCanvasEventService__sset_listenerList;
+PROCEDURE MyCanvasEventService__sget_DELETE*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_DELETE END MyCanvasEventService__sget_DELETE;
+PROCEDURE MyCanvasEventService__sset_DELETE*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_DELETE := v; RETURN v END MyCanvasEventService__sset_DELETE;
+PROCEDURE MyCanvasEventService__sget_DUPLICATE*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_DUPLICATE END MyCanvasEventService__sget_DUPLICATE;
+PROCEDURE MyCanvasEventService__sset_DUPLICATE*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_DUPLICATE := v; RETURN v END MyCanvasEventService__sset_DUPLICATE;
+PROCEDURE MyCanvasEventService__sget_SELECT*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_SELECT END MyCanvasEventService__sget_SELECT;
+PROCEDURE MyCanvasEventService__sset_SELECT*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_SELECT := v; RETURN v END MyCanvasEventService__sset_SELECT;
+PROCEDURE MyCanvasEventService__sget_ROTATE*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_ROTATE END MyCanvasEventService__sget_ROTATE;
+PROCEDURE MyCanvasEventService__sset_ROTATE*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_ROTATE := v; RETURN v END MyCanvasEventService__sset_ROTATE;
+PROCEDURE MyCanvasEventService__sget_EXPLODE*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_EXPLODE END MyCanvasEventService__sget_EXPLODE;
+PROCEDURE MyCanvasEventService__sset_EXPLODE*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_EXPLODE := v; RETURN v END MyCanvasEventService__sset_EXPLODE;
+PROCEDURE MyCanvasEventService__sget_AUTOEXPLODE*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_AUTOEXPLODE END MyCanvasEventService__sget_AUTOEXPLODE;
+PROCEDURE MyCanvasEventService__sset_AUTOEXPLODE*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_AUTOEXPLODE := v; RETURN v END MyCanvasEventService__sset_AUTOEXPLODE;
+PROCEDURE MyCanvasEventService__sget_CENTER*(): Object; BEGIN MyCanvasEventService__clinit(); RETURN MyCanvasEventService__sv_CENTER END MyCanvasEventService__sget_CENTER;
+PROCEDURE MyCanvasEventService__sset_CENTER*(v: Object): Object; BEGIN MyCanvasEventService__clinit(); MyCanvasEventService__sv_CENTER := v; RETURN v END MyCanvasEventService__sset_CENTER;
+PROCEDURE MyCanvasEventService__clinit*();
+BEGIN
+    IF MyCanvasEventService__sinit THEN RETURN END;
+    MyCanvasEventService__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_listenerList := EventListenerList__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_DELETE := jr_str("delete");
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_DUPLICATE := jr_str("duplicate");
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_SELECT := jr_str("select");
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_ROTATE := jr_str("rotate");
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_EXPLODE := jr_str("explode");
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_AUTOEXPLODE := jr_str("autoExplode");
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__sv_CENTER := jr_str("center");
+    IF jr_exc # NIL THEN RETURN END;
+END MyCanvasEventService__clinit;
+PROCEDURE MyCanvasEventService__initFields*(this: MyCanvasEventService);
+BEGIN
+END MyCanvasEventService__initFields;
+PROCEDURE MyCanvasEventService__init_0__p*(this: MyCanvasEventService);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MyCanvasEventService__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END MyCanvasEventService__init_0__p;
+PROCEDURE MyCanvasEventService__new_0__p*(): Object;
+  VAR this: MyCanvasEventService;
+BEGIN
+    MyCanvasEventService__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MyCanvasEventService__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MyCanvasEventService__new_0__p;
+PROCEDURE MyCanvasEventService__s_addListener_1__pO*(l_listener: Object);
+BEGIN
+    MyCanvasEventService__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cEventListenerList(MyCanvasEventService__sget_listenerList(), jcast_Class(jcast_Class(jr_classOf(l_listener))), jcast_EventListener(l_listener));
+        IF jr_exc # NIL THEN RETURN END;
+END MyCanvasEventService__s_addListener_1__pO;
+PROCEDURE MyCanvasEventService__s_removeListener_1__pO*(l_listener: Object);
+BEGIN
+    MyCanvasEventService__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jm_remove_2__hOO__cEventListenerList(MyCanvasEventService__sget_listenerList(), jcast_Class(jcast_Class(jr_classOf(l_listener))), jcast_EventListener(l_listener));
+        IF jr_exc # NIL THEN RETURN END;
+END MyCanvasEventService__s_removeListener_1__pO;
+PROCEDURE MyCanvasEventService__s_fire_1__pO*(l_evt: Object);
+  VAR
+    l_listeners: JObjArray;
+    l_i: INTEGER;
+BEGIN
+    MyCanvasEventService__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_listeners := jm_getListenerList_0__h__cEventListenerList(MyCanvasEventService__uget_listenerList(NIL));
+        IF jr_exc # NIL THEN RETURN END;
+        l_i := 0;
+        WHILE (l_i < jr_alen(l_listeners)) DO
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_listeners.a[l_i] = jr_classOf(l_listeners.a[(l_i + 1)])) THEN
+                IF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_DELETE()) = 0) THEN
+                    jm_delete_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_DUPLICATE()) = 0) THEN
+                    jm_duplicate_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_SELECT()) = 0) THEN
+                    jm_select_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_ROTATE()) = 0) THEN
+                    jm_rotate_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_EXPLODE()) = 0) THEN
+                    jm_explode_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) = 0) THEN
+                    jm_autoExplode_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyCanvasEvent(l_evt), MyCanvasEventService__sget_CENTER()) = 0) THEN
+                    jm_center_1__hO__cMyCanvasEventListener((jcast_MyCanvasEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_i := (l_i + 2);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END MyCanvasEventService__s_fire_1__pO;
+

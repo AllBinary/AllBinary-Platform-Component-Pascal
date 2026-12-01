@@ -1,0 +1,70 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.pickup.points*)
+
+(*jclass Points20kPickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactory implements PickupProcessorInterface*)
+TYPE
+  Points20kPickedUpLayerInterfaceFactory* = POINTER TO Points20kPickedUpLayerInterfaceFactoryDesc;
+  Points20kPickedUpLayerInterfaceFactoryDesc* = EXTENSIBLE RECORD (PickedUpLayerInterfaceFactoryDesc)
+    f_pool*: Object;
+  END;
+VAR
+  Points20kPickedUpLayerInterfaceFactory__sinit: BOOLEAN;
+  Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface*: Object;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface*(): Object; BEGIN Points20kPickedUpLayerInterfaceFactory__clinit(); RETURN Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface END Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface*(v: Object): Object; BEGIN Points20kPickedUpLayerInterfaceFactory__clinit(); Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface := v; RETURN v END Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__clinit*();
+BEGIN
+    IF Points20kPickedUpLayerInterfaceFactory__sinit THEN RETURN END;
+    Points20kPickedUpLayerInterfaceFactory__sinit := TRUE;
+    PickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface := CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY();
+    IF jr_exc # NIL THEN RETURN END;
+END Points20kPickedUpLayerInterfaceFactory__clinit;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__initFields*(this: Points20kPickedUpLayerInterfaceFactory);
+BEGIN
+    this.f_pool := PointsLayerCircularStaticPool__new_2__hOI(PointsLayerFactory__new_1__hI((jm_getCompetitionValue_0__h__cGameConfigurationUtil(GameConfigurationUtil__s_getInstance_0__h()) * 20000)), 1);
+    IF jr_exc # NIL THEN RETURN END;
+END Points20kPickedUpLayerInterfaceFactory__initFields;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__s_init_0__p*();
+BEGIN
+    Points20kPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jr_setget(Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface(), Points20kPickedUpLayerInterfaceFactory__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END Points20kPickedUpLayerInterfaceFactory__s_init_0__p;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__init_0__p*(this: Points20kPickedUpLayerInterfaceFactory);
+BEGIN
+        PickedUpLayerInterfaceFactory__init_3__hOOU(this, jgetf_POINTS__cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory__s_getInstance_0__h()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_RESOURCE_2__cPointsResources(PointsResources__s_getInstance_0__h())), 0), 10, 10), jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_RESOURCE_2__cPointsResources(PointsResources__s_getInstance_0__h())), 0));
+        IF jr_exc # NIL THEN RETURN END;
+        Points20kPickedUpLayerInterfaceFactory__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END Points20kPickedUpLayerInterfaceFactory__init_0__p;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__new_0__p*(): Object;
+  VAR this: Points20kPickedUpLayerInterfaceFactory;
+BEGIN
+    Points20kPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Points20kPickedUpLayerInterfaceFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Points20kPickedUpLayerInterfaceFactory__new_0__p;
+PROCEDURE (VAR this: Points20kPickedUpLayerInterfaceFactoryDesc) m_getTotal_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN 1;
+    RETURN 0;
+END m_getTotal_0__p_rI;
+PROCEDURE Points20kPickedUpLayerInterfaceFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    Points20kPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
+    RETURN NIL;
+END Points20kPickedUpLayerInterfaceFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: Points20kPickedUpLayerInterfaceFactoryDesc) m_process_1__pO_rV*(l_sourceLayerInterface: Object), EXTENSIBLE;
+BEGIN
+        jm_visit_1__hO__cPointsLayerCircularStaticPool(this.f_pool, l_sourceLayerInterface);
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_1__pO_rV;
+

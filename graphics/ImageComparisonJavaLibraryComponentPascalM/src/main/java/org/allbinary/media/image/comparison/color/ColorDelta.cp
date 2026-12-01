@@ -1,0 +1,82 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.comparison.color*)
+
+(*jclass ColorDelta extends Object implements CacheableInterface*)
+TYPE
+  ColorDelta* = POINTER TO ColorDeltaDesc;
+  ColorDeltaDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_rgb1*: INTEGER;
+    f_rgb2*: INTEGER;
+    f_key*: Object;
+  END;
+VAR
+  ColorDelta__sinit: BOOLEAN;
+PROCEDURE ColorDelta__clinit*();
+BEGIN
+    IF ColorDelta__sinit THEN RETURN END;
+    ColorDelta__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ColorDelta__clinit;
+PROCEDURE ColorDelta__initFields*(this: ColorDelta);
+BEGIN
+END ColorDelta__initFields;
+PROCEDURE ColorDelta__init_2__pII*(this: ColorDelta; l_rgb1: INTEGER; l_rgb2: INTEGER);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ColorDelta__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        ColorDelta__u_setRgb1_1__hI(this, l_rgb1);
+        IF jr_exc # NIL THEN RETURN END;
+        ColorDelta__u_setRgb2_1__hI(this, l_rgb2);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_key := ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2);
+        IF jr_exc # NIL THEN RETURN END;
+END ColorDelta__init_2__pII;
+PROCEDURE ColorDelta__new_2__pII*(l_rgb1: INTEGER; l_rgb2: INTEGER): Object;
+  VAR this: ColorDelta;
+BEGIN
+    ColorDelta__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ColorDelta__init_2__pII(this, l_rgb1, l_rgb2);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ColorDelta__new_2__pII;
+PROCEDURE (VAR this: ColorDeltaDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_key;
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE ColorDelta__s_getKey_2__pII*(l_rgb1: INTEGER; l_rgb2: INTEGER): Object;
+BEGIN
+    ColorDelta__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), Integer__s_toString_1__hI(l_rgb1)), jgetf_UNDERSCORE__cCommonSeps(CommonSeps__s_getInstance_0__h())), Integer__s_toString_1__hI(l_rgb2)));
+    RETURN NIL;
+END ColorDelta__s_getKey_2__pII;
+PROCEDURE (VAR this: ColorDeltaDesc) m_getRgb1_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_rgb1;
+    RETURN 0;
+END m_getRgb1_0__p_rI;
+PROCEDURE (VAR this: ColorDeltaDesc) m_setRgb1_1__pI_rV*(l_rgb1: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_rgb1 := l_rgb1;
+END m_setRgb1_1__pI_rV;
+PROCEDURE (VAR this: ColorDeltaDesc) m_getRgb2_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_rgb2;
+    RETURN 0;
+END m_getRgb2_0__p_rI;
+PROCEDURE (VAR this: ColorDeltaDesc) m_setRgb2_1__pI_rV*(l_rgb2: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_rgb2 := l_rgb2;
+END m_setRgb2_1__pI_rV;
+PROCEDURE (VAR this: ColorDeltaDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("ColorDelta: ")), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), ColorDelta__u_getKey_0__h(this.jself))), jr_str(" RGB1: ")), ColorDelta__u_getRgb1_0__h(this.jself)), jr_str(" RGB2: ")), ColorDelta__u_getRgb2_0__h(this.jself)));
+    RETURN NIL;
+END m_toString_0__p_rT;
+

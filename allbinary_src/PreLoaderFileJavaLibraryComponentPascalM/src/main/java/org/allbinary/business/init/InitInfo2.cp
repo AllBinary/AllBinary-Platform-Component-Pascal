@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.init*)
+
+(*jclass InitInfo2 extends Object*)
+TYPE
+  InitInfo2* = POINTER TO InitInfo2Desc;
+  InitInfo2Desc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_directory*: Object;
+  END;
+VAR
+  InitInfo2__sinit: BOOLEAN;
+  InitInfo2__sv_instance*: Object;
+PROCEDURE InitInfo2__sget_instance*(): Object; BEGIN InitInfo2__clinit(); RETURN InitInfo2__sv_instance END InitInfo2__sget_instance;
+PROCEDURE InitInfo2__sset_instance*(v: Object): Object; BEGIN InitInfo2__clinit(); InitInfo2__sv_instance := v; RETURN v END InitInfo2__sset_instance;
+PROCEDURE InitInfo2__clinit*();
+BEGIN
+    IF InitInfo2__sinit THEN RETURN END;
+    InitInfo2__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    InitInfo2__sv_instance := InitInfo2__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InitInfo2__clinit;
+PROCEDURE InitInfo2__initFields*(this: InitInfo2);
+BEGIN
+    this.f_directory := Directory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InitInfo2__initFields;
+PROCEDURE InitInfo2__init_0__p*(this: InitInfo2);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    InitInfo2__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END InitInfo2__init_0__p;
+PROCEDURE InitInfo2__new_0__p*(): Object;
+  VAR this: InitInfo2;
+BEGIN
+    InitInfo2__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InitInfo2__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InitInfo2__new_0__p;
+PROCEDURE InitInfo2__s_getInstance_0__p*(): Object;
+BEGIN
+    InitInfo2__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN InitInfo2__sget_instance();
+    RETURN NIL;
+END InitInfo2__s_getInstance_0__p;
+PROCEDURE (VAR this: InitInfo2Desc) m_isTestHtmlPathValid_1__pO_rZ*(l_value: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_create_1__hO__cDirectory(this.f_directory, l_value);
+    RETURN FALSE;
+END m_isTestHtmlPathValid_1__pO_rZ;
+PROCEDURE (VAR this: InitInfo2Desc) m_isMainPathValid_1__pO_rZ*(l_value: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_create_1__hO__cDirectory(this.f_directory, l_value);
+    RETURN FALSE;
+END m_isMainPathValid_1__pO_rZ;
+

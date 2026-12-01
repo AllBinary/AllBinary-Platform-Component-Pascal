@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.thirdparty.store*)
+
+(*jinterface LongArrayIdentifierInterface*)
+(*jabstract LongArrayIdentifierInterface m_getLongArrayIdentifier_0__p_rAJ*)
+VAR
+  LongArrayIdentifierInterface__sinit: BOOLEAN;
+PROCEDURE LongArrayIdentifierInterface__clinit*();
+BEGIN
+    IF LongArrayIdentifierInterface__sinit THEN RETURN END;
+    LongArrayIdentifierInterface__sinit := TRUE;
+END LongArrayIdentifierInterface__clinit;
+

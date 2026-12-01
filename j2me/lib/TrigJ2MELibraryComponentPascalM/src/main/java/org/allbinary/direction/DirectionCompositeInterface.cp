@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.direction*)
+
+(*jinterface DirectionCompositeInterface*)
+(*jabstract DirectionCompositeInterface m_getDirection_0__p_rO*)
+VAR
+  DirectionCompositeInterface__sinit: BOOLEAN;
+PROCEDURE DirectionCompositeInterface__clinit*();
+BEGIN
+    IF DirectionCompositeInterface__sinit THEN RETURN END;
+    DirectionCompositeInterface__sinit := TRUE;
+END DirectionCompositeInterface__clinit;
+

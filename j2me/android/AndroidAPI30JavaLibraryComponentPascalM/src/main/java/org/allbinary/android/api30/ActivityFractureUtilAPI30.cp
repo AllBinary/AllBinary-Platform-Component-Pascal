@@ -1,0 +1,64 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.api30*)
+
+(*jclass ActivityFractureUtilAPI30 extends ActivityFractureUtilAPI5*)
+TYPE
+  ActivityFractureUtilAPI30* = POINTER TO ActivityFractureUtilAPI30Desc;
+  ActivityFractureUtilAPI30Desc* = EXTENSIBLE RECORD (ActivityFractureUtilAPI5Desc)
+  END;
+VAR
+  ActivityFractureUtilAPI30__sinit: BOOLEAN;
+  ActivityFractureUtilAPI30__sv_instance30*: Object;
+PROCEDURE ActivityFractureUtilAPI30__sget_instance30*(): Object; BEGIN ActivityFractureUtilAPI30__clinit(); RETURN ActivityFractureUtilAPI30__sv_instance30 END ActivityFractureUtilAPI30__sget_instance30;
+PROCEDURE ActivityFractureUtilAPI30__sset_instance30*(v: Object): Object; BEGIN ActivityFractureUtilAPI30__clinit(); ActivityFractureUtilAPI30__sv_instance30 := v; RETURN v END ActivityFractureUtilAPI30__sset_instance30;
+PROCEDURE ActivityFractureUtilAPI30__clinit*();
+BEGIN
+    IF ActivityFractureUtilAPI30__sinit THEN RETURN END;
+    ActivityFractureUtilAPI30__sinit := TRUE;
+    ActivityFractureUtilAPI5__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ActivityFractureUtilAPI30__sv_instance30 := ActivityFractureUtilAPI30__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ActivityFractureUtilAPI30__clinit;
+PROCEDURE ActivityFractureUtilAPI30__initFields*(this: ActivityFractureUtilAPI30);
+BEGIN
+END ActivityFractureUtilAPI30__initFields;
+PROCEDURE ActivityFractureUtilAPI30__init_0__p*(this: ActivityFractureUtilAPI30);
+BEGIN
+    ActivityFractureUtilAPI5__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ActivityFractureUtilAPI30__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ActivityFractureUtilAPI30__init_0__p;
+PROCEDURE ActivityFractureUtilAPI30__new_0__p*(): Object;
+  VAR this: ActivityFractureUtilAPI30;
+BEGIN
+    ActivityFractureUtilAPI30__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ActivityFractureUtilAPI30__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ActivityFractureUtilAPI30__new_0__p;
+PROCEDURE ActivityFractureUtilAPI30__s_getInstance_0__p*(): Object;
+BEGIN
+    ActivityFractureUtilAPI30__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ActivityFractureUtilAPI30__sget_instance30();
+    RETURN NIL;
+END ActivityFractureUtilAPI30__s_getInstance_0__p;
+PROCEDURE (VAR this: ActivityFractureUtilAPI30Desc) m_setFullScreen_1__pO_rV*(l_activity: Object), EXTENSIBLE;
+  VAR
+    l_window: Object;
+    l_windowInsetsController: Object;
+BEGIN
+        l_window := jm_getWindow_0__h__cActivity(l_activity);
+        IF jr_exc # NIL THEN RETURN END;
+        l_windowInsetsController := WindowCompat__s_getInsetsController_2__hOU(l_window, jm_getDecorView_0__h__cWindow(l_window));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_hide_1__hU__cWindowInsetsControllerCompat(l_windowInsetsController, jm_systemBars_0__h(WindowInsetsCompat__sget_Type()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSystemBarsBehavior_1__hU__cWindowInsetsControllerCompat(l_windowInsetsController, WindowInsetsControllerCompat__sget_BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE());
+        IF jr_exc # NIL THEN RETURN END;
+END m_setFullScreen_1__pO_rV;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.event*)
+
+(*jinterface GameFeatureListenerInterface extends EventListenerInterface*)
+(*jabstract GameFeatureListenerInterface m_onGameFeatureChange_1__pO_rV*)
+VAR
+  GameFeatureListenerInterface__sinit: BOOLEAN;
+PROCEDURE GameFeatureListenerInterface__clinit*();
+BEGIN
+    IF GameFeatureListenerInterface__sinit THEN RETURN END;
+    GameFeatureListenerInterface__sinit := TRUE;
+END GameFeatureListenerInterface__clinit;
+

@@ -1,0 +1,86 @@
+(* Generated Code Do Not Modify *)
+(*jpackage tags*)
+
+(*jclass StoreValidationTransformTag extends ValidationTransformTag*)
+TYPE
+  StoreValidationTransformTag* = POINTER TO StoreValidationTransformTagDesc;
+  StoreValidationTransformTagDesc* = EXTENSIBLE RECORD (ValidationTransformTagDesc)
+    f_logUtil*: Object;
+    f_storeName*: Object;
+  END;
+VAR
+  StoreValidationTransformTag__sinit: BOOLEAN;
+PROCEDURE StoreValidationTransformTag__clinit*();
+BEGIN
+    IF StoreValidationTransformTag__sinit THEN RETURN END;
+    StoreValidationTransformTag__sinit := TRUE;
+    ValidationTransformTag__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreValidationTransformTag__clinit;
+PROCEDURE StoreValidationTransformTag__initFields*(this: StoreValidationTransformTag);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreValidationTransformTag__initFields;
+PROCEDURE StoreValidationTransformTag__init_0__p*(this: StoreValidationTransformTag);
+BEGIN
+        ValidationTransformTag__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        StoreValidationTransformTag__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END StoreValidationTransformTag__init_0__p;
+PROCEDURE StoreValidationTransformTag__new_0__p*(): Object;
+  VAR this: StoreValidationTransformTag;
+BEGIN
+    StoreValidationTransformTag__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreValidationTransformTag__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreValidationTransformTag__new_0__p;
+PROCEDURE (VAR this: StoreValidationTransformTagDesc) m_setStoreName_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_storeName := l_value;
+        jm_put_2__hTT__cHashMap(StoreValidationTransformTag__u_getPropertiesHashMap_0__h(this.jself), jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()), this.f_storeName);
+        IF jr_exc # NIL THEN RETURN END;
+END m_setStoreName_1__pT_rV;
+PROCEDURE (VAR this: StoreValidationTransformTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69487: Object;
+    jexc_N69487: Object;
+    jtbrk_N69487: BOOLEAN;
+    jtcont_N69487: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: INTEGER;
+  PROCEDURE jtry_N69487();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Tag Start"), this.jself, jgetf_DO_START_TAG__cTagStrings(StoreValidationTransformTag__uget_tagStrings(this.jself)));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := StoreValidationTransformTag__super_doStartTag_0__h(this.jself); jret := TRUE; RETURN;
+  END jtry_N69487;
+BEGIN
+        jtbrk_N69487 := FALSE; jtcont_N69487 := FALSE;
+        jtry_N69487(); jres_N69487 := jr_takeExc();
+        IF jres_N69487 # NIL THEN
+            jexc_N69487 := jr_excObj(jres_N69487);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            IF jisa_Exception(jexc_N69487) THEN
+                l_e := jexc_N69487;
+            AbResponseHandler__s_sendJspTagRedirect_2__hUU(this.f_pageContext, l_e);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN StoreValidationTransformTag__uget_SKIP_BODY(this.jself);
+            ELSE
+                jr_throw(jres_N69487);
+                IF jr_exc # NIL THEN RETURN 0 END;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN 0;
+END m_doStartTag_0__p_rI;
+

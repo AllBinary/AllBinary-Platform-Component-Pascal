@@ -1,0 +1,127 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.event*)
+
+(*jclass VirtualKeyboardEventHandler extends BasicEventHandler*)
+TYPE
+  VirtualKeyboardEventHandler* = POINTER TO VirtualKeyboardEventHandlerDesc;
+  VirtualKeyboardEventHandlerDesc* = EXTENSIBLE RECORD (BasicEventHandlerDesc)
+    f_SHOW_EVENT*: Object;
+    f_HIDE_EVENT*: Object;
+  END;
+VAR
+  VirtualKeyboardEventHandler__sinit: BOOLEAN;
+  VirtualKeyboardEventHandler__sv_gameKeyEventHandler*: Object;
+PROCEDURE VirtualKeyboardEventHandler__sget_gameKeyEventHandler*(): Object; BEGIN VirtualKeyboardEventHandler__clinit(); RETURN VirtualKeyboardEventHandler__sv_gameKeyEventHandler END VirtualKeyboardEventHandler__sget_gameKeyEventHandler;
+PROCEDURE VirtualKeyboardEventHandler__sset_gameKeyEventHandler*(v: Object): Object; BEGIN VirtualKeyboardEventHandler__clinit(); VirtualKeyboardEventHandler__sv_gameKeyEventHandler := v; RETURN v END VirtualKeyboardEventHandler__sset_gameKeyEventHandler;
+PROCEDURE VirtualKeyboardEventHandler__clinit*();
+BEGIN
+    IF VirtualKeyboardEventHandler__sinit THEN RETURN END;
+    VirtualKeyboardEventHandler__sinit := TRUE;
+    BasicEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    VirtualKeyboardEventHandler__sv_gameKeyEventHandler := VirtualKeyboardEventHandler__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END VirtualKeyboardEventHandler__clinit;
+PROCEDURE VirtualKeyboardEventHandler__initFields*(this: VirtualKeyboardEventHandler);
+BEGIN
+    this.f_SHOW_EVENT := VirtualKeyboardEvent__new_1__hO(jgetf_TRUE__cBooleanFactory(BooleanFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_HIDE_EVENT := VirtualKeyboardEvent__new_1__hO(jgetf_FALSE__cBooleanFactory(BooleanFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END VirtualKeyboardEventHandler__initFields;
+PROCEDURE VirtualKeyboardEventHandler__init_0__p*(this: VirtualKeyboardEventHandler);
+BEGIN
+    BasicEventHandler__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    VirtualKeyboardEventHandler__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END VirtualKeyboardEventHandler__init_0__p;
+PROCEDURE VirtualKeyboardEventHandler__new_0__p*(): Object;
+  VAR this: VirtualKeyboardEventHandler;
+BEGIN
+    VirtualKeyboardEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    VirtualKeyboardEventHandler__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END VirtualKeyboardEventHandler__new_0__p;
+PROCEDURE VirtualKeyboardEventHandler__s_getInstance_0__p*(): Object;
+BEGIN
+    VirtualKeyboardEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN VirtualKeyboardEventHandler__sget_gameKeyEventHandler();
+    RETURN NIL;
+END VirtualKeyboardEventHandler__s_getInstance_0__p;
+PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_process_2__pOO_rV*(l_eventObject: Object; l_eventListenerInterface: Object), EXTENSIBLE;
+  VAR
+    l_virtualKeyboardEventListenerInterface: Object;
+BEGIN
+        l_virtualKeyboardEventListenerInterface := jcast_VirtualKeyboardEventListenerInterface(l_eventListenerInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_onVirtualKeyboardEvent_1__hO__cVirtualKeyboardEventListenerInterface(l_virtualKeyboardEventListenerInterface, jcast_VirtualKeyboardEvent(l_eventObject));
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_2__pOO_rV;
+PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_open_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69704: Object;
+    jexc_N69704: Object;
+    jtbrk_N69704: BOOLEAN;
+    jtcont_N69704: BOOLEAN;
+  PROCEDURE jtry_N69704();
+  BEGIN
+            Thread__s_sleep_1__hI(120);
+            IF jr_exc # NIL THEN RETURN END;
+            VirtualKeyboardEventHandler__u_fireEvent_1__hO(this.jself, this.f_SHOW_EVENT);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N69704;
+BEGIN
+        jtbrk_N69704 := FALSE; jtcont_N69704 := FALSE;
+        jtry_N69704(); jres_N69704 := jr_takeExc();
+        IF jres_N69704 # NIL THEN
+            jexc_N69704 := jr_excObj(jres_N69704);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N69704) THEN
+                l_e := jexc_N69704;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("open"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N69704);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_open_0__p_rV;
+PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_close_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69887: Object;
+    jexc_N69887: Object;
+    jtbrk_N69887: BOOLEAN;
+    jtcont_N69887: BOOLEAN;
+  PROCEDURE jtry_N69887();
+  BEGIN
+            Thread__s_sleep_1__hI(120);
+            IF jr_exc # NIL THEN RETURN END;
+            VirtualKeyboardEventHandler__u_fireEvent_1__hO(this.jself, this.f_HIDE_EVENT);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N69887;
+BEGIN
+        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE;
+        jtry_N69887(); jres_N69887 := jr_takeExc();
+        IF jres_N69887 # NIL THEN
+            jexc_N69887 := jr_excObj(jres_N69887);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N69887) THEN
+                l_e := jexc_N69887;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_CLOSE__cCommonStrings(this.f_commonStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N69887);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_close_0__p_rV;
+

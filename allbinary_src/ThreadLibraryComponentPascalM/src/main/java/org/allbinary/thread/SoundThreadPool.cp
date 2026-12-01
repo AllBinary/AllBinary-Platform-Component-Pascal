@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.thread*)
+
+(*jclass SoundThreadPool extends Object*)
+TYPE
+  SoundThreadPool* = POINTER TO SoundThreadPoolDesc;
+  SoundThreadPoolDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  SoundThreadPool__sinit: BOOLEAN;
+  SoundThreadPool__sv_instance*: Object;
+PROCEDURE SoundThreadPool__sget_instance*(): Object; BEGIN SoundThreadPool__clinit(); RETURN SoundThreadPool__sv_instance END SoundThreadPool__sget_instance;
+PROCEDURE SoundThreadPool__sset_instance*(v: Object): Object; BEGIN SoundThreadPool__clinit(); SoundThreadPool__sv_instance := v; RETURN v END SoundThreadPool__sset_instance;
+PROCEDURE SoundThreadPool__clinit*();
+BEGIN
+    IF SoundThreadPool__sinit THEN RETURN END;
+    SoundThreadPool__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SoundThreadPool__sv_instance := ThreadPool__new_3__hTII(jr_str("Sound"), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    IF jr_exc # NIL THEN RETURN END;
+END SoundThreadPool__clinit;
+PROCEDURE SoundThreadPool__initFields*(this: SoundThreadPool);
+BEGIN
+END SoundThreadPool__initFields;
+PROCEDURE SoundThreadPool__init_0__p*(this: SoundThreadPool);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SoundThreadPool__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SoundThreadPool__init_0__p;
+PROCEDURE SoundThreadPool__new_0__p*(): Object;
+  VAR this: SoundThreadPool;
+BEGIN
+    SoundThreadPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SoundThreadPool__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SoundThreadPool__new_0__p;
+PROCEDURE SoundThreadPool__s_getInstance_0__p*(): Object;
+BEGIN
+    SoundThreadPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SoundThreadPool__sget_instance();
+    RETURN NIL;
+END SoundThreadPool__s_getInstance_0__p;
+

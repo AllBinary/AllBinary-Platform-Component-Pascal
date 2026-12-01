@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category.properties.root*)
+
+(*jinterface RootCategoryPropertiesInterface*)
+(*jabstract RootCategoryPropertiesInterface m_setRootFilePath_1__pO_rV*)
+(*jabstract RootCategoryPropertiesInterface m_getRootFilePath_0__p_rO*)
+VAR
+  RootCategoryPropertiesInterface__sinit: BOOLEAN;
+PROCEDURE RootCategoryPropertiesInterface__clinit*();
+BEGIN
+    IF RootCategoryPropertiesInterface__sinit THEN RETURN END;
+    RootCategoryPropertiesInterface__sinit := TRUE;
+END RootCategoryPropertiesInterface__clinit;
+

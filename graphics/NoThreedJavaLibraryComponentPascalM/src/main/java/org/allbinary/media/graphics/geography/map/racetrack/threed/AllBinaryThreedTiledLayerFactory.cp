@@ -1,0 +1,56 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack.threed*)
+
+(*jclass AllBinaryThreedTiledLayerFactory extends Object*)
+TYPE
+  AllBinaryThreedTiledLayerFactory* = POINTER TO AllBinaryThreedTiledLayerFactoryDesc;
+  AllBinaryThreedTiledLayerFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  AllBinaryThreedTiledLayerFactory__sinit: BOOLEAN;
+  AllBinaryThreedTiledLayerFactory__sv_instance*: Object;
+PROCEDURE AllBinaryThreedTiledLayerFactory__sget_instance*(): Object; BEGIN AllBinaryThreedTiledLayerFactory__clinit(); RETURN AllBinaryThreedTiledLayerFactory__sv_instance END AllBinaryThreedTiledLayerFactory__sget_instance;
+PROCEDURE AllBinaryThreedTiledLayerFactory__sset_instance*(v: Object): Object; BEGIN AllBinaryThreedTiledLayerFactory__clinit(); AllBinaryThreedTiledLayerFactory__sv_instance := v; RETURN v END AllBinaryThreedTiledLayerFactory__sset_instance;
+PROCEDURE AllBinaryThreedTiledLayerFactory__clinit*();
+BEGIN
+    IF AllBinaryThreedTiledLayerFactory__sinit THEN RETURN END;
+    AllBinaryThreedTiledLayerFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AllBinaryThreedTiledLayerFactory__sv_instance := AllBinaryThreedTiledLayerFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AllBinaryThreedTiledLayerFactory__clinit;
+PROCEDURE AllBinaryThreedTiledLayerFactory__initFields*(this: AllBinaryThreedTiledLayerFactory);
+BEGIN
+END AllBinaryThreedTiledLayerFactory__initFields;
+PROCEDURE AllBinaryThreedTiledLayerFactory__init_0__p*(this: AllBinaryThreedTiledLayerFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AllBinaryThreedTiledLayerFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AllBinaryThreedTiledLayerFactory__init_0__p;
+PROCEDURE AllBinaryThreedTiledLayerFactory__new_0__p*(): Object;
+  VAR this: AllBinaryThreedTiledLayerFactory;
+BEGIN
+    AllBinaryThreedTiledLayerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AllBinaryThreedTiledLayerFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AllBinaryThreedTiledLayerFactory__new_0__p;
+PROCEDURE AllBinaryThreedTiledLayerFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    AllBinaryThreedTiledLayerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AllBinaryThreedTiledLayerFactory__sget_instance();
+    RETURN NIL;
+END AllBinaryThreedTiledLayerFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: AllBinaryThreedTiledLayerFactoryDesc) m_getInstance_2__pOO_rO*(l_raceTrackInfo: Object; l_raceTrackData: Object): Object, EXTENSIBLE;
+BEGIN
+        jr_throw(Exception__new_1__hT(jr_str("No Threed")));
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

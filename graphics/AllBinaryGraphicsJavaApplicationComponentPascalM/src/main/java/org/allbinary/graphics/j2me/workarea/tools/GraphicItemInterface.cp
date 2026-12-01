@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jinterface GraphicItemInterface*)
+(*jabstract GraphicItemInterface m_getName_0__p_rT*)
+(*jabstract GraphicItemInterface m_setColor_1__pO_rV*)
+(*jabstract GraphicItemInterface m_getTreeNode_0__p_rO*)
+(*jabstract GraphicItemInterface m_getPointsInterface_0__p_rO*)
+(*jabstract GraphicItemInterface m_setPointsInterface_1__pO_rV*)
+(*jabstract GraphicItemInterface m_isValid_0__p_rZ*)
+(*jabstract GraphicItemInterface m_isActive_0__p_rZ*)
+(*jabstract GraphicItemInterface m_deactivate_0__p_rV*)
+(*jabstract GraphicItemInterface m_activate_0__p_rV*)
+(*jabstract GraphicItemInterface m_setFulcrumPoint_1__pO_rV*)
+(*jabstract GraphicItemInterface m_translate_2__pII_rV*)
+(*jabstract GraphicItemInterface m_setRotate_1__pD_rV*)
+(*jabstract GraphicItemInterface m_addRotate_1__pD_rV*)
+(*jabstract GraphicItemInterface m_setAngle_1__pD_rV*)
+(*jabstract GraphicItemInterface m_addAngle_1__pD_rV*)
+(*jabstract GraphicItemInterface m_getAngle_0__p_rD*)
+(*jabstract GraphicItemInterface m_paint_5__pOOOII_rV*)
+(*jabstract GraphicItemInterface m_toDom_1__pO_rO*)
+(*jabstract GraphicItemInterface m_removePoint_0__p_rO*)
+(*jabstract GraphicItemInterface m_addPoint_1__pO_rV*)
+(*jabstract GraphicItemInterface m_mouseClicked_3__pOII_rV*)
+(*jabstract GraphicItemInterface m_mouseEntered_1__pO_rV*)
+(*jabstract GraphicItemInterface m_mouseExited_1__pO_rV*)
+(*jabstract GraphicItemInterface m_mousePressed_3__pOII_rV*)
+(*jabstract GraphicItemInterface m_mouseReleased_3__pOII_rV*)
+(*jabstract GraphicItemInterface m_mouseDragged_3__pOII_rV*)
+(*jabstract GraphicItemInterface m_mouseMoved_3__pOII_rV*)
+(*jabstract GraphicItemInterface m_keyPressed_1__pO_rV*)
+(*jabstract GraphicItemInterface m_keyReleased_1__pO_rV*)
+(*jabstract GraphicItemInterface m_keyTyped_1__pO_rV*)
+(*jabstract GraphicItemInterface m_duplicate_0__p_rO*)
+VAR
+  GraphicItemInterface__sinit: BOOLEAN;
+PROCEDURE GraphicItemInterface__clinit*();
+BEGIN
+    IF GraphicItemInterface__sinit THEN RETURN END;
+    GraphicItemInterface__sinit := TRUE;
+END GraphicItemInterface__clinit;
+

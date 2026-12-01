@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer.event*)
+
+(*jinterface ScrollMapEventListenerInterface extends EventListenerInterface*)
+(*jabstract ScrollMapEventListenerInterface m_onMoveEvent_1__pO_rV*)
+VAR
+  ScrollMapEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE ScrollMapEventListenerInterface__clinit*();
+BEGIN
+    IF ScrollMapEventListenerInterface__sinit THEN RETURN END;
+    ScrollMapEventListenerInterface__sinit := TRUE;
+END ScrollMapEventListenerInterface__clinit;
+

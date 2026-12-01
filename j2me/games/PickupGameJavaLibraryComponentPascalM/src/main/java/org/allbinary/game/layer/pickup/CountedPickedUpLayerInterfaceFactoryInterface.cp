@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.pickup*)
+
+(*jinterface CountedPickedUpLayerInterfaceFactoryInterface extends PickedUpLayerInterfaceFactoryInterface LayerInterfaceFactoryInterface*)
+(*jabstract CountedPickedUpLayerInterfaceFactoryInterface m_getId_0__p_rI*)
+(*jabstract CountedPickedUpLayerInterfaceFactoryInterface m_getTotal_0__p_rI*)
+VAR
+  CountedPickedUpLayerInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE CountedPickedUpLayerInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF CountedPickedUpLayerInterfaceFactoryInterface__sinit THEN RETURN END;
+    CountedPickedUpLayerInterfaceFactoryInterface__sinit := TRUE;
+END CountedPickedUpLayerInterfaceFactoryInterface__clinit;
+

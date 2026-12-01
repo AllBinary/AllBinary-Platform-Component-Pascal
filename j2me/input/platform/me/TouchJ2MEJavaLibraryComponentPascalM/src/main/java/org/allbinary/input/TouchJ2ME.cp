@@ -1,0 +1,148 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input*)
+
+(*jclass TouchJ2ME extends Object*)
+TYPE
+  TouchJ2ME* = POINTER TO TouchJ2MEDesc;
+  TouchJ2MEDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_DEVICE_ID*: INTEGER;
+    f_motionRecognizer*: Object;
+  END;
+VAR
+  TouchJ2ME__sinit: BOOLEAN;
+PROCEDURE TouchJ2ME__clinit*();
+BEGIN
+    IF TouchJ2ME__sinit THEN RETURN END;
+    TouchJ2ME__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchJ2ME__clinit;
+PROCEDURE TouchJ2ME__initFields*(this: TouchJ2ME);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DEVICE_ID := 0;
+    this.f_motionRecognizer := AllMotionRecognizer__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchJ2ME__initFields;
+PROCEDURE TouchJ2ME__init_0__p*(this: TouchJ2ME);
+  VAR
+    l_motionGesturesHandler: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TouchJ2ME__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_motionGesturesHandler := jm_getMotionGesturesHandler_0__h__cMotionGestureRecognizer(jm_getMotionGestureRecognizer_0__h__cAllMotionRecognizer(this.f_motionRecognizer));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addListenerInterface_1__hO__cBasicMotionGesturesHandler(l_motionGesturesHandler, GameMotionGestureListener__new_1__hO(MotionGestureReceiveInterfaceFactory__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+END TouchJ2ME__init_0__p;
+PROCEDURE TouchJ2ME__new_0__p*(): Object;
+  VAR this: TouchJ2ME;
+BEGIN
+    TouchJ2ME__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchJ2ME__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchJ2ME__new_0__p;
+PROCEDURE (VAR this: TouchJ2MEDesc) m_pointerDragged_2__pII_rV*(l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N68702: Object;
+    jexc_N68702: Object;
+    jtbrk_N68702: BOOLEAN;
+    jtcont_N68702: BOOLEAN;
+  PROCEDURE jtry_N68702();
+  BEGIN
+            jm_processDraggedMotionEvent_4__hIIII__cAllMotionRecognizer(this.f_motionRecognizer, l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this.jself), 0);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N68702;
+BEGIN
+        jtbrk_N68702 := FALSE; jtcont_N68702 := FALSE;
+        jtry_N68702(); jres_N68702 := jr_takeExc();
+        IF jres_N68702 # NIL THEN
+            jexc_N68702 := jr_excObj(jres_N68702);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N68702) THEN
+                l_e := jexc_N68702;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("pointerDragged"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N68702);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_pointerDragged_2__pII_rV;
+PROCEDURE (VAR this: TouchJ2MEDesc) m_pointerPressed_2__pII_rV*(l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N68959: Object;
+    jexc_N68959: Object;
+    jtbrk_N68959: BOOLEAN;
+    jtcont_N68959: BOOLEAN;
+  PROCEDURE jtry_N68959();
+  BEGIN
+            jm_processStartMotionEvent_4__hIIII__cAllMotionRecognizer(this.f_motionRecognizer, l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this.jself), 0);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N68959;
+BEGIN
+        jtbrk_N68959 := FALSE; jtcont_N68959 := FALSE;
+        jtry_N68959(); jres_N68959 := jr_takeExc();
+        IF jres_N68959 # NIL THEN
+            jexc_N68959 := jr_excObj(jres_N68959);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N68959) THEN
+                l_e := jexc_N68959;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("pointerPressed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N68959);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_pointerPressed_2__pII_rV;
+PROCEDURE (VAR this: TouchJ2MEDesc) m_pointerReleased_2__pII_rV*(l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N69216: Object;
+    jexc_N69216: Object;
+    jtbrk_N69216: BOOLEAN;
+    jtcont_N69216: BOOLEAN;
+  PROCEDURE jtry_N69216();
+  BEGIN
+            jm_processEndMotionEvent_4__hIIII__cAllMotionRecognizer(this.f_motionRecognizer, l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this.jself), 0);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N69216;
+BEGIN
+        jtbrk_N69216 := FALSE; jtcont_N69216 := FALSE;
+        jtry_N69216(); jres_N69216 := jr_takeExc();
+        IF jres_N69216 # NIL THEN
+            jexc_N69216 := jr_excObj(jres_N69216);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N69216) THEN
+                l_e := jexc_N69216;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("pointerReleased"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N69216);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_pointerReleased_2__pII_rV;
+

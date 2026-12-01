@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.resource*)
+
+(*jinterface ResourceAnimationInterfaceFactoryInterface*)
+(*jabstract ResourceAnimationInterfaceFactoryInterface m_getBasicAnimationInterfaceFactoryInstance_1__pT_rO*)
+VAR
+  ResourceAnimationInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE ResourceAnimationInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF ResourceAnimationInterfaceFactoryInterface__sinit THEN RETURN END;
+    ResourceAnimationInterfaceFactoryInterface__sinit := TRUE;
+END ResourceAnimationInterfaceFactoryInterface__clinit;
+

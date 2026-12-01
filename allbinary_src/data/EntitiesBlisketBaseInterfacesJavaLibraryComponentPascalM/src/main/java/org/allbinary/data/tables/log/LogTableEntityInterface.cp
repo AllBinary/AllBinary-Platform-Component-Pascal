@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.log*)
+
+(*jinterface LogTableEntityInterface extends BasicDataTableInterface*)
+(*jabstract LogTableEntityInterface m_deleteWhere_2__pTT_rV*)
+(*jabstract LogTableEntityInterface m_insert_1__pO_rV*)
+VAR
+  LogTableEntityInterface__sinit: BOOLEAN;
+PROCEDURE LogTableEntityInterface__clinit*();
+BEGIN
+    IF LogTableEntityInterface__sinit THEN RETURN END;
+    LogTableEntityInterface__sinit := TRUE;
+END LogTableEntityInterface__clinit;
+

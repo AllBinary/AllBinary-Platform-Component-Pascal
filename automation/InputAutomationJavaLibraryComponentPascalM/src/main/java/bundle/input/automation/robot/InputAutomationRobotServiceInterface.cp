@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage bundle.input.automation.robot*)
+
+(*jinterface InputAutomationRobotServiceInterface extends OSGIServiceInterface*)
+(*jabstract InputAutomationRobotServiceInterface m_getInputRobotInterfaceArray_0__p_rAO*)
+VAR
+  InputAutomationRobotServiceInterface__sinit: BOOLEAN;
+PROCEDURE InputAutomationRobotServiceInterface__clinit*();
+BEGIN
+    IF InputAutomationRobotServiceInterface__sinit THEN RETURN END;
+    InputAutomationRobotServiceInterface__sinit := TRUE;
+END InputAutomationRobotServiceInterface__clinit;
+

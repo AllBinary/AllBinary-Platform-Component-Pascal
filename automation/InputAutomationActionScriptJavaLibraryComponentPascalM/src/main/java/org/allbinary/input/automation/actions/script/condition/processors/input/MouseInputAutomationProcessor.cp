@@ -1,0 +1,73 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition.processors.input*)
+
+(*jclass MouseInputAutomationProcessor extends Object*)
+TYPE
+  MouseInputAutomationProcessor* = POINTER TO MouseInputAutomationProcessorDesc;
+  MouseInputAutomationProcessorDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  MouseInputAutomationProcessor__sinit: BOOLEAN;
+PROCEDURE MouseInputAutomationProcessor__clinit*();
+BEGIN
+    IF MouseInputAutomationProcessor__sinit THEN RETURN END;
+    MouseInputAutomationProcessor__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END MouseInputAutomationProcessor__clinit;
+PROCEDURE MouseInputAutomationProcessor__initFields*(this: MouseInputAutomationProcessor);
+BEGIN
+END MouseInputAutomationProcessor__initFields;
+PROCEDURE MouseInputAutomationProcessor__init_0__p*(this: MouseInputAutomationProcessor);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MouseInputAutomationProcessor__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END MouseInputAutomationProcessor__init_0__p;
+PROCEDURE MouseInputAutomationProcessor__new_0__p*(): Object;
+  VAR this: MouseInputAutomationProcessor;
+BEGIN
+    MouseInputAutomationProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MouseInputAutomationProcessor__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MouseInputAutomationProcessor__new_0__p;
+PROCEDURE MouseInputAutomationProcessor__s_process_1__pO*(l_mouseActionScriptInputInterface: Object);
+  VAR
+    l_logUtil: Object;
+    l_commonStrings: Object;
+    l_inputRobotInterface: Object;
+BEGIN
+    MouseInputAutomationProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTTT__cLogUtil(l_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Start - Processing Mouse Input at: ")), jm_toString_0__h__cPoint(jm_getPoint_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface))), jr_str(" clicks: ")), jm_getButtonClicks_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface))), jr_str("MouseInputAutomationProcessor"), jgetf_PROCESS__cCommonStrings(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        l_inputRobotInterface := jm_getInputRobotInterface_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        IF ((jgetf_x__cPoint(jm_getPoint_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface)) # (-1)) & (jgetf_y__cPoint(jm_getPoint_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface)) # (-1))) THEN
+            jm_mouseMove_1__hO__cInputRobotInterface(l_inputRobotInterface, jm_getPoint_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        Thread__s_sleep_1__hU(jm_getTime_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getButtonClicks_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface) # 0) THEN
+            jm_mousePress_1__hI__cInputRobotInterface(l_inputRobotInterface, jm_getButtonClicks_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface));
+            IF jr_exc # NIL THEN RETURN END;
+            Thread__s_sleep_1__hU(jm_getTime_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_mouseRelease_1__hI__cInputRobotInterface(l_inputRobotInterface, jm_getButtonClicks_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        Thread__s_sleep_1__hU(jm_getTime_0__h__cMouseActionScriptInputInterface(l_mouseActionScriptInputInterface));
+        IF jr_exc # NIL THEN RETURN END;
+END MouseInputAutomationProcessor__s_process_1__pO;
+

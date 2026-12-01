@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jclass MouseStrings extends Object*)
+TYPE
+  MouseStrings* = POINTER TO MouseStringsDesc;
+  MouseStringsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_MOUSE_PRESSED*: Object;
+    f_MOUSE_RELEASED*: Object;
+    f_MOUSE_CLICKED*: Object;
+    f_MOUSE_DRAGGED*: Object;
+    f_MOUSE_MOVED*: Object;
+    f_MOUSE_PRESSED_LABEL*: Object;
+    f_MOUSE_RELEASED_LABEL*: Object;
+    f_MOUSE_CLICKED_LABEL*: Object;
+    f_MOUSE_DRAGGED_LABEL*: Object;
+    f_MOUSE_MOVED_LABEL*: Object;
+  END;
+VAR
+  MouseStrings__sinit: BOOLEAN;
+  MouseStrings__sv_instance*: Object;
+PROCEDURE MouseStrings__sget_instance*(): Object; BEGIN MouseStrings__clinit(); RETURN MouseStrings__sv_instance END MouseStrings__sget_instance;
+PROCEDURE MouseStrings__sset_instance*(v: Object): Object; BEGIN MouseStrings__clinit(); MouseStrings__sv_instance := v; RETURN v END MouseStrings__sset_instance;
+PROCEDURE MouseStrings__clinit*();
+BEGIN
+    IF MouseStrings__sinit THEN RETURN END;
+    MouseStrings__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    MouseStrings__sv_instance := MouseStrings__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END MouseStrings__clinit;
+PROCEDURE MouseStrings__initFields*(this: MouseStrings);
+BEGIN
+    this.f_MOUSE_PRESSED := jr_str("mousePressed");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_RELEASED := jr_str("mouseReleased");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_CLICKED := jr_str("mouseClicked");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_DRAGGED := jr_str("mouseDragged");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_MOVED := jr_str("mouseMoved");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_PRESSED_LABEL := jr_concat(jr_str("MousePressed"), jgetf_COLON_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_RELEASED_LABEL := jr_concat(jr_str("MouseReleased"), jgetf_COLON_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_CLICKED_LABEL := jr_concat(jr_str("MouseClicked"), jgetf_COLON_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_DRAGGED_LABEL := jr_concat(jr_str("MouseDragged"), jgetf_COLON_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MOUSE_MOVED_LABEL := jr_concat(jr_str("MouseMoved"), jgetf_COLON_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END MouseStrings__initFields;
+PROCEDURE MouseStrings__init_0__p*(this: MouseStrings);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MouseStrings__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END MouseStrings__init_0__p;
+PROCEDURE MouseStrings__new_0__p*(): Object;
+  VAR this: MouseStrings;
+BEGIN
+    MouseStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MouseStrings__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MouseStrings__new_0__p;
+PROCEDURE MouseStrings__s_getInstance_0__p*(): Object;
+BEGIN
+    MouseStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN MouseStrings__sget_instance();
+    RETURN NIL;
+END MouseStrings__s_getInstance_0__p;
+

@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.bounds*)
+
+(*jinterface BoundsVisitorInterface*)
+(*jabstract BoundsVisitorInterface m_getX_0__p_rI*)
+(*jabstract BoundsVisitorInterface m_getY_0__p_rI*)
+(*jabstract BoundsVisitorInterface m_maxX_0__p_rV*)
+(*jabstract BoundsVisitorInterface m_maxY_0__p_rV*)
+(*jabstract BoundsVisitorInterface m_minX_0__p_rV*)
+(*jabstract BoundsVisitorInterface m_minY_0__p_rV*)
+VAR
+  BoundsVisitorInterface__sinit: BOOLEAN;
+PROCEDURE BoundsVisitorInterface__clinit*();
+BEGIN
+    IF BoundsVisitorInterface__sinit THEN RETURN END;
+    BoundsVisitorInterface__sinit := TRUE;
+END BoundsVisitorInterface__clinit;
+

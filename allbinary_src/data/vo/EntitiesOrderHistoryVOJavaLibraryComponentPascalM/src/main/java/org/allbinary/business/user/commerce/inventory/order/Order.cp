@@ -1,0 +1,268 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.order*)
+
+(*jclass Order extends Object implements OrderInterface Serializable*)
+TYPE
+  Order* = POINTER TO OrderDesc;
+  OrderDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_basket*: Object;
+    f_paymentMethod*: Object;
+    f_shippingType*: Object;
+    f_storeName*: Object;
+    f_special*: Object;
+    f_id*: Object;
+    f_userComment*: Object;
+    f_userCancelComment*: Object;
+    f_storeComment*: Object;
+    f_storeCancelComment*: Object;
+  END;
+VAR
+  Order__sinit: BOOLEAN;
+PROCEDURE Order__clinit*();
+BEGIN
+    IF Order__sinit THEN RETURN END;
+    Order__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END Order__clinit;
+PROCEDURE Order__initFields*(this: Order);
+BEGIN
+END Order__initFields;
+PROCEDURE Order__init_1__pO*(this: Order; l_basket: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Order__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_basket := l_basket;
+        this.f_id := NIL;
+        this.f_shippingType := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END Order__init_1__pO;
+PROCEDURE Order__new_1__pO*(l_basket: Object): Object;
+  VAR this: Order;
+BEGIN
+    Order__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Order__init_1__pO(this, l_basket);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Order__new_1__pO;
+PROCEDURE Order__init_6__pTOTTTT*(this: Order; l_storeName: Object; l_basket: Object; l_id: Object; l_shippingType: Object; l_special: Object; l_paymentMethod: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Order__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_storeName := l_storeName;
+        this.f_basket := l_basket;
+        this.f_id := l_id;
+        this.f_shippingType := l_shippingType;
+        this.f_special := l_special;
+        this.f_paymentMethod := l_paymentMethod;
+END Order__init_6__pTOTTTT;
+PROCEDURE Order__new_6__pTOTTTT*(l_storeName: Object; l_basket: Object; l_id: Object; l_shippingType: Object; l_special: Object; l_paymentMethod: Object): Object;
+  VAR this: Order;
+BEGIN
+    Order__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Order__init_6__pTOTTTT(this, l_storeName, l_basket, l_id, l_shippingType, l_special, l_paymentMethod);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Order__new_6__pTOTTTT;
+PROCEDURE (VAR this: OrderDesc) m_isIdValid_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        IF ((((Order__u_getId_0__h(this.jself) = NIL) OR (jm_compareTo_1__hT__cString(Order__u_getId_0__h(this.jself), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h())) = 0)) OR (jm_length_0__h__cString(Order__u_getId_0__h(this.jself)) > OrderHistoryData__sget_MAXIDLEN())) OR (~jm_isNumber_1__hO__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), Order__u_getId_0__h(this.jself)))) THEN
+            RETURN FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TRUE;
+    RETURN NIL;
+END m_isIdValid_0__p_rO;
+PROCEDURE (VAR this: OrderDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN TRUE;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: OrderDesc) m_getIdValidationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_EMPTY_STRING: Object;
+BEGIN
+        l_EMPTY_STRING := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF ((((Order__u_getId_0__h(this.jself) = NIL) OR (jm_compareTo_1__hT__cString(Order__u_getId_0__h(this.jself), l_EMPTY_STRING) = 0)) OR (jm_length_0__h__cString(Order__u_getId_0__h(this.jself)) > OrderHistoryData__sget_MAXIDLEN())) OR (~jm_isNumber_1__hO__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), Order__u_getId_0__h(this.jself)))) THEN
+            RETURN jr_concat(jr_concat(jr_str("Please enter a valid order Id < "), jr_strI(OrderHistoryData__sget_MAXIDLEN())), jr_str(" digits in length.<br>"));
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_EMPTY_STRING;
+    RETURN NIL;
+END m_getIdValidationInfo_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_setShippingMethod_1__pT_rV*(l_shippingType: Object), EXTENSIBLE;
+BEGIN
+        this.f_shippingType := l_shippingType;
+END m_setShippingMethod_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setPaymentMethod_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_paymentMethod := l_value;
+END m_setPaymentMethod_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setSpecial_1__pT_rV*(l_special: Object), EXTENSIBLE;
+BEGIN
+        this.f_special := l_special;
+END m_setSpecial_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setId_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_id := l_value;
+END m_setId_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setStoreName_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_storeName := l_value;
+END m_setStoreName_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setUserComments_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_userComment := l_value;
+END m_setUserComments_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setUserCancelComments_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_userCancelComment := l_value;
+END m_setUserCancelComments_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setStoreComments_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_storeComment := l_value;
+END m_setStoreComments_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_setStoreCancelComments_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_storeCancelComment := l_value;
+END m_setStoreCancelComments_1__pT_rV;
+PROCEDURE (VAR this: OrderDesc) m_getBasket_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_basket;
+    RETURN NIL;
+END m_getBasket_0__p_rO;
+PROCEDURE (VAR this: OrderDesc) m_getShippingMethod_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_shippingType;
+    RETURN NIL;
+END m_getShippingMethod_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getPaymentMethod_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_paymentMethod;
+    RETURN NIL;
+END m_getPaymentMethod_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getSpecial_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_special;
+    RETURN NIL;
+END m_getSpecial_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getId_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_id;
+    RETURN NIL;
+END m_getId_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getStoreName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_storeName;
+    RETURN NIL;
+END m_getStoreName_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getUserComments_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_userComment;
+    RETURN NIL;
+END m_getUserComments_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getUserCancelComments_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_userCancelComment;
+    RETURN NIL;
+END m_getUserCancelComments_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getStoreComments_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_storeComment;
+    RETURN NIL;
+END m_getStoreComments_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_getStoreCancelComments_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_storeCancelComment;
+    RETURN NIL;
+END m_getStoreCancelComments_0__p_rT;
+PROCEDURE (VAR this: OrderDesc) m_reviewOrder_1__pT_rT*(l_paymentMethod: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_str("Create your own Order.reviewOrder");
+    RETURN NIL;
+END m_reviewOrder_1__pT_rT;
+PROCEDURE (VAR this: OrderDesc) m_viewOrder_1__pT_rT*(l_paymentMethod: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_str("Create your own Order.viewOrder");
+    RETURN NIL;
+END m_viewOrder_1__pT_rT;
+PROCEDURE (VAR this: OrderDesc) m_emailOrder_3__pTTO_rT*(l_userName: Object; l_paymentMethod: Object; l_storeFrontInterface: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_str("Create your own Order.emailOrder");
+    RETURN NIL;
+END m_emailOrder_3__pTTO_rT;
+PROCEDURE (VAR this: OrderDesc) m_toHashMapOrder_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, PaymentData__sget_METHOD(), this.f_paymentMethod);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, ShippingMethodData__sget_NAME(), this.f_shippingType);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()), this.f_storeName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_SPECIAL__cEntryData(EntryData__s_getInstance_0__h()), this.f_special);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, OrderData__sget_ID(), this.f_id);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, OrderData__sget_CUSTOMERCOMMENT(), this.f_userComment);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, OrderData__sget_CUSTOMERCANCELCOMMENT(), this.f_userCancelComment);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, OrderData__sget_STORECOMMENT(), this.f_storeComment);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, OrderData__sget_STORECANCELCOMMENT(), this.f_storeCancelComment);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMapOrder_0__p_rO;
+PROCEDURE (VAR this: OrderDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_keySet: Object;
+    l_keyArray: JObjArray;
+    l_size: INTEGER;
+    l_node: Object;
+    l_name: Object;
+    l_value: Object;
+    l_i: INTEGER;
+BEGIN
+        l_hashMap := Order__u_toHashMapOrder_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_keySet := jm_keySet_0__h__cHashMap(l_hashMap);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_keyArray := jm_toArray_0__h__cSet(l_keySet);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jr_alen(l_keyArray);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_node := jm_createElement_1__hT__cDocument(l_document, OrderData__sget_ORDER());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i := 0;
+        WHILE (l_i < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_name := jcast_String(l_keyArray.a[l_i]);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_value := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, l_name));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_value := jm_getNonNull_1__hT__cStringUtil(StringUtil__s_getInstance_0__h(), l_value);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendChild_1__hO__cNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOTT(l_document, l_name, l_value));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_i := l_i + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

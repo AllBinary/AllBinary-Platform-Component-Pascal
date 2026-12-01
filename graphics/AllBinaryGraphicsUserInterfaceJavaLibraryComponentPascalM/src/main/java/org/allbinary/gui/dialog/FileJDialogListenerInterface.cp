@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.gui.dialog*)
+
+(*jinterface FileJDialogListenerInterface*)
+(*jabstract FileJDialogListenerInterface m_onFiles_1__pAO_rV*)
+VAR
+  FileJDialogListenerInterface__sinit: BOOLEAN;
+PROCEDURE FileJDialogListenerInterface__clinit*();
+BEGIN
+    IF FileJDialogListenerInterface__sinit THEN RETURN END;
+    FileJDialogListenerInterface__sinit := TRUE;
+END FileJDialogListenerInterface__clinit;
+

@@ -1,0 +1,30 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface LayerInterface extends NamedInterface PaintableInterface GroupInterfaceCompositeInterface PositionInterface*)
+(*jabstract LayerInterface m_getHeight_0__p_rI*)
+(*jabstract LayerInterface m_getWidth_0__p_rI*)
+(*jabstract LayerInterface m_getHalfHeight_0__p_rI*)
+(*jabstract LayerInterface m_getHalfWidth_0__p_rI*)
+(*jabstract LayerInterface m_getXP_0__p_rI*)
+(*jabstract LayerInterface m_getYP_0__p_rI*)
+(*jabstract LayerInterface m_getZP_0__p_rI*)
+(*jabstract LayerInterface m_getX2_0__p_rI*)
+(*jabstract LayerInterface m_getY2_0__p_rI*)
+(*jabstract LayerInterface m_getZ2_0__p_rI*)
+(*jabstract LayerInterface m_isVisible_0__p_rZ*)
+(*jabstract LayerInterface m_moveDXYZ_3__pIII_rV*)
+(*jabstract LayerInterface m_setVisible_1__pZ_rV*)
+(*jabstract LayerInterface m_implmentsTickableInterface_0__p_rZ*)
+(*jabstract LayerInterface m_implmentsCollidableInterface_0__p_rZ*)
+(*jabstract LayerInterface m_implmentsGameInputInterface_0__p_rZ*)
+(*jabstract LayerInterface m_implmentsArtificialIntelligenceCompositeInterface_0__p_rZ*)
+(*jabstract LayerInterface m_getType_0__p_rI*)
+VAR
+  LayerInterface__sinit: BOOLEAN;
+PROCEDURE LayerInterface__clinit*();
+BEGIN
+    IF LayerInterface__sinit THEN RETURN END;
+    LayerInterface__sinit := TRUE;
+END LayerInterface__clinit;
+

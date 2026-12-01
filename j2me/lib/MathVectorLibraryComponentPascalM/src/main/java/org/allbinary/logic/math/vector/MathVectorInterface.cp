@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.math.vector*)
+
+(*jinterface MathVectorInterface*)
+(*jabstract MathVectorInterface m_getDirection_0__p_rI*)
+(*jabstract MathVectorInterface m_getMagnitude_0__p_rO*)
+(*jabstract MathVectorInterface m_getResult_0__p_rO*)
+VAR
+  MathVectorInterface__sinit: BOOLEAN;
+PROCEDURE MathVectorInterface__clinit*();
+BEGIN
+    IF MathVectorInterface__sinit THEN RETURN END;
+    MathVectorInterface__sinit := TRUE;
+END MathVectorInterface__clinit;
+

@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.direction*)
+
+(*jinterface DirectionalInterface*)
+(*jabstract DirectionalInterface m_setFrameByDirection_1__pO_rV*)
+(*jabstract DirectionalInterface m_setFrameToAngle_1__pO_rV*)
+(*jabstract DirectionalInterface m_adjustFrameToAngle_1__pO_rV*)
+(*jabstract DirectionalInterface m_adjustFrame_1__pI_rV*)
+VAR
+  DirectionalInterface__sinit: BOOLEAN;
+PROCEDURE DirectionalInterface__clinit*();
+BEGIN
+    IF DirectionalInterface__sinit THEN RETURN END;
+    DirectionalInterface__sinit := TRUE;
+END DirectionalInterface__clinit;
+

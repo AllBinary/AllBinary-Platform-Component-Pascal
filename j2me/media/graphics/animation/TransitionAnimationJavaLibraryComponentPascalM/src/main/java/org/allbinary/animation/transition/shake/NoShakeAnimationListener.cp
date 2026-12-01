@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.transition.shake*)
+
+(*jclass NoShakeAnimationListener extends ShakeAnimationListener*)
+TYPE
+  NoShakeAnimationListener* = POINTER TO NoShakeAnimationListenerDesc;
+  NoShakeAnimationListenerDesc* = EXTENSIBLE RECORD (ShakeAnimationListenerDesc)
+  END;
+VAR
+  NoShakeAnimationListener__sinit: BOOLEAN;
+  NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER*: Object;
+PROCEDURE NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER*(): Object; BEGIN NoShakeAnimationListener__clinit(); RETURN NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER END NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER;
+PROCEDURE NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER*(v: Object): Object; BEGIN NoShakeAnimationListener__clinit(); NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER := v; RETURN v END NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER;
+PROCEDURE NoShakeAnimationListener__clinit*();
+BEGIN
+    IF NoShakeAnimationListener__sinit THEN RETURN END;
+    NoShakeAnimationListener__sinit := TRUE;
+    ShakeAnimationListener__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER := NoShakeAnimationListener__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NoShakeAnimationListener__clinit;
+PROCEDURE NoShakeAnimationListener__initFields*(this: NoShakeAnimationListener);
+BEGIN
+END NoShakeAnimationListener__initFields;
+PROCEDURE NoShakeAnimationListener__init_0__p*(this: NoShakeAnimationListener);
+BEGIN
+    ShakeAnimationListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NoShakeAnimationListener__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NoShakeAnimationListener__init_0__p;
+PROCEDURE NoShakeAnimationListener__new_0__p*(): Object;
+  VAR this: NoShakeAnimationListener;
+BEGIN
+    NoShakeAnimationListener__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NoShakeAnimationListener__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NoShakeAnimationListener__new_0__p;
+

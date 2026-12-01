@@ -1,0 +1,96 @@
+(* Generated Code Do Not Modify *)
+(*jpackage tags.generic.payment*)
+
+(*jclass PaymentTag extends StoreValidationTransformTag*)
+TYPE
+  PaymentTag* = POINTER TO PaymentTagDesc;
+  PaymentTagDesc* = EXTENSIBLE RECORD (StoreValidationTransformTagDesc)
+  END;
+VAR
+  PaymentTag__sinit: BOOLEAN;
+PROCEDURE PaymentTag__clinit*();
+BEGIN
+    IF PaymentTag__sinit THEN RETURN END;
+    PaymentTag__sinit := TRUE;
+    StoreValidationTransformTag__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PaymentTag__clinit;
+PROCEDURE PaymentTag__initFields*(this: PaymentTag);
+BEGIN
+END PaymentTag__initFields;
+PROCEDURE PaymentTag__init_0__p*(this: PaymentTag);
+BEGIN
+    StoreValidationTransformTag__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PaymentTag__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PaymentTag__init_0__p;
+PROCEDURE PaymentTag__new_0__p*(): Object;
+  VAR this: PaymentTag;
+BEGIN
+    PaymentTag__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PaymentTag__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PaymentTag__new_0__p;
+PROCEDURE (VAR this: PaymentTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N67966: Object;
+    jexc_N67966: Object;
+    jtbrk_N67966: BOOLEAN;
+    jtcont_N67966: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: INTEGER;
+  PROCEDURE jtry_N67966();
+  BEGIN
+            PaymentTag__u_setName_1__hT(this.jself, jr_str("Basic Payment View"));
+            IF jr_exc # NIL THEN RETURN END;
+            PaymentTag__u_setObjectFile_1__hT(this.jself, jr_str("views.generic.payment.ValidationView"));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (PaymentTag__u_getCommand_0__h(this.jself) # NIL) THEN
+                IF (((jm_compareTo_1__hT__cString(PaymentTag__u_getCommand_0__h(this.jself), PaymentData__sget_VIEW()) = 0) OR (jm_compareTo_1__hT__cString(PaymentTag__u_getCommand_0__h(this.jself), PaymentData__sget_CHANGE()) = 0)) OR (jm_compareTo_1__hT__cString(PaymentTag__u_getCommand_0__h(this.jself), PaymentData__sget_ADDNEW()) = 0)) THEN
+                ELSIF (jm_compareTo_1__hT__cString(PaymentTag__u_getCommand_0__h(this.jself), jgetf_INSERT__cCommonStrings(this.f_commonStrings)) = 0) THEN
+                ELSIF (jm_compareTo_1__hT__cString(PaymentTag__u_getCommand_0__h(this.jself), jgetf_DELETE__cCommonStrings(this.f_commonStrings)) = 0) THEN
+                    jretv := this.f_EVAL_BODY_INCLUDE; jret := TRUE; RETURN;
+                ELSIF (jm_compareTo_1__hT__cString(PaymentTag__u_getCommand_0__h(this.jself), PaymentData__sget_SELECT()) = 0) THEN
+                    jretv := this.f_EVAL_BODY_INCLUDE; jret := TRUE; RETURN;
+                ELSE
+                    jr_throw(Exception__new_1__hT(jr_concat(jr_str("No Such View Command: "), jr_strO(PaymentTag__u_getCommand_0__h(this.jself)))));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := PaymentTag__super_doStartTag_0__h(this.jself); jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(Exception__new_1__hT(jr_str("Command Null")));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N67966;
+BEGIN
+        jtbrk_N67966 := FALSE; jtcont_N67966 := FALSE;
+        jtry_N67966(); jres_N67966 := jr_takeExc();
+        IF jres_N67966 # NIL THEN
+            jexc_N67966 := jr_excObj(jres_N67966);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            IF jisa_LicensingException(jexc_N67966) THEN
+                l_e := jexc_N67966;
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(this.f_pageContext, l_e);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN PaymentTag__uget_SKIP_BODY(this.jself);
+            ELSIF jisa_Exception(jexc_N67966) THEN
+                l_e := jexc_N67966;
+            AbResponseHandler__s_sendJspTagRedirect_2__hUU(this.f_pageContext, l_e);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN PaymentTag__uget_SKIP_BODY(this.jself);
+            ELSE
+                jr_throw(jres_N67966);
+                IF jr_exc # NIL THEN RETURN 0 END;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN 0;
+END m_doStartTag_0__p_rI;
+

@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.validate*)
+
+(*jinterface ValidationInterface*)
+(*jabstract ValidationInterface m_isValid_0__p_rO*)
+(*jabstract ValidationInterface m_toValidationInfoNode_1__pO_rO*)
+(*jabstract ValidationInterface m_toValidationInfoDoc_0__p_rO*)
+(*jabstract ValidationInterface m_validationInfo_0__p_rT*)
+VAR
+  ValidationInterface__sinit: BOOLEAN;
+PROCEDURE ValidationInterface__clinit*();
+BEGIN
+    IF ValidationInterface__sinit THEN RETURN END;
+    ValidationInterface__sinit := TRUE;
+END ValidationInterface__clinit;
+

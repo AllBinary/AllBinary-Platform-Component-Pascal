@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.thumbnail*)
+
+(*jinterface AdvertisementThumbnailInterface extends AdvertisementImageInterface*)
+VAR
+  AdvertisementThumbnailInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementThumbnailInterface__clinit*();
+BEGIN
+    IF AdvertisementThumbnailInterface__sinit THEN RETURN END;
+    AdvertisementThumbnailInterface__sinit := TRUE;
+END AdvertisementThumbnailInterface__clinit;
+

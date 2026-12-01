@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface UsbInterface*)
+VAR
+  UsbInterface__sinit: BOOLEAN;
+PROCEDURE UsbInterface__clinit*();
+BEGIN
+    IF UsbInterface__sinit THEN RETURN END;
+    UsbInterface__sinit := TRUE;
+END UsbInterface__clinit;
+

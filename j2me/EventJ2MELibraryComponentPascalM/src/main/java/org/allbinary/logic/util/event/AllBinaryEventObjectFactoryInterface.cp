@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.event*)
+
+(*jinterface AllBinaryEventObjectFactoryInterface*)
+(*jabstract AllBinaryEventObjectFactoryInterface m_getInstance_0__p_rO*)
+VAR
+  AllBinaryEventObjectFactoryInterface__sinit: BOOLEAN;
+PROCEDURE AllBinaryEventObjectFactoryInterface__clinit*();
+BEGIN
+    IF AllBinaryEventObjectFactoryInterface__sinit THEN RETURN END;
+    AllBinaryEventObjectFactoryInterface__sinit := TRUE;
+END AllBinaryEventObjectFactoryInterface__clinit;
+

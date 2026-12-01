@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface AllBinaryLayerFactoryInterface*)
+(*jabstract AllBinaryLayerFactoryInterface m_getInstance_0__p_rO*)
+VAR
+  AllBinaryLayerFactoryInterface__sinit: BOOLEAN;
+PROCEDURE AllBinaryLayerFactoryInterface__clinit*();
+BEGIN
+    IF AllBinaryLayerFactoryInterface__sinit THEN RETURN END;
+    AllBinaryLayerFactoryInterface__sinit := TRUE;
+END AllBinaryLayerFactoryInterface__clinit;
+

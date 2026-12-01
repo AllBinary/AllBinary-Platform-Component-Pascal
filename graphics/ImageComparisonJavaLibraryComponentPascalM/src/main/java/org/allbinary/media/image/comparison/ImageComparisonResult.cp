@@ -1,0 +1,162 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.comparison*)
+
+(*jclass ImageComparisonResult extends Object*)
+TYPE
+  ImageComparisonResult* = POINTER TO ImageComparisonResultDesc;
+  ImageComparisonResultDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_bufferedImages*: JObjArray;
+    f_name*: Object;
+    f_isSameHeight*: BOOLEAN;
+    f_isSameWidth*: BOOLEAN;
+    f_imageHeight*: INTEGER;
+    f_imageWidth*: INTEGER;
+    f_nonMatchingPixelVector*: Object;
+    f_frameOne*: Object;
+    f_frameTwo*: Object;
+    f_pixelsThatMatch*: INTEGER;
+    f_pixelsIgnored*: INTEGER;
+    f_tolerance*: INTEGER;
+    f_matchingPercent*: SHORTREAL;
+  END;
+VAR
+  ImageComparisonResult__sinit: BOOLEAN;
+PROCEDURE ImageComparisonResult__clinit*();
+BEGIN
+    IF ImageComparisonResult__sinit THEN RETURN END;
+    ImageComparisonResult__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageComparisonResult__clinit;
+PROCEDURE ImageComparisonResult__initFields*(this: ImageComparisonResult);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_bufferedImages := jr_newObjArray(2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_matchingPercent := jr_d2f((-1));
+    IF jr_exc # NIL THEN RETURN END;
+END ImageComparisonResult__initFields;
+PROCEDURE ImageComparisonResult__init_6__pTOOOOI*(this: ImageComparisonResult; l_name: Object; l_bufferedImage: Object; l_bufferedImage2: Object; l_frameOne: Object; l_frameTwo: Object; l_tolerance: INTEGER);
+  VAR
+    l_imageHeight: INTEGER;
+    l_imageWidth: INTEGER;
+    l_imageUtil: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageComparisonResult__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_name := l_name;
+        this.f_nonMatchingPixelVector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_bufferedImages.a[0] := l_bufferedImage;
+        this.f_bufferedImages.a[1] := l_bufferedImage2;
+        this.f_frameOne := l_frameOne;
+        this.f_frameTwo := l_frameTwo;
+        ImageComparisonResult__u_setTolerance_1__hI(this, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        l_imageHeight := jm_getHeight_0__h__cBufferedImage(l_bufferedImage);
+        IF jr_exc # NIL THEN RETURN END;
+        l_imageWidth := jm_getWidth_0__h__cBufferedImage(l_bufferedImage);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getHeight_0__h__cBufferedImage(l_bufferedImage) # jm_getHeight_0__h__cBufferedImage(l_bufferedImage2)) THEN
+            this.f_isSameHeight := FALSE;
+            IF (l_imageHeight > jm_getHeight_0__h__cBufferedImage(l_bufferedImage2)) THEN
+                l_imageHeight := jm_getHeight_0__h__cBufferedImage(l_bufferedImage2);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            this.f_isSameHeight := TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getWidth_0__h__cBufferedImage(l_bufferedImage) # jm_getWidth_0__h__cBufferedImage(l_bufferedImage2)) THEN
+            this.f_isSameWidth := FALSE;
+            IF (l_imageWidth > jm_getWidth_0__h__cBufferedImage(l_bufferedImage2)) THEN
+                l_imageWidth := jm_getWidth_0__h__cBufferedImage(l_bufferedImage2);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            this.f_isSameWidth := TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_imageWidth := l_imageWidth;
+        this.f_imageHeight := l_imageHeight;
+        IF ((~this.f_isSameWidth) OR (~this.f_isSameHeight)) THEN
+            l_imageUtil := ImageUtil__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Images were not the same size? Most likely a resolution change."), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("1: "), jm_toString_1__hO__cImageUtil(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("2: "), jm_toString_1__hO__cImageUtil(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END ImageComparisonResult__init_6__pTOOOOI;
+PROCEDURE ImageComparisonResult__new_6__pTOOOOI*(l_name: Object; l_bufferedImage: Object; l_bufferedImage2: Object; l_frameOne: Object; l_frameTwo: Object; l_tolerance: INTEGER): Object;
+  VAR this: ImageComparisonResult;
+BEGIN
+    ImageComparisonResult__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageComparisonResult__init_6__pTOOOOI(this, l_name, l_bufferedImage, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageComparisonResult__new_6__pTOOOOI;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_getMatchingPercent_0__p_rF*(): SHORTREAL, EXTENSIBLE;
+BEGIN
+        IF (this.f_matchingPercent = jr_d2f((-1))) THEN
+            this.f_matchingPercent := (jr_d2f(this.f_pixelsThatMatch) / jr_d2f(((this.f_imageWidth * this.f_imageHeight))));
+            IF jr_exc # NIL THEN RETURN 0.0 END;
+        END;
+        IF jr_exc # NIL THEN RETURN 0.0 END;
+        RETURN this.f_matchingPercent;
+    RETURN 0.0E0;
+END m_getMatchingPercent_0__p_rF;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_add_1__pO_rV*(l_pixel: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hO__cBasicArrayList(this.f_nonMatchingPixelVector, l_pixel);
+        IF jr_exc # NIL THEN RETURN END;
+END m_add_1__pO_rV;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_getNonMatchingPixelVector_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_nonMatchingPixelVector;
+    RETURN NIL;
+END m_getNonMatchingPixelVector_0__p_rO;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cStringMaker(jm_appendfloat_1__hF__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("ImageComparisonInfo: ")), this.f_name), jr_str(" Number Of Matching Pixels: ")), this.f_pixelsThatMatch), jr_strx("\nNumber Of Non-Matching Pixels: ")), jm_size_0__h__cBasicArrayList(ImageComparisonResult__u_getNonMatchingPixelVector_0__h(this.jself))), jr_strx("\nNumber Of Pixels Ignored: ")), this.f_pixelsIgnored), jr_strx("\nMatching Percentage: ")), ImageComparisonResult__u_getMatchingPercent_0__h(this.jself)));
+    RETURN NIL;
+END m_toString_0__p_rT;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_getBufferedImages_0__p_rAO*(): JObjArray, EXTENSIBLE;
+BEGIN
+        RETURN this.f_bufferedImages;
+    RETURN NIL;
+END m_getBufferedImages_0__p_rAO;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_getTolerance_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_tolerance;
+    RETURN 0;
+END m_getTolerance_0__p_rI;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_setTolerance_1__pI_rV*(l_tolerance: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_tolerance := l_tolerance;
+END m_setTolerance_1__pI_rV;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_getFrameOne_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_frameOne;
+    RETURN NIL;
+END m_getFrameOne_0__p_rO;
+PROCEDURE (VAR this: ImageComparisonResultDesc) m_getFrameTwo_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_frameTwo;
+    RETURN NIL;
+END m_getFrameTwo_0__p_rO;
+

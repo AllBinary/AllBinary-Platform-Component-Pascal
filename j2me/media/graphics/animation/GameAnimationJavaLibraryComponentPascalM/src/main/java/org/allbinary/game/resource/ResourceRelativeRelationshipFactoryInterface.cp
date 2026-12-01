@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.resource*)
+
+(*jinterface ResourceRelativeRelationshipFactoryInterface extends GameFeatureControlledInterface*)
+(*jabstract ResourceRelativeRelationshipFactoryInterface m_getResourceRelativeRelationshipList_1__pT_rO*)
+(*jabstract ResourceRelativeRelationshipFactoryInterface m_addResourceRelativeRelationship_2__pTO_rV*)
+VAR
+  ResourceRelativeRelationshipFactoryInterface__sinit: BOOLEAN;
+PROCEDURE ResourceRelativeRelationshipFactoryInterface__clinit*();
+BEGIN
+    IF ResourceRelativeRelationshipFactoryInterface__sinit THEN RETURN END;
+    ResourceRelativeRelationshipFactoryInterface__sinit := TRUE;
+END ResourceRelativeRelationshipFactoryInterface__clinit;
+

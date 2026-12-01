@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface SelectRTSLayerVisitorFactoryInterface*)
+(*jabstract SelectRTSLayerVisitorFactoryInterface m_create_1__pO_rO*)
+VAR
+  SelectRTSLayerVisitorFactoryInterface__sinit: BOOLEAN;
+PROCEDURE SelectRTSLayerVisitorFactoryInterface__clinit*();
+BEGIN
+    IF SelectRTSLayerVisitorFactoryInterface__sinit THEN RETURN END;
+    SelectRTSLayerVisitorFactoryInterface__sinit := TRUE;
+END SelectRTSLayerVisitorFactoryInterface__clinit;
+

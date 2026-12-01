@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.damage*)
+
+(*jclass DamageFloaters extends Paintable*)
+TYPE
+  DamageFloaters* = POINTER TO DamageFloatersDesc;
+  DamageFloatersDesc* = EXTENSIBLE RECORD (PaintableDesc)
+  END;
+VAR
+  DamageFloaters__sinit: BOOLEAN;
+  DamageFloaters__sv_SINGLETON*: Object;
+PROCEDURE DamageFloaters__sget_SINGLETON*(): Object; BEGIN DamageFloaters__clinit(); RETURN DamageFloaters__sv_SINGLETON END DamageFloaters__sget_SINGLETON;
+PROCEDURE DamageFloaters__sset_SINGLETON*(v: Object): Object; BEGIN DamageFloaters__clinit(); DamageFloaters__sv_SINGLETON := v; RETURN v END DamageFloaters__sset_SINGLETON;
+PROCEDURE DamageFloaters__clinit*();
+BEGIN
+    IF DamageFloaters__sinit THEN RETURN END;
+    DamageFloaters__sinit := TRUE;
+    Paintable__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DamageFloaters__sv_SINGLETON := DamageFloaters__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END DamageFloaters__clinit;
+PROCEDURE DamageFloaters__initFields*(this: DamageFloaters);
+BEGIN
+END DamageFloaters__initFields;
+PROCEDURE DamageFloaters__init_0__p*(this: DamageFloaters);
+BEGIN
+    Paintable__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DamageFloaters__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DamageFloaters__init_0__p;
+PROCEDURE DamageFloaters__new_0__p*(): Object;
+  VAR this: DamageFloaters;
+BEGIN
+    DamageFloaters__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DamageFloaters__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DamageFloaters__new_0__p;
+PROCEDURE DamageFloaters__s_getInstance_0__p*(): Object;
+BEGIN
+    DamageFloaters__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DamageFloaters__sget_SINGLETON();
+    RETURN NIL;
+END DamageFloaters__s_getInstance_0__p;
+PROCEDURE (VAR this: DamageFloatersDesc) m_add_1__pI_rV*(l_damage: INTEGER), EXTENSIBLE;
+BEGIN
+END m_add_1__pI_rV;
+

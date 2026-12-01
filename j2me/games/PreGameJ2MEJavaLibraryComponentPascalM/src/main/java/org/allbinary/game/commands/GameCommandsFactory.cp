@@ -1,0 +1,136 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.commands*)
+
+(*jclass GameCommandsFactory extends Object*)
+TYPE
+  GameCommandsFactory* = POINTER TO GameCommandsFactoryDesc;
+  GameCommandsFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_TOGGLE_FULLSCREEN*: Object;
+    f_TOGGLE_KEYBOARD*: Object;
+    f_SET_MENU_DISPLAYABLE*: Object;
+    f_APPLICATION_UPDATE*: Object;
+    f_DISPLAY_ABOUT*: Object;
+    f_OPEN_WEB_URL*: Object;
+    f_CLOSE_OPTIONS*: Object;
+    f_DISPLAY_OPTIONS*: Object;
+    f_START_TRACE*: Object;
+    f_STOP_TRACE*: Object;
+    f_DEFAULT_OPTIONS*: Object;
+    f_SHOW_GAME_CANVAS*: Object;
+    f_CLOSE_AND_SHOW_GAME_CANVAS*: Object;
+    f_QUIT_COMMAND*: Object;
+    f_RESTART_COMMAND*: Object;
+    f_DISPLAY_SAVE_FORM*: Object;
+    f_SAVE*: Object;
+    f_DISPLAY_LOAD_FORM*: Object;
+    f_LOAD_FILE*: Object;
+    f_DELETE_FILE*: Object;
+    f_EXIT_COMMAND*: Object;
+    f_EXIT_WITHOUT_PROGRESS_COMMAND*: Object;
+    f_START_COMMAND*: Object;
+    f_CONTINUE_COMMAND*: Object;
+    f_SELECT_COMMAND*: Object;
+    f_FEATURE_UPDATE*: Object;
+    f_BUY_COMMAND*: Object;
+  END;
+VAR
+  GameCommandsFactory__sinit: BOOLEAN;
+  GameCommandsFactory__sv_instance*: Object;
+PROCEDURE GameCommandsFactory__sget_instance*(): Object; BEGIN GameCommandsFactory__clinit(); RETURN GameCommandsFactory__sv_instance END GameCommandsFactory__sget_instance;
+PROCEDURE GameCommandsFactory__sset_instance*(v: Object): Object; BEGIN GameCommandsFactory__clinit(); GameCommandsFactory__sv_instance := v; RETURN v END GameCommandsFactory__sset_instance;
+PROCEDURE GameCommandsFactory__clinit*();
+BEGIN
+    IF GameCommandsFactory__sinit THEN RETURN END;
+    GameCommandsFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameCommandsFactory__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameCommandsFactory__clinit;
+PROCEDURE GameCommandsFactory__initFields*(this: GameCommandsFactory);
+BEGIN
+    this.f_TOGGLE_FULLSCREEN := Command__new_4__hTTII(jr_str("Toggle FullScreen"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TOGGLE_KEYBOARD := Command__new_4__hTTII(jr_str("Keyboard"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SET_MENU_DISPLAYABLE := Command__new_4__hTTII(jr_str("Set Menu Displayable"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_APPLICATION_UPDATE := Command__new_4__hTTII(jgetf_UPDATE__cCommonStrings(CommonStrings__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DISPLAY_ABOUT := Command__new_4__hTTII(jgetf_ABOUT__cCanvasStrings(CanvasStrings__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPEN_WEB_URL := Command__new_4__hTTII(jr_str("Open Web URL"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CLOSE_OPTIONS := Command__new_4__hTTII(jr_str("Back"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DISPLAY_OPTIONS := Command__new_4__hTTII(jgetf_OPTIONS__cCanvasStrings(CanvasStrings__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_START_TRACE := Command__new_4__hTTII(jr_str("Start Trace"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_STOP_TRACE := Command__new_4__hTTII(jr_str("Stop Trace"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DEFAULT_OPTIONS := Command__new_4__hTTII(jr_str("Default"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SHOW_GAME_CANVAS := Command__new_4__hTTII(jr_str("Back to Game"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CLOSE_AND_SHOW_GAME_CANVAS := Command__new_4__hTTII(jr_str("Back"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_QUIT_COMMAND := Command__new_4__hTTII(jr_str("Quit"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_STOP(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_RESTART_COMMAND := Command__new_4__hTTII(jr_str("Restart"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DISPLAY_SAVE_FORM := Command__new_4__hTTII(jr_str("Save To"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 3);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SAVE := Command__new_4__hTTII(jr_str("Save"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 3);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DISPLAY_LOAD_FORM := Command__new_4__hTTII(jr_str("Load"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 3);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LOAD_FILE := Command__new_4__hTTII(jr_str("Load File"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 3);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DELETE_FILE := Command__new_4__hTTII(jr_str("Delete File"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_EXIT_COMMAND := Command__new_4__hTTII(jr_str("Exit"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_EXIT(), 2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_EXIT_WITHOUT_PROGRESS_COMMAND := Command__new_4__hTTII(jr_str("Exit Without Progress"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_EXIT(), 2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_START_COMMAND := Command__new_4__hTTII(jgetf_START__cCommonStrings(CommonStrings__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CONTINUE_COMMAND := Command__new_4__hTTII(jr_str("Continue"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SELECT_COMMAND := Command__new_4__hTTII(jr_str("Select"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FEATURE_UPDATE := Command__new_4__hTTII(jr_str("Feature Update"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_BUY_COMMAND := Command__new_4__hTTII(jr_str("BUY"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+END GameCommandsFactory__initFields;
+PROCEDURE GameCommandsFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    GameCommandsFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (GameCommandsFactory__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(GameCommandsFactory__sget_instance(), GameCommandsFactory__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameCommandsFactory(GameCommandsFactory__sget_instance());
+    RETURN NIL;
+END GameCommandsFactory__s_getInstance_0__p;
+PROCEDURE GameCommandsFactory__init_0__p*(this: GameCommandsFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameCommandsFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameCommandsFactory__init_0__p;
+PROCEDURE GameCommandsFactory__new_0__p*(): Object;
+  VAR this: GameCommandsFactory;
+BEGIN
+    GameCommandsFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameCommandsFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameCommandsFactory__new_0__p;
+

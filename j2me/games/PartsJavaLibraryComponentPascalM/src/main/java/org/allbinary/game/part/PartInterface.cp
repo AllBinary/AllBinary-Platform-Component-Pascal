@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.part*)
+
+(*jinterface PartInterface extends PaintableInterface AnimationInterfaceCompositeInterface*)
+VAR
+  PartInterface__sinit: BOOLEAN;
+PROCEDURE PartInterface__clinit*();
+BEGIN
+    IF PartInterface__sinit THEN RETURN END;
+    PartInterface__sinit := TRUE;
+END PartInterface__clinit;
+

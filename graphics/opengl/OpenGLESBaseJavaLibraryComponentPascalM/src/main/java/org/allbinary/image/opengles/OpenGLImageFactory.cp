@@ -1,0 +1,49 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image.opengles*)
+
+(*jclass OpenGLImageFactory extends Object*)
+TYPE
+  OpenGLImageFactory* = POINTER TO OpenGLImageFactoryDesc;
+  OpenGLImageFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  OpenGLImageFactory__sinit: BOOLEAN;
+  OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY*: Object;
+PROCEDURE OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY*(): Object; BEGIN OpenGLImageFactory__clinit(); RETURN OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY END OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY;
+PROCEDURE OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY*(v: Object): Object; BEGIN OpenGLImageFactory__clinit(); OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY := v; RETURN v END OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY;
+PROCEDURE OpenGLImageFactory__clinit*();
+BEGIN
+    IF OpenGLImageFactory__sinit THEN RETURN END;
+    OpenGLImageFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY := OpenGLImageFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLImageFactory__clinit;
+PROCEDURE OpenGLImageFactory__initFields*(this: OpenGLImageFactory);
+BEGIN
+END OpenGLImageFactory__initFields;
+PROCEDURE OpenGLImageFactory__init_0__p*(this: OpenGLImageFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLImageFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLImageFactory__init_0__p;
+PROCEDURE OpenGLImageFactory__new_0__p*(): Object;
+  VAR this: OpenGLImageFactory;
+BEGIN
+    OpenGLImageFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLImageFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLImageFactory__new_0__p;
+PROCEDURE (VAR this: OpenGLImageFactoryDesc) m_getInstance_3__pOOO_rO*(l_image: Object; l_bitmapFactory: Object; l_textureFactory: Object): Object, EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getInstance_3__pOOO_rO;
+

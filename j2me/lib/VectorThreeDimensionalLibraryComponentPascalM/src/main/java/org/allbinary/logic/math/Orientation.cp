@@ -1,0 +1,97 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.math*)
+
+(*jclass Orientation extends Object*)
+TYPE
+  Orientation* = POINTER TO OrientationDesc;
+  OrientationDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_yaw*: Object;
+    f_pitch*: Object;
+    f_roll*: Object;
+  END;
+VAR
+  Orientation__sinit: BOOLEAN;
+  Orientation__sv_NONE*: Object;
+  Orientation__sv_SINGLETON*: Object;
+PROCEDURE Orientation__sget_NONE*(): Object; BEGIN Orientation__clinit(); RETURN Orientation__sv_NONE END Orientation__sget_NONE;
+PROCEDURE Orientation__sset_NONE*(v: Object): Object; BEGIN Orientation__clinit(); Orientation__sv_NONE := v; RETURN v END Orientation__sset_NONE;
+PROCEDURE Orientation__sget_SINGLETON*(): Object; BEGIN Orientation__clinit(); RETURN Orientation__sv_SINGLETON END Orientation__sget_SINGLETON;
+PROCEDURE Orientation__sset_SINGLETON*(v: Object): Object; BEGIN Orientation__clinit(); Orientation__sv_SINGLETON := v; RETURN v END Orientation__sset_SINGLETON;
+PROCEDURE Orientation__clinit*();
+BEGIN
+    IF Orientation__sinit THEN RETURN END;
+    Orientation__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    Orientation__sv_NONE := Orientation__new_3__hIII(0, 0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+    Orientation__sv_SINGLETON := Orientation__new_3__hIII(0, 0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+END Orientation__clinit;
+PROCEDURE Orientation__initFields*(this: Orientation);
+BEGIN
+    this.f_yaw := BasicDecimal__new_1__hI(0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_pitch := BasicDecimal__new_1__hI(0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_roll := BasicDecimal__new_1__hI(0);
+    IF jr_exc # NIL THEN RETURN END;
+END Orientation__initFields;
+PROCEDURE Orientation__s_getInstance_3__pIII*(l_yaw: INTEGER; l_pitch: INTEGER; l_roll: INTEGER): Object;
+BEGIN
+    Orientation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setint_1__hI__cBasicDecimal(jgetf_yaw__cOrientation(Orientation__sget_SINGLETON()), l_yaw);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setint_1__hI__cBasicDecimal(jgetf_pitch__cOrientation(Orientation__sget_SINGLETON()), l_pitch);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setint_1__hI__cBasicDecimal(jgetf_roll__cOrientation(Orientation__sget_SINGLETON()), l_roll);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN Orientation__sget_SINGLETON();
+    RETURN NIL;
+END Orientation__s_getInstance_3__pIII;
+PROCEDURE Orientation__init_3__pIII*(this: Orientation; l_yaw: INTEGER; l_pitch: INTEGER; l_roll: INTEGER);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Orientation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jm_setint_1__hI__cBasicDecimal(this.f_yaw, l_yaw);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setint_1__hI__cBasicDecimal(this.f_pitch, l_pitch);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setint_1__hI__cBasicDecimal(this.f_roll, l_roll);
+        IF jr_exc # NIL THEN RETURN END;
+END Orientation__init_3__pIII;
+PROCEDURE Orientation__new_3__pIII*(l_yaw: INTEGER; l_pitch: INTEGER; l_roll: INTEGER): Object;
+  VAR this: Orientation;
+BEGIN
+    Orientation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Orientation__init_3__pIII(this, l_yaw, l_pitch, l_roll);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Orientation__new_3__pIII;
+PROCEDURE (VAR this: OrientationDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Y: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cBasicDecimal(this.f_yaw));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" P: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cBasicDecimal(this.f_pitch));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" R: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cBasicDecimal(this.f_roll));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

@@ -1,0 +1,91 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.cache*)
+
+(*jclass BufferedImagePoolSingleton extends Object*)
+TYPE
+  BufferedImagePoolSingleton* = POINTER TO BufferedImagePoolSingletonDesc;
+  BufferedImagePoolSingletonDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  BufferedImagePoolSingleton__sinit: BOOLEAN;
+  BufferedImagePoolSingleton__sv_poolInterface*: Object;
+PROCEDURE BufferedImagePoolSingleton__sget_poolInterface*(): Object; BEGIN BufferedImagePoolSingleton__clinit(); RETURN BufferedImagePoolSingleton__sv_poolInterface END BufferedImagePoolSingleton__sget_poolInterface;
+PROCEDURE BufferedImagePoolSingleton__sset_poolInterface*(v: Object): Object; BEGIN BufferedImagePoolSingleton__clinit(); BufferedImagePoolSingleton__sv_poolInterface := v; RETURN v END BufferedImagePoolSingleton__sset_poolInterface;
+PROCEDURE BufferedImagePoolSingleton__clinit*();
+  VAR
+    l_logUtil: Object;
+    l_commonStrings: Object;
+    l_STATIC_BLOCK: Object;
+    l_instance: Object;
+    l_e: Object;
+    jres_N67963: Object;
+    jexc_N67963: Object;
+    jtbrk_N67963: BOOLEAN;
+    jtcont_N67963: BOOLEAN;
+  PROCEDURE jtry_N67963();
+  BEGIN
+            jm_putF_3__hTTT__cLogUtil(l_logUtil, jgetf_START__cCommonStrings(l_commonStrings), l_instance, l_STATIC_BLOCK);
+            IF jr_exc # NIL THEN RETURN END;
+            jr_setget(BufferedImagePoolSingleton__sget_poolInterface(), PoolInterfaceFactory__s_getInstance_3__hOOO(BufferedImageCacheableFactory__new_0__h(), jgetf_VECTOR_POOL__cPoolTypeFactory(PoolTypeFactory__s_getInstance_0__h()), jgetf_MAX_TIME_THOUSAND_MAX__cCachePolicyFactory(CachePolicyFactory__s_getInstance_0__h())));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTTT__cLogUtil(l_logUtil, jgetf_END__cCommonStrings(l_commonStrings), l_instance, l_STATIC_BLOCK);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N67963;
+BEGIN
+    IF BufferedImagePoolSingleton__sinit THEN RETURN END;
+    BufferedImagePoolSingleton__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BufferedImagePoolSingleton__sv_poolInterface := NIL;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_STATIC_BLOCK := jr_str("Static Block");
+        IF jr_exc # NIL THEN RETURN END;
+        l_instance := jr_str("BufferedImagePoolSingleton");
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N67963 := FALSE; jtcont_N67963 := FALSE;
+        jtry_N67963(); jres_N67963 := jr_takeExc();
+        IF jres_N67963 # NIL THEN
+            jexc_N67963 := jr_excObj(jres_N67963);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N67963) THEN
+                l_e := jexc_N67963;
+            jm_put_4__hTTTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N67963);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END BufferedImagePoolSingleton__clinit;
+PROCEDURE BufferedImagePoolSingleton__initFields*(this: BufferedImagePoolSingleton);
+BEGIN
+END BufferedImagePoolSingleton__initFields;
+PROCEDURE BufferedImagePoolSingleton__init_0__p*(this: BufferedImagePoolSingleton);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BufferedImagePoolSingleton__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BufferedImagePoolSingleton__init_0__p;
+PROCEDURE BufferedImagePoolSingleton__new_0__p*(): Object;
+  VAR this: BufferedImagePoolSingleton;
+BEGIN
+    BufferedImagePoolSingleton__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BufferedImagePoolSingleton__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BufferedImagePoolSingleton__new_0__p;
+PROCEDURE BufferedImagePoolSingleton__s_getInstance_0__p*(): Object;
+BEGIN
+    BufferedImagePoolSingleton__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN BufferedImagePoolSingleton__sget_poolInterface();
+    RETURN NIL;
+END BufferedImagePoolSingleton__s_getInstance_0__p;
+

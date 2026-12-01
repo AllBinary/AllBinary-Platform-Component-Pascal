@@ -1,0 +1,275 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass SpriteSplitterUtil extends Object*)
+TYPE
+  SpriteSplitterUtil* = POINTER TO SpriteSplitterUtilDesc;
+  SpriteSplitterUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonSeps*: Object;
+    f_commonStrings*: Object;
+    f_ANIMATIONS_LABELS*: JObjArray;
+    f_DIRECTIONAL_ANIMATIONS*: Object;
+    f_HORIZONTAL_ANIMATIONS*: Object;
+    f_HORIZONTAL_SPRITE*: Object;
+    f_ROW_NAME*: JObjArray;
+    f__ROW*: Object;
+  END;
+VAR
+  SpriteSplitterUtil__sinit: BOOLEAN;
+  SpriteSplitterUtil__sv_instance*: Object;
+PROCEDURE SpriteSplitterUtil__sget_instance*(): Object; BEGIN SpriteSplitterUtil__clinit(); RETURN SpriteSplitterUtil__sv_instance END SpriteSplitterUtil__sget_instance;
+PROCEDURE SpriteSplitterUtil__sset_instance*(v: Object): Object; BEGIN SpriteSplitterUtil__clinit(); SpriteSplitterUtil__sv_instance := v; RETURN v END SpriteSplitterUtil__sset_instance;
+PROCEDURE SpriteSplitterUtil__clinit*();
+BEGIN
+    IF SpriteSplitterUtil__sinit THEN RETURN END;
+    SpriteSplitterUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SpriteSplitterUtil__sv_instance := SpriteSplitterUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SpriteSplitterUtil__clinit;
+PROCEDURE SpriteSplitterUtil__initFields*(this: SpriteSplitterUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonSeps := CommonSeps__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ANIMATIONS_LABELS := jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(6), 0, jr_str("Row Total:")), 1, jr_str("Column Total:")), 2, jr_str("Column Total:")), 3, jr_str("Row Total:")), 4, jr_str("Column Total:")), 5, jr_str("Row Total:"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DIRECTIONAL_ANIMATIONS := jr_str("Directional DLRU");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_HORIZONTAL_ANIMATIONS := jr_str("Horizontal Animations");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_HORIZONTAL_SPRITE := jr_str("Horizontal A=R=Y F=C=X");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ROW_NAME := jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(4), 0, jr_str("idle")), 1, jr_str("walk")), 2, jr_str("attack")), 3, jr_str("defeat"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f__ROW := jr_str("_row");
+    IF jr_exc # NIL THEN RETURN END;
+END SpriteSplitterUtil__initFields;
+PROCEDURE SpriteSplitterUtil__init_0__p*(this: SpriteSplitterUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SpriteSplitterUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SpriteSplitterUtil__init_0__p;
+PROCEDURE SpriteSplitterUtil__new_0__p*(): Object;
+  VAR this: SpriteSplitterUtil;
+BEGIN
+    SpriteSplitterUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SpriteSplitterUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SpriteSplitterUtil__new_0__p;
+PROCEDURE SpriteSplitterUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    SpriteSplitterUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SpriteSplitterUtil__sget_instance();
+    RETURN NIL;
+END SpriteSplitterUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: SpriteSplitterUtilDesc) m_process_9__pOIIIIIITO_rV*(l_imageProcessorInput: Object; l_totalFrames: INTEGER; l_totalAnimations: INTEGER; l_widthReduction: INTEGER; l_heightReduction: INTEGER; l_increaseWidth: INTEGER; l_increaseHeight: INTEGER; l_spriteType: Object; l_visitor: Object), EXTENSIBLE;
+  VAR
+    l_bufferedImage: Object;
+    l_generatedBufferedImageArray: JObjArray;
+    l_bufferedImageArray: JObjArray;
+    l_totalFrames2: INTEGER;
+    l_cellHeight: INTEGER;
+    l_cellWidth: INTEGER;
+    l_columns: INTEGER;
+    l_rows: INTEGER;
+    l_nameEnding: Object;
+    l_x: INTEGER;
+    l_y: INTEGER;
+    l_index3: INTEGER;
+    l_index2: INTEGER;
+    l_imageUnifierProperties: Object;
+    l_imageUnifierCell: Object;
+    l_tempBufferedImageArray: JObjArray;
+    l_generatedBufferedImage: Object;
+    l_imageUtil: Object;
+    l_index: INTEGER;
+BEGIN
+        
+        
+        l_bufferedImageArray := jm_getBufferedImageArray_0__h__cImageProcessorInput(l_imageProcessorInput);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_bufferedImageArray)) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_bufferedImage := l_bufferedImageArray.a[l_index];
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_spriteType, this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_spriteType = this.f_HORIZONTAL_SPRITE) THEN
+                l_cellHeight := jr_idiv(jm_getHeight_0__h__cBufferedImage(l_bufferedImage), l_totalAnimations);
+                IF jr_exc # NIL THEN RETURN END;
+                l_cellWidth := jr_idiv(jm_getWidth_0__h__cBufferedImage(l_bufferedImage), l_totalFrames);
+                IF jr_exc # NIL THEN RETURN END;
+                l_columns := l_totalFrames;
+                l_rows := l_totalAnimations;
+                l_generatedBufferedImageArray := jr_newObjArray2(l_rows, l_columns);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("Processing Individual Cells columns: "), jr_strI(l_columns)), jr_str(" rows: ")), jr_strI(l_rows)), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("Processing Individual Cells cellHeight: "), jr_strI(l_cellHeight)), jr_str(" cellWidth: ")), jr_strI(l_cellWidth)), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                l_imageUtil := ImageUtil__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+                l_nameEnding := NIL;
+                l_x := 0;
+                l_y := 0;
+                l_index2 := 0;
+        WHILE (l_index2 < l_rows) DO
+            IF jr_exc # NIL THEN RETURN END;
+                    l_y := (l_cellHeight * l_index2);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index3 := 0;
+        WHILE (l_index3 < l_columns) DO
+            IF jr_exc # NIL THEN RETURN END;
+                        l_x := (l_cellWidth * l_index3);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3] := jm_getSubimage_4__hIIII__cBufferedImage(l_bufferedImage, (l_x + l_widthReduction), (l_y + l_heightReduction), (l_cellWidth - ((l_widthReduction * 2))), (l_cellHeight - ((l_heightReduction * 2))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        IF ((l_increaseWidth # 0) OR (l_increaseHeight # 0)) THEN
+                            l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3] := jm_createBufferedImageAllowTranslate_5__hUIIZZ__cImageUtil(l_imageUtil, l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3], (l_cellWidth + l_increaseWidth), (l_cellHeight + l_increaseHeight), FALSE, TRUE);
+                            IF jr_exc # NIL THEN RETURN END;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_nameEnding := jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(StringMaker__new_0__h(), l_index2), jgetf_UNDERSCORE__cCommonSeps(this.f_commonSeps)), l_index3));
+                        IF jr_exc # NIL THEN RETURN END;
+                        jm_visit_3__hUTI__cImageProcessedVisitor(l_visitor, l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3], l_nameEnding, l_index);
+                        IF jr_exc # NIL THEN RETURN END;
+            l_index3 := l_index3 + 1;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+            l_index2 := l_index2 + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Processing Rows from Cells"), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                l_imageUnifierProperties := ImageUnifierProperties__new_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setRows_1__hO__cImageUnifierProperties(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setColumns_1__hO__cImageUnifierProperties(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
+                IF jr_exc # NIL THEN RETURN END;
+                l_imageUnifierCell := ImageUnifierCell__new_2__hOO(Integer__s_valueOf_1__hI((l_cellWidth - ((2 * l_widthReduction)))), Integer__s_valueOf_1__hI((l_cellHeight - ((2 * l_heightReduction)))));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setImageUnifierCell_1__hO__cImageUnifierProperties(l_imageUnifierProperties, l_imageUnifierCell);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index2 := 0;
+        WHILE (l_index2 < l_rows) DO
+            IF jr_exc # NIL THEN RETURN END;
+                    l_y := (l_cellHeight * l_index2);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_tempBufferedImageArray := jr_newObjArray(l_columns);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index3 := 0;
+        WHILE (l_index3 < l_columns) DO
+            IF jr_exc # NIL THEN RETURN END;
+                        l_tempBufferedImageArray.a[l_index3] := l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3];
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_nameEnding := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(StringMaker__new_0__h(), l_index2), jgetf_UNDERSCORE__cCommonSeps(this.f_commonSeps)), 1), this.f__ROW));
+                        IF jr_exc # NIL THEN RETURN END;
+            l_index3 := l_index3 + 1;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_generatedBufferedImage := jm_getImage_2__hAOO__cImageUnifierUtil(ImageUnifierUtil__s_getInstance_0__h(), l_tempBufferedImageArray, l_imageUnifierProperties);
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_visit_3__hOTI__cImageProcessedVisitor(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+                    IF jr_exc # NIL THEN RETURN END;
+            l_index2 := l_index2 + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_spriteType = SpriteSplitterUtil__uget_HORIZONTAL_ANIMATIONS(this.jself)) THEN
+            ELSIF (l_spriteType = this.f_DIRECTIONAL_ANIMATIONS) THEN
+                l_totalFrames2 := 4;
+                l_cellHeight := jr_idiv(jm_getHeight_0__h__cBufferedImage(l_bufferedImage), l_totalFrames2);
+                IF jr_exc # NIL THEN RETURN END;
+                l_cellWidth := jr_idiv(jm_getWidth_0__h__cBufferedImage(l_bufferedImage), l_totalAnimations);
+                IF jr_exc # NIL THEN RETURN END;
+                l_columns := l_totalAnimations;
+                l_rows := l_totalFrames2;
+                l_generatedBufferedImageArray := jr_newObjArray2(l_rows, l_columns);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Processing Individual Cells for each Direction"), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                l_nameEnding := NIL;
+                l_x := 0;
+                l_y := 0;
+                l_index2 := 0;
+        WHILE (l_index2 < l_rows) DO
+            IF jr_exc # NIL THEN RETURN END;
+                    l_y := (l_cellHeight * l_index2);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index3 := 0;
+        WHILE (l_index3 < l_columns) DO
+            IF jr_exc # NIL THEN RETURN END;
+                        l_x := (l_cellWidth * l_index3);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3] := jm_getSubimage_4__hIIII__cBufferedImage(l_bufferedImage, (l_x + l_widthReduction), (l_y + l_heightReduction), (l_cellWidth - ((l_widthReduction * 2))), (l_cellHeight - ((l_heightReduction * 2))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        IF ((l_increaseWidth # 0) OR (l_increaseHeight # 0)) THEN
+                            l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3] := jm_createBufferedImageAllowTranslate_5__hUIIZZ__cImageUtil(ImageUtil__s_getInstance_0__h(), l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3], (l_cellWidth + l_increaseWidth), (l_cellHeight + l_increaseHeight), FALSE, TRUE);
+                            IF jr_exc # NIL THEN RETURN END;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_nameEnding := jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hU__cStringMaker(StringMaker__new_0__h(), jr_elemObjArray(jgetf_DIRECTION_NAME__cCommonStrings(this.f_commonStrings), l_index2)), jgetf_UNDERSCORE__cCommonSeps(this.f_commonSeps)), l_index3));
+                        IF jr_exc # NIL THEN RETURN END;
+                        jm_visit_3__hUTI__cImageProcessedVisitor(l_visitor, l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3], l_nameEnding, l_index);
+                        IF jr_exc # NIL THEN RETURN END;
+            l_index3 := l_index3 + 1;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+            l_index2 := l_index2 + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_imageUnifierProperties := ImageUnifierProperties__new_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setRows_1__hO__cImageUnifierProperties(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setColumns_1__hO__cImageUnifierProperties(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
+                IF jr_exc # NIL THEN RETURN END;
+                l_imageUnifierCell := ImageUnifierCell__new_2__hUO((Integer__s_valueOf_1__hI((l_cellWidth - ((2 * l_widthReduction)))) + l_increaseWidth), Integer__s_valueOf_1__hI(((l_cellHeight - ((2 * l_heightReduction))) + l_increaseHeight)));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setImageUnifierCell_1__hO__cImageUnifierProperties(l_imageUnifierProperties, l_imageUnifierCell);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Processing Rows from Cells for each Direction"), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                l_index2 := 0;
+        WHILE (l_index2 < l_rows) DO
+            IF jr_exc # NIL THEN RETURN END;
+                    l_y := (l_cellHeight * l_index2);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_tempBufferedImageArray := jr_newObjArray(l_columns);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index3 := 0;
+        WHILE (l_index3 < l_columns) DO
+            IF jr_exc # NIL THEN RETURN END;
+                        l_tempBufferedImageArray.a[l_index3] := l_generatedBufferedImageArray.a[l_index2](JObjArray).a[l_index3];
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_nameEnding := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hU__cStringMaker(StringMaker__new_0__h(), jr_elemObjArray(jgetf_DIRECTION_NAME__cCommonStrings(this.f_commonStrings), l_index2)), jgetf_UNDERSCORE__cCommonSeps(this.f_commonSeps)), 1), this.f__ROW));
+                        IF jr_exc # NIL THEN RETURN END;
+            l_index3 := l_index3 + 1;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_generatedBufferedImage := jm_getImage_2__hAOO__cImageUnifierUtil(ImageUnifierUtil__s_getInstance_0__h(), l_tempBufferedImageArray, l_imageUnifierProperties);
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_visit_3__hOTI__cImageProcessedVisitor(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+                    IF jr_exc # NIL THEN RETURN END;
+            l_index2 := l_index2 + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_9__pOIIIIIITO_rV;
+

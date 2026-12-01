@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.canvas.transition.progress*)
+
+(*jclass ProgressPaintable extends Paintable*)
+TYPE
+  ProgressPaintable* = POINTER TO ProgressPaintableDesc;
+  ProgressPaintableDesc* = EXTENSIBLE RECORD (PaintableDesc)
+    f_progressCanvas*: Object;
+  END;
+VAR
+  ProgressPaintable__sinit: BOOLEAN;
+PROCEDURE ProgressPaintable__clinit*();
+BEGIN
+    IF ProgressPaintable__sinit THEN RETURN END;
+    ProgressPaintable__sinit := TRUE;
+    Paintable__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ProgressPaintable__clinit;
+PROCEDURE ProgressPaintable__initFields*(this: ProgressPaintable);
+BEGIN
+END ProgressPaintable__initFields;
+PROCEDURE ProgressPaintable__init_1__pO*(this: ProgressPaintable; l_progressCanvas: Object);
+BEGIN
+    Paintable__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ProgressPaintable__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_progressCanvas := l_progressCanvas;
+END ProgressPaintable__init_1__pO;
+PROCEDURE ProgressPaintable__new_1__pO*(l_progressCanvas: Object): Object;
+  VAR this: ProgressPaintable;
+BEGIN
+    ProgressPaintable__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ProgressPaintable__init_1__pO(this, l_progressCanvas);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ProgressPaintable__new_1__pO;
+PROCEDURE (VAR this: ProgressPaintableDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+        jm_paint2_1__hO__cProgressCanvas(this.f_progressCanvas, l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+END m_paint_1__pO_rV;
+

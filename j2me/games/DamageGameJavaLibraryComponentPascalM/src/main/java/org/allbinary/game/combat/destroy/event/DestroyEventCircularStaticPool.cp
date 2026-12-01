@@ -1,0 +1,69 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.destroy.event*)
+
+(*jclass DestroyEventCircularStaticPool extends Object*)
+TYPE
+  DestroyEventCircularStaticPool* = POINTER TO DestroyEventCircularStaticPoolDesc;
+  DestroyEventCircularStaticPoolDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_EVENT_POOL*: Object;
+  END;
+VAR
+  DestroyEventCircularStaticPool__sinit: BOOLEAN;
+  DestroyEventCircularStaticPool__sv_instance*: Object;
+PROCEDURE DestroyEventCircularStaticPool__sget_instance*(): Object; BEGIN DestroyEventCircularStaticPool__clinit(); RETURN DestroyEventCircularStaticPool__sv_instance END DestroyEventCircularStaticPool__sget_instance;
+PROCEDURE DestroyEventCircularStaticPool__sset_instance*(v: Object): Object; BEGIN DestroyEventCircularStaticPool__clinit(); DestroyEventCircularStaticPool__sv_instance := v; RETURN v END DestroyEventCircularStaticPool__sset_instance;
+PROCEDURE DestroyEventCircularStaticPool__clinit*();
+BEGIN
+    IF DestroyEventCircularStaticPool__sinit THEN RETURN END;
+    DestroyEventCircularStaticPool__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DestroyEventCircularStaticPool__sv_instance := DestroyEventCircularStaticPool__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END DestroyEventCircularStaticPool__clinit;
+PROCEDURE DestroyEventCircularStaticPool__initFields*(this: DestroyEventCircularStaticPool);
+BEGIN
+    this.f_EVENT_POOL := AllBinaryEventCircularPool__new_1__hI(20);
+    IF jr_exc # NIL THEN RETURN END;
+END DestroyEventCircularStaticPool__initFields;
+PROCEDURE DestroyEventCircularStaticPool__s_getInstance_0__p*(): Object;
+BEGIN
+    DestroyEventCircularStaticPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DestroyEventCircularStaticPool__sget_instance();
+    RETURN NIL;
+END DestroyEventCircularStaticPool__s_getInstance_0__p;
+PROCEDURE DestroyEventCircularStaticPool__init_0__p*(this: DestroyEventCircularStaticPool);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DestroyEventCircularStaticPool__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DestroyEventCircularStaticPool__init_0__p;
+PROCEDURE DestroyEventCircularStaticPool__new_0__p*(): Object;
+  VAR this: DestroyEventCircularStaticPool;
+BEGIN
+    DestroyEventCircularStaticPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DestroyEventCircularStaticPool__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DestroyEventCircularStaticPool__new_0__p;
+PROCEDURE (VAR this: DestroyEventCircularStaticPoolDesc) m_init_1__pO_rV*(l_combatGameCanvas: Object), EXTENSIBLE;
+BEGIN
+        jm_initAllBinaryEventCircularPool_1__hO__cAllBinaryEventCircularPool(this.f_EVENT_POOL, DestroyEventFactory__new_1__hO(l_combatGameCanvas));
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_1__pO_rV;
+PROCEDURE (VAR this: DestroyEventCircularStaticPoolDesc) m_getInstanceForLayer_1__pO_rO*(l_layerInterface: Object): Object, EXTENSIBLE;
+  VAR
+    l_destroyedEvent: Object;
+BEGIN
+        l_destroyedEvent := jcast_DestroyedEvent(jm_getNextInstance_0__h__cAllBinaryEventCircularPool(this.f_EVENT_POOL));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setLayerInterfaceForCircularStaticPool_1__hO__cDestroyedEvent(l_destroyedEvent, l_layerInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_destroyedEvent;
+    RETURN NIL;
+END m_getInstanceForLayer_1__pO_rO;
+

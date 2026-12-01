@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.log*)
+
+(*jclass PreLogUtil extends Object*)
+TYPE
+  PreLogUtil* = POINTER TO PreLogUtilDesc;
+  PreLogUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  PreLogUtil__sinit: BOOLEAN;
+PROCEDURE PreLogUtil__clinit*();
+BEGIN
+    IF PreLogUtil__sinit THEN RETURN END;
+    PreLogUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PreLogUtil__clinit;
+PROCEDURE PreLogUtil__initFields*(this: PreLogUtil);
+BEGIN
+END PreLogUtil__initFields;
+PROCEDURE PreLogUtil__init_0__p*(this: PreLogUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PreLogUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PreLogUtil__init_0__p;
+PROCEDURE PreLogUtil__new_0__p*(): Object;
+  VAR this: PreLogUtil;
+BEGIN
+    PreLogUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PreLogUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PreLogUtil__new_0__p;
+PROCEDURE PreLogUtil__s_put_3__pTOT*(l_specialMessage: Object; l_anyType: Object; l_functionName: Object);
+BEGIN
+    PreLogUtil__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        PreLogUtil__s_putOE_4__hTOTO(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+END PreLogUtil__s_put_3__pTOT;
+PROCEDURE PreLogUtil__s_putOE_4__pTOTO*(l_specialMessage: Object; l_anyType: Object; l_functionName: Object; l_exception: Object);
+BEGIN
+    PreLogUtil__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END PreLogUtil__s_putOE_4__pTOTO;
+PROCEDURE PreLogUtil__s_putSE_4__pTTTO*(l_specialMessage: Object; l_className: Object; l_functionName: Object; l_exception: Object);
+BEGIN
+    PreLogUtil__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END PreLogUtil__s_putSE_4__pTTTO;
+

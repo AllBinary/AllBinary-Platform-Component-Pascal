@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jinterface AllBinaryTiledLayerFactoryInterface*)
+(*jabstract AllBinaryTiledLayerFactoryInterface m_getInstance_2__pOO_rO*)
+(*jabstract AllBinaryTiledLayerFactoryInterface m_getMiniInstance_1__pO_rO*)
+VAR
+  AllBinaryTiledLayerFactoryInterface__sinit: BOOLEAN;
+PROCEDURE AllBinaryTiledLayerFactoryInterface__clinit*();
+BEGIN
+    IF AllBinaryTiledLayerFactoryInterface__sinit THEN RETURN END;
+    AllBinaryTiledLayerFactoryInterface__sinit := TRUE;
+END AllBinaryTiledLayerFactoryInterface__clinit;
+

@@ -1,0 +1,104 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.destroy*)
+
+(*jclass DestroyedLayerProcessor extends BasicLayerProcessor*)
+TYPE
+  DestroyedLayerProcessor* = POINTER TO DestroyedLayerProcessorDesc;
+  DestroyedLayerProcessorDesc* = EXTENSIBLE RECORD (BasicLayerProcessorDesc)
+  END;
+VAR
+  DestroyedLayerProcessor__sinit: BOOLEAN;
+  DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR*: Object;
+PROCEDURE DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR*(): Object; BEGIN DestroyedLayerProcessor__clinit(); RETURN DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR END DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR;
+PROCEDURE DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR*(v: Object): Object; BEGIN DestroyedLayerProcessor__clinit(); DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR := v; RETURN v END DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR;
+PROCEDURE DestroyedLayerProcessor__clinit*();
+BEGIN
+    IF DestroyedLayerProcessor__sinit THEN RETURN END;
+    DestroyedLayerProcessor__sinit := TRUE;
+    BasicLayerProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR := BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR();
+    IF jr_exc # NIL THEN RETURN END;
+END DestroyedLayerProcessor__clinit;
+PROCEDURE DestroyedLayerProcessor__initFields*(this: DestroyedLayerProcessor);
+BEGIN
+END DestroyedLayerProcessor__initFields;
+PROCEDURE DestroyedLayerProcessor__init_0__p*(this: DestroyedLayerProcessor);
+BEGIN
+    BasicLayerProcessor__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DestroyedLayerProcessor__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DestroyedLayerProcessor__init_0__p;
+PROCEDURE DestroyedLayerProcessor__new_0__p*(): Object;
+  VAR this: DestroyedLayerProcessor;
+BEGIN
+    DestroyedLayerProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DestroyedLayerProcessor__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DestroyedLayerProcessor__new_0__p;
+PROCEDURE DestroyedLayerProcessor__s_init_0__p*();
+BEGIN
+    DestroyedLayerProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jr_setget(DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR(), DestroyedLayerProcessor__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END DestroyedLayerProcessor__s_init_0__p;
+PROCEDURE DestroyedLayerProcessor__s_getInstance_0__p*(): Object;
+BEGIN
+    DestroyedLayerProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
+    RETURN NIL;
+END DestroyedLayerProcessor__s_getInstance_0__p;
+PROCEDURE (VAR this: DestroyedLayerProcessorDesc) m_process_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
+  VAR
+    l_list: Object;
+    l_size: INTEGER;
+    l_destroyedEventHandler: Object;
+    l_destroyEventCircularStaticPool: Object;
+    l_destroyedEvent: Object;
+    l_layerInterface: Object;
+    l_layerInterfaceCanBeNull: Object;
+    l_commonStrings: Object;
+    l_index: INTEGER;
+BEGIN
+        l_list := DestroyedLayerProcessor__u_getList_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN END;
+        l_destroyedEventHandler := DestroyedEventHandler__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_destroyEventCircularStaticPool := DestroyEventCircularStaticPool__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        
+        
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_layerInterfaceCanBeNull := jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_layerInterfaceCanBeNull # NIL) THEN
+                l_layerInterface := jcast_AllBinaryLayer(l_layerInterfaceCanBeNull);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_remove_1__hO__cAllBinaryLayerManager(l_allBinaryLayerManager, l_layerInterface);
+                IF jr_exc # NIL THEN RETURN END;
+                l_destroyedEvent := jm_getInstanceForLayer_1__hO__cDestroyEventCircularStaticPool(l_destroyEventCircularStaticPool, l_layerInterface);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cDestroyedEventHandler(l_destroyedEventHandler, l_destroyedEvent);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                l_commonStrings := CommonStrings__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_clear_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_1__pO_rV;
+

@@ -1,0 +1,82 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user*)
+
+(*jclass UserEntityFactory extends Object*)
+TYPE
+  UserEntityFactory* = POINTER TO UserEntityFactoryDesc;
+  UserEntityFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  UserEntityFactory__sinit: BOOLEAN;
+PROCEDURE UserEntityFactory__clinit*();
+BEGIN
+    IF UserEntityFactory__sinit THEN RETURN END;
+    UserEntityFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END UserEntityFactory__clinit;
+PROCEDURE UserEntityFactory__initFields*(this: UserEntityFactory);
+BEGIN
+END UserEntityFactory__initFields;
+PROCEDURE UserEntityFactory__init_0__p*(this: UserEntityFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UserEntityFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END UserEntityFactory__init_0__p;
+PROCEDURE UserEntityFactory__new_0__p*(): Object;
+  VAR this: UserEntityFactory;
+BEGIN
+    UserEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserEntityFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserEntityFactory__new_0__p;
+PROCEDURE UserEntityFactory__s_getInstance_0__p*(): Object;
+  VAR
+    l_logUtil: Object;
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N71824: Object;
+    jexc_N71824: Object;
+    jtbrk_N71824: BOOLEAN;
+    jtcont_N71824: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71824();
+  BEGIN
+            jretv := jcast_UserEntity(UserEntity__new_0__h()); jret := TRUE; RETURN;
+  END jtry_N71824;
+BEGIN
+    UserEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jtbrk_N71824 := FALSE; jtcont_N71824 := FALSE;
+        jtry_N71824(); jres_N71824 := jr_takeExc();
+        IF jres_N71824 # NIL THEN
+            jexc_N71824 := jr_excObj(jres_N71824);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71824) THEN
+                l_e := jexc_N71824;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), jr_str("UserEntityFactory"), jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N71824);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END UserEntityFactory__s_getInstance_0__p;
+

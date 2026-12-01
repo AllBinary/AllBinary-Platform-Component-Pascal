@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graph*)
+
+(*jclass E extends Object*)
+TYPE
+  E* = POINTER TO EDesc;
+  EDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  E__sinit: BOOLEAN;
+  E__sv_e*: Object;
+PROCEDURE E__sget_e*(): Object; BEGIN E__clinit(); RETURN E__sv_e END E__sget_e;
+PROCEDURE E__sset_e*(v: Object): Object; BEGIN E__clinit(); E__sv_e := v; RETURN v END E__sset_e;
+PROCEDURE E__clinit*();
+BEGIN
+    IF E__sinit THEN RETURN END;
+    E__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    E__sv_e := E__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END E__clinit;
+PROCEDURE E__initFields*(this: E);
+BEGIN
+END E__initFields;
+PROCEDURE E__init_0__p*(this: E);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    E__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END E__init_0__p;
+PROCEDURE E__new_0__p*(): Object;
+  VAR this: E;
+BEGIN
+    E__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    E__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END E__new_0__p;
+PROCEDURE (VAR this: EDesc) m_newInstance_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN E__sget_e();
+    RETURN NIL;
+END m_newInstance_0__p_rO;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.building.event*)
+
+(*jinterface BuildingEventListenerInterface extends EventListenerInterface*)
+(*jabstract BuildingEventListenerInterface m_onBuildingEvent_1__pO_rV*)
+VAR
+  BuildingEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE BuildingEventListenerInterface__clinit*();
+BEGIN
+    IF BuildingEventListenerInterface__sinit THEN RETURN END;
+    BuildingEventListenerInterface__sinit := TRUE;
+END BuildingEventListenerInterface__clinit;
+

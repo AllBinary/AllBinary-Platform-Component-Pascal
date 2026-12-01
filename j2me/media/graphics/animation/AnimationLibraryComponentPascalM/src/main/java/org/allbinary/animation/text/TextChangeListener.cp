@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.text*)
+
+(*jclass TextChangeListener extends Object*)
+TYPE
+  TextChangeListener* = POINTER TO TextChangeListenerDesc;
+  TextChangeListenerDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TextChangeListener__sinit: BOOLEAN;
+  TextChangeListener__sv_instance*: Object;
+PROCEDURE TextChangeListener__sget_instance*(): Object; BEGIN TextChangeListener__clinit(); RETURN TextChangeListener__sv_instance END TextChangeListener__sget_instance;
+PROCEDURE TextChangeListener__sset_instance*(v: Object): Object; BEGIN TextChangeListener__clinit(); TextChangeListener__sv_instance := v; RETURN v END TextChangeListener__sset_instance;
+PROCEDURE TextChangeListener__clinit*();
+BEGIN
+    IF TextChangeListener__sinit THEN RETURN END;
+    TextChangeListener__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TextChangeListener__sv_instance := TextChangeListener__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TextChangeListener__clinit;
+PROCEDURE TextChangeListener__initFields*(this: TextChangeListener);
+BEGIN
+END TextChangeListener__initFields;
+PROCEDURE TextChangeListener__init_0__p*(this: TextChangeListener);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TextChangeListener__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TextChangeListener__init_0__p;
+PROCEDURE TextChangeListener__new_0__p*(): Object;
+  VAR this: TextChangeListener;
+BEGIN
+    TextChangeListener__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TextChangeListener__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TextChangeListener__new_0__p;
+PROCEDURE TextChangeListener__s_getInstance_0__p*(): Object;
+BEGIN
+    TextChangeListener__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TextChangeListener__sget_instance();
+    RETURN NIL;
+END TextChangeListener__s_getInstance_0__p;
+PROCEDURE (VAR this: TextChangeListenerDesc) m_onMeasure_0__p_rV*(), EXTENSIBLE;
+BEGIN
+END m_onMeasure_0__p_rV;
+

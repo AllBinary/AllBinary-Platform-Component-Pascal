@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom*)
+
+(*jinterface DomNodeInterface*)
+(*jabstract DomNodeInterface m_toXmlNode_1__pO_rO*)
+VAR
+  DomNodeInterface__sinit: BOOLEAN;
+PROCEDURE DomNodeInterface__clinit*();
+BEGIN
+    IF DomNodeInterface__sinit THEN RETURN END;
+    DomNodeInterface__sinit := TRUE;
+END DomNodeInterface__clinit;
+

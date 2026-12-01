@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface HardDriveControllerInterface*)
+VAR
+  HardDriveControllerInterface__sinit: BOOLEAN;
+PROCEDURE HardDriveControllerInterface__clinit*();
+BEGIN
+    IF HardDriveControllerInterface__sinit THEN RETURN END;
+    HardDriveControllerInterface__sinit := TRUE;
+END HardDriveControllerInterface__clinit;
+

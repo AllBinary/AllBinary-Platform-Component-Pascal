@@ -1,0 +1,119 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools.event*)
+
+(*jclass MyGraphicItemEventService extends Object*)
+TYPE
+  MyGraphicItemEventService* = POINTER TO MyGraphicItemEventServiceDesc;
+  MyGraphicItemEventServiceDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  MyGraphicItemEventService__sinit: BOOLEAN;
+  MyGraphicItemEventService__sv_listenerList*: Object;
+  MyGraphicItemEventService__sv_DELETE*: Object;
+  MyGraphicItemEventService__sv_DESELECT*: Object;
+  MyGraphicItemEventService__sv_SELECT*: Object;
+  MyGraphicItemEventService__sv_DUPLICATE*: Object;
+  MyGraphicItemEventService__sv_ROTATE*: Object;
+PROCEDURE MyGraphicItemEventService__sget_listenerList*(): Object; BEGIN MyGraphicItemEventService__clinit(); RETURN MyGraphicItemEventService__sv_listenerList END MyGraphicItemEventService__sget_listenerList;
+PROCEDURE MyGraphicItemEventService__sset_listenerList*(v: Object): Object; BEGIN MyGraphicItemEventService__clinit(); MyGraphicItemEventService__sv_listenerList := v; RETURN v END MyGraphicItemEventService__sset_listenerList;
+PROCEDURE MyGraphicItemEventService__sget_DELETE*(): Object; BEGIN MyGraphicItemEventService__clinit(); RETURN MyGraphicItemEventService__sv_DELETE END MyGraphicItemEventService__sget_DELETE;
+PROCEDURE MyGraphicItemEventService__sset_DELETE*(v: Object): Object; BEGIN MyGraphicItemEventService__clinit(); MyGraphicItemEventService__sv_DELETE := v; RETURN v END MyGraphicItemEventService__sset_DELETE;
+PROCEDURE MyGraphicItemEventService__sget_DESELECT*(): Object; BEGIN MyGraphicItemEventService__clinit(); RETURN MyGraphicItemEventService__sv_DESELECT END MyGraphicItemEventService__sget_DESELECT;
+PROCEDURE MyGraphicItemEventService__sset_DESELECT*(v: Object): Object; BEGIN MyGraphicItemEventService__clinit(); MyGraphicItemEventService__sv_DESELECT := v; RETURN v END MyGraphicItemEventService__sset_DESELECT;
+PROCEDURE MyGraphicItemEventService__sget_SELECT*(): Object; BEGIN MyGraphicItemEventService__clinit(); RETURN MyGraphicItemEventService__sv_SELECT END MyGraphicItemEventService__sget_SELECT;
+PROCEDURE MyGraphicItemEventService__sset_SELECT*(v: Object): Object; BEGIN MyGraphicItemEventService__clinit(); MyGraphicItemEventService__sv_SELECT := v; RETURN v END MyGraphicItemEventService__sset_SELECT;
+PROCEDURE MyGraphicItemEventService__sget_DUPLICATE*(): Object; BEGIN MyGraphicItemEventService__clinit(); RETURN MyGraphicItemEventService__sv_DUPLICATE END MyGraphicItemEventService__sget_DUPLICATE;
+PROCEDURE MyGraphicItemEventService__sset_DUPLICATE*(v: Object): Object; BEGIN MyGraphicItemEventService__clinit(); MyGraphicItemEventService__sv_DUPLICATE := v; RETURN v END MyGraphicItemEventService__sset_DUPLICATE;
+PROCEDURE MyGraphicItemEventService__sget_ROTATE*(): Object; BEGIN MyGraphicItemEventService__clinit(); RETURN MyGraphicItemEventService__sv_ROTATE END MyGraphicItemEventService__sget_ROTATE;
+PROCEDURE MyGraphicItemEventService__sset_ROTATE*(v: Object): Object; BEGIN MyGraphicItemEventService__clinit(); MyGraphicItemEventService__sv_ROTATE := v; RETURN v END MyGraphicItemEventService__sset_ROTATE;
+PROCEDURE MyGraphicItemEventService__clinit*();
+BEGIN
+    IF MyGraphicItemEventService__sinit THEN RETURN END;
+    MyGraphicItemEventService__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__sv_listenerList := EventListenerList__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__sv_DELETE := jr_str("delete");
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__sv_DESELECT := jr_str("deselect");
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__sv_SELECT := jr_str("select");
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__sv_DUPLICATE := jr_str("duplicate");
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__sv_ROTATE := jr_str("rotate");
+    IF jr_exc # NIL THEN RETURN END;
+END MyGraphicItemEventService__clinit;
+PROCEDURE MyGraphicItemEventService__initFields*(this: MyGraphicItemEventService);
+BEGIN
+END MyGraphicItemEventService__initFields;
+PROCEDURE MyGraphicItemEventService__init_0__p*(this: MyGraphicItemEventService);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MyGraphicItemEventService__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END MyGraphicItemEventService__init_0__p;
+PROCEDURE MyGraphicItemEventService__new_0__p*(): Object;
+  VAR this: MyGraphicItemEventService;
+BEGIN
+    MyGraphicItemEventService__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MyGraphicItemEventService__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MyGraphicItemEventService__new_0__p;
+PROCEDURE MyGraphicItemEventService__s_addListener_1__pO*(l_listener: Object);
+BEGIN
+    MyGraphicItemEventService__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cEventListenerList(MyGraphicItemEventService__sget_listenerList(), jcast_Class(jcast_Class(jr_classOf(l_listener))), jcast_EventListener(l_listener));
+        IF jr_exc # NIL THEN RETURN END;
+END MyGraphicItemEventService__s_addListener_1__pO;
+PROCEDURE MyGraphicItemEventService__s_removeListener_1__pO*(l_listener: Object);
+BEGIN
+    MyGraphicItemEventService__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jm_remove_2__hOO__cEventListenerList(MyGraphicItemEventService__sget_listenerList(), jcast_Class(jcast_Class(jr_classOf(l_listener))), jcast_EventListener(l_listener));
+        IF jr_exc # NIL THEN RETURN END;
+END MyGraphicItemEventService__s_removeListener_1__pO;
+PROCEDURE MyGraphicItemEventService__s_fire_1__pO*(l_evt: Object);
+  VAR
+    l_listeners: JObjArray;
+    l_i: INTEGER;
+BEGIN
+    MyGraphicItemEventService__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_listeners := jm_getListenerList_0__h__cEventListenerList(MyGraphicItemEventService__uget_listenerList(NIL));
+        IF jr_exc # NIL THEN RETURN END;
+        l_i := 0;
+        WHILE (l_i < jr_alen(l_listeners)) DO
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_listeners.a[l_i] = jr_classOf(l_listeners.a[(l_i + 1)])) THEN
+                IF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyGraphicItemEvent(l_evt), MyGraphicItemEventService__sget_SELECT()) = 0) THEN
+                    jm_highlight_1__hO__cMyGraphicItemEventListener((jcast_MyGraphicItemEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyGraphicItemEvent(l_evt), MyGraphicItemEventService__sget_DESELECT()) = 0) THEN
+                    jm_deselect_1__hO__cMyGraphicItemEventListener((jcast_MyGraphicItemEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyGraphicItemEvent(l_evt), MyGraphicItemEventService__sget_DELETE()) = 0) THEN
+                    jm_delete_1__hO__cMyGraphicItemEventListener((jcast_MyGraphicItemEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyGraphicItemEvent(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) = 0) THEN
+                    jm_duplicate_1__hO__cMyGraphicItemEventListener((jcast_MyGraphicItemEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(jm_getCommand_0__h__cMyGraphicItemEvent(l_evt), MyGraphicItemEventService__sget_ROTATE()) = 0) THEN
+                    jm_rotate_1__hO__cMyGraphicItemEventListener((jcast_MyGraphicItemEventListener(l_listeners.a[(l_i + 1)])), l_evt);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_i := (l_i + 2);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END MyGraphicItemEventService__s_fire_1__pO;
+

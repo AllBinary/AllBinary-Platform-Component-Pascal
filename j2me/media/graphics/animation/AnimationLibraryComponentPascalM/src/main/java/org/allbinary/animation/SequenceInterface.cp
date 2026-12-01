@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface SequenceInterface*)
+(*jabstract SequenceInterface m_setSequence_1__pAI_rV*)
+(*jabstract SequenceInterface m_getSequence_0__p_rAI*)
+VAR
+  SequenceInterface__sinit: BOOLEAN;
+PROCEDURE SequenceInterface__clinit*();
+BEGIN
+    IF SequenceInterface__sinit THEN RETURN END;
+    SequenceInterface__sinit := TRUE;
+END SequenceInterface__clinit;
+

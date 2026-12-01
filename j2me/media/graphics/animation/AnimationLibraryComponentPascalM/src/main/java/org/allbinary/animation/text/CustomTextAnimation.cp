@@ -1,0 +1,113 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.text*)
+
+(*jclass CustomTextAnimation extends TextAnimation implements TextInterface*)
+TYPE
+  CustomTextAnimation* = POINTER TO CustomTextAnimationDesc;
+  CustomTextAnimationDesc* = EXTENSIBLE RECORD (TextAnimationDesc)
+    f_fontDebugFactory*: Object;
+    f_fontSize*: INTEGER;
+    f_font*: Object;
+    f_lastText*: Object;
+    f_hasChanged*: BOOLEAN;
+    f_textWidth*: INTEGER;
+  END;
+VAR
+  CustomTextAnimation__sinit: BOOLEAN;
+PROCEDURE CustomTextAnimation__clinit*();
+BEGIN
+    IF CustomTextAnimation__sinit THEN RETURN END;
+    CustomTextAnimation__sinit := TRUE;
+    TextAnimation__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CustomTextAnimation__clinit;
+PROCEDURE CustomTextAnimation__initFields*(this: CustomTextAnimation);
+BEGIN
+    this.f_fontDebugFactory := FontDebugFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_lastText := jgetf_INIT_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_hasChanged := TRUE;
+END CustomTextAnimation__initFields;
+PROCEDURE CustomTextAnimation__init_3__pTIO*(this: CustomTextAnimation; l_text: Object; l_fontSize: INTEGER; l_animationBehavior: Object);
+BEGIN
+        TextAnimation__init_2__hTO(this, l_text, l_animationBehavior);
+        IF jr_exc # NIL THEN RETURN END;
+        CustomTextAnimation__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_fontSize := l_fontSize;
+        this.f_font := Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), l_fontSize);
+        IF jr_exc # NIL THEN RETURN END;
+END CustomTextAnimation__init_3__pTIO;
+PROCEDURE CustomTextAnimation__new_3__pTIO*(l_text: Object; l_fontSize: INTEGER; l_animationBehavior: Object): Object;
+  VAR this: CustomTextAnimation;
+BEGIN
+    CustomTextAnimation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CustomTextAnimation__init_3__pTIO(this, l_text, l_fontSize, l_animationBehavior);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CustomTextAnimation__new_3__pTIO;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_existingFont: Object;
+BEGIN
+        jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+        l_existingFont := jm_getFont_0__h__cGraphics(l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_2__hOO__cFontDebugFactory(this.f_fontDebugFactory, this.f_font, l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+        CustomTextAnimation__super_paintXYNoUpdate_3__hOII(this.jself, l_graphics, l_x, l_y);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_2__hOO__cFontDebugFactory(this.f_fontDebugFactory, l_existingFont, l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+END m_paintXY_3__pOII_rV;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_setScale_2__pFF_rV*(l_scaleX: SHORTREAL; l_scaleY: SHORTREAL), EXTENSIBLE;
+BEGIN
+        IF (l_scaleX # l_scaleY) THEN
+            jr_throw(RuntimeException__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_hasChanged := TRUE;
+        this.f_font := Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jr_d2i(((jr_d2f(this.f_fontSize) * l_scaleX))));
+        IF jr_exc # NIL THEN RETURN END;
+END m_setScale_2__pFF_rV;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_setTextWithOnMeasure_2__pTO_rV*(l_text: Object; l_textChangeListener: Object), EXTENSIBLE;
+BEGIN
+        CustomTextAnimation__super_setTextWithOnMeasure_2__hTO(this.jself, l_text, l_textChangeListener);
+        IF jr_exc # NIL THEN RETURN END;
+END m_setTextWithOnMeasure_2__pTO_rV;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_setText_1__pT_rV*(l_text: Object), EXTENSIBLE;
+BEGIN
+        IF (this.f_lastText # l_text) THEN
+            this.f_hasChanged := TRUE;
+            this.f_lastText := l_text;
+            CustomTextAnimation__super_setText_1__hT(this.jself, l_text);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_setText_1__pT_rV;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_getText_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_lastText;
+    RETURN NIL;
+END m_getText_0__p_rT;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_getWidth_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        IF this.f_hasChanged THEN
+            this.f_textWidth := jm_stringWidth_1__hU__cFont(this.f_font, this.f_textArrayP.a[0]);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            this.f_hasChanged := FALSE;
+        END;
+        RETURN this.f_textWidth;
+    RETURN 0;
+END m_getWidth_0__p_rI;
+PROCEDURE (VAR this: CustomTextAnimationDesc) m_getFontHeight_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN jm_getHeight_0__h__cFont(this.f_font);
+    RETURN 0;
+END m_getFontHeight_0__p_rI;
+

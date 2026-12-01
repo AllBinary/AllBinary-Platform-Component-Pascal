@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.ai*)
+
+(*jinterface ArtificialIntelligenceCompositeInterface*)
+(*jabstract ArtificialIntelligenceCompositeInterface m_getArtificialIntelligenceInterface_0__p_rO*)
+VAR
+  ArtificialIntelligenceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE ArtificialIntelligenceCompositeInterface__clinit*();
+BEGIN
+    IF ArtificialIntelligenceCompositeInterface__sinit THEN RETURN END;
+    ArtificialIntelligenceCompositeInterface__sinit := TRUE;
+END ArtificialIntelligenceCompositeInterface__clinit;
+

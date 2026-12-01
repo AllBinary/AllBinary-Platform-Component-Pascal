@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.activity*)
+
+(*jinterface KeyInputViewCompositeInterface extends ViewCompositeInterface*)
+(*jabstract KeyInputViewCompositeInterface m_setKeyInputView_1__pO_rV*)
+VAR
+  KeyInputViewCompositeInterface__sinit: BOOLEAN;
+PROCEDURE KeyInputViewCompositeInterface__clinit*();
+BEGIN
+    IF KeyInputViewCompositeInterface__sinit THEN RETURN END;
+    KeyInputViewCompositeInterface__sinit := TRUE;
+END KeyInputViewCompositeInterface__clinit;
+

@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.pathfinding*)
+
+(*jinterface PathFindingInfoInterface*)
+(*jabstract PathFindingInfoInterface m_getStartPathFindingNodeList_0__p_rO*)
+(*jabstract PathFindingInfoInterface m_getEndPathFindingNodeList_0__p_rO*)
+(*jabstract PathFindingInfoInterface m_getPathFinder_0__p_rO*)
+VAR
+  PathFindingInfoInterface__sinit: BOOLEAN;
+PROCEDURE PathFindingInfoInterface__clinit*();
+BEGIN
+    IF PathFindingInfoInterface__sinit THEN RETURN END;
+    PathFindingInfoInterface__sinit := TRUE;
+END PathFindingInfoInterface__clinit;
+

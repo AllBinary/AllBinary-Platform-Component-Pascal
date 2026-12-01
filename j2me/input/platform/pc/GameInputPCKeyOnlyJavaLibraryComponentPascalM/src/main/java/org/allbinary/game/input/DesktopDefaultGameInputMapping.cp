@@ -1,0 +1,142 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass DesktopDefaultGameInputMapping extends PersistentInputMapping*)
+TYPE
+  DesktopDefaultGameInputMapping* = POINTER TO DesktopDefaultGameInputMappingDesc;
+  DesktopDefaultGameInputMappingDesc* = EXTENSIBLE RECORD (PersistentInputMappingDesc)
+  END;
+VAR
+  DesktopDefaultGameInputMapping__sinit: BOOLEAN;
+PROCEDURE DesktopDefaultGameInputMapping__clinit*();
+BEGIN
+    IF DesktopDefaultGameInputMapping__sinit THEN RETURN END;
+    DesktopDefaultGameInputMapping__sinit := TRUE;
+    PersistentInputMapping__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END DesktopDefaultGameInputMapping__clinit;
+PROCEDURE DesktopDefaultGameInputMapping__initFields*(this: DesktopDefaultGameInputMapping);
+BEGIN
+END DesktopDefaultGameInputMapping__initFields;
+PROCEDURE DesktopDefaultGameInputMapping__init_0__p*(this: DesktopDefaultGameInputMapping);
+  VAR
+    l_inputToGameKeyMapping: Object;
+    l_pcKeyFactory: Object;
+    l_gameKeyFactory: Object;
+BEGIN
+        PersistentInputMapping__init_1__hT(this, jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID__cGamePersistanceStrings(GamePersistanceStrings__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        DesktopDefaultGameInputMapping__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        l_inputToGameKeyMapping := DesktopDefaultGameInputMapping__u_getInputMapping_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        l_pcKeyFactory := PCKeyFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_gameKeyFactory := GameKeyFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_FIRE__cGameKeyFactory(l_gameKeyFactory), jgetf_ENTER__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM1__cGameKeyFactory(l_gameKeyFactory), jgetf_FOUR__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM1__cGameKeyFactory(l_gameKeyFactory), jgetf__P__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM1__cGameKeyFactory(l_gameKeyFactory), jgetf_p__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_UP__cGameKeyFactory(l_gameKeyFactory), jgetf_DPAD_UP__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_DOWN__cGameKeyFactory(l_gameKeyFactory), jgetf_DPAD_DOWN__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEFT__cGameKeyFactory(l_gameKeyFactory), jgetf_DPAD_LEFT__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_RIGHT__cGameKeyFactory(l_gameKeyFactory), jgetf_DPAD_RIGHT__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM1__cGameKeyFactory(l_gameKeyFactory), jgetf_FIVE__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM7__cGameKeyFactory(l_gameKeyFactory), jgetf__Y__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM9__cGameKeyFactory(l_gameKeyFactory), jgetf__I__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_UP__cGameKeyFactory(l_gameKeyFactory), jgetf__U__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEFT__cGameKeyFactory(l_gameKeyFactory), jgetf__H__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_RIGHT__cGameKeyFactory(l_gameKeyFactory), jgetf__J__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_DOWN__cGameKeyFactory(l_gameKeyFactory), jgetf__N__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM5__cGameKeyFactory(l_gameKeyFactory), jgetf__M__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM7__cGameKeyFactory(l_gameKeyFactory), jgetf_y__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM9__cGameKeyFactory(l_gameKeyFactory), jgetf_i__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_UP__cGameKeyFactory(l_gameKeyFactory), jgetf_u__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEFT__cGameKeyFactory(l_gameKeyFactory), jgetf_h__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_RIGHT__cGameKeyFactory(l_gameKeyFactory), jgetf_j__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_DOWN__cGameKeyFactory(l_gameKeyFactory), jgetf_n__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM5__cGameKeyFactory(l_gameKeyFactory), jgetf_m__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM7__cGameKeyFactory(l_gameKeyFactory), jgetf__Q__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM9__cGameKeyFactory(l_gameKeyFactory), jgetf__E__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_UP__cGameKeyFactory(l_gameKeyFactory), jgetf__W__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEFT__cGameKeyFactory(l_gameKeyFactory), jgetf__A__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_RIGHT__cGameKeyFactory(l_gameKeyFactory), jgetf__D__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_DOWN__cGameKeyFactory(l_gameKeyFactory), jgetf__S__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM5__cGameKeyFactory(l_gameKeyFactory), jgetf__X__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM7__cGameKeyFactory(l_gameKeyFactory), jgetf_q__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM9__cGameKeyFactory(l_gameKeyFactory), jgetf_e__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_UP__cGameKeyFactory(l_gameKeyFactory), jgetf_w__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEFT__cGameKeyFactory(l_gameKeyFactory), jgetf_a__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_RIGHT__cGameKeyFactory(l_gameKeyFactory), jgetf_d__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_DOWN__cGameKeyFactory(l_gameKeyFactory), jgetf_s__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM5__cGameKeyFactory(l_gameKeyFactory), jgetf_x__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM3__cGameKeyFactory(l_gameKeyFactory), jgetf_THREE__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM0__cGameKeyFactory(l_gameKeyFactory), jgetf_ZERO__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM0__cGameKeyFactory(l_gameKeyFactory), jgetf_ONE__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_NUM0__cGameKeyFactory(l_gameKeyFactory), jgetf_SPACE__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_POUND__cGameKeyFactory(l_gameKeyFactory), jgetf_DEL__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_POUND__cGameKeyFactory(l_gameKeyFactory), jgetf_TWO__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_STAR__cGameKeyFactory(l_gameKeyFactory), jgetf_ESCAPE__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_KEY_STAR__cGameKeyFactory(l_gameKeyFactory), jgetf_STAR__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEVEL_DOWN__cGameKeyFactory(l_gameKeyFactory), jgetf_COMMA__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_2__hOO__cInputToGameKeyMapping(l_inputToGameKeyMapping, jgetf_LEVEL_UP__cGameKeyFactory(l_gameKeyFactory), jgetf_PERIOD__cPCKeyFactory(l_pcKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+END DesktopDefaultGameInputMapping__init_0__p;
+PROCEDURE DesktopDefaultGameInputMapping__new_0__p*(): Object;
+  VAR this: DesktopDefaultGameInputMapping;
+BEGIN
+    DesktopDefaultGameInputMapping__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DesktopDefaultGameInputMapping__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DesktopDefaultGameInputMapping__new_0__p;
+

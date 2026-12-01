@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game*)
+
+(*jinterface BasicGameInputAutomationActionInterface extends InputAutomationActionInterface*)
+(*jabstract BasicGameInputAutomationActionInterface m_attack_1__pO_rV*)
+(*jabstract BasicGameInputAutomationActionInterface m_target_1__pO_rV*)
+VAR
+  BasicGameInputAutomationActionInterface__sinit: BOOLEAN;
+PROCEDURE BasicGameInputAutomationActionInterface__clinit*();
+BEGIN
+    IF BasicGameInputAutomationActionInterface__sinit THEN RETURN END;
+    BasicGameInputAutomationActionInterface__sinit := TRUE;
+END BasicGameInputAutomationActionInterface__clinit;
+

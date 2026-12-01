@@ -1,0 +1,78 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.dhtml.style.css.property*)
+
+(*jclass CssPropertiesValidationFactory extends Object*)
+TYPE
+  CssPropertiesValidationFactory* = POINTER TO CssPropertiesValidationFactoryDesc;
+  CssPropertiesValidationFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  CssPropertiesValidationFactory__sinit: BOOLEAN;
+PROCEDURE CssPropertiesValidationFactory__clinit*();
+BEGIN
+    IF CssPropertiesValidationFactory__sinit THEN RETURN END;
+    CssPropertiesValidationFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CssPropertiesValidationFactory__clinit;
+PROCEDURE CssPropertiesValidationFactory__initFields*(this: CssPropertiesValidationFactory);
+BEGIN
+END CssPropertiesValidationFactory__initFields;
+PROCEDURE CssPropertiesValidationFactory__init_0__p*(this: CssPropertiesValidationFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CssPropertiesValidationFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CssPropertiesValidationFactory__init_0__p;
+PROCEDURE CssPropertiesValidationFactory__new_0__p*(): Object;
+  VAR this: CssPropertiesValidationFactory;
+BEGIN
+    CssPropertiesValidationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CssPropertiesValidationFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CssPropertiesValidationFactory__new_0__p;
+PROCEDURE CssPropertiesValidationFactory__s_getInstance_1__pO*(l_nodeList: Object): Object;
+  VAR
+    l_propertiesVector: Object;
+    l_node: Object;
+    l_cssPropertyValidationInterface: Object;
+    l_index: INTEGER;
+BEGIN
+    CssPropertiesValidationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_propertiesVector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < jm_getLength_0__h__cNodeList(l_nodeList)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_node := jm_item_1__hI__cNodeList(l_nodeList, l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (jm_compareTo_1__hT(jm_getNodeName_0__h__cNode(l_node), jgetf_NAME__cCssPropertyData(CssPropertyData__s_getInstance_0__h())) = 0) THEN
+                l_cssPropertyValidationInterface := jcast_ValidationInterface(CssPropertyValidationFactory__s_getInstance_1__hO(l_node));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_add_1__hO__cBasicArrayList(l_propertiesVector, l_cssPropertyValidationInterface);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_propertiesVector;
+    RETURN NIL;
+END CssPropertiesValidationFactory__s_getInstance_1__pO;
+PROCEDURE CssPropertiesValidationFactory__s_getInstance_1__pO*(l_hashMap: Object): Object;
+  VAR
+    l_styles: Object;
+BEGIN
+    CssPropertiesValidationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_styles := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_styles;
+    RETURN NIL;
+END CssPropertiesValidationFactory__s_getInstance_1__pO;
+

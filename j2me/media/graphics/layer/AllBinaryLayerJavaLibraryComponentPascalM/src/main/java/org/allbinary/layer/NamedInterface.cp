@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface NamedInterface*)
+(*jabstract NamedInterface m_getName_0__p_rT*)
+VAR
+  NamedInterface__sinit: BOOLEAN;
+PROCEDURE NamedInterface__clinit*();
+BEGIN
+    IF NamedInterface__sinit THEN RETURN END;
+    NamedInterface__sinit := TRUE;
+END NamedInterface__clinit;
+

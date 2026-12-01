@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.resource*)
+
+(*jinterface RectangleResourceFactoryInterface*)
+(*jabstract RectangleResourceFactoryInterface m_getRectangle_1__pT_rO*)
+(*jabstract RectangleResourceFactoryInterface m_getRectangleArrayOfArrays_1__pT_rAO2*)
+VAR
+  RectangleResourceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE RectangleResourceFactoryInterface__clinit*();
+BEGIN
+    IF RectangleResourceFactoryInterface__sinit THEN RETURN END;
+    RectangleResourceFactoryInterface__sinit := TRUE;
+END RectangleResourceFactoryInterface__clinit;
+

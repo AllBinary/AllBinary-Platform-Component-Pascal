@@ -1,0 +1,78 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jclass BaseCircularPool extends Object*)
+TYPE
+  BaseCircularPool* = POINTER TO BaseCircularPoolDesc;
+  BaseCircularPoolDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_circularIndexUtil*: Object;
+    f_OBJECT_ARRAY*: JObjArray;
+  END;
+VAR
+  BaseCircularPool__sinit: BOOLEAN;
+PROCEDURE BaseCircularPool__clinit*();
+BEGIN
+    IF BaseCircularPool__sinit THEN RETURN END;
+    BaseCircularPool__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BaseCircularPool__clinit;
+PROCEDURE BaseCircularPool__initFields*(this: BaseCircularPool);
+BEGIN
+    this.f_circularIndexUtil := CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OBJECT_ARRAY := jgetf_NULL_OBJECT_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END BaseCircularPool__initFields;
+PROCEDURE BaseCircularPool__init_0__p*(this: BaseCircularPool);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BaseCircularPool__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BaseCircularPool__init_0__p;
+PROCEDURE BaseCircularPool__new_0__p*(): Object;
+  VAR this: BaseCircularPool;
+BEGIN
+    BaseCircularPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BaseCircularPool__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BaseCircularPool__new_0__p;
+PROCEDURE (VAR this: BaseCircularPoolDesc) m_getNextInstance_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_anyType: Object;
+BEGIN
+        l_anyType := this.f_OBJECT_ARRAY.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)];
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_next_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_anyType;
+    RETURN NIL;
+END m_getNextInstance_0__p_rO;
+PROCEDURE (VAR this: BaseCircularPoolDesc) m_init_1__pO_rV*(l_allBinaryObjectFactoryInterface: Object), EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        jm_setIndex_1__hI__cCircularIndexUtil(this.f_circularIndexUtil, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        l_size := jm_getSize_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_OBJECT_ARRAY.a[l_index] := jm_getInstance_0__h__cAllBinaryObjectFactoryInterface(l_allBinaryObjectFactoryInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_1__pO_rV;
+PROCEDURE (VAR this: BaseCircularPoolDesc) m_getInstance_1__pI_rO*(l_index: INTEGER): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_OBJECT_ARRAY.a[l_index];
+    RETURN NIL;
+END m_getInstance_1__pI_rO;
+

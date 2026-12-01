@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jinterface ModifyTableInterface*)
+(*jabstract ModifyTableInterface m_insert_0__p_rT*)
+(*jabstract ModifyTableInterface m_delete_0__p_rT*)
+(*jabstract ModifyTableInterface m_update_0__p_rT*)
+VAR
+  ModifyTableInterface__sinit: BOOLEAN;
+PROCEDURE ModifyTableInterface__clinit*();
+BEGIN
+    IF ModifyTableInterface__sinit THEN RETURN END;
+    ModifyTableInterface__sinit := TRUE;
+END ModifyTableInterface__clinit;
+

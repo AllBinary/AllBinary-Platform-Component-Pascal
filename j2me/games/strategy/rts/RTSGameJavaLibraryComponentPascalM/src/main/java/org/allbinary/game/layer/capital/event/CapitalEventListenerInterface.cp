@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.capital.event*)
+
+(*jinterface CapitalEventListenerInterface extends EventListenerInterface*)
+(*jabstract CapitalEventListenerInterface m_onCapitalChangeEvent_1__pO_rV*)
+VAR
+  CapitalEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE CapitalEventListenerInterface__clinit*();
+BEGIN
+    IF CapitalEventListenerInterface__sinit THEN RETURN END;
+    CapitalEventListenerInterface__sinit := TRUE;
+END CapitalEventListenerInterface__clinit;
+

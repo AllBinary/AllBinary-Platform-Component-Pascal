@@ -1,0 +1,116 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoPropertiesFactory extends Object*)
+TYPE
+  TransformInfoPropertiesFactory* = POINTER TO TransformInfoPropertiesFactoryDesc;
+  TransformInfoPropertiesFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  TransformInfoPropertiesFactory__sinit: BOOLEAN;
+  TransformInfoPropertiesFactory__sv_instance*: Object;
+PROCEDURE TransformInfoPropertiesFactory__sget_instance*(): Object; BEGIN TransformInfoPropertiesFactory__clinit(); RETURN TransformInfoPropertiesFactory__sv_instance END TransformInfoPropertiesFactory__sget_instance;
+PROCEDURE TransformInfoPropertiesFactory__sset_instance*(v: Object): Object; BEGIN TransformInfoPropertiesFactory__clinit(); TransformInfoPropertiesFactory__sv_instance := v; RETURN v END TransformInfoPropertiesFactory__sset_instance;
+PROCEDURE TransformInfoPropertiesFactory__clinit*();
+BEGIN
+    IF TransformInfoPropertiesFactory__sinit THEN RETURN END;
+    TransformInfoPropertiesFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoPropertiesFactory__sv_instance := TransformInfoPropertiesFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoPropertiesFactory__clinit;
+PROCEDURE TransformInfoPropertiesFactory__initFields*(this: TransformInfoPropertiesFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoPropertiesFactory__initFields;
+PROCEDURE TransformInfoPropertiesFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformInfoPropertiesFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformInfoPropertiesFactory__sget_instance();
+    RETURN NIL;
+END TransformInfoPropertiesFactory__s_getInstance_0__p;
+PROCEDURE TransformInfoPropertiesFactory__init_0__p*(this: TransformInfoPropertiesFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoPropertiesFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoPropertiesFactory__init_0__p;
+PROCEDURE TransformInfoPropertiesFactory__new_0__p*(): Object;
+  VAR this: TransformInfoPropertiesFactory;
+BEGIN
+    TransformInfoPropertiesFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoPropertiesFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoPropertiesFactory__new_0__p;
+PROCEDURE (VAR this: TransformInfoPropertiesFactoryDesc) m_getInstance_1__pO_rO*(l_node: Object): Object, EXTENSIBLE;
+  VAR
+    l_transformInfoChildNodeList: Object;
+    l_transformInfoData: Object;
+    l_attributes: Object;
+    l_attrNode: Object;
+    l_name: Object;
+    l_labelNode: Object;
+    l_label: Object;
+    l_descriptionNode: Object;
+    l_description: Object;
+    l_objectFileNode: Object;
+    l_objectFileName: Object;
+    l_objectConfigFileNode: Object;
+    l_objectConfigFileName: Object;
+    l_templateFileNode: Object;
+    l_templateFileName: Object;
+    l_transformInfoProperties: Object;
+BEGIN
+        l_transformInfoChildNodeList := jm_getChildNodes_0__h__cNode(l_node);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_transformInfoData := TransformInfoData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_attributes := jm_getAttributes_0__h__cNode(l_node);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_attrNode := jcast_Attr(jm_getNamedItem_1__hT__cNamedNodeMap(l_attributes, jgetf_NAME__cTransformInfoData(l_transformInfoData)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_name := jm_getValue_0__h__cAttr(l_attrNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jgetf_NEXT__cCommonLabels(CommonLabels__s_getInstance_0__h()), jr_str(" View Name: ")), l_name), this.jself, jr_str("toTransformInfoPropertiesHashMap()"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_labelNode := DomSearchHelper__s_getNodeNoThrow_2__hTO(jgetf_LABEL__cTransformInfoData(l_transformInfoData), l_transformInfoChildNodeList);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_label := DomNodeHelper__s_getTextNodesValue_1__hO(l_labelNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_label = NIL) THEN
+            l_label := l_name;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_descriptionNode := DomSearchHelper__s_getNode_2__hTO(jgetf_DESCRIPTION__cTransformInfoData(l_transformInfoData), l_transformInfoChildNodeList);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_description := DomNodeHelper__s_getTextNodesValue_1__hO(l_descriptionNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_objectFileNode := DomSearchHelper__s_getNode_2__hTO(jgetf_OBJECTFILENAME__cTransformInfoData(l_transformInfoData), l_transformInfoChildNodeList);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_objectFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_objectConfigFileNode := DomSearchHelper__s_getNode_2__hTO(jgetf_OBJECTCONFIGFILENAME__cTransformInfoData(l_transformInfoData), l_transformInfoChildNodeList);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_objectConfigFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_templateFileNode := DomSearchHelper__s_getNode_2__hTO(jgetf_TEMPLATEFILENAME__cTransformInfoData(l_transformInfoData), l_transformInfoChildNodeList);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_templateFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_transformInfoProperties := TransformInfoProperties__new_6__hTTTTTT(l_name, l_label, l_description, l_objectFileName, l_objectConfigFileName, l_templateFileName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_transformInfoProperties;
+    RETURN NIL;
+END m_getInstance_1__pO_rO;
+

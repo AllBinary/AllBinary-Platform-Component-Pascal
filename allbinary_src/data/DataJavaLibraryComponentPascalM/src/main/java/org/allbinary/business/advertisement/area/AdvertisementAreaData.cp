@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.area*)
+
+(*jclass AdvertisementAreaData extends Object*)
+TYPE
+  AdvertisementAreaData* = POINTER TO AdvertisementAreaDataDesc;
+  AdvertisementAreaDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_DESCRIPTION*: Object;
+    f_CONSTRAINTS*: Object;
+  END;
+VAR
+  AdvertisementAreaData__sinit: BOOLEAN;
+  AdvertisementAreaData__sv_instance*: Object;
+PROCEDURE AdvertisementAreaData__sget_instance*(): Object; BEGIN AdvertisementAreaData__clinit(); RETURN AdvertisementAreaData__sv_instance END AdvertisementAreaData__sget_instance;
+PROCEDURE AdvertisementAreaData__sset_instance*(v: Object): Object; BEGIN AdvertisementAreaData__clinit(); AdvertisementAreaData__sv_instance := v; RETURN v END AdvertisementAreaData__sset_instance;
+PROCEDURE AdvertisementAreaData__clinit*();
+BEGIN
+    IF AdvertisementAreaData__sinit THEN RETURN END;
+    AdvertisementAreaData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AdvertisementAreaData__sv_instance := AdvertisementAreaData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementAreaData__clinit;
+PROCEDURE AdvertisementAreaData__initFields*(this: AdvertisementAreaData);
+BEGIN
+    this.f_NAME := jr_str("ADVERTISEMENT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DESCRIPTION := jr_str("ADVERTISEMENT_DESCRIPTION");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CONSTRAINTS := jr_str("ADVERTISEMENT_CONSTRAINTS");
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementAreaData__initFields;
+PROCEDURE AdvertisementAreaData__s_getInstance_0__p*(): Object;
+BEGIN
+    AdvertisementAreaData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AdvertisementAreaData__sget_instance();
+    RETURN NIL;
+END AdvertisementAreaData__s_getInstance_0__p;
+PROCEDURE AdvertisementAreaData__init_0__p*(this: AdvertisementAreaData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AdvertisementAreaData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementAreaData__init_0__p;
+PROCEDURE AdvertisementAreaData__new_0__p*(): Object;
+  VAR this: AdvertisementAreaData;
+BEGIN
+    AdvertisementAreaData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AdvertisementAreaData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AdvertisementAreaData__new_0__p;
+

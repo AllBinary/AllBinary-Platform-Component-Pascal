@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.osgi.framework*)
+
+(*jinterface BundleActivator*)
+VAR
+  BundleActivator__sinit: BOOLEAN;
+PROCEDURE BundleActivator__clinit*();
+BEGIN
+    IF BundleActivator__sinit THEN RETURN END;
+    BundleActivator__sinit := TRUE;
+END BundleActivator__clinit;
+

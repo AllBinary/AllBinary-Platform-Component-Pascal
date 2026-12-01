@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.state*)
+
+(*jinterface GameStateCompositeInterface*)
+(*jabstract GameStateCompositeInterface m_setGameState_1__pO_rV*)
+(*jabstract GameStateCompositeInterface m_getGameState_0__p_rO*)
+VAR
+  GameStateCompositeInterface__sinit: BOOLEAN;
+PROCEDURE GameStateCompositeInterface__clinit*();
+BEGIN
+    IF GameStateCompositeInterface__sinit THEN RETURN END;
+    GameStateCompositeInterface__sinit := TRUE;
+END GameStateCompositeInterface__clinit;
+

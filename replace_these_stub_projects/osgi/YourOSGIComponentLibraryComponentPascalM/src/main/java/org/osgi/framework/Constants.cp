@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.osgi.framework*)
+
+(*jinterface Constants*)
+VAR
+  Constants__sinit: BOOLEAN;
+  Constants__sv_BUNDLE_SYMBOLICNAME*: Object;
+PROCEDURE Constants__sget_BUNDLE_SYMBOLICNAME*(): Object; BEGIN Constants__clinit(); RETURN Constants__sv_BUNDLE_SYMBOLICNAME END Constants__sget_BUNDLE_SYMBOLICNAME;
+PROCEDURE Constants__sset_BUNDLE_SYMBOLICNAME*(v: Object): Object; BEGIN Constants__clinit(); Constants__sv_BUNDLE_SYMBOLICNAME := v; RETURN v END Constants__sset_BUNDLE_SYMBOLICNAME;
+PROCEDURE Constants__clinit*();
+BEGIN
+    IF Constants__sinit THEN RETURN END;
+    Constants__sinit := TRUE;
+    Constants__sv_BUNDLE_SYMBOLICNAME := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END Constants__clinit;
+

@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.view*)
+
+(*jinterface EmulatorViewInterface*)
+(*jabstract EmulatorViewInterface m_setMidlet_1__pO_rV*)
+(*jabstract EmulatorViewInterface m_onEmulatorInitComplete_1__pO_rV*)
+(*jabstract EmulatorViewInterface m_onSetDisplayable_1__pO_rV*)
+VAR
+  EmulatorViewInterface__sinit: BOOLEAN;
+PROCEDURE EmulatorViewInterface__clinit*();
+BEGIN
+    IF EmulatorViewInterface__sinit THEN RETURN END;
+    EmulatorViewInterface__sinit := TRUE;
+END EmulatorViewInterface__clinit;
+

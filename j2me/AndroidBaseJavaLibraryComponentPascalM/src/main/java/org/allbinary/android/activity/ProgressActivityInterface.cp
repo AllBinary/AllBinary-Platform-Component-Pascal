@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.activity*)
+
+(*jinterface ProgressActivityInterface*)
+(*jabstract ProgressActivityInterface m_runOnUiThread_1__pO_rV*)
+(*jabstract ProgressActivityInterface m_onDismissTitleProgressBar_0__p_rV*)
+(*jabstract ProgressActivityInterface m_onShowTitleProgressBar_2__pIZ_rV*)
+(*jabstract ProgressActivityInterface m_onTitleProgressBarSetProgress_1__pI_rV*)
+VAR
+  ProgressActivityInterface__sinit: BOOLEAN;
+PROCEDURE ProgressActivityInterface__clinit*();
+BEGIN
+    IF ProgressActivityInterface__sinit THEN RETURN END;
+    ProgressActivityInterface__sinit := TRUE;
+END ProgressActivityInterface__clinit;
+

@@ -1,0 +1,105 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom*)
+
+(*jclass FileTableMapping extends Object implements TableMappingInterface*)
+TYPE
+  FileTableMapping* = POINTER TO FileTableMappingDesc;
+  FileTableMappingDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_file*: Object;
+  END;
+VAR
+  FileTableMapping__sinit: BOOLEAN;
+PROCEDURE FileTableMapping__clinit*();
+BEGIN
+    IF FileTableMapping__sinit THEN RETURN END;
+    FileTableMapping__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END FileTableMapping__clinit;
+PROCEDURE FileTableMapping__initFields*(this: FileTableMapping);
+BEGIN
+END FileTableMapping__initFields;
+PROCEDURE FileTableMapping__init_1__pO*(this: FileTableMapping; l_file: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FileTableMapping__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_file := l_file;
+END FileTableMapping__init_1__pO;
+PROCEDURE FileTableMapping__new_1__pO*(l_file: Object): Object;
+  VAR this: FileTableMapping;
+BEGIN
+    FileTableMapping__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FileTableMapping__init_1__pO(this, l_file);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FileTableMapping__new_1__pO;
+PROCEDURE (VAR this: FileTableMappingDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getPath_0__h__cAbFile(this.f_file);
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: FileTableMappingDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_filePropertyVector: Object;
+BEGIN
+        l_filePropertyVector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_filePropertyVector, jm_getAbsolutePath_0__h__cAbFile(this.f_file));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_filePropertyVector, jm_getCanonicalPath_0__h__cAbFile(this.f_file));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_filePropertyVector, jm_getName_0__h__cAbFile(this.f_file));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_filePropertyVector, jm_getParent_0__h__cAbFile(this.f_file));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_filePropertyVector, jm_getPath_0__h__cAbFile(this.f_file));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_filePropertyVector;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: FileTableMappingDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_filePropertyHashMap: Object;
+    l_pathData: Object;
+    l_pathUtil: Object;
+    l_rootFileName: Object;
+    l_fileData: Object;
+BEGIN
+        l_filePropertyHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_pathData := AbPathData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_pathUtil := PathUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_rootFileName := jm_getNameFromPath_1__hT__cAbPathData(l_pathData, jm_getWithoutExtension_1__hT__cPathUtil(l_pathUtil, jm_getPath_0__h__cAbFile(this.f_file)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_fileData := FileData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_ROOT_NAME__cFileData(l_fileData), l_rootFileName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_ISFILE__cFileData(l_fileData), jm_toString_0__h__cBoolean(Boolean__s_valueOf_1__hZ(jm_isFile_0__h__cAbFile(this.f_file))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_ISDIRECTORY__cFileData(l_fileData), jm_toString_0__h__cBoolean(Boolean__s_valueOf_1__hZ(jm_isDirectory_0__h__cAbFile(this.f_file))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_ISHIDDEN__cFileData(l_fileData), jm_toString_0__h__cBoolean(Boolean__s_valueOf_1__hZ(jm_isHidden_0__h__cAbFile(this.f_file))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_ISABSOLUTE__cFileData(l_fileData), jm_toString_0__h__cBoolean(Boolean__s_valueOf_1__hZ(jm_isAbsolute_0__h__cAbFile(this.f_file))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_ABSOLUTE_PATH__cFileData(l_fileData), jm_getAbsolutePath_0__h__cAbFile(FileTableMapping__uget_file(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_CANONICAL_PATH__cFileData(l_fileData), jm_getCanonicalPath_0__h__cAbFile(FileTableMapping__uget_file(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_NAME__cFileData(l_fileData), jm_getName_0__h__cAbFile(FileTableMapping__uget_file(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_PARENT__cFileData(l_fileData), jm_getParent_0__h__cAbFile(FileTableMapping__uget_file(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_filePropertyHashMap, jgetf_PATH__cFileData(l_fileData), jm_getPath_0__h__cAbFile(FileTableMapping__uget_file(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_filePropertyHashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+

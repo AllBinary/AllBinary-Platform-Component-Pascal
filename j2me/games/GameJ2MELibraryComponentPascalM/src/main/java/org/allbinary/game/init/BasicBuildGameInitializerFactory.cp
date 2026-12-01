@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.init*)
+
+(*jclass BasicBuildGameInitializerFactory extends Object implements GameInitializationInterfaceFactoryInterface*)
+TYPE
+  BasicBuildGameInitializerFactory* = POINTER TO BasicBuildGameInitializerFactoryDesc;
+  BasicBuildGameInitializerFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  BasicBuildGameInitializerFactory__sinit: BOOLEAN;
+  BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY*: Object;
+PROCEDURE BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY*(): Object; BEGIN BasicBuildGameInitializerFactory__clinit(); RETURN BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY END BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY;
+PROCEDURE BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY*(v: Object): Object; BEGIN BasicBuildGameInitializerFactory__clinit(); BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY := v; RETURN v END BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY;
+PROCEDURE BasicBuildGameInitializerFactory__clinit*();
+BEGIN
+    IF BasicBuildGameInitializerFactory__sinit THEN RETURN END;
+    BasicBuildGameInitializerFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY := BasicBuildGameInitializerFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicBuildGameInitializerFactory__clinit;
+PROCEDURE BasicBuildGameInitializerFactory__initFields*(this: BasicBuildGameInitializerFactory);
+BEGIN
+END BasicBuildGameInitializerFactory__initFields;
+PROCEDURE BasicBuildGameInitializerFactory__init_0__p*(this: BasicBuildGameInitializerFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicBuildGameInitializerFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicBuildGameInitializerFactory__init_0__p;
+PROCEDURE BasicBuildGameInitializerFactory__new_0__p*(): Object;
+  VAR this: BasicBuildGameInitializerFactory;
+BEGIN
+    BasicBuildGameInitializerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicBuildGameInitializerFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicBuildGameInitializerFactory__new_0__p;
+PROCEDURE (VAR this: BasicBuildGameInitializerFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION();
+    RETURN NIL;
+END m_getInstance_0__p_rO;
+

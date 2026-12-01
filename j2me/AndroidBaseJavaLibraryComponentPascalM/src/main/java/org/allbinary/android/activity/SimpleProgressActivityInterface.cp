@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.activity*)
+
+(*jinterface SimpleProgressActivityInterface*)
+(*jabstract SimpleProgressActivityInterface m_runOnUiThread_1__pO_rV*)
+(*jabstract SimpleProgressActivityInterface m_onSetProgress_2__pIT_rV*)
+(*jabstract SimpleProgressActivityInterface m_onDismissProgress_1__pAI_rV*)
+(*jabstract SimpleProgressActivityInterface m_onShowProgress_2__pZAI_rV*)
+VAR
+  SimpleProgressActivityInterface__sinit: BOOLEAN;
+PROCEDURE SimpleProgressActivityInterface__clinit*();
+BEGIN
+    IF SimpleProgressActivityInterface__sinit THEN RETURN END;
+    SimpleProgressActivityInterface__sinit := TRUE;
+END SimpleProgressActivityInterface__clinit;
+

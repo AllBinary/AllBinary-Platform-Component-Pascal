@@ -1,0 +1,68 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score.remote*)
+
+(*jclass RemoteHighScoresData extends Object*)
+TYPE
+  RemoteHighScoresData* = POINTER TO RemoteHighScoresDataDesc;
+  RemoteHighScoresDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_HIGH_SCORES*: Object;
+    f_CUSTOMER_USER_NAME*: Object;
+    f_DISPLAY_NAME*: Object;
+    f_SCORE*: Object;
+    f_GAME_INFO*: Object;
+    f_GAME_CONFIGURATION*: Object;
+  END;
+VAR
+  RemoteHighScoresData__sinit: BOOLEAN;
+  RemoteHighScoresData__sv_SINGLETON*: Object;
+PROCEDURE RemoteHighScoresData__sget_SINGLETON*(): Object; BEGIN RemoteHighScoresData__clinit(); RETURN RemoteHighScoresData__sv_SINGLETON END RemoteHighScoresData__sget_SINGLETON;
+PROCEDURE RemoteHighScoresData__sset_SINGLETON*(v: Object): Object; BEGIN RemoteHighScoresData__clinit(); RemoteHighScoresData__sv_SINGLETON := v; RETURN v END RemoteHighScoresData__sset_SINGLETON;
+PROCEDURE RemoteHighScoresData__clinit*();
+BEGIN
+    IF RemoteHighScoresData__sinit THEN RETURN END;
+    RemoteHighScoresData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    RemoteHighScoresData__sv_SINGLETON := RemoteHighScoresData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END RemoteHighScoresData__clinit;
+PROCEDURE RemoteHighScoresData__initFields*(this: RemoteHighScoresData);
+BEGIN
+    this.f_HIGH_SCORES := jr_str("HIGH_SCORES");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CUSTOMER_USER_NAME := jr_str("CUSTOMER_USER_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DISPLAY_NAME := jr_str("DISPLAY_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SCORE := jr_str("SCORE");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_INFO := jr_str("GAME_INFO");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_CONFIGURATION := jr_str("GAME_CONFIGURATION");
+    IF jr_exc # NIL THEN RETURN END;
+END RemoteHighScoresData__initFields;
+PROCEDURE RemoteHighScoresData__init_0__p*(this: RemoteHighScoresData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    RemoteHighScoresData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END RemoteHighScoresData__init_0__p;
+PROCEDURE RemoteHighScoresData__new_0__p*(): Object;
+  VAR this: RemoteHighScoresData;
+BEGIN
+    RemoteHighScoresData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RemoteHighScoresData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RemoteHighScoresData__new_0__p;
+PROCEDURE RemoteHighScoresData__s_getInstance_0__p*(): Object;
+BEGIN
+    RemoteHighScoresData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN RemoteHighScoresData__sget_SINGLETON();
+    RETURN NIL;
+END RemoteHighScoresData__s_getInstance_0__p;
+

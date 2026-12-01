@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.bounds.event*)
+
+(*jinterface BoundsChangeEventListener extends EventListenerInterface*)
+(*jabstract BoundsChangeEventListener m_onBoundsChangeEvent_1__pO_rV*)
+VAR
+  BoundsChangeEventListener__sinit: BOOLEAN;
+PROCEDURE BoundsChangeEventListener__clinit*();
+BEGIN
+    IF BoundsChangeEventListener__sinit THEN RETURN END;
+    BoundsChangeEventListener__sinit := TRUE;
+END BoundsChangeEventListener__clinit;
+

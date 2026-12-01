@@ -1,0 +1,247 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.loader*)
+
+(*jclass AbeFactory extends Object*)
+TYPE
+  AbeFactory* = POINTER TO AbeFactoryDesc;
+  AbeFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_useCustomLoader*: BOOLEAN;
+  END;
+VAR
+  AbeFactory__sinit: BOOLEAN;
+  AbeFactory__sv_instance*: Object;
+PROCEDURE AbeFactory__sget_instance*(): Object; BEGIN AbeFactory__clinit(); RETURN AbeFactory__sv_instance END AbeFactory__sget_instance;
+PROCEDURE AbeFactory__sset_instance*(v: Object): Object; BEGIN AbeFactory__clinit(); AbeFactory__sv_instance := v; RETURN v END AbeFactory__sset_instance;
+PROCEDURE AbeFactory__clinit*();
+BEGIN
+    IF AbeFactory__sinit THEN RETURN END;
+    AbeFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AbeFactory__sv_instance := AbeFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbeFactory__clinit;
+PROCEDURE AbeFactory__initFields*(this: AbeFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_useCustomLoader := FALSE;
+END AbeFactory__initFields;
+PROCEDURE AbeFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    AbeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbeFactory__sget_instance();
+    RETURN NIL;
+END AbeFactory__s_getInstance_0__p;
+PROCEDURE AbeFactory__init_0__p*(this: AbeFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbeFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AbeFactory__init_0__p;
+PROCEDURE AbeFactory__new_0__p*(): Object;
+  VAR this: AbeFactory;
+BEGIN
+    AbeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbeFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbeFactory__new_0__p;
+PROCEDURE (VAR this: AbeFactoryDesc) m_getInstance_2__pOT_rO*(l_abeClientInformation: Object; l_className: Object): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69718: Object;
+    jexc_N69718: Object;
+    jtbrk_N69718: BOOLEAN;
+    jtcont_N69718: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N69718();
+  BEGIN
+            jretv := jm_newInstance_0__h__cClass(AbeFactory__u_getClass_2__hOT(this.jself, l_abeClientInformation, l_className)); jret := TRUE; RETURN;
+  END jtry_N69718;
+BEGIN
+        jtbrk_N69718 := FALSE; jtcont_N69718 := FALSE;
+        jtry_N69718(); jres_N69718 := jr_takeExc();
+        IF jres_N69718 # NIL THEN
+            jexc_N69718 := jr_excObj(jres_N69718);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_LicensingException(jexc_N69718) THEN
+                l_e := jexc_N69718;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Failure for: "), l_className), this.jself, jr_str("getInstance(classname)"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF jisa_Exception(jexc_N69718) THEN
+                l_e := jexc_N69718;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Failure for: "), l_className), this.jself, jr_str("getInstance(classname)"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N69718);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_2__pOT_rO;
+PROCEDURE (VAR this: AbeFactoryDesc) m_getInstance_4__pOTAOAO_rO*(l_abeClientInformation: Object; l_className: Object; l_classes: JObjArray; l_params: JObjArray): Object, EXTENSIBLE;
+  VAR
+    l_constructor: Object;
+    l_parent: Object;
+    l_myClass: Object;
+    l_loader: Object;
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N70219: Object;
+    jexc_N70219: Object;
+    jtbrk_N70219: BOOLEAN;
+    jtcont_N70219: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N70219();
+  BEGIN
+            l_parent := WebappClassLoaderInfo__s_getLoader_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF this.f_useCustomLoader THEN
+                l_loader := AbeClassLoader__new_2__hOT(l_parent, jm_getKey_2__hOT__cAbKeys(AbKeys__s_getInstance_0__h(), l_abeClientInformation, l_className));
+                IF jr_exc # NIL THEN RETURN END;
+                l_myClass := jm_loadClass_1__hT__cClassLoader(l_loader, l_className);
+                IF jr_exc # NIL THEN RETURN END;
+                l_constructor := jm_getConstructor_1__hAO__cClass(l_myClass, l_classes);
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := jm_newInstance_1__hAO__cConstructor(l_constructor, l_params); jret := TRUE; RETURN;
+            ELSE
+                l_myClass := jm_loadClass_1__hT__cClassLoader(l_parent, l_className);
+                IF jr_exc # NIL THEN RETURN END;
+                l_constructor := jm_getConstructor_1__hAO__cClass(l_myClass, l_classes);
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := jm_newInstance_1__hAO__cConstructor(l_constructor, l_params); jret := TRUE; RETURN;
+            END;
+  END jtry_N70219;
+BEGIN
+        l_constructor := NIL;
+        jtbrk_N70219 := FALSE; jtcont_N70219 := FALSE;
+        jtry_N70219(); jres_N70219 := jr_takeExc();
+        IF jres_N70219 # NIL THEN
+            jexc_N70219 := jr_excObj(jres_N70219);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_LicensingException(jexc_N70219) THEN
+                l_e := jexc_N70219;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                l_stringBuffer := StringMaker__new_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Failure for: "));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, l_className);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, ConstructorUtil__s_view_2__hOT(l_constructor, jgetf_NEW_LINE__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(l_stringBuffer), this.jself, jr_str("getInstance(className,params)"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF jisa_Exception(jexc_N70219) THEN
+                l_e := jexc_N70219;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                l_stringBuffer := StringMaker__new_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Failure for: "));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, l_className);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, ConstructorUtil__s_view_2__hOT(l_constructor, jgetf_NEW_LINE__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(l_stringBuffer), this.jself, jr_str("getInstance(className,params)"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N70219);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_4__pOTAOAO_rO;
+PROCEDURE (VAR this: AbeFactoryDesc) m_getClass_2__pOT_rO*(l_abeClientInformation: Object; l_className: Object): Object, EXTENSIBLE;
+  VAR
+    l_parent: Object;
+    l_c: Object;
+    l_loader: Object;
+    l_e: Object;
+    jres_N71546: Object;
+    jexc_N71546: Object;
+    jtbrk_N71546: BOOLEAN;
+    jtcont_N71546: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71546();
+  BEGIN
+            l_parent := WebappClassLoaderInfo__s_getLoader_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF this.f_useCustomLoader THEN
+                l_loader := AbeClassLoader__new_2__hOT(l_parent, jm_getKey_2__hOT__cAbKeys(AbKeys__s_getInstance_0__h(), l_abeClientInformation, l_className));
+                IF jr_exc # NIL THEN RETURN END;
+                l_c := jm_loadClass_1__hT__cClassLoader(l_loader, l_className);
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := l_c; jret := TRUE; RETURN;
+            ELSE
+                l_c := jm_loadClass_1__hT__cClassLoader(l_parent, l_className);
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := l_c; jret := TRUE; RETURN;
+            END;
+  END jtry_N71546;
+BEGIN
+        jtbrk_N71546 := FALSE; jtcont_N71546 := FALSE;
+        jtry_N71546(); jres_N71546 := jr_takeExc();
+        IF jres_N71546 # NIL THEN
+            jexc_N71546 := jr_excObj(jres_N71546);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_LicensingException(jexc_N71546) THEN
+                l_e := jexc_N71546;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Failure for: "), l_className), this.jself, jr_str("getClass(className)"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF jisa_Exception(jexc_N71546) THEN
+                l_e := jexc_N71546;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Failure for: "), l_className), this.jself, jr_str("getClass(className)"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N71546);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getClass_2__pOT_rO;
+

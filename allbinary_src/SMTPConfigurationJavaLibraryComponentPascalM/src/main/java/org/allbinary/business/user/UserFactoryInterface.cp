@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user*)
+
+(*jinterface UserFactoryInterface extends Serializable*)
+(*jabstract UserFactoryInterface m_getInstance_1__pO_rO*)
+VAR
+  UserFactoryInterface__sinit: BOOLEAN;
+PROCEDURE UserFactoryInterface__clinit*();
+BEGIN
+    IF UserFactoryInterface__sinit THEN RETURN END;
+    UserFactoryInterface__sinit := TRUE;
+END UserFactoryInterface__clinit;
+

@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category.store.theme*)
+
+(*jclass StoreThemeCategoryValidationView extends StoreThemeCategoryView implements ValidationInterface*)
+TYPE
+  StoreThemeCategoryValidationView* = POINTER TO StoreThemeCategoryValidationViewDesc;
+  StoreThemeCategoryValidationViewDesc* = EXTENSIBLE RECORD (StoreThemeCategoryViewDesc)
+  END;
+VAR
+  StoreThemeCategoryValidationView__sinit: BOOLEAN;
+PROCEDURE StoreThemeCategoryValidationView__clinit*();
+BEGIN
+    IF StoreThemeCategoryValidationView__sinit THEN RETURN END;
+    StoreThemeCategoryValidationView__sinit := TRUE;
+    StoreThemeCategoryView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreThemeCategoryValidationView__clinit;
+PROCEDURE StoreThemeCategoryValidationView__initFields*(this: StoreThemeCategoryValidationView);
+BEGIN
+END StoreThemeCategoryValidationView__initFields;
+PROCEDURE StoreThemeCategoryValidationView__init_1__pO*(this: StoreThemeCategoryValidationView; l_categoryInterface: Object);
+BEGIN
+        StoreThemeCategoryView__init_1__hO(this, jcast_StoreThemeCategoryInterface(l_categoryInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        StoreThemeCategoryValidationView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END StoreThemeCategoryValidationView__init_1__pO;
+PROCEDURE StoreThemeCategoryValidationView__new_1__pO*(l_categoryInterface: Object): Object;
+  VAR this: StoreThemeCategoryValidationView;
+BEGIN
+    StoreThemeCategoryValidationView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreThemeCategoryValidationView__init_1__pO(this, l_categoryInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreThemeCategoryValidationView__new_1__pO;
+PROCEDURE (VAR this: StoreThemeCategoryValidationViewDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN TRUE;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: StoreThemeCategoryValidationViewDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: StoreThemeCategoryValidationViewDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+PROCEDURE (VAR this: StoreThemeCategoryValidationViewDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_str("Error");
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+

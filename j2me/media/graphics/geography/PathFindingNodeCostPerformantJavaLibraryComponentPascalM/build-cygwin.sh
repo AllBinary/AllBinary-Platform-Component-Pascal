@@ -1,0 +1,153 @@
+#!/usr/bin/env bash
+
+# Compiles the Component Pascal files the Component Pascal converter generated (ComponentPascalFromJavaParserConverter:
+# the Oberon-2 converter's records with type bound procedures made Component Pascal by ComponentPascalDialect).
+# Component Pascal does not allow cyclic imports and Java classes use each other in cycles, so the hand written and
+# converted runtime, the Component Pascal sources of the dependencies (META-INF/componentpascal/src of their jars) and
+# this project are joined into one module jprogram.cp by ComponentPascalProgramGenerator (Oberon2ProgramGenerator and
+# OberonProgramGenerator underneath: it resolves the calls by the kinds of their arguments, binds every method to the
+# root record Object and writes the accessors and type tests). Ofront+ (-C88: Component Pascal, 64 bit) checks it and
+# translates it to C, which gcc compiles to an object file (no executable is linked). Ofront+ prints "err <n>" lines
+# and exits 1 on an error. A class, method or field the program does not have fails the module (Oberon missing class /
+# unresolved / ambiguous).
+# This project's sources are written to <output>/src.
+# Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
+# OFRONT_HOME (default C:/ofrontplus/Target/Win64): the symbol files and C headers; GCC: the C compiler (default the
+# MinGW gcc 13.2 of C:/AIOGnuCOBOL/mingw64/bin).
+
+set -uo pipefail
+
+export PATH="/usr/local/bin:/usr/bin:/bin:$PATH"
+export LC_ALL=C
+
+source_dir="$(cygpath -u "$1")"
+output_dir="$(cygpath -u "$2")"
+object_dir="$(cygpath -u "$3")"
+dependency_dir="$(cygpath -u "$4")"
+runtime_dir="$(cygpath -u "$5")"
+compiler="$(cygpath -u "$6")"
+read -r -a compiler_flags <<< "${7:-}"
+artifact="$8"
+fail_on_error="${9:-true}"
+generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/componentpascal/ComponentPascalProgramGenerator.java"
+
+if [ ! -d "$source_dir" ]; then
+    echo "No Component Pascal sources: $source_dir"
+    exit 0
+fi
+
+rm -rf "$output_dir" "$object_dir"
+tree="$object_dir/tree"
+mkdir -p "$output_dir/src" "$output_dir/modules/$artifact" "$tree"
+cp -R "$source_dir/." "$output_dir/src/"
+# The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
+# have (a platform variant and its No*/Null*/None* stub) is only told apart there
+cp -R "$source_dir/." "$output_dir/modules/$artifact/"
+(cd "$runtime_dir" && find . -name '*.cp' | while read -r f; do mkdir -p "$tree/runtime/$(dirname "$f")"; cp "$f" "$tree/runtime/$f"; done)
+if [ -d "$dependency_dir/src" ]; then
+    mkdir -p "$tree/project"
+    cp -R "$dependency_dir/src/." "$tree/project/"
+fi
+# A file more dependency modules have: the one of a module that is not a No*/Null*/None* stub, else the one with more
+# procedures (a superset satisfies code written against the smaller one), as for Goose and Modula-2
+if [ -d "$dependency_dir/modules" ]; then
+    perl -e '
+        use strict;
+        my ($modules, $target) = @ARGV;
+        my %candidates;
+        opendir(my $dir, $modules) or exit 0;
+        my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
+        closedir($dir);
+        for my $module (@names) {
+            my @stack = ("");
+            while (@stack) {
+                my $relative = shift @stack;
+                my $path = $relative eq "" ? "$modules/$module" : "$modules/$module/$relative";
+                if (-d $path) {
+                    opendir(my $sub, $path) or next;
+                    push @stack, map { $relative eq "" ? $_ : "$relative/$_" } grep { !/^\./ } readdir($sub);
+                    closedir($sub);
+                } elsif ($relative =~ /\.cp$/) {
+                    push @{$candidates{$relative}}, $module;
+                }
+            }
+        }
+        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        sub members {
+            my ($file) = @_;
+            open(my $in, "<", $file) or return 0;
+            my $count = 0;
+            while (my $line = <$in>) { $count++ if $line =~ /^PROCEDURE /; }
+            close($in);
+            return $count;
+        }
+        for my $relative (sort keys %candidates) {
+            my @list = @{$candidates{$relative}};
+            next if @list < 2;
+            my $best = $list[0];
+            for my $module (@list[1..$#list]) {
+                my ($a, $b) = (stub($best), stub($module));
+                if ($a != $b) {
+                    $best = $module if $a;
+                } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
+                    $best = $module;
+                }
+            }
+            print "Component Pascal duplicate file $relative: using $best (of @list)\n";
+            system("cp", "$modules/$best/$relative", "$target/$relative");
+        }
+    ' "$dependency_dir/modules" "$tree/project"
+fi
+mkdir -p "$tree/project"
+cp -R "$source_dir/." "$tree/project/"
+echo "Component Pascal files: $(find "$source_dir" -type f -name '*.cp' | wc -l)"
+
+# A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
+# short temporary copy of the tree
+short_tree="$(mktemp -d /tmp/cpXXXXXX)"
+trap 'rm -rf "$short_tree"' EXIT
+cp -R "$tree/." "$short_tree/"
+cd "$short_tree" || exit 1
+generated="$(java -Xss64m "$generator" . jprogram.cp)" || { echo "$generated"; exit 1; }
+echo "$generated"
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^\(\*j(class|interface) [A-Za-z0-9_]+" -r --include='*.cp' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+cp jprogram.cp "$object_dir/"
+errors="$(echo "$generated" | grep -c -E '^Oberon (missing class|unresolved|ambiguous):')"
+
+ofront_home="$(cygpath -u "${OFRONT_HOME:-C:/ofrontplus/Target/Win64}")"
+ofront_home_w="$(cygpath -w "$ofront_home")"
+gcc_exe="$(cygpath -u "${GCC:-C:/AIOGnuCOBOL/mingw64/bin/gcc.exe}")"
+mkdir -p c
+cp jprogram.cp c/
+(cd c && OBERON=".;$ofront_home_w\Lib\Sym;$ofront_home_w\Sym" "$compiler" "${compiler_flags[@]}" jprogram.cp < /dev/null > ../ofront.log 2>&1)
+ofront_exit=$?
+cp ofront.log "$object_dir/"
+compile_errors="$(grep -c -E '^ +[0-9]+:[0-9]+ +err ' ofront.log)"
+if [ "$ofront_exit" != "0" ] || [ "$compile_errors" != "0" ] || [ ! -f c/jprogram.c ]; then
+    grep -E ' err ' ofront.log | head -100 | while read -r position rest; do
+        line="${position%%:*}"
+        echo "jprogram.cp $position $rest: $(sed -n "${line}p" jprogram.cp | cut -c1-200)"
+    done
+    echo "Component Pascal Ofront+ errors: $compile_errors (exit $ofront_exit, jprogram.c $( [ -f c/jprogram.c ] && echo written || echo missing))"
+    errors=$((errors + compile_errors + 1))
+else
+    echo "Component Pascal Ofront+: jprogram.cp translated, $(wc -l < jprogram.cp) lines"
+    # The C of the program compiled to an object file (no executable)
+    if (cd c && "$gcc_exe" -w -fwrapv -c -I "$(cygpath -w "$ofront_home/../../Mod/Lib")" -I "$(cygpath -w "$ofront_home/Lib/Obj")" jprogram.c -o jprogram.o) > gcc.log 2>&1 && cp c/jprogram.o "$object_dir/"; then
+        echo "Component Pascal C compiled: jprogram.o"
+    else
+        head -40 gcc.log
+        errors=$((errors + 1))
+    fi
+fi
+if [ "$errors" = "0" ]; then
+    echo "Component Pascal compiled: $artifact"
+    exit 0
+fi
+echo "Component Pascal errors: $errors"
+echo "Component Pascal build failed: $artifact" >&2
+if [ "$fail_on_error" = "true" ]; then
+    exit 1
+fi
+exit 0

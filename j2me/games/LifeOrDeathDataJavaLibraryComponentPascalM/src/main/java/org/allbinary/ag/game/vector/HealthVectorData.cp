@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.ag.game.vector*)
+
+(*jclass HealthVectorData extends Object*)
+TYPE
+  HealthVectorData* = POINTER TO HealthVectorDataDesc;
+  HealthVectorDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  HealthVectorData__sinit: BOOLEAN;
+  HealthVectorData__sv_points*: JObjArray;
+PROCEDURE HealthVectorData__sget_points*(): JObjArray; BEGIN HealthVectorData__clinit(); RETURN HealthVectorData__sv_points END HealthVectorData__sget_points;
+PROCEDURE HealthVectorData__sset_points*(v: JObjArray): JObjArray; BEGIN HealthVectorData__clinit(); HealthVectorData__sv_points := v; RETURN v END HealthVectorData__sset_points;
+PROCEDURE HealthVectorData__clinit*();
+BEGIN
+    IF HealthVectorData__sinit THEN RETURN END;
+    HealthVectorData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HealthVectorData__sv_points := jr_putObj(jr_newObjArray(1), 0, jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(21), 0, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 2), 1, 1)), 1, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 3), 1, 2)), 2, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 3), 1, 2)), 3, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 4), 1, 1)), 4, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 4), 1, 1)), 5, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 5), 1, 1)), 6, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 5), 1, 1)), 7, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 2)), 8, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 2)), 9, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 3)), 10, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 3)), 11, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 3), 1, 6)), 12, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 3), 1, 6)), 13, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 0), 1, 3)), 14, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 0), 1, 3)), 15, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 0), 1, 2)), 16, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 0), 1, 2)), 17, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1), 1, 1)), 18, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1), 1, 1)), 19, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 2), 1, 1)), 20, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)));
+    IF jr_exc # NIL THEN RETURN END;
+END HealthVectorData__clinit;
+PROCEDURE HealthVectorData__initFields*(this: HealthVectorData);
+BEGIN
+END HealthVectorData__initFields;
+PROCEDURE HealthVectorData__init_0__p*(this: HealthVectorData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HealthVectorData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HealthVectorData__init_0__p;
+PROCEDURE HealthVectorData__new_0__p*(): Object;
+  VAR this: HealthVectorData;
+BEGIN
+    HealthVectorData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HealthVectorData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HealthVectorData__new_0__p;
+

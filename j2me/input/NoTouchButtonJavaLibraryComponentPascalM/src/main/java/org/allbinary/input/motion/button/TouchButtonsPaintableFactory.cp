@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.button*)
+
+(*jclass TouchButtonsPaintableFactory extends Object*)
+TYPE
+  TouchButtonsPaintableFactory* = POINTER TO TouchButtonsPaintableFactoryDesc;
+  TouchButtonsPaintableFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TouchButtonsPaintableFactory__sinit: BOOLEAN;
+PROCEDURE TouchButtonsPaintableFactory__clinit*();
+BEGIN
+    IF TouchButtonsPaintableFactory__sinit THEN RETURN END;
+    TouchButtonsPaintableFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonsPaintableFactory__clinit;
+PROCEDURE TouchButtonsPaintableFactory__initFields*(this: TouchButtonsPaintableFactory);
+BEGIN
+END TouchButtonsPaintableFactory__initFields;
+PROCEDURE TouchButtonsPaintableFactory__init_0__p*(this: TouchButtonsPaintableFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonsPaintableFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonsPaintableFactory__init_0__p;
+PROCEDURE TouchButtonsPaintableFactory__new_0__p*(): Object;
+  VAR this: TouchButtonsPaintableFactory;
+BEGIN
+    TouchButtonsPaintableFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonsPaintableFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonsPaintableFactory__new_0__p;
+PROCEDURE TouchButtonsPaintableFactory__s_getInstance_1__pO*(l_basicColor: Object): Object;
+BEGIN
+    TouchButtonsPaintableFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN Paintable__new_0__h();
+    RETURN NIL;
+END TouchButtonsPaintableFactory__s_getInstance_1__pO;
+

@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.inventory.item.downloads*)
+
+(*jinterface DownloadItemsEntityInterface extends BasicDataTableInterface*)
+(*jabstract DownloadItemsEntityInterface m_delete_1__pT_rV*)
+(*jabstract DownloadItemsEntityInterface m_insert_1__pO_rV*)
+(*jabstract DownloadItemsEntityInterface m_update_1__pO_rV*)
+VAR
+  DownloadItemsEntityInterface__sinit: BOOLEAN;
+PROCEDURE DownloadItemsEntityInterface__clinit*();
+BEGIN
+    IF DownloadItemsEntityInterface__sinit THEN RETURN END;
+    DownloadItemsEntityInterface__sinit := TRUE;
+END DownloadItemsEntityInterface__clinit;
+

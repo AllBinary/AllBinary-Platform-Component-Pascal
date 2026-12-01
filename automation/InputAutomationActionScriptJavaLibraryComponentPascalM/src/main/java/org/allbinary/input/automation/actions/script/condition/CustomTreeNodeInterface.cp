@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition*)
+
+(*jinterface CustomTreeNodeInterface extends MutableTreeNode*)
+(*jabstract CustomTreeNodeInterface m_getJPopupMenu_0__p_rO*)
+VAR
+  CustomTreeNodeInterface__sinit: BOOLEAN;
+PROCEDURE CustomTreeNodeInterface__clinit*();
+BEGIN
+    IF CustomTreeNodeInterface__sinit THEN RETURN END;
+    CustomTreeNodeInterface__sinit := TRUE;
+END CustomTreeNodeInterface__clinit;
+

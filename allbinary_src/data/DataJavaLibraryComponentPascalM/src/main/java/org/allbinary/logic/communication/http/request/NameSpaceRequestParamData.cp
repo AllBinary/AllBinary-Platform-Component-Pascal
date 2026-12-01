@@ -1,0 +1,68 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jclass NameSpaceRequestParamData extends Object*)
+TYPE
+  NameSpaceRequestParamData* = POINTER TO NameSpaceRequestParamDataDesc;
+  NameSpaceRequestParamDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  NameSpaceRequestParamData__sinit: BOOLEAN;
+  NameSpaceRequestParamData__sv_NAME*: Object;
+  NameSpaceRequestParamData__sv_VALUE*: Object;
+  NameSpaceRequestParamData__sv_PROPERTIES*: Object;
+  NameSpaceRequestParamData__sv_SEP*: Object;
+  NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR*: Object;
+  NameSpaceRequestParamData__sv_DOCUMENT*: Object;
+PROCEDURE NameSpaceRequestParamData__sget_NAME*(): Object; BEGIN NameSpaceRequestParamData__clinit(); RETURN NameSpaceRequestParamData__sv_NAME END NameSpaceRequestParamData__sget_NAME;
+PROCEDURE NameSpaceRequestParamData__sset_NAME*(v: Object): Object; BEGIN NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_NAME := v; RETURN v END NameSpaceRequestParamData__sset_NAME;
+PROCEDURE NameSpaceRequestParamData__sget_VALUE*(): Object; BEGIN NameSpaceRequestParamData__clinit(); RETURN NameSpaceRequestParamData__sv_VALUE END NameSpaceRequestParamData__sget_VALUE;
+PROCEDURE NameSpaceRequestParamData__sset_VALUE*(v: Object): Object; BEGIN NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_VALUE := v; RETURN v END NameSpaceRequestParamData__sset_VALUE;
+PROCEDURE NameSpaceRequestParamData__sget_PROPERTIES*(): Object; BEGIN NameSpaceRequestParamData__clinit(); RETURN NameSpaceRequestParamData__sv_PROPERTIES END NameSpaceRequestParamData__sget_PROPERTIES;
+PROCEDURE NameSpaceRequestParamData__sset_PROPERTIES*(v: Object): Object; BEGIN NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_PROPERTIES := v; RETURN v END NameSpaceRequestParamData__sset_PROPERTIES;
+PROCEDURE NameSpaceRequestParamData__sget_SEP*(): Object; BEGIN NameSpaceRequestParamData__clinit(); RETURN NameSpaceRequestParamData__sv_SEP END NameSpaceRequestParamData__sget_SEP;
+PROCEDURE NameSpaceRequestParamData__sset_SEP*(v: Object): Object; BEGIN NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_SEP := v; RETURN v END NameSpaceRequestParamData__sset_SEP;
+PROCEDURE NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR*(): Object; BEGIN NameSpaceRequestParamData__clinit(); RETURN NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR END NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR;
+PROCEDURE NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR*(v: Object): Object; BEGIN NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR := v; RETURN v END NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR;
+PROCEDURE NameSpaceRequestParamData__sget_DOCUMENT*(): Object; BEGIN NameSpaceRequestParamData__clinit(); RETURN NameSpaceRequestParamData__sv_DOCUMENT END NameSpaceRequestParamData__sget_DOCUMENT;
+PROCEDURE NameSpaceRequestParamData__sset_DOCUMENT*(v: Object): Object; BEGIN NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_DOCUMENT := v; RETURN v END NameSpaceRequestParamData__sset_DOCUMENT;
+PROCEDURE NameSpaceRequestParamData__clinit*();
+BEGIN
+    IF NameSpaceRequestParamData__sinit THEN RETURN END;
+    NameSpaceRequestParamData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__sv_NAME := jr_str("NAMESPACE_REQUESTDATA_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__sv_VALUE := jr_str("INPUT_VALUE");
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__sv_PROPERTIES := jr_str("_PROPERTIES_");
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__sv_SEP := jr_str("_DOT_");
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR := jr_str("_PROPDOT_");
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__sv_DOCUMENT := jr_str("NAMESPACE_REQUESTDATA_DOCUMENT");
+    IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParamData__clinit;
+PROCEDURE NameSpaceRequestParamData__initFields*(this: NameSpaceRequestParamData);
+BEGIN
+END NameSpaceRequestParamData__initFields;
+PROCEDURE NameSpaceRequestParamData__init_0__p*(this: NameSpaceRequestParamData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NameSpaceRequestParamData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParamData__init_0__p;
+PROCEDURE NameSpaceRequestParamData__new_0__p*(): Object;
+  VAR this: NameSpaceRequestParamData;
+BEGIN
+    NameSpaceRequestParamData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NameSpaceRequestParamData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NameSpaceRequestParamData__new_0__p;
+

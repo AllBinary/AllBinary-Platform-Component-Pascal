@@ -1,0 +1,142 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.generic.address.shipping*)
+
+(*jclass ShippingAddressView extends HttpStoreComponentView implements DomNodeInterface*)
+TYPE
+  ShippingAddressView* = POINTER TO ShippingAddressViewDesc;
+  ShippingAddressViewDesc* = EXTENSIBLE RECORD (HttpStoreComponentViewDesc)
+    f_logUtil*: Object;
+    f_request*: Object;
+    f_streetAddress*: Object;
+  END;
+VAR
+  ShippingAddressView__sinit: BOOLEAN;
+PROCEDURE ShippingAddressView__clinit*();
+BEGIN
+    IF ShippingAddressView__sinit THEN RETURN END;
+    ShippingAddressView__sinit := TRUE;
+    HttpStoreComponentView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ShippingAddressView__clinit;
+PROCEDURE ShippingAddressView__initFields*(this: ShippingAddressView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ShippingAddressView__initFields;
+PROCEDURE ShippingAddressView__init_1__pO*(this: ShippingAddressView; l_transformInfoInterface: Object);
+  VAR
+    l_httpTransformInfoInterface: Object;
+BEGIN
+        HttpStoreComponentView__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        ShippingAddressView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        l_httpTransformInfoInterface := jcast_TransformInfoHttpInterface(ShippingAddressView__u_getTransformInfoInterface_0__h(this));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_request := jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(jm_getPageContext_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface)));
+        IF jr_exc # NIL THEN RETURN END;
+END ShippingAddressView__init_1__pO;
+PROCEDURE ShippingAddressView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: ShippingAddressView;
+BEGIN
+    ShippingAddressView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ShippingAddressView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ShippingAddressView__new_1__pO;
+PROCEDURE (VAR this: ShippingAddressViewDesc) m_getRequest_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_request;
+    RETURN NIL;
+END m_getRequest_0__p_rO;
+PROCEDURE (VAR this: ShippingAddressViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_formNode: Object;
+    l_e: Object;
+    jres_N72551: Object;
+    jexc_N72551: Object;
+    jtbrk_N72551: BOOLEAN;
+    jtcont_N72551: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72551();
+  BEGIN
+            l_formNode := jm_createElement_1__hT__cDocument(l_document, StreetAddressData__sget_FORM());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_formNode, jm_toXmlNode_1__hO__cStreetAddress(this.f_streetAddress, l_document));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_formNode; jret := TRUE; RETURN;
+  END jtry_N72551;
+BEGIN
+        jtbrk_N72551 := FALSE; jtcont_N72551 := FALSE;
+        jtry_N72551(); jres_N72551 := jr_takeExc();
+        IF jres_N72551 # NIL THEN
+            jexc_N72551 := jr_excObj(jres_N72551);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72551) THEN
+                l_e := jexc_N72551;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N72551);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+PROCEDURE (VAR this: ShippingAddressViewDesc) m_addDomNodeInterfaces_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        ShippingAddressView__u_addDomNodeInterface_1__hO(this.jself, jcast_DomNodeInterface(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        ShippingAddressView__u_addDomNodeInterface_1__hO(this.jself, jcast_DomNodeInterface(StatesView__new_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+END m_addDomNodeInterfaces_0__p_rV;
+PROCEDURE (VAR this: ShippingAddressViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N73015: Object;
+    jexc_N73015: Object;
+    jtbrk_N73015: BOOLEAN;
+    jtcont_N73015: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N73015();
+  BEGIN
+            ShippingAddressView__u_addDomNodeInterfaces_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := ShippingAddressView__super_view_0__h(this.jself); jret := TRUE; RETURN;
+  END jtry_N73015;
+BEGIN
+        jtbrk_N73015 := FALSE; jtcont_N73015 := FALSE;
+        jtry_N73015(); jres_N73015 := jr_takeExc();
+        IF jres_N73015 # NIL THEN
+            jexc_N73015 := jr_excObj(jres_N73015);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N73015) THEN
+                l_e := jexc_N73015;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N73015);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_view_0__p_rT;
+

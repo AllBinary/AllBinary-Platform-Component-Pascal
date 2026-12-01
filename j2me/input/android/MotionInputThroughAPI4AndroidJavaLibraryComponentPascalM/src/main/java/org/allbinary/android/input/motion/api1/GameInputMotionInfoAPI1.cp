@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.input.motion.api1*)
+
+(*jclass GameInputMotionInfoAPI1 extends GameInputMotionInfo*)
+TYPE
+  GameInputMotionInfoAPI1* = POINTER TO GameInputMotionInfoAPI1Desc;
+  GameInputMotionInfoAPI1Desc* = EXTENSIBLE RECORD (GameInputMotionInfoDesc)
+  END;
+VAR
+  GameInputMotionInfoAPI1__sinit: BOOLEAN;
+  GameInputMotionInfoAPI1__sv_instance*: Object;
+PROCEDURE GameInputMotionInfoAPI1__sget_instance*(): Object; BEGIN GameInputMotionInfoAPI1__clinit(); RETURN GameInputMotionInfoAPI1__sv_instance END GameInputMotionInfoAPI1__sget_instance;
+PROCEDURE GameInputMotionInfoAPI1__sset_instance*(v: Object): Object; BEGIN GameInputMotionInfoAPI1__clinit(); GameInputMotionInfoAPI1__sv_instance := v; RETURN v END GameInputMotionInfoAPI1__sset_instance;
+PROCEDURE GameInputMotionInfoAPI1__clinit*();
+BEGIN
+    IF GameInputMotionInfoAPI1__sinit THEN RETURN END;
+    GameInputMotionInfoAPI1__sinit := TRUE;
+    GameInputMotionInfo__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameInputMotionInfoAPI1__sv_instance := GameInputMotionInfoAPI1__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameInputMotionInfoAPI1__clinit;
+PROCEDURE GameInputMotionInfoAPI1__initFields*(this: GameInputMotionInfoAPI1);
+BEGIN
+END GameInputMotionInfoAPI1__initFields;
+PROCEDURE GameInputMotionInfoAPI1__s_getInstance_0__p*(): Object;
+BEGIN
+    GameInputMotionInfoAPI1__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameInputMotionInfoAPI1__sget_instance();
+    RETURN NIL;
+END GameInputMotionInfoAPI1__s_getInstance_0__p;
+PROCEDURE GameInputMotionInfoAPI1__init_0__p*(this: GameInputMotionInfoAPI1);
+BEGIN
+        GameInputMotionInfo__init_2__hII(this, 4, 1);
+        IF jr_exc # NIL THEN RETURN END;
+        GameInputMotionInfoAPI1__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GameInputMotionInfoAPI1__init_0__p;
+PROCEDURE GameInputMotionInfoAPI1__new_0__p*(): Object;
+  VAR this: GameInputMotionInfoAPI1;
+BEGIN
+    GameInputMotionInfoAPI1__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameInputMotionInfoAPI1__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameInputMotionInfoAPI1__new_0__p;
+

@@ -1,0 +1,99 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai.sequence*)
+
+(*jclass SequenceAI extends ArrayAI*)
+TYPE
+  SequenceAI* = POINTER TO SequenceAIDesc;
+  SequenceAIDesc* = EXTENSIBLE RECORD (ArrayAIDesc)
+    f_index*: INTEGER;
+  END;
+VAR
+  SequenceAI__sinit: BOOLEAN;
+  SequenceAI__sv_SEQUENCE_AI*: Object;
+PROCEDURE SequenceAI__sget_SEQUENCE_AI*(): Object; BEGIN SequenceAI__clinit(); RETURN SequenceAI__sv_SEQUENCE_AI END SequenceAI__sget_SEQUENCE_AI;
+PROCEDURE SequenceAI__sset_SEQUENCE_AI*(v: Object): Object; BEGIN SequenceAI__clinit(); SequenceAI__sv_SEQUENCE_AI := v; RETURN v END SequenceAI__sset_SEQUENCE_AI;
+PROCEDURE SequenceAI__clinit*();
+BEGIN
+    IF SequenceAI__sinit THEN RETURN END;
+    SequenceAI__sinit := TRUE;
+    ArrayAI__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SequenceAI__sv_SEQUENCE_AI := jr_str("Sequence AI");
+    IF jr_exc # NIL THEN RETURN END;
+END SequenceAI__clinit;
+PROCEDURE SequenceAI__initFields*(this: SequenceAI);
+BEGIN
+END SequenceAI__initFields;
+PROCEDURE SequenceAI__init_3__pAOOO*(this: SequenceAI; l_artificialIntelligenceInterfaceArray: JObjArray; l_ownerLayerInterface: Object; l_gameInput: Object);
+BEGIN
+        ArrayAI__init_3__hAOOO(this, l_artificialIntelligenceInterfaceArray, l_ownerLayerInterface, l_gameInput);
+        IF jr_exc # NIL THEN RETURN END;
+        SequenceAI__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END SequenceAI__init_3__pAOOO;
+PROCEDURE SequenceAI__new_3__pAOOO*(l_artificialIntelligenceInterfaceArray: JObjArray; l_ownerLayerInterface: Object; l_gameInput: Object): Object;
+  VAR this: SequenceAI;
+BEGIN
+    SequenceAI__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SequenceAI__init_3__pAOOO(this, l_artificialIntelligenceInterfaceArray, l_ownerLayerInterface, l_gameInput);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SequenceAI__new_3__pAOOO;
+PROCEDURE (VAR this: SequenceAIDesc) m_processAI_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
+BEGIN
+        jm_processAI_1__hO(jr_elemObjArray(SequenceAI__u_getArtificialIntelligenceInterface_0__h(this.jself), this.f_index), l_allBinaryLayerManager);
+        IF jr_exc # NIL THEN RETURN END;
+END m_processAI_1__pO_rV;
+PROCEDURE (VAR this: SequenceAIDesc) m_next_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_artificialIntelligenceInterface: Object;
+    l_artificialIntelligenceTransitionInterface: Object;
+BEGIN
+        this.f_index := this.f_index + 1;
+        l_artificialIntelligenceInterface := SequenceAI__u_getSelectedArtificialIntelligenceInterface_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getId_0__h__cArtificialIntelligenceInterface(l_artificialIntelligenceInterface) = ArtificialIntelligence__sget_AI_ID()) THEN
+            l_artificialIntelligenceTransitionInterface := jcast_ArtificialIntelligenceTransitionInterface(l_artificialIntelligenceInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_transition_0__h__cArtificialIntelligenceTransitionInterface(l_artificialIntelligenceTransitionInterface);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_next_0__p_rV;
+PROCEDURE (VAR this: SequenceAIDesc) m_getIndex_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_index;
+    RETURN 0;
+END m_getIndex_0__p_rI;
+PROCEDURE (VAR this: SequenceAIDesc) m_setIndex_1__pI_rV*(l_index: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_index := l_index;
+END m_setIndex_1__pI_rV;
+PROCEDURE (VAR this: SequenceAIDesc) m_getSelectedArtificialIntelligenceInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_elemObjArray(SequenceAI__u_getArtificialIntelligenceInterface_0__h(this.jself), this.f_index);
+    RETURN NIL;
+END m_getSelectedArtificialIntelligenceInterface_0__p_rO;
+PROCEDURE (VAR this: SequenceAIDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN SequenceAI__sget_SEQUENCE_AI();
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: SequenceAIDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, SequenceAI__super_toString_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Selected AI: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), SequenceAI__u_getSelectedArtificialIntelligenceInterface_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

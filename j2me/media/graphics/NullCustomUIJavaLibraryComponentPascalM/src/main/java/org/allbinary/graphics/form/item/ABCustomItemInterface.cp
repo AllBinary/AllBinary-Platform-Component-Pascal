@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form.item*)
+
+(*jinterface ABCustomItemInterface*)
+(*jabstract ABCustomItemInterface m_getMinimumWidth_0__p_rI*)
+(*jabstract ABCustomItemInterface m_getMinimumHeight_0__p_rI*)
+(*jabstract ABCustomItemInterface m_getLabel_0__p_rT*)
+(*jabstract ABCustomItemInterface m_paintXY_3__pOII_rV*)
+(*jabstract ABCustomItemInterface m_paintUnselected_3__pOII_rV*)
+VAR
+  ABCustomItemInterface__sinit: BOOLEAN;
+PROCEDURE ABCustomItemInterface__clinit*();
+BEGIN
+    IF ABCustomItemInterface__sinit THEN RETURN END;
+    ABCustomItemInterface__sinit := TRUE;
+END ABCustomItemInterface__clinit;
+

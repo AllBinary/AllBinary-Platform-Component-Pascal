@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.collision*)
+
+(*jclass CollidableNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory*)
+TYPE
+  CollidableNeverCollideBehaviorFactory* = POINTER TO CollidableNeverCollideBehaviorFactoryDesc;
+  CollidableNeverCollideBehaviorFactoryDesc* = EXTENSIBLE RECORD (CollidableBaseBehaviorFactoryDesc)
+    f_instance*: Object;
+  END;
+VAR
+  CollidableNeverCollideBehaviorFactory__sinit: BOOLEAN;
+  CollidableNeverCollideBehaviorFactory__sv_instanceC*: Object;
+PROCEDURE CollidableNeverCollideBehaviorFactory__sget_instanceC*(): Object; BEGIN CollidableNeverCollideBehaviorFactory__clinit(); RETURN CollidableNeverCollideBehaviorFactory__sv_instanceC END CollidableNeverCollideBehaviorFactory__sget_instanceC;
+PROCEDURE CollidableNeverCollideBehaviorFactory__sset_instanceC*(v: Object): Object; BEGIN CollidableNeverCollideBehaviorFactory__clinit(); CollidableNeverCollideBehaviorFactory__sv_instanceC := v; RETURN v END CollidableNeverCollideBehaviorFactory__sset_instanceC;
+PROCEDURE CollidableNeverCollideBehaviorFactory__clinit*();
+BEGIN
+    IF CollidableNeverCollideBehaviorFactory__sinit THEN RETURN END;
+    CollidableNeverCollideBehaviorFactory__sinit := TRUE;
+    CollidableBaseBehaviorFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CollidableNeverCollideBehaviorFactory__sv_instanceC := CollidableNeverCollideBehaviorFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CollidableNeverCollideBehaviorFactory__clinit;
+PROCEDURE CollidableNeverCollideBehaviorFactory__initFields*(this: CollidableNeverCollideBehaviorFactory);
+BEGIN
+    this.f_instance := CollidableNeverCollideBehavior__new_1__hZ(FALSE);
+    IF jr_exc # NIL THEN RETURN END;
+END CollidableNeverCollideBehaviorFactory__initFields;
+PROCEDURE CollidableNeverCollideBehaviorFactory__init_0__p*(this: CollidableNeverCollideBehaviorFactory);
+BEGIN
+    CollidableBaseBehaviorFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CollidableNeverCollideBehaviorFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CollidableNeverCollideBehaviorFactory__init_0__p;
+PROCEDURE CollidableNeverCollideBehaviorFactory__new_0__p*(): Object;
+  VAR this: CollidableNeverCollideBehaviorFactory;
+BEGIN
+    CollidableNeverCollideBehaviorFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CollidableNeverCollideBehaviorFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CollidableNeverCollideBehaviorFactory__new_0__p;
+PROCEDURE CollidableNeverCollideBehaviorFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    CollidableNeverCollideBehaviorFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CollidableNeverCollideBehaviorFactory__sget_instanceC();
+    RETURN NIL;
+END CollidableNeverCollideBehaviorFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: CollidableNeverCollideBehaviorFactoryDesc) m_createBehavior_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_instance;
+    RETURN NIL;
+END m_createBehavior_0__p_rO;
+

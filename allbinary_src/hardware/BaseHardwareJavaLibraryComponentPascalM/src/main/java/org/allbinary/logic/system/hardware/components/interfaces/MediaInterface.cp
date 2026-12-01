@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface MediaInterface*)
+VAR
+  MediaInterface__sinit: BOOLEAN;
+PROCEDURE MediaInterface__clinit*();
+BEGIN
+    IF MediaInterface__sinit THEN RETURN END;
+    MediaInterface__sinit := TRUE;
+END MediaInterface__clinit;
+

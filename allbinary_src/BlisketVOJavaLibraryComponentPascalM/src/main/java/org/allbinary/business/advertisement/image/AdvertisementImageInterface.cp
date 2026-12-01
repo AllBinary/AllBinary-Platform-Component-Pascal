@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.image*)
+
+(*jinterface AdvertisementImageInterface*)
+(*jabstract AdvertisementImageInterface m_getFileName_0__p_rT*)
+(*jabstract AdvertisementImageInterface m_getUrl_0__p_rT*)
+(*jabstract AdvertisementImageInterface m_getTwoDimensionalConstraint_0__p_rO*)
+VAR
+  AdvertisementImageInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementImageInterface__clinit*();
+BEGIN
+    IF AdvertisementImageInterface__sinit THEN RETURN END;
+    AdvertisementImageInterface__sinit := TRUE;
+END AdvertisementImageInterface__clinit;
+

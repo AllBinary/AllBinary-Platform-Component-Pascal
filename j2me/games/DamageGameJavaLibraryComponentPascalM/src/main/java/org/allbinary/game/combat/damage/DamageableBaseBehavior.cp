@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.damage*)
+
+(*jclass DamageableBaseBehavior extends Object implements DamageableInterface*)
+TYPE
+  DamageableBaseBehavior* = POINTER TO DamageableBaseBehaviorDesc;
+  DamageableBaseBehaviorDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  DamageableBaseBehavior__sinit: BOOLEAN;
+  DamageableBaseBehavior__sv_instance*: Object;
+PROCEDURE DamageableBaseBehavior__sget_instance*(): Object; BEGIN DamageableBaseBehavior__clinit(); RETURN DamageableBaseBehavior__sv_instance END DamageableBaseBehavior__sget_instance;
+PROCEDURE DamageableBaseBehavior__sset_instance*(v: Object): Object; BEGIN DamageableBaseBehavior__clinit(); DamageableBaseBehavior__sv_instance := v; RETURN v END DamageableBaseBehavior__sset_instance;
+PROCEDURE DamageableBaseBehavior__clinit*();
+BEGIN
+    IF DamageableBaseBehavior__sinit THEN RETURN END;
+    DamageableBaseBehavior__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DamageableBaseBehavior__sv_instance := DamageableBaseBehavior__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END DamageableBaseBehavior__clinit;
+PROCEDURE DamageableBaseBehavior__initFields*(this: DamageableBaseBehavior);
+BEGIN
+END DamageableBaseBehavior__initFields;
+PROCEDURE DamageableBaseBehavior__init_0__p*(this: DamageableBaseBehavior);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DamageableBaseBehavior__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DamageableBaseBehavior__init_0__p;
+PROCEDURE DamageableBaseBehavior__new_0__p*(): Object;
+  VAR this: DamageableBaseBehavior;
+BEGIN
+    DamageableBaseBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DamageableBaseBehavior__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DamageableBaseBehavior__new_0__p;
+PROCEDURE DamageableBaseBehavior__s_getInstance_0__p*(): Object;
+BEGIN
+    DamageableBaseBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DamageableBaseBehavior__sget_instance();
+    RETURN NIL;
+END DamageableBaseBehavior__s_getInstance_0__p;
+PROCEDURE (VAR this: DamageableBaseBehaviorDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getName_0__h(jr_classOf(this.jself));
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: DamageableBaseBehaviorDesc) m_damage_2__pII_rV*(l_damage: INTEGER; l_damageType: INTEGER), EXTENSIBLE;
+BEGIN
+END m_damage_2__pII_rV;
+PROCEDURE (VAR this: DamageableBaseBehaviorDesc) m_getDamage_1__pI_rI*(l_damageType: INTEGER): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN 6000;
+    RETURN 0;
+END m_getDamage_1__pI_rI;
+

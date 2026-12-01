@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass ImageSwtUtil extends Object*)
+TYPE
+  ImageSwtUtil* = POINTER TO ImageSwtUtilDesc;
+  ImageSwtUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ImageSwtUtil__sinit: BOOLEAN;
+  ImageSwtUtil__sv_instance*: Object;
+PROCEDURE ImageSwtUtil__sget_instance*(): Object; BEGIN ImageSwtUtil__clinit(); RETURN ImageSwtUtil__sv_instance END ImageSwtUtil__sget_instance;
+PROCEDURE ImageSwtUtil__sset_instance*(v: Object): Object; BEGIN ImageSwtUtil__clinit(); ImageSwtUtil__sv_instance := v; RETURN v END ImageSwtUtil__sset_instance;
+PROCEDURE ImageSwtUtil__clinit*();
+BEGIN
+    IF ImageSwtUtil__sinit THEN RETURN END;
+    ImageSwtUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageSwtUtil__sv_instance := ImageSwtUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageSwtUtil__clinit;
+PROCEDURE ImageSwtUtil__initFields*(this: ImageSwtUtil);
+BEGIN
+END ImageSwtUtil__initFields;
+PROCEDURE ImageSwtUtil__init_0__p*(this: ImageSwtUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageSwtUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageSwtUtil__init_0__p;
+PROCEDURE ImageSwtUtil__new_0__p*(): Object;
+  VAR this: ImageSwtUtil;
+BEGIN
+    ImageSwtUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageSwtUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageSwtUtil__new_0__p;
+PROCEDURE ImageSwtUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ImageSwtUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageSwtUtil__sget_instance();
+    RETURN NIL;
+END ImageSwtUtil__s_getInstance_0__p;
+

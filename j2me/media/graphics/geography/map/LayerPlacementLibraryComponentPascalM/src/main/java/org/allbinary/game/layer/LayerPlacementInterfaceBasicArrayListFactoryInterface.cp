@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface LayerPlacementInterfaceBasicArrayListFactoryInterface*)
+(*jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface m_getInstance_0__p_rO*)
+(*jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface m_getOnDemandResources_0__p_rAI*)
+VAR
+  LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit: BOOLEAN;
+PROCEDURE LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit*();
+BEGIN
+    IF LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit THEN RETURN END;
+    LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit := TRUE;
+END LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit;
+

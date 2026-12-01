@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game*)
+
+(*jinterface IntermissionEnableListenerInterface*)
+(*jabstract IntermissionEnableListenerInterface m_notifyIntermission_1__pZ_rV*)
+VAR
+  IntermissionEnableListenerInterface__sinit: BOOLEAN;
+PROCEDURE IntermissionEnableListenerInterface__clinit*();
+BEGIN
+    IF IntermissionEnableListenerInterface__sinit THEN RETURN END;
+    IntermissionEnableListenerInterface__sinit := TRUE;
+END IntermissionEnableListenerInterface__clinit;
+

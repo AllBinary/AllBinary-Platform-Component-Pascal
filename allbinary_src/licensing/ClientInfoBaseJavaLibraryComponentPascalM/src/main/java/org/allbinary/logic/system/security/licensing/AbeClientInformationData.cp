@@ -1,0 +1,98 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.licensing*)
+
+(*jclass AbeClientInformationData extends Object*)
+TYPE
+  AbeClientInformationData* = POINTER TO AbeClientInformationDataDesc;
+  AbeClientInformationDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_KEY*: Object;
+    f_NAME*: Object;
+    f_VERSION*: Object;
+    f_SPECIALNAME*: Object;
+    f_LICENSEID*: Object;
+    f_LICENSE_TYPE*: Object;
+    f_PREVIOUSLICENSEID*: Object;
+    f_OSNAME*: Object;
+    f_OSARCH*: Object;
+    f_OSVERSION*: Object;
+    f_OS*: Object;
+    f_HARDWARE*: Object;
+    f_LICENSESERVERS*: Object;
+    f_NEWLICENSE*: Object;
+    f_ISNEW*: Object;
+    f_SPECIAL*: Object;
+  END;
+VAR
+  AbeClientInformationData__sinit: BOOLEAN;
+  AbeClientInformationData__sv_instance*: Object;
+PROCEDURE AbeClientInformationData__sget_instance*(): Object; BEGIN AbeClientInformationData__clinit(); RETURN AbeClientInformationData__sv_instance END AbeClientInformationData__sget_instance;
+PROCEDURE AbeClientInformationData__sset_instance*(v: Object): Object; BEGIN AbeClientInformationData__clinit(); AbeClientInformationData__sv_instance := v; RETURN v END AbeClientInformationData__sset_instance;
+PROCEDURE AbeClientInformationData__clinit*();
+BEGIN
+    IF AbeClientInformationData__sinit THEN RETURN END;
+    AbeClientInformationData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AbeClientInformationData__sv_instance := AbeClientInformationData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbeClientInformationData__clinit;
+PROCEDURE AbeClientInformationData__initFields*(this: AbeClientInformationData);
+BEGIN
+    this.f_KEY := jr_str("KEY");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NAME := jr_str("NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VERSION := jr_str("VERSION");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SPECIALNAME := jr_str("SPECIALNAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LICENSEID := jr_str("LICENSEID");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LICENSE_TYPE := jr_str("LICENSETYPE");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_PREVIOUSLICENSEID := jr_str("PREVIOUSLICENSEID");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OSNAME := jr_str("OSNAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OSARCH := jr_str("OSARCH");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OSVERSION := jr_str("OSVERSION");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OS := jr_str("OS");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_HARDWARE := jr_str("HARDWARE");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LICENSESERVERS := jr_str("LICENSESERVERS");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NEWLICENSE := jr_str("NEWLICENSE");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ISNEW := jr_str("ISNEW");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SPECIAL := jr_str("SPECIAL");
+    IF jr_exc # NIL THEN RETURN END;
+END AbeClientInformationData__initFields;
+PROCEDURE AbeClientInformationData__s_getInstance_0__p*(): Object;
+BEGIN
+    AbeClientInformationData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbeClientInformationData__sget_instance();
+    RETURN NIL;
+END AbeClientInformationData__s_getInstance_0__p;
+PROCEDURE AbeClientInformationData__init_0__p*(this: AbeClientInformationData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbeClientInformationData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AbeClientInformationData__init_0__p;
+PROCEDURE AbeClientInformationData__new_0__p*(): Object;
+  VAR this: AbeClientInformationData;
+BEGIN
+    AbeClientInformationData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbeClientInformationData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbeClientInformationData__new_0__p;
+

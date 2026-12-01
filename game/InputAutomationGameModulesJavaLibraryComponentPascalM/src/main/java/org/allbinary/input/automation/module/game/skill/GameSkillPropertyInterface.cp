@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game.skill*)
+
+(*jinterface GameSkillPropertyInterface*)
+(*jabstract GameSkillPropertyInterface m_getName_0__p_rT*)
+(*jabstract GameSkillPropertyInterface m_getValue_0__p_rT*)
+VAR
+  GameSkillPropertyInterface__sinit: BOOLEAN;
+PROCEDURE GameSkillPropertyInterface__clinit*();
+BEGIN
+    IF GameSkillPropertyInterface__sinit THEN RETURN END;
+    GameSkillPropertyInterface__sinit := TRUE;
+END GameSkillPropertyInterface__clinit;
+

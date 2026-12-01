@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics*)
+
+(*jinterface IdentifierInterface*)
+(*jabstract IdentifierInterface m_getId_0__p_rI*)
+VAR
+  IdentifierInterface__sinit: BOOLEAN;
+PROCEDURE IdentifierInterface__clinit*();
+BEGIN
+    IF IdentifierInterface__sinit THEN RETURN END;
+    IdentifierInterface__sinit := TRUE;
+END IdentifierInterface__clinit;
+

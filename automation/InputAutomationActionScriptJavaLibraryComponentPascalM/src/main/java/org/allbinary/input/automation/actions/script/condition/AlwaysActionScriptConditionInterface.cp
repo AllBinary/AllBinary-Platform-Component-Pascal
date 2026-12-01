@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition*)
+
+(*jinterface AlwaysActionScriptConditionInterface*)
+(*jabstract AlwaysActionScriptConditionInterface m_setIsOn_1__pZ_rV*)
+(*jabstract AlwaysActionScriptConditionInterface m_isIsOn_0__p_rZ*)
+(*jabstract AlwaysActionScriptConditionInterface m_log_0__p_rV*)
+VAR
+  AlwaysActionScriptConditionInterface__sinit: BOOLEAN;
+PROCEDURE AlwaysActionScriptConditionInterface__clinit*();
+BEGIN
+    IF AlwaysActionScriptConditionInterface__sinit THEN RETURN END;
+    AlwaysActionScriptConditionInterface__sinit := TRUE;
+END AlwaysActionScriptConditionInterface__clinit;
+

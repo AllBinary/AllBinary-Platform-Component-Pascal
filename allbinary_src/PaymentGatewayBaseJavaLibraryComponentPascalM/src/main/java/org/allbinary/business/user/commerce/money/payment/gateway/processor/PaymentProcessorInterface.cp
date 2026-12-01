@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.processor*)
+
+(*jinterface PaymentProcessorInterface extends DomNodeInterface*)
+(*jabstract PaymentProcessorInterface m_process_0__p_rV*)
+VAR
+  PaymentProcessorInterface__sinit: BOOLEAN;
+PROCEDURE PaymentProcessorInterface__clinit*();
+BEGIN
+    IF PaymentProcessorInterface__sinit THEN RETURN END;
+    PaymentProcessorInterface__sinit := TRUE;
+END PaymentProcessorInterface__clinit;
+

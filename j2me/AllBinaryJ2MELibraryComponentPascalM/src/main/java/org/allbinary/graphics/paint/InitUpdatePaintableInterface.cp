@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.paint*)
+
+(*jinterface InitUpdatePaintableInterface extends InitInterface UpdateInterface PaintableInterface*)
+VAR
+  InitUpdatePaintableInterface__sinit: BOOLEAN;
+PROCEDURE InitUpdatePaintableInterface__clinit*();
+BEGIN
+    IF InitUpdatePaintableInterface__sinit THEN RETURN END;
+    InitUpdatePaintableInterface__sinit := TRUE;
+END InitUpdatePaintableInterface__clinit;
+

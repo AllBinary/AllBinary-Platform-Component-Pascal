@@ -1,0 +1,78 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.modules.configuration*)
+
+(*jclass UserConfigurationInterfaceFactory extends Object*)
+TYPE
+  UserConfigurationInterfaceFactory* = POINTER TO UserConfigurationInterfaceFactoryDesc;
+  UserConfigurationInterfaceFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  UserConfigurationInterfaceFactory__sinit: BOOLEAN;
+  UserConfigurationInterfaceFactory__sv_configurationName*: Object;
+PROCEDURE UserConfigurationInterfaceFactory__sget_configurationName*(): Object; BEGIN UserConfigurationInterfaceFactory__clinit(); RETURN UserConfigurationInterfaceFactory__sv_configurationName END UserConfigurationInterfaceFactory__sget_configurationName;
+PROCEDURE UserConfigurationInterfaceFactory__sset_configurationName*(v: Object): Object; BEGIN UserConfigurationInterfaceFactory__clinit(); UserConfigurationInterfaceFactory__sv_configurationName := v; RETURN v END UserConfigurationInterfaceFactory__sset_configurationName;
+PROCEDURE UserConfigurationInterfaceFactory__clinit*();
+BEGIN
+    IF UserConfigurationInterfaceFactory__sinit THEN RETURN END;
+    UserConfigurationInterfaceFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    UserConfigurationInterfaceFactory__sv_configurationName := jr_str("DefaultUserConfiguration");
+    IF jr_exc # NIL THEN RETURN END;
+END UserConfigurationInterfaceFactory__clinit;
+PROCEDURE UserConfigurationInterfaceFactory__initFields*(this: UserConfigurationInterfaceFactory);
+BEGIN
+END UserConfigurationInterfaceFactory__initFields;
+PROCEDURE UserConfigurationInterfaceFactory__init_0__p*(this: UserConfigurationInterfaceFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UserConfigurationInterfaceFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END UserConfigurationInterfaceFactory__init_0__p;
+PROCEDURE UserConfigurationInterfaceFactory__new_0__p*(): Object;
+  VAR this: UserConfigurationInterfaceFactory;
+BEGIN
+    UserConfigurationInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserConfigurationInterfaceFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserConfigurationInterfaceFactory__new_0__p;
+PROCEDURE UserConfigurationInterfaceFactory__s_getInstance_1__pO*(l_document: Object): Object;
+  VAR
+    l_configurationNode: Object;
+BEGIN
+    UserConfigurationInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_configurationNode := DomSearchHelper__s_getNode_2__hTU(UserConfigurationData__sget_NAME(), jm_getChildNodes_0__h__cDocument(l_document));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_UserConfigurationInterface(jm_getUserConfigurationInterface_0__h__cUserConfigurationView(UserConfigurationView__new_1__hO(l_configurationNode)));
+    RETURN NIL;
+END UserConfigurationInterfaceFactory__s_getInstance_1__pO;
+PROCEDURE UserConfigurationInterfaceFactory__s_getInstance_1__pO*(l_userRole: Object): Object;
+  VAR
+    l_abPath: Object;
+    l_documentString: Object;
+    l_document: Object;
+BEGIN
+    UserConfigurationInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_abPath := AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_USERCONFIGURATIONPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h())), jr_concat(jr_concat(jr_concat(UserConfigurationInterfaceFactory__sget_configurationName(), jm_toString_0__h__cUserRole(l_userRole)), jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h())), UserConfigurationData__sget_UNCRYPTED_EXTENSION()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_documentString := jm_get_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_document := DomDocumentHelper__s_create_1__hT(l_documentString);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document);
+    RETURN NIL;
+END UserConfigurationInterfaceFactory__s_getInstance_1__pO;
+PROCEDURE UserConfigurationInterfaceFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    UserConfigurationInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN UserConfiguration__new_0__h();
+    RETURN NIL;
+END UserConfigurationInterfaceFactory__s_getInstance_0__p;
+

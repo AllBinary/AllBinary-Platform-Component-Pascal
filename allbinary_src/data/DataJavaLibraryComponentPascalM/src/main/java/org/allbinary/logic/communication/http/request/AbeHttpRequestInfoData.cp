@@ -1,0 +1,68 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jclass AbeHttpRequestInfoData extends Object*)
+TYPE
+  AbeHttpRequestInfoData* = POINTER TO AbeHttpRequestInfoDataDesc;
+  AbeHttpRequestInfoDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_HTTP_USER_AGENT*: Object;
+    f_REMOTE_ADDRESS*: Object;
+    f_REMOTE_HOST*: Object;
+    f_REMOTE_HOST_BY_ADDRESS*: Object;
+    f_REMOTE_PORT*: Object;
+    f_REQUEST_FILE_PATH*: Object;
+  END;
+VAR
+  AbeHttpRequestInfoData__sinit: BOOLEAN;
+  AbeHttpRequestInfoData__sv_instance*: Object;
+PROCEDURE AbeHttpRequestInfoData__sget_instance*(): Object; BEGIN AbeHttpRequestInfoData__clinit(); RETURN AbeHttpRequestInfoData__sv_instance END AbeHttpRequestInfoData__sget_instance;
+PROCEDURE AbeHttpRequestInfoData__sset_instance*(v: Object): Object; BEGIN AbeHttpRequestInfoData__clinit(); AbeHttpRequestInfoData__sv_instance := v; RETURN v END AbeHttpRequestInfoData__sset_instance;
+PROCEDURE AbeHttpRequestInfoData__clinit*();
+BEGIN
+    IF AbeHttpRequestInfoData__sinit THEN RETURN END;
+    AbeHttpRequestInfoData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AbeHttpRequestInfoData__sv_instance := AbeHttpRequestInfoData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfoData__clinit;
+PROCEDURE AbeHttpRequestInfoData__initFields*(this: AbeHttpRequestInfoData);
+BEGIN
+    this.f_HTTP_USER_AGENT := jr_str("HTTP_USER_AGENT");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REMOTE_ADDRESS := jr_str("REMOTE_ADDRESS");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REMOTE_HOST := jr_str("REMOTE_HOST");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REMOTE_HOST_BY_ADDRESS := jr_str("REMOTE_HOST_BY_ADDRESS");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REMOTE_PORT := jr_str("REMOTE_PORT");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REQUEST_FILE_PATH := jr_str("REQUEST_FILE_PATH");
+    IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfoData__initFields;
+PROCEDURE AbeHttpRequestInfoData__s_getInstance_0__p*(): Object;
+BEGIN
+    AbeHttpRequestInfoData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbeHttpRequestInfoData__sget_instance();
+    RETURN NIL;
+END AbeHttpRequestInfoData__s_getInstance_0__p;
+PROCEDURE AbeHttpRequestInfoData__init_0__p*(this: AbeHttpRequestInfoData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbeHttpRequestInfoData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfoData__init_0__p;
+PROCEDURE AbeHttpRequestInfoData__new_0__p*(): Object;
+  VAR this: AbeHttpRequestInfoData;
+BEGIN
+    AbeHttpRequestInfoData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbeHttpRequestInfoData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbeHttpRequestInfoData__new_0__p;
+

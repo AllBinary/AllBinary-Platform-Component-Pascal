@@ -1,0 +1,104 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.role*)
+
+(*jclass UserRoleFactory extends Object*)
+TYPE
+  UserRoleFactory* = POINTER TO UserRoleFactoryDesc;
+  UserRoleFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_basicUserRoleFactory*: Object;
+    f_INSTALLER*: Object;
+    f_ADMINISTRATOR*: Object;
+    f_CUSTOMER*: Object;
+    f_SUBSCRIBERCUSTOMER*: Object;
+    f_WHOLESALECUSTOMER*: Object;
+    f_STOREMANAGER*: Object;
+    f_PRODUCTMANAGER*: Object;
+    f_CUSTOMERMANAGER*: Object;
+    f_PAYMENTMANAGER*: Object;
+    f_ORDERMANAGER*: Object;
+    f_WEBMANAGER*: Object;
+    f_REVIEWER*: Object;
+    f_SHIPPING*: Object;
+    f_ADJUSTER*: Object;
+    f_WORKFLOWEDITOR*: Object;
+    f_WIZARD*: Object;
+    f_VIEWEDITOR*: Object;
+  END;
+VAR
+  UserRoleFactory__sinit: BOOLEAN;
+  UserRoleFactory__sv_instance*: Object;
+PROCEDURE UserRoleFactory__sget_instance*(): Object; BEGIN UserRoleFactory__clinit(); RETURN UserRoleFactory__sv_instance END UserRoleFactory__sget_instance;
+PROCEDURE UserRoleFactory__sset_instance*(v: Object): Object; BEGIN UserRoleFactory__clinit(); UserRoleFactory__sv_instance := v; RETURN v END UserRoleFactory__sset_instance;
+PROCEDURE UserRoleFactory__clinit*();
+BEGIN
+    IF UserRoleFactory__sinit THEN RETURN END;
+    UserRoleFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    UserRoleFactory__sv_instance := UserRoleFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END UserRoleFactory__clinit;
+PROCEDURE UserRoleFactory__initFields*(this: UserRoleFactory);
+BEGIN
+    this.f_basicUserRoleFactory := BasicUserRoleFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_INSTALLER := UserRoleB__new_2__hON(jgetf_INSTALLER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), NIL);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ADMINISTRATOR := UserRoleB__new_2__hOO(jgetf_ADMINISTRATOR__cBasicUserRoleFactory(this.f_basicUserRoleFactory), AdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CUSTOMER := UserRoleB__new_2__hOO(jgetf_CUSTOMER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), UserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SUBSCRIBERCUSTOMER := UserRoleB__new_2__hOO(jgetf_SUBSCRIBERCUSTOMER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), SubscriberUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WHOLESALECUSTOMER := UserRoleB__new_2__hOO(jgetf_WHOLESALECUSTOMER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), WholesaleUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_STOREMANAGER := UserRoleB__new_2__hOO(jgetf_STOREMANAGER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), StoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_PRODUCTMANAGER := UserRoleB__new_2__hOO(jgetf_PRODUCTMANAGER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), ProductStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CUSTOMERMANAGER := UserRoleB__new_2__hOO(jgetf_CUSTOMERMANAGER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), CustomerStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_PAYMENTMANAGER := UserRoleB__new_2__hOO(jgetf_PAYMENTMANAGER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), PaymentStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ORDERMANAGER := UserRoleB__new_2__hOO(jgetf_ORDERMANAGER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), OrderStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WEBMANAGER := UserRoleB__new_2__hOO(jgetf_WEBMANAGER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), WebStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REVIEWER := UserRoleB__new_2__hOO(jgetf_REVIEWER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), ReviewOrderStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SHIPPING := UserRoleB__new_2__hOO(jgetf_SHIPPING__cBasicUserRoleFactory(this.f_basicUserRoleFactory), ShipOrderStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ADJUSTER := UserRoleB__new_2__hOO(jgetf_ADJUSTER__cBasicUserRoleFactory(this.f_basicUserRoleFactory), AdjustOrderStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WORKFLOWEDITOR := UserRoleB__new_2__hOO(jgetf_WORKFLOWEDITOR__cBasicUserRoleFactory(this.f_basicUserRoleFactory), WorkflowEditorWebStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WIZARD := UserRoleB__new_2__hOO(jgetf_WIZARD__cBasicUserRoleFactory(this.f_basicUserRoleFactory), WizardWebStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VIEWEDITOR := UserRoleB__new_2__hOO(jgetf_VIEWEDITOR__cBasicUserRoleFactory(this.f_basicUserRoleFactory), ViewEditorWebStoreAdminUserFactory__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END UserRoleFactory__initFields;
+PROCEDURE UserRoleFactory__init_0__p*(this: UserRoleFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UserRoleFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END UserRoleFactory__init_0__p;
+PROCEDURE UserRoleFactory__new_0__p*(): Object;
+  VAR this: UserRoleFactory;
+BEGIN
+    UserRoleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserRoleFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserRoleFactory__new_0__p;
+PROCEDURE UserRoleFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    UserRoleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN UserRoleFactory__sget_instance();
+    RETURN NIL;
+END UserRoleFactory__s_getInstance_0__p;
+

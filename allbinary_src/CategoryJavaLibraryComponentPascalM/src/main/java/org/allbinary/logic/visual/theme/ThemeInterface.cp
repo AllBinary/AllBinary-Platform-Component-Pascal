@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.theme*)
+
+(*jinterface ThemeInterface extends TableMappingInterface*)
+(*jabstract ThemeInterface m_getName_0__p_rT*)
+(*jabstract ThemeInterface m_getPath_0__p_rT*)
+(*jabstract ThemeInterface m_getPreviewImageName_0__p_rT*)
+(*jabstract ThemeInterface m_getPreviewImagePath_0__p_rT*)
+VAR
+  ThemeInterface__sinit: BOOLEAN;
+PROCEDURE ThemeInterface__clinit*();
+BEGIN
+    IF ThemeInterface__sinit THEN RETURN END;
+    ThemeInterface__sinit := TRUE;
+END ThemeInterface__clinit;
+

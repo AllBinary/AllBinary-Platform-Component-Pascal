@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMComponentPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMComponentPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryComponentPascalM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryComponentPascalM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryComponentPascalM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryComponentPascalM</module>
+                <module>../../games/GameScoresLocalLibraryComponentPascalM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryComponentPascalM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryComponentPascalM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryComponentPascalM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryComponentPascalM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryComponentPascalM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryComponentPascalM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryComponentPascalM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryComponentPascalM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryComponentPascalM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workcomponentpascal/j2me/media/graphics/FormJMEJavaLibraryComponentPascalM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workcomponentpascal/j2me/media/graphics/FormJSEJavaLibraryComponentPascalM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryComponentPascalM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryComponentPascalM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryComponentPascalM</module>-->
+
+        <!--
+                <module>../../../../workcomponentpascal/j2me/ScreenCaptureAndroidJavaLibraryComponentPascalM</module>
+        -->
+    </modules>
+
+</project>
+

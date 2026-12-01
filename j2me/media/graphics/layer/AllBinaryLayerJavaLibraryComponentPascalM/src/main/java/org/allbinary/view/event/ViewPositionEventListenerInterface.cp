@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.view.event*)
+
+(*jinterface ViewPositionEventListenerInterface extends EventListenerInterface*)
+(*jabstract ViewPositionEventListenerInterface m_onChangeEvent_1__pO_rV*)
+VAR
+  ViewPositionEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE ViewPositionEventListenerInterface__clinit*();
+BEGIN
+    IF ViewPositionEventListenerInterface__sinit THEN RETURN END;
+    ViewPositionEventListenerInterface__sinit := TRUE;
+END ViewPositionEventListenerInterface__clinit;
+

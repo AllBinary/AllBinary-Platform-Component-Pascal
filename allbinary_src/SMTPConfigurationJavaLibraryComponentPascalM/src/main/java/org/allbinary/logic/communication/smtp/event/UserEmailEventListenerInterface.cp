@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.event*)
+
+(*jinterface UserEmailEventListenerInterface extends EventListener*)
+(*jabstract UserEmailEventListenerInterface m_onEmailSendRequest_1__pO_rV*)
+VAR
+  UserEmailEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE UserEmailEventListenerInterface__clinit*();
+BEGIN
+    IF UserEmailEventListenerInterface__sinit THEN RETURN END;
+    UserEmailEventListenerInterface__sinit := TRUE;
+END UserEmailEventListenerInterface__clinit;
+

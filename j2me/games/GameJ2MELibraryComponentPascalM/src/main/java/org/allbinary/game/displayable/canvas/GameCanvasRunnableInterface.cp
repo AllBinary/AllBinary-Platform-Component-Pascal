@@ -1,0 +1,26 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jinterface GameCanvasRunnableInterface extends RunnableInterface PaintableInterface ItemStateListener GameStateCompositeInterface*)
+(*jabstract GameCanvasRunnableInterface m_getTitle_0__p_rT*)
+(*jabstract GameCanvasRunnableInterface m_isInitialized_0__p_rZ*)
+(*jabstract GameCanvasRunnableInterface m_isPaused_0__p_rZ*)
+(*jabstract GameCanvasRunnableInterface m_unPause_0__p_rV*)
+(*jabstract GameCanvasRunnableInterface m_pause_0__p_rV*)
+(*jabstract GameCanvasRunnableInterface m_isHighScoreSubmitted_0__p_rZ*)
+(*jabstract GameCanvasRunnableInterface m_setHighScoreSubmitted_1__pZ_rV*)
+(*jabstract GameCanvasRunnableInterface m_processGameOver_0__p_rV*)
+(*jabstract GameCanvasRunnableInterface m_isGameOver_0__p_rZ*)
+(*jabstract GameCanvasRunnableInterface m_initCommands_1__pO_rV*)
+(*jabstract GameCanvasRunnableInterface m_getCurrentStateHashtable_0__p_rO*)
+(*jabstract GameCanvasRunnableInterface m_getLoadStateHashtable_0__p_rO*)
+(*jabstract GameCanvasRunnableInterface m_setLoadStateHashtable_1__pO_rV*)
+(*jabstract GameCanvasRunnableInterface m_getType_0__p_rI*)
+VAR
+  GameCanvasRunnableInterface__sinit: BOOLEAN;
+PROCEDURE GameCanvasRunnableInterface__clinit*();
+BEGIN
+    IF GameCanvasRunnableInterface__sinit THEN RETURN END;
+    GameCanvasRunnableInterface__sinit := TRUE;
+END GameCanvasRunnableInterface__clinit;
+

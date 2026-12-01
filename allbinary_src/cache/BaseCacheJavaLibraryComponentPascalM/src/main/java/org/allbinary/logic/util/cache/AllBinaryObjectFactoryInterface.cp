@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jinterface AllBinaryObjectFactoryInterface*)
+(*jabstract AllBinaryObjectFactoryInterface m_getInstance_0__p_rO*)
+VAR
+  AllBinaryObjectFactoryInterface__sinit: BOOLEAN;
+PROCEDURE AllBinaryObjectFactoryInterface__clinit*();
+BEGIN
+    IF AllBinaryObjectFactoryInterface__sinit THEN RETURN END;
+    AllBinaryObjectFactoryInterface__sinit := TRUE;
+END AllBinaryObjectFactoryInterface__clinit;
+

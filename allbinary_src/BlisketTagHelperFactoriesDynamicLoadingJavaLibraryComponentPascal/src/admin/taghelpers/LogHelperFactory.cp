@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass LogHelperFactory extends Object implements TagHelperFactoryInterface*)
+TYPE
+  LogHelperFactory* = POINTER TO LogHelperFactoryDesc;
+  LogHelperFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  LogHelperFactory__sinit: BOOLEAN;
+  LogHelperFactory__sv_CLASSNAME*: Object;
+  LogHelperFactory__sv_FACTORYNAME*: Object;
+PROCEDURE LogHelperFactory__sget_CLASSNAME*(): Object; BEGIN LogHelperFactory__clinit(); RETURN LogHelperFactory__sv_CLASSNAME END LogHelperFactory__sget_CLASSNAME;
+PROCEDURE LogHelperFactory__sset_CLASSNAME*(v: Object): Object; BEGIN LogHelperFactory__clinit(); LogHelperFactory__sv_CLASSNAME := v; RETURN v END LogHelperFactory__sset_CLASSNAME;
+PROCEDURE LogHelperFactory__sget_FACTORYNAME*(): Object; BEGIN LogHelperFactory__clinit(); RETURN LogHelperFactory__sv_FACTORYNAME END LogHelperFactory__sget_FACTORYNAME;
+PROCEDURE LogHelperFactory__sset_FACTORYNAME*(v: Object): Object; BEGIN LogHelperFactory__clinit(); LogHelperFactory__sv_FACTORYNAME := v; RETURN v END LogHelperFactory__sset_FACTORYNAME;
+PROCEDURE LogHelperFactory__clinit*();
+BEGIN
+    IF LogHelperFactory__sinit THEN RETURN END;
+    LogHelperFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LogHelperFactory__sv_CLASSNAME := jr_str("admin.taghelpers.LogHelper");
+    IF jr_exc # NIL THEN RETURN END;
+    LogHelperFactory__sv_FACTORYNAME := jr_str("LogelperFactory");
+    IF jr_exc # NIL THEN RETURN END;
+END LogHelperFactory__clinit;
+PROCEDURE LogHelperFactory__initFields*(this: LogHelperFactory);
+BEGIN
+END LogHelperFactory__initFields;
+PROCEDURE LogHelperFactory__init_0__p*(this: LogHelperFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LogHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LogHelperFactory__init_0__p;
+PROCEDURE LogHelperFactory__new_0__p*(): Object;
+  VAR this: LogHelperFactory;
+BEGIN
+    LogHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogHelperFactory__new_0__p;
+PROCEDURE (VAR this: LogHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN HelperFactory__s_getInstance_4__hTTOO(LogHelperFactory__uget_FACTORYNAME(this.jself), LogHelperFactory__uget_CLASSNAME(this.jself), l_hashMap, l_pageContext);
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

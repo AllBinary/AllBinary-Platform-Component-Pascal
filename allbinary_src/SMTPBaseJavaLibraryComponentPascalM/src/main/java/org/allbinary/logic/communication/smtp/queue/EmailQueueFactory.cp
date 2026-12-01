@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.queue*)
+
+(*jclass EmailQueueFactory extends Object*)
+TYPE
+  EmailQueueFactory* = POINTER TO EmailQueueFactoryDesc;
+  EmailQueueFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  EmailQueueFactory__sinit: BOOLEAN;
+  EmailQueueFactory__sv_emailQueueInterface*: Object;
+PROCEDURE EmailQueueFactory__sget_emailQueueInterface*(): Object; BEGIN EmailQueueFactory__clinit(); RETURN EmailQueueFactory__sv_emailQueueInterface END EmailQueueFactory__sget_emailQueueInterface;
+PROCEDURE EmailQueueFactory__sset_emailQueueInterface*(v: Object): Object; BEGIN EmailQueueFactory__clinit(); EmailQueueFactory__sv_emailQueueInterface := v; RETURN v END EmailQueueFactory__sset_emailQueueInterface;
+PROCEDURE EmailQueueFactory__clinit*();
+BEGIN
+    IF EmailQueueFactory__sinit THEN RETURN END;
+    EmailQueueFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    EmailQueueFactory__sv_emailQueueInterface := jcast_EmailQueueInterface(BasicEmailQueue__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END EmailQueueFactory__clinit;
+PROCEDURE EmailQueueFactory__initFields*(this: EmailQueueFactory);
+BEGIN
+END EmailQueueFactory__initFields;
+PROCEDURE EmailQueueFactory__init_0__p*(this: EmailQueueFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    EmailQueueFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END EmailQueueFactory__init_0__p;
+PROCEDURE EmailQueueFactory__new_0__p*(): Object;
+  VAR this: EmailQueueFactory;
+BEGIN
+    EmailQueueFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    EmailQueueFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END EmailQueueFactory__new_0__p;
+PROCEDURE EmailQueueFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    EmailQueueFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN EmailQueueFactory__sget_emailQueueInterface();
+    RETURN NIL;
+END EmailQueueFactory__s_getInstance_0__p;
+

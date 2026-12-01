@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jinterface AutomaticCacheInterface extends CacheInterface*)
+(*jabstract AutomaticCacheInterface m_get_1__pO_rO*)
+VAR
+  AutomaticCacheInterface__sinit: BOOLEAN;
+PROCEDURE AutomaticCacheInterface__clinit*();
+BEGIN
+    IF AutomaticCacheInterface__sinit THEN RETURN END;
+    AutomaticCacheInterface__sinit := TRUE;
+END AutomaticCacheInterface__clinit;
+

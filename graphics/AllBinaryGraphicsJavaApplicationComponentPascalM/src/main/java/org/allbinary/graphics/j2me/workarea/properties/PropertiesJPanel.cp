@@ -1,0 +1,157 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.properties*)
+
+(*jclass PropertiesJPanel extends JPanel*)
+TYPE
+  PropertiesJPanel* = POINTER TO PropertiesJPanelDesc;
+  PropertiesJPanelDesc* = EXTENSIBLE RECORD (JPanelDesc)
+    f_rotateJButton*: Object;
+    f_copyVerticalJButton*: Object;
+    f_leftJButton*: Object;
+    f_rotateJPanel*: Object;
+    f_angleJTextField*: Object;
+    f_workAreaPropertiesJPanel*: Object;
+    f_modifierJPanel*: Object;
+    f_upJButton*: Object;
+    f_jPanel8*: Object;
+    f_downJButton*: Object;
+    f_jPanel7*: Object;
+    f_rightJButton*: Object;
+    f_copyHorizontalJButton*: Object;
+  END;
+VAR
+  PropertiesJPanel__sinit: BOOLEAN;
+PROCEDURE PropertiesJPanel__clinit*();
+BEGIN
+    IF PropertiesJPanel__sinit THEN RETURN END;
+    PropertiesJPanel__sinit := TRUE;
+    JPanel__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PropertiesJPanel__clinit;
+PROCEDURE PropertiesJPanel__initFields*(this: PropertiesJPanel);
+BEGIN
+END PropertiesJPanel__initFields;
+PROCEDURE PropertiesJPanel__init_0__p*(this: PropertiesJPanel);
+BEGIN
+    JPanel__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PropertiesJPanel__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        PropertiesJPanel__u_initComponents_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END PropertiesJPanel__init_0__p;
+PROCEDURE PropertiesJPanel__new_0__p*(): Object;
+  VAR this: PropertiesJPanel;
+BEGIN
+    PropertiesJPanel__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PropertiesJPanel__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PropertiesJPanel__new_0__p;
+PROCEDURE (VAR this: PropertiesJPanelDesc) m_set_1__pO_rV*(l_panel: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hO__cJPanel(this.f_workAreaPropertiesJPanel, l_panel);
+        IF jr_exc # NIL THEN RETURN END;
+        PropertiesJPanel__u_repaint_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_set_1__pO_rV;
+PROCEDURE (VAR this: PropertiesJPanelDesc) m_initComponents_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_workAreaPropertiesJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_modifierJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_copyVerticalJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_copyHorizontalJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_rotateJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_rotateJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_angleJTextField := JTextField__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_jPanel7 := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_upJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_downJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_jPanel8 := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_leftJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_rightJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        PropertiesJPanel__u_setLayout_1__hO(this.jself, GridLayout__new_2__hII(2, 1));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_workAreaPropertiesJPanel, GridLayout__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        PropertiesJPanel__u_add_1__hO(this.jself, this.f_workAreaPropertiesJPanel);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_modifierJPanel, GridLayout__new_2__hII(6, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_copyVerticalJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_copyVerticalJButton, jr_str("Copy Vertical"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_modifierJPanel, this.f_copyVerticalJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_copyHorizontalJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_copyHorizontalJButton, jr_str("Copy Horizontal"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_modifierJPanel, this.f_copyHorizontalJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_rotateJPanel, GridLayout__new_2__hII(1, 2));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_rotateJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_rotateJButton, jr_str("Rotate"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_rotateJPanel, this.f_rotateJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJTextField(this.f_angleJTextField, jr_str("Angle"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_rotateJPanel, this.f_angleJTextField);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_modifierJPanel, this.f_rotateJPanel);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_jPanel7, GridLayout__new_2__hII(1, 2));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_upJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_upJButton, jr_str("Up"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_jPanel7, this.f_upJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_downJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_downJButton, jr_str("Down"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_jPanel7, this.f_downJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_modifierJPanel, this.f_jPanel7);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_jPanel8, GridLayout__new_2__hII(1, 2));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_leftJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_leftJButton, jr_str("Left"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_jPanel8, this.f_leftJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFont_1__hO__cJButton(this.f_rightJButton, Font__new_3__hTII(jr_str("Dialog"), 0, 10));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_rightJButton, jr_str("Right"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_jPanel8, this.f_rightJButton);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cJPanel(this.f_modifierJPanel, this.f_jPanel8);
+        IF jr_exc # NIL THEN RETURN END;
+        PropertiesJPanel__u_add_1__hO(this.jself, this.f_modifierJPanel);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initComponents_0__p_rV;
+

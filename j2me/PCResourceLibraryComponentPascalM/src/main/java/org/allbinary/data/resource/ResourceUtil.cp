@@ -1,0 +1,107 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.resource*)
+
+(*jclass ResourceUtil extends Object*)
+TYPE
+  ResourceUtil* = POINTER TO ResourceUtilDesc;
+  ResourceUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_path*: Object;
+    f_ext*: Object;
+  END;
+VAR
+  ResourceUtil__sinit: BOOLEAN;
+  ResourceUtil__sv_instance*: Object;
+PROCEDURE ResourceUtil__sget_instance*(): Object; BEGIN ResourceUtil__clinit(); RETURN ResourceUtil__sv_instance END ResourceUtil__sget_instance;
+PROCEDURE ResourceUtil__sset_instance*(v: Object): Object; BEGIN ResourceUtil__clinit(); ResourceUtil__sv_instance := v; RETURN v END ResourceUtil__sset_instance;
+PROCEDURE ResourceUtil__clinit*();
+BEGIN
+    IF ResourceUtil__sinit THEN RETURN END;
+    ResourceUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ResourceUtil__sv_instance := ResourceUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ResourceUtil__clinit;
+PROCEDURE ResourceUtil__initFields*(this: ResourceUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_path := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ext := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END ResourceUtil__initFields;
+PROCEDURE ResourceUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ResourceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ResourceUtil__sget_instance();
+    RETURN NIL;
+END ResourceUtil__s_getInstance_0__p;
+PROCEDURE ResourceUtil__init_0__p*(this: ResourceUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ResourceUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ResourceUtil__init_0__p;
+PROCEDURE ResourceUtil__new_0__p*(): Object;
+  VAR this: ResourceUtil;
+BEGIN
+    ResourceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ResourceUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ResourceUtil__new_0__p;
+PROCEDURE (VAR this: ResourceUtilDesc) m_setLoadingPaths_2__pTT_rV*(l_path: Object; l_ext: Object), EXTENSIBLE;
+BEGIN
+        this.f_path := l_path;
+        this.f_ext := l_ext;
+END m_setLoadingPaths_2__pTT_rV;
+PROCEDURE (VAR this: ResourceUtilDesc) m_setClassLoader_1__pO_rV*(l_classLoader: Object), EXTENSIBLE;
+BEGIN
+END m_setClassLoader_1__pO_rV;
+PROCEDURE (VAR this: ResourceUtilDesc) m_getResourceAsStream_1__pT_rO*(l_resource: Object): Object, EXTENSIBLE;
+  VAR
+    l_inputStream: Object;
+BEGIN
+        l_inputStream := ResourceUtil__u_getResourceAsStreamAtStart_2__hTI(this.jself, l_resource, 2);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_inputStream = NIL) THEN
+            l_inputStream := ResourceUtil__u_getResourceAsStreamAtStart_2__hTI(this.jself, l_resource, 1);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_inputStream = NIL) THEN
+                jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Unable to obtain: ")), l_resource))));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_inputStream;
+    RETURN NIL;
+END m_getResourceAsStream_1__pT_rO;
+PROCEDURE (VAR this: ResourceUtilDesc) m_getResourceAsStreamAtStart_2__pTI_rO*(l_resource: Object; l_startIndex: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_inputStream: Object;
+    l_byteArray: JIntArray;
+BEGIN
+        l_inputStream := FileInputStream__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), this.f_path), l_resource), this.f_ext)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_inputStream # NIL) THEN
+            l_byteArray := jr_newIntArray(jm_available_0__h__cInputStream(l_inputStream));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_getByteArray_3__hOOAB__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_inputStream, ByteArrayOutputStream__new_0__h(), l_byteArray);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN ByteArrayInputStream__new_1__hAB(l_byteArray);
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_inputStream;
+    RETURN NIL;
+END m_getResourceAsStreamAtStart_2__pTI_rO;
+PROCEDURE (VAR this: ResourceUtilDesc) m_addResource_2__pTO_rV*(l_resource: Object; l_value: Object), EXTENSIBLE;
+BEGIN
+END m_addResource_2__pTO_rV;
+

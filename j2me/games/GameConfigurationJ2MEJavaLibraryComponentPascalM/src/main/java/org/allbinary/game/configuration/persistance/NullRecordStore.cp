@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.persistance*)
+
+(*jclass NullRecordStore extends RecordStore*)
+TYPE
+  NullRecordStore* = POINTER TO NullRecordStoreDesc;
+  NullRecordStoreDesc* = EXTENSIBLE RECORD (RecordStoreDesc)
+  END;
+VAR
+  NullRecordStore__sinit: BOOLEAN;
+  NullRecordStore__sv_NULL_RECORD_STORE*: Object;
+PROCEDURE NullRecordStore__sget_NULL_RECORD_STORE*(): Object; BEGIN NullRecordStore__clinit(); RETURN NullRecordStore__sv_NULL_RECORD_STORE END NullRecordStore__sget_NULL_RECORD_STORE;
+PROCEDURE NullRecordStore__sset_NULL_RECORD_STORE*(v: Object): Object; BEGIN NullRecordStore__clinit(); NullRecordStore__sv_NULL_RECORD_STORE := v; RETURN v END NullRecordStore__sset_NULL_RECORD_STORE;
+PROCEDURE NullRecordStore__clinit*();
+BEGIN
+    IF NullRecordStore__sinit THEN RETURN END;
+    NullRecordStore__sinit := TRUE;
+    RecordStore__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NullRecordStore__sv_NULL_RECORD_STORE := NullRecordStore__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NullRecordStore__clinit;
+PROCEDURE NullRecordStore__initFields*(this: NullRecordStore);
+BEGIN
+END NullRecordStore__initFields;
+PROCEDURE NullRecordStore__init_0__p*(this: NullRecordStore);
+BEGIN
+    RecordStore__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NullRecordStore__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NullRecordStore__init_0__p;
+PROCEDURE NullRecordStore__new_0__p*(): Object;
+  VAR this: NullRecordStore;
+BEGIN
+    NullRecordStore__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NullRecordStore__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NullRecordStore__new_0__p;
+

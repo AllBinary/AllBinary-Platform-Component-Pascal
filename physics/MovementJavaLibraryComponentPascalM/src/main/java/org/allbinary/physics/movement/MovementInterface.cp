@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.physics.movement*)
+
+(*jinterface MovementInterface*)
+(*jabstract MovementInterface m_init_3__pOII_rV*)
+(*jabstract MovementInterface m_process_1__pO_rV*)
+(*jabstract MovementInterface m_stop_0__p_rV*)
+VAR
+  MovementInterface__sinit: BOOLEAN;
+PROCEDURE MovementInterface__clinit*();
+BEGIN
+    IF MovementInterface__sinit THEN RETURN END;
+    MovementInterface__sinit := TRUE;
+END MovementInterface__clinit;
+

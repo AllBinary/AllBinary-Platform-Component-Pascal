@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.font*)
+
+(*jinterface UpdateMyFontInterface*)
+(*jabstract UpdateMyFontInterface m_updateMeasurement_1__pO_rV*)
+VAR
+  UpdateMyFontInterface__sinit: BOOLEAN;
+PROCEDURE UpdateMyFontInterface__clinit*();
+BEGIN
+    IF UpdateMyFontInterface__sinit THEN RETURN END;
+    UpdateMyFontInterface__sinit := TRUE;
+END UpdateMyFontInterface__clinit;
+

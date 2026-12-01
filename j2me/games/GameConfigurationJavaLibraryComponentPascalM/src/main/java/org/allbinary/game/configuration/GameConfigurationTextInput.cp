@@ -1,0 +1,104 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration*)
+
+(*jclass GameConfigurationTextInput extends Object*)
+TYPE
+  GameConfigurationTextInput* = POINTER TO GameConfigurationTextInputDesc;
+  GameConfigurationTextInputDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_label*: Object;
+    f_text*: Object;
+  END;
+VAR
+  GameConfigurationTextInput__sinit: BOOLEAN;
+  GameConfigurationTextInput__sv_hashtable*: Object;
+  GameConfigurationTextInput__sv_SIMULATOR_IP*: Object;
+  GameConfigurationTextInput__sv_SIMULATOR_PORT*: Object;
+PROCEDURE GameConfigurationTextInput__sget_hashtable*(): Object; BEGIN GameConfigurationTextInput__clinit(); RETURN GameConfigurationTextInput__sv_hashtable END GameConfigurationTextInput__sget_hashtable;
+PROCEDURE GameConfigurationTextInput__sset_hashtable*(v: Object): Object; BEGIN GameConfigurationTextInput__clinit(); GameConfigurationTextInput__sv_hashtable := v; RETURN v END GameConfigurationTextInput__sset_hashtable;
+PROCEDURE GameConfigurationTextInput__sget_SIMULATOR_IP*(): Object; BEGIN GameConfigurationTextInput__clinit(); RETURN GameConfigurationTextInput__sv_SIMULATOR_IP END GameConfigurationTextInput__sget_SIMULATOR_IP;
+PROCEDURE GameConfigurationTextInput__sset_SIMULATOR_IP*(v: Object): Object; BEGIN GameConfigurationTextInput__clinit(); GameConfigurationTextInput__sv_SIMULATOR_IP := v; RETURN v END GameConfigurationTextInput__sset_SIMULATOR_IP;
+PROCEDURE GameConfigurationTextInput__sget_SIMULATOR_PORT*(): Object; BEGIN GameConfigurationTextInput__clinit(); RETURN GameConfigurationTextInput__sv_SIMULATOR_PORT END GameConfigurationTextInput__sget_SIMULATOR_PORT;
+PROCEDURE GameConfigurationTextInput__sset_SIMULATOR_PORT*(v: Object): Object; BEGIN GameConfigurationTextInput__clinit(); GameConfigurationTextInput__sv_SIMULATOR_PORT := v; RETURN v END GameConfigurationTextInput__sset_SIMULATOR_PORT;
+PROCEDURE GameConfigurationTextInput__clinit*();
+BEGIN
+    IF GameConfigurationTextInput__sinit THEN RETURN END;
+    GameConfigurationTextInput__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameConfigurationTextInput__sv_hashtable := jm_createHashtable_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    GameConfigurationTextInput__sv_SIMULATOR_IP := GameConfigurationTextInput__new_2__hTT(jr_str("IP: "), jr_str("192.168.1.3"));
+    IF jr_exc # NIL THEN RETURN END;
+    GameConfigurationTextInput__sv_SIMULATOR_PORT := GameConfigurationTextInput__new_2__hTT(jr_str("Port: "), jr_str("8010"));
+    IF jr_exc # NIL THEN RETURN END;
+END GameConfigurationTextInput__clinit;
+PROCEDURE GameConfigurationTextInput__initFields*(this: GameConfigurationTextInput);
+BEGIN
+    this.f_label := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_text := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameConfigurationTextInput__initFields;
+PROCEDURE GameConfigurationTextInput__init_2__pTT*(this: GameConfigurationTextInput; l_label: Object; l_text: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameConfigurationTextInput__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        GameConfigurationTextInput__u_setText_1__hT(this, l_text);
+        IF jr_exc # NIL THEN RETURN END;
+        GameConfigurationTextInput__u_setLabel_1__hT(this, l_label);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hOO__cABHashtable(GameConfigurationTextInput__sget_hashtable(), GameConfigurationTextInput__u_getLabel_0__h(this), this);
+        IF jr_exc # NIL THEN RETURN END;
+END GameConfigurationTextInput__init_2__pTT;
+PROCEDURE GameConfigurationTextInput__new_2__pTT*(l_label: Object; l_text: Object): Object;
+  VAR this: GameConfigurationTextInput;
+BEGIN
+    GameConfigurationTextInput__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameConfigurationTextInput__init_2__pTT(this, l_label, l_text);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameConfigurationTextInput__new_2__pTT;
+PROCEDURE GameConfigurationTextInput__s_update_1__pO*(l_textField: Object);
+  VAR
+    l_anyType: Object;
+    l_gameConfigurationTextInput: Object;
+BEGIN
+    GameConfigurationTextInput__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_anyType := jm_getLabel_0__h__cTextField(l_textField);
+        IF jr_exc # NIL THEN RETURN END;
+        l_gameConfigurationTextInput := jcast_GameConfigurationTextInput(jm_get_1__hO__cABHashtable(GameConfigurationTextInput__sget_hashtable(), l_anyType));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cGameConfigurationTextInput(l_gameConfigurationTextInput, jm_getString_0__h__cTextField(l_textField));
+        IF jr_exc # NIL THEN RETURN END;
+END GameConfigurationTextInput__s_update_1__pO;
+PROCEDURE (VAR this: GameConfigurationTextInputDesc) m_setText_1__pT_rV*(l_text: Object), EXTENSIBLE;
+BEGIN
+        this.f_text := l_text;
+END m_setText_1__pT_rV;
+PROCEDURE (VAR this: GameConfigurationTextInputDesc) m_getText_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_text;
+    RETURN NIL;
+END m_getText_0__p_rT;
+PROCEDURE (VAR this: GameConfigurationTextInputDesc) m_setLabel_1__pT_rV*(l_label: Object), EXTENSIBLE;
+BEGIN
+        this.f_label := l_label;
+END m_setLabel_1__pT_rV;
+PROCEDURE (VAR this: GameConfigurationTextInputDesc) m_getLabel_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_label;
+    RETURN NIL;
+END m_getLabel_0__p_rT;
+PROCEDURE GameConfigurationTextInput__s_getHashtable_0__p*(): Object;
+BEGIN
+    GameConfigurationTextInput__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameConfigurationTextInput__sget_hashtable();
+    RETURN NIL;
+END GameConfigurationTextInput__s_getHashtable_0__p;
+

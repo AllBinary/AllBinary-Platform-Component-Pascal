@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction*)
+
+(*jinterface PaymentTransactionInterface extends TableMappingInterface DomNodeInterface*)
+(*jabstract PaymentTransactionInterface m_getOrderHistory_0__p_rO*)
+VAR
+  PaymentTransactionInterface__sinit: BOOLEAN;
+PROCEDURE PaymentTransactionInterface__clinit*();
+BEGIN
+    IF PaymentTransactionInterface__sinit THEN RETURN END;
+    PaymentTransactionInterface__sinit := TRUE;
+END PaymentTransactionInterface__clinit;
+

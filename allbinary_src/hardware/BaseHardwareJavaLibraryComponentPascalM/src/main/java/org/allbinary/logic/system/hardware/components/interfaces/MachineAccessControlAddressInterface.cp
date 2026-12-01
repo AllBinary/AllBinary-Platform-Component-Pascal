@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface MachineAccessControlAddressInterface*)
+VAR
+  MachineAccessControlAddressInterface__sinit: BOOLEAN;
+PROCEDURE MachineAccessControlAddressInterface__clinit*();
+BEGIN
+    IF MachineAccessControlAddressInterface__sinit THEN RETURN END;
+    MachineAccessControlAddressInterface__sinit := TRUE;
+END MachineAccessControlAddressInterface__clinit;
+

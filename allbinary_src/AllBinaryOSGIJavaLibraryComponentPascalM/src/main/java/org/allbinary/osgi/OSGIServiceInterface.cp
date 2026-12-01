@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.osgi*)
+
+(*jinterface OSGIServiceInterface*)
+VAR
+  OSGIServiceInterface__sinit: BOOLEAN;
+PROCEDURE OSGIServiceInterface__clinit*();
+BEGIN
+    IF OSGIServiceInterface__sinit THEN RETURN END;
+    OSGIServiceInterface__sinit := TRUE;
+END OSGIServiceInterface__clinit;
+

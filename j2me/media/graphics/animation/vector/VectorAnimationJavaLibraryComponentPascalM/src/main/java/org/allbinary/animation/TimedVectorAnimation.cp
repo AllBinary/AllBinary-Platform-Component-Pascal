@@ -1,0 +1,49 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jclass TimedVectorAnimation extends VectorAnimation*)
+TYPE
+  TimedVectorAnimation* = POINTER TO TimedVectorAnimationDesc;
+  TimedVectorAnimationDesc* = EXTENSIBLE RECORD (VectorAnimationDesc)
+    f_timeElapsedHelper*: Object;
+  END;
+VAR
+  TimedVectorAnimation__sinit: BOOLEAN;
+PROCEDURE TimedVectorAnimation__clinit*();
+BEGIN
+    IF TimedVectorAnimation__sinit THEN RETURN END;
+    TimedVectorAnimation__sinit := TRUE;
+    VectorAnimation__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TimedVectorAnimation__clinit;
+PROCEDURE TimedVectorAnimation__initFields*(this: TimedVectorAnimation);
+BEGIN
+    this.f_timeElapsedHelper := TimeDelayHelper__new_1__hI(200);
+    IF jr_exc # NIL THEN RETURN END;
+END TimedVectorAnimation__initFields;
+PROCEDURE TimedVectorAnimation__init_3__pAI3OO*(this: TimedVectorAnimation; l_currentPoints: JObjArray; l_basicColor: Object; l_animationBehavior: Object);
+BEGIN
+        VectorAnimation__init_3__hAI3OO(this, l_currentPoints, l_basicColor, l_animationBehavior);
+        IF jr_exc # NIL THEN RETURN END;
+        TimedVectorAnimation__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TimedVectorAnimation__init_3__pAI3OO;
+PROCEDURE TimedVectorAnimation__new_3__pAI3OO*(l_currentPoints: JObjArray; l_basicColor: Object; l_animationBehavior: Object): Object;
+  VAR this: TimedVectorAnimation;
+BEGIN
+    TimedVectorAnimation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TimedVectorAnimation__init_3__pAI3OO(this, l_currentPoints, l_basicColor, l_animationBehavior);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TimedVectorAnimation__new_3__pAI3OO;
+PROCEDURE (VAR this: TimedVectorAnimationDesc) m_nextFrame_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        IF jm_isTime_1__hJ__cTimeDelayHelper(this.f_timeElapsedHelper, jgetf_startTime__cGameTickTimeDelayHelper(GameTickTimeDelayHelperFactory__s_getInstance_0__h())) THEN
+            TimedVectorAnimation__super_nextFrame_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_nextFrame_0__p_rV;
+

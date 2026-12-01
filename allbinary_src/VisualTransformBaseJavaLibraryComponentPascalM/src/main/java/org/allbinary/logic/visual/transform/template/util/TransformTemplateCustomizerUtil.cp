@@ -1,0 +1,129 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.template.util*)
+
+(*jclass TransformTemplateCustomizerUtil extends Object*)
+TYPE
+  TransformTemplateCustomizerUtil* = POINTER TO TransformTemplateCustomizerUtilDesc;
+  TransformTemplateCustomizerUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_CUSTOMIZER_NAME*: Object;
+    f_BODY_VIEWNAMEKEY*: Object;
+    f_TITLE_VIEWNAMEKEY*: Object;
+    f_GLOBALS_NEW*: Object;
+    f_GLOBALS_INSERT*: Object;
+    f_GLOBALS_DELETE*: Object;
+    f_GLOBALS_EDIT*: Object;
+    f_GLOBALS_UPDATE*: Object;
+  END;
+VAR
+  TransformTemplateCustomizerUtil__sinit: BOOLEAN;
+  TransformTemplateCustomizerUtil__sv_instance*: Object;
+PROCEDURE TransformTemplateCustomizerUtil__sget_instance*(): Object; BEGIN TransformTemplateCustomizerUtil__clinit(); RETURN TransformTemplateCustomizerUtil__sv_instance END TransformTemplateCustomizerUtil__sget_instance;
+PROCEDURE TransformTemplateCustomizerUtil__sset_instance*(v: Object): Object; BEGIN TransformTemplateCustomizerUtil__clinit(); TransformTemplateCustomizerUtil__sv_instance := v; RETURN v END TransformTemplateCustomizerUtil__sset_instance;
+PROCEDURE TransformTemplateCustomizerUtil__clinit*();
+BEGIN
+    IF TransformTemplateCustomizerUtil__sinit THEN RETURN END;
+    TransformTemplateCustomizerUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformTemplateCustomizerUtil__sv_instance := TransformTemplateCustomizerUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformTemplateCustomizerUtil__clinit;
+PROCEDURE TransformTemplateCustomizerUtil__initFields*(this: TransformTemplateCustomizerUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformTemplateCustomizerUtil__initFields;
+PROCEDURE TransformTemplateCustomizerUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformTemplateCustomizerUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformTemplateCustomizerUtil__sget_instance();
+    RETURN NIL;
+END TransformTemplateCustomizerUtil__s_getInstance_0__p;
+PROCEDURE TransformTemplateCustomizerUtil__init_0__p*(this: TransformTemplateCustomizerUtil);
+  VAR
+    l_commonStrings: Object;
+    l_SPACE: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformTemplateCustomizerUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_SPACE := jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_CUSTOMIZER_NAME := jr_concat(l_SPACE, CustomizerTransformInfoData__sget_NAME());
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_BODY_VIEWNAMEKEY := jr_concat(l_SPACE, jgetf_VIEWNAMEKEY__cBodyData(BodyData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_TITLE_VIEWNAMEKEY := jr_concat(l_SPACE, jgetf_VIEWNAMEKEY__cTitleData(TitleData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_GLOBALS_NEW := jr_concat(GLOBALS2__sget_NEW(), l_SPACE);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_GLOBALS_INSERT := jr_concat(jgetf_INSERT__cCommonStrings(l_commonStrings), l_SPACE);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_GLOBALS_DELETE := jr_concat(jgetf_DELETE__cCommonStrings(l_commonStrings), l_SPACE);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_GLOBALS_EDIT := jr_concat(GLOBALS2__sget_EDIT(), l_SPACE);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_GLOBALS_UPDATE := jr_concat(jgetf_UPDATE__cCommonStrings(l_commonStrings), l_SPACE);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformTemplateCustomizerUtil__init_0__p;
+PROCEDURE TransformTemplateCustomizerUtil__new_0__p*(): Object;
+  VAR this: TransformTemplateCustomizerUtil;
+BEGIN
+    TransformTemplateCustomizerUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformTemplateCustomizerUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformTemplateCustomizerUtil__new_0__p;
+PROCEDURE (VAR this: TransformTemplateCustomizerUtilDesc) m_getPageNameHack_2__pTT_rT*(l_viewName: Object; l_storeName: Object): Object, EXTENSIBLE;
+  VAR
+    l_SPACE: Object;
+    l_ONE_EMPTY_STRING_ARRAY: JObjArray;
+    l_hashMap: Object;
+    l_replace: Object;
+    l_rootViewName: Object;
+BEGIN
+        l_SPACE := jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_ONE_EMPTY_STRING_ARRAY := jgetf_ONE_EMPTY_STRING_ARRAY__cStringUtil(StringUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, jr_concat(l_viewName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, jr_concat(l_storeName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_CUSTOMIZER_NAME), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_BODY_VIEWNAMEKEY), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_TITLE_VIEWNAMEKEY), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_GLOBALS_NEW), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_GLOBALS_INSERT), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_GLOBALS_DELETE), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_GLOBALS_EDIT), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hATAT__cHashMap(l_hashMap, jr_putObj(jr_newObjArray(1), 0, this.f_GLOBALS_UPDATE), l_ONE_EMPTY_STRING_ARRAY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_replace := NIL;
+        l_rootViewName := jm_all_1__hT__cReplace(l_replace, l_viewName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("RootViewName for ObjectConfig: "), l_rootViewName), this.jself, jr_str("getPageNameHack"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_rootViewName;
+    RETURN NIL;
+END m_getPageNameHack_2__pTT_rT;
+

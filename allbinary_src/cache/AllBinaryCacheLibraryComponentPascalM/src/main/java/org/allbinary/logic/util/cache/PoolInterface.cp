@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jinterface PoolInterface extends CacheInterface*)
+(*jabstract PoolInterface m_remove_1__pO_rO*)
+VAR
+  PoolInterface__sinit: BOOLEAN;
+PROCEDURE PoolInterface__clinit*();
+BEGIN
+    IF PoolInterface__sinit THEN RETURN END;
+    PoolInterface__sinit := TRUE;
+END PoolInterface__clinit;
+

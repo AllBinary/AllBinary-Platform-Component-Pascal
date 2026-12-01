@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition.processors.input*)
+
+(*jclass KeyboardActionScriptInputData extends Object*)
+TYPE
+  KeyboardActionScriptInputData* = POINTER TO KeyboardActionScriptInputDataDesc;
+  KeyboardActionScriptInputDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  KeyboardActionScriptInputData__sinit: BOOLEAN;
+  KeyboardActionScriptInputData__sv_NAME*: Object;
+  KeyboardActionScriptInputData__sv_KEY*: Object;
+  KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS*: Object;
+  KeyboardActionScriptInputData__sv_PRESS*: Object;
+  KeyboardActionScriptInputData__sv_RELEASE*: Object;
+PROCEDURE KeyboardActionScriptInputData__sget_NAME*(): Object; BEGIN KeyboardActionScriptInputData__clinit(); RETURN KeyboardActionScriptInputData__sv_NAME END KeyboardActionScriptInputData__sget_NAME;
+PROCEDURE KeyboardActionScriptInputData__sset_NAME*(v: Object): Object; BEGIN KeyboardActionScriptInputData__clinit(); KeyboardActionScriptInputData__sv_NAME := v; RETURN v END KeyboardActionScriptInputData__sset_NAME;
+PROCEDURE KeyboardActionScriptInputData__sget_KEY*(): Object; BEGIN KeyboardActionScriptInputData__clinit(); RETURN KeyboardActionScriptInputData__sv_KEY END KeyboardActionScriptInputData__sget_KEY;
+PROCEDURE KeyboardActionScriptInputData__sset_KEY*(v: Object): Object; BEGIN KeyboardActionScriptInputData__clinit(); KeyboardActionScriptInputData__sv_KEY := v; RETURN v END KeyboardActionScriptInputData__sset_KEY;
+PROCEDURE KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS*(): Object; BEGIN KeyboardActionScriptInputData__clinit(); RETURN KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS END KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS;
+PROCEDURE KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS*(v: Object): Object; BEGIN KeyboardActionScriptInputData__clinit(); KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS := v; RETURN v END KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS;
+PROCEDURE KeyboardActionScriptInputData__sget_PRESS*(): Object; BEGIN KeyboardActionScriptInputData__clinit(); RETURN KeyboardActionScriptInputData__sv_PRESS END KeyboardActionScriptInputData__sget_PRESS;
+PROCEDURE KeyboardActionScriptInputData__sset_PRESS*(v: Object): Object; BEGIN KeyboardActionScriptInputData__clinit(); KeyboardActionScriptInputData__sv_PRESS := v; RETURN v END KeyboardActionScriptInputData__sset_PRESS;
+PROCEDURE KeyboardActionScriptInputData__sget_RELEASE*(): Object; BEGIN KeyboardActionScriptInputData__clinit(); RETURN KeyboardActionScriptInputData__sv_RELEASE END KeyboardActionScriptInputData__sget_RELEASE;
+PROCEDURE KeyboardActionScriptInputData__sset_RELEASE*(v: Object): Object; BEGIN KeyboardActionScriptInputData__clinit(); KeyboardActionScriptInputData__sv_RELEASE := v; RETURN v END KeyboardActionScriptInputData__sset_RELEASE;
+PROCEDURE KeyboardActionScriptInputData__clinit*();
+BEGIN
+    IF KeyboardActionScriptInputData__sinit THEN RETURN END;
+    KeyboardActionScriptInputData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    KeyboardActionScriptInputData__sv_NAME := jr_str("KEY_ACTION_INPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    KeyboardActionScriptInputData__sv_KEY := jr_str("KEY_ACTION_INPUT_KEY");
+    IF jr_exc # NIL THEN RETURN END;
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS := jr_str("KEY_ACTION_INPUT_DELAY_BETWEEN_KEYS");
+    IF jr_exc # NIL THEN RETURN END;
+    KeyboardActionScriptInputData__sv_PRESS := jr_str("KEY_ACTION_INPUT_PRESS");
+    IF jr_exc # NIL THEN RETURN END;
+    KeyboardActionScriptInputData__sv_RELEASE := jr_str("KEY_ACTION_INPUT_RELEASE");
+    IF jr_exc # NIL THEN RETURN END;
+END KeyboardActionScriptInputData__clinit;
+PROCEDURE KeyboardActionScriptInputData__initFields*(this: KeyboardActionScriptInputData);
+BEGIN
+END KeyboardActionScriptInputData__initFields;
+PROCEDURE KeyboardActionScriptInputData__init_0__p*(this: KeyboardActionScriptInputData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    KeyboardActionScriptInputData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END KeyboardActionScriptInputData__init_0__p;
+PROCEDURE KeyboardActionScriptInputData__new_0__p*(): Object;
+  VAR this: KeyboardActionScriptInputData;
+BEGIN
+    KeyboardActionScriptInputData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    KeyboardActionScriptInputData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END KeyboardActionScriptInputData__new_0__p;
+

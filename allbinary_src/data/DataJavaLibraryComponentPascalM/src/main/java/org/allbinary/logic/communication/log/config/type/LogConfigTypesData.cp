@@ -1,0 +1,56 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.log.config.type*)
+
+(*jclass LogConfigTypesData extends Object*)
+TYPE
+  LogConfigTypesData* = POINTER TO LogConfigTypesDataDesc;
+  LogConfigTypesDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_DESCRIPTION*: Object;
+  END;
+VAR
+  LogConfigTypesData__sinit: BOOLEAN;
+  LogConfigTypesData__sv_instance*: Object;
+PROCEDURE LogConfigTypesData__sget_instance*(): Object; BEGIN LogConfigTypesData__clinit(); RETURN LogConfigTypesData__sv_instance END LogConfigTypesData__sget_instance;
+PROCEDURE LogConfigTypesData__sset_instance*(v: Object): Object; BEGIN LogConfigTypesData__clinit(); LogConfigTypesData__sv_instance := v; RETURN v END LogConfigTypesData__sset_instance;
+PROCEDURE LogConfigTypesData__clinit*();
+BEGIN
+    IF LogConfigTypesData__sinit THEN RETURN END;
+    LogConfigTypesData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LogConfigTypesData__sv_instance := LogConfigTypesData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LogConfigTypesData__clinit;
+PROCEDURE LogConfigTypesData__initFields*(this: LogConfigTypesData);
+BEGIN
+    this.f_NAME := jr_str("LOG_CONFIG_TYPES_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DESCRIPTION := jr_str("LOG_CONFIG_TYPES_DESCRIPTION");
+    IF jr_exc # NIL THEN RETURN END;
+END LogConfigTypesData__initFields;
+PROCEDURE LogConfigTypesData__init_0__p*(this: LogConfigTypesData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LogConfigTypesData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LogConfigTypesData__init_0__p;
+PROCEDURE LogConfigTypesData__new_0__p*(): Object;
+  VAR this: LogConfigTypesData;
+BEGIN
+    LogConfigTypesData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogConfigTypesData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogConfigTypesData__new_0__p;
+PROCEDURE LogConfigTypesData__s_getInstance_0__p*(): Object;
+BEGIN
+    LogConfigTypesData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LogConfigTypesData__sget_instance();
+    RETURN NIL;
+END LogConfigTypesData__s_getInstance_0__p;
+

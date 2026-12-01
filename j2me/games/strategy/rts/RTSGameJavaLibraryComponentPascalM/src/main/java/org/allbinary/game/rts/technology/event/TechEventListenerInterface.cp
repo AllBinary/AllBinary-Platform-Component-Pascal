@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.rts.technology.event*)
+
+(*jinterface TechEventListenerInterface extends EventListenerInterface*)
+(*jabstract TechEventListenerInterface m_onTechEvent_1__pO_rV*)
+VAR
+  TechEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE TechEventListenerInterface__clinit*();
+BEGIN
+    IF TechEventListenerInterface__sinit THEN RETURN END;
+    TechEventListenerInterface__sinit := TRUE;
+END TechEventListenerInterface__clinit;
+

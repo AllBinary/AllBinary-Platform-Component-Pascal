@@ -1,0 +1,78 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.authorizenet.aim*)
+
+(*jclass AuthorizeNetAimData extends Object*)
+TYPE
+  AuthorizeNetAimData* = POINTER TO AuthorizeNetAimDataDesc;
+  AuthorizeNetAimDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  AuthorizeNetAimData__sinit: BOOLEAN;
+  AuthorizeNetAimData__sv_X_DELIM_DATA*: Object;
+  AuthorizeNetAimData__sv_X_DELIM_CHAR*: Object;
+  AuthorizeNetAimData__sv_X_ENCAP_CHAR*: Object;
+  AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR*: Object;
+  AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE*: Object;
+  AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM*: Object;
+  AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE*: Object;
+  AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB*: Object;
+PROCEDURE AuthorizeNetAimData__sget_X_DELIM_DATA*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_DELIM_DATA END AuthorizeNetAimData__sget_X_DELIM_DATA;
+PROCEDURE AuthorizeNetAimData__sset_X_DELIM_DATA*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_DELIM_DATA := v; RETURN v END AuthorizeNetAimData__sset_X_DELIM_DATA;
+PROCEDURE AuthorizeNetAimData__sget_X_DELIM_CHAR*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_DELIM_CHAR END AuthorizeNetAimData__sget_X_DELIM_CHAR;
+PROCEDURE AuthorizeNetAimData__sset_X_DELIM_CHAR*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_DELIM_CHAR := v; RETURN v END AuthorizeNetAimData__sset_X_DELIM_CHAR;
+PROCEDURE AuthorizeNetAimData__sget_X_ENCAP_CHAR*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_ENCAP_CHAR END AuthorizeNetAimData__sget_X_ENCAP_CHAR;
+PROCEDURE AuthorizeNetAimData__sset_X_ENCAP_CHAR*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_ENCAP_CHAR := v; RETURN v END AuthorizeNetAimData__sset_X_ENCAP_CHAR;
+PROCEDURE AuthorizeNetAimData__sget_X_AUTHENTICATION_INDICATOR*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR END AuthorizeNetAimData__sget_X_AUTHENTICATION_INDICATOR;
+PROCEDURE AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR := v; RETURN v END AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR;
+PROCEDURE AuthorizeNetAimData__sget_X_CARDHOLDER_AUTHENTICATION_VALUE*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE END AuthorizeNetAimData__sget_X_CARDHOLDER_AUTHENTICATION_VALUE;
+PROCEDURE AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE := v; RETURN v END AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE;
+PROCEDURE AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_NUM*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM END AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_NUM;
+PROCEDURE AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM := v; RETURN v END AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM;
+PROCEDURE AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_STATE*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE END AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_STATE;
+PROCEDURE AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE := v; RETURN v END AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE;
+PROCEDURE AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB*(): Object; BEGIN AuthorizeNetAimData__clinit(); RETURN AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB END AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB;
+PROCEDURE AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB*(v: Object): Object; BEGIN AuthorizeNetAimData__clinit(); AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB := v; RETURN v END AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB;
+PROCEDURE AuthorizeNetAimData__clinit*();
+BEGIN
+    IF AuthorizeNetAimData__sinit THEN RETURN END;
+    AuthorizeNetAimData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_DELIM_DATA := jr_str("x_delim_data");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_DELIM_CHAR := jr_str("x_delim_char");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_ENCAP_CHAR := jr_str("x_encap_char");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR := jr_str("x_authentication_indicator");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE := jr_str("x_cardholder_authentication_value");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM := jr_str("x_drivers_license_num");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE := jr_str("x_drivers_license_state");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB := jr_str("x_drivers_license_dob");
+    IF jr_exc # NIL THEN RETURN END;
+END AuthorizeNetAimData__clinit;
+PROCEDURE AuthorizeNetAimData__initFields*(this: AuthorizeNetAimData);
+BEGIN
+END AuthorizeNetAimData__initFields;
+PROCEDURE AuthorizeNetAimData__init_0__p*(this: AuthorizeNetAimData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetAimData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AuthorizeNetAimData__init_0__p;
+PROCEDURE AuthorizeNetAimData__new_0__p*(): Object;
+  VAR this: AuthorizeNetAimData;
+BEGIN
+    AuthorizeNetAimData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AuthorizeNetAimData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AuthorizeNetAimData__new_0__p;
+

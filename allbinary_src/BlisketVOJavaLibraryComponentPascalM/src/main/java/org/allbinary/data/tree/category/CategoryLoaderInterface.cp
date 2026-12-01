@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.category*)
+
+(*jinterface CategoryLoaderInterface extends CategoryModifierTreeInterface*)
+(*jabstract CategoryLoaderInterface m_getDoc_1__pO_rO*)
+(*jabstract CategoryLoaderInterface m_get_1__pO_rO*)
+(*jabstract CategoryLoaderInterface m_getAll_1__pO_rO*)
+VAR
+  CategoryLoaderInterface__sinit: BOOLEAN;
+PROCEDURE CategoryLoaderInterface__clinit*();
+BEGIN
+    IF CategoryLoaderInterface__sinit THEN RETURN END;
+    CategoryLoaderInterface__sinit := TRUE;
+END CategoryLoaderInterface__clinit;
+

@@ -1,0 +1,497 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass ImageCopyUtil extends Object*)
+TYPE
+  ImageCopyUtil* = POINTER TO ImageCopyUtilDesc;
+  ImageCopyUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_gameFeatureFactory*: Object;
+    f_features*: Object;
+    f_openGLFeatureFactory*: Object;
+    f_openGLUtil*: Object;
+    f_openGLESImageExclusionUtil*: Object;
+    f_NO_COPY*: Object;
+    f_UNABLE*: Object;
+    f_INFORMATION*: Object;
+    f_LEADERBOARD*: Object;
+  END;
+VAR
+  ImageCopyUtil__sinit: BOOLEAN;
+  ImageCopyUtil__sv_instance*: Object;
+PROCEDURE ImageCopyUtil__sget_instance*(): Object; BEGIN ImageCopyUtil__clinit(); RETURN ImageCopyUtil__sv_instance END ImageCopyUtil__sget_instance;
+PROCEDURE ImageCopyUtil__sset_instance*(v: Object): Object; BEGIN ImageCopyUtil__clinit(); ImageCopyUtil__sv_instance := v; RETURN v END ImageCopyUtil__sset_instance;
+PROCEDURE ImageCopyUtil__clinit*();
+BEGIN
+    IF ImageCopyUtil__sinit THEN RETURN END;
+    ImageCopyUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageCopyUtil__sv_instance := ImageCopyUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageCopyUtil__clinit;
+PROCEDURE ImageCopyUtil__initFields*(this: ImageCopyUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gameFeatureFactory := GameFeatureFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_features := Features__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_openGLFeatureFactory := OpenGLFeatureFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_openGLUtil := OpenGLUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_openGLESImageExclusionUtil := OpenGLESImageExclusionUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NO_COPY := jr_str("SWT should not copy images after initial loading as the alpha is not honored");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UNABLE := jr_str("Unable to scale image without dimensions");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_INFORMATION := jr_str("about_");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LEADERBOARD := jr_str("leaderboard");
+    IF jr_exc # NIL THEN RETURN END;
+END ImageCopyUtil__initFields;
+PROCEDURE ImageCopyUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ImageCopyUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageCopyUtil__sget_instance();
+    RETURN NIL;
+END ImageCopyUtil__s_getInstance_0__p;
+PROCEDURE ImageCopyUtil__init_0__p*(this: ImageCopyUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageCopyUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageCopyUtil__init_0__p;
+PROCEDURE ImageCopyUtil__new_0__p*(): Object;
+  VAR this: ImageCopyUtil;
+BEGIN
+    ImageCopyUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageCopyUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageCopyUtil__new_0__p;
+PROCEDURE (VAR this: ImageCopyUtilDesc) m_createImageForRotation_1__pO_rO*(l_originalImage: Object): Object, EXTENSIBLE;
+  VAR
+    l_image: Object;
+BEGIN
+        IF jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_OPENGL__cOpenGLFeatureFactory(this.f_openGLFeatureFactory)) THEN
+            l_image := l_originalImage;
+            l_image := SwtOpenGLESImageBridge__s_addImage_2__hOO(this.f_openGLUtil, l_image);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_image;
+        ELSE
+            RETURN ImageCopyUtil__u_createImage_1__hO(this.jself, l_originalImage);
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_createImageForRotation_1__pO_rO;
+PROCEDURE (VAR this: ImageCopyUtilDesc) m_createImage_1__pO_rO*(l_originalImage: Object): Object, EXTENSIBLE;
+  VAR
+    l_originalImage2: Object;
+    l_openGLESImage: Object;
+    l_image: Object;
+    l_originalImmutableImage: Object;
+    l_originalMutableImage: Object;
+BEGIN
+        IF (~jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_POST_IMAGE_LOADING_MODIFICATION__cGameFeatureFactory(this.f_gameFeatureFactory))) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, this.f_NO_COPY, this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_originalImage;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_originalImage2 := l_originalImage;
+        IF jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_OPENGL__cOpenGLFeatureFactory(this.f_openGLFeatureFactory)) THEN
+            IF (jm_getType_0__h__cImage(l_originalImage) >= OpenGLESImage__sget_TYPE()) THEN
+                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_image := NIL;
+        IF jm_isMutable_0__h__cImage(l_originalImage2) THEN
+            l_originalMutableImage := jcast_SwtMutableImage(l_originalImage2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_image := SwtMutableImage__new_1__hO(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0__h__cImage(jgetf_image__cSwtMutableImage(l_originalMutableImage))));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_originalImmutableImage := jcast_SwtImmutableImage(l_originalImage2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_image := SwtMutableImage__new_1__hO(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0__h__cImage(jgetf_image__cSwtImmutableImage(l_originalImmutableImage))));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_image := SwtOpenGLESImageBridge__s_addImage_2__hOO(this.f_openGLUtil, l_image);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_image;
+    RETURN NIL;
+END m_createImage_1__pO_rO;
+PROCEDURE (VAR this: ImageCopyUtilDesc) m_createImageWH_4__pOIIZ_rO*(l_originalImage: Object; l_width: INTEGER; l_height: INTEGER; l_mutable: BOOLEAN): Object, EXTENSIBLE;
+  VAR
+    l_originalImage2: Object;
+    l_openGLESImage: Object;
+    l_image: Object;
+    l_originalImmutableImage: Object;
+    l_imageData2: Object;
+    l_imageData: Object;
+    l_originalMutableImage: Object;
+BEGIN
+        l_originalImage2 := l_originalImage;
+        IF (~jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_POST_IMAGE_LOADING_MODIFICATION__cGameFeatureFactory(this.f_gameFeatureFactory))) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, this.f_NO_COPY, this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_originalImage;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_OPENGL__cOpenGLFeatureFactory(this.f_openGLFeatureFactory)) THEN
+            IF SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(this.f_openGLESImageExclusionUtil, l_originalImage) THEN
+                RETURN ImageCopyUtil__u_createImage2_4__hOIIZ(this.jself, l_originalImage, l_width, l_height, l_mutable);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (jm_getType_0__h__cImage(l_originalImage) >= OpenGLESImage__sget_TYPE()) THEN
+                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_image := NIL;
+        IF (jm_isMutable_0__h__cImage(l_originalImage2) & l_mutable) THEN
+            l_originalMutableImage := jcast_SwtMutableImage(l_originalImage2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (jm_getImage_0__h__cSwtMutableImage(l_originalMutableImage) # NIL) THEN
+                l_imageData2 := jm_getImageData_0__h__cImage(jgetf_image__cSwtMutableImage(l_originalMutableImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_imageData := jm_scaledTo_2__hII__cImageData(l_imageData2, l_width, l_height);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_image := SwtMutableImage__new_1__hO(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                l_image := SwtMutableImage__new_2__hTO(jm_getName_0__h__cSwtMutableImage(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1__hO(l_originalMutableImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_originalImmutableImage := jcast_SwtImmutableImage(l_originalImage2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (jm_getImage_0__h__cSwtImmutableImage(l_originalImmutableImage) # NIL) THEN
+                l_imageData2 := jm_getImageData_0__h__cImage(jgetf_image__cSwtImmutableImage(l_originalImmutableImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF ((l_width > 0) & (l_height > 0)) THEN
+                    l_imageData := jm_scaledTo_2__hII__cImageData(l_imageData2, l_width, l_height);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_image := SwtImmutableImage__new_2__hTO(jm_getName_0__h__cImage(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, ImageCopyUtil__uget_UNABLE(this.jself), this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_image := SwtImmutableImage__new_2__hTO(jm_getName_0__h__cSwtImmutableImage(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1__hO(l_originalImmutableImage));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                l_image := SwtImmutableImage__new_2__hTO(jm_getName_0__h__cSwtImmutableImage(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1__hO(l_originalImmutableImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_image := SwtOpenGLESImageBridge__s_addImage_2__hOO(this.f_openGLUtil, l_image);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_image;
+    RETURN NIL;
+END m_createImageWH_4__pOIIZ_rO;
+PROCEDURE (VAR this: ImageCopyUtilDesc) m_createImage2_4__pOIIZ_rO*(l_originalImage: Object; l_width: INTEGER; l_height: INTEGER; l_mutable: BOOLEAN): Object, EXTENSIBLE;
+  VAR
+    l_originalImage2: Object;
+    l_image: Object;
+    l_originalImmutableImage: Object;
+    l_imageData2: Object;
+    l_imageData: Object;
+    l_originalMutableImage: Object;
+    l_displayInfoSingleton: Object;
+    l_openGLESImage: Object;
+    l_openGLESImageProperties: Object;
+    l_openGLESDeviceImageTranslate: Object;
+    l_openGLWidth: INTEGER;
+    l_openGLHeight: INTEGER;
+BEGIN
+        l_originalImage2 := l_originalImage;
+        IF (~jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_POST_IMAGE_LOADING_MODIFICATION__cGameFeatureFactory(this.f_gameFeatureFactory))) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, this.f_NO_COPY, this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_originalImage;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_image := NIL;
+        IF jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_OPENGL__cOpenGLFeatureFactory(this.f_openGLFeatureFactory)) THEN
+            l_displayInfoSingleton := DisplayInfoSingleton__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (jm_getType_0__h__cImage(l_originalImage) >= OpenGLESImage__sget_TYPE()) THEN
+                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_openGLESImageProperties := jgetf_openGLESImageProperties__cOpenGLESImage(l_openGLESImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_openGLWidth := jm_getWidth_0__h__cPlatformBitmapBase(jgetf_openGLBitmap__cOpenGLESImage(l_openGLESImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_openGLHeight := jm_getHeight_0__h__cPlatformBitmapBase(jgetf_openGLBitmap__cOpenGLESImage(l_openGLESImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleX2__cOpenGLESImageProperties(l_openGLESImageProperties), (((jr_d2f(l_width)) / jr_d2f(l_openGLWidth))));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties), jgetf_scaleX2__cOpenGLESImageProperties(l_openGLESImageProperties));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleY2__cOpenGLESImageProperties(l_openGLESImageProperties), (((jr_d2f(l_height)) / jr_d2f(l_openGLHeight))));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties), jgetf_scaleY2__cOpenGLESImageProperties(l_openGLESImageProperties));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties) * 0.75E0));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties) * 0.75E0));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jr_irem(jm_getHeight_0__h__cImage(l_originalImage), 2) # 0) THEN
+                    jr_setget(jgetf_scaleX2__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleX2__cOpenGLESImageProperties(l_openGLESImageProperties) + (1.0E0 / jr_d2f(l_openGLWidth))));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_setget(jgetf_scaleY2__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleY2__cOpenGLESImageProperties(l_openGLESImageProperties) + (1.0E0 / jr_d2f(l_openGLHeight))));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_image := SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                l_image := l_originalImage;
+                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(SwtOpenGLESImageBridge__s_addImage_2__hOO(this.f_openGLUtil, l_image));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_openGLESImageProperties := jgetf_openGLESImageProperties__cOpenGLESImage(l_openGLESImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleX2__cOpenGLESImageProperties(l_openGLESImageProperties), (((jr_d2f(l_width)) / jr_d2f(jm_getWidth_0__h__cOpenGLESImage(l_openGLESImage)))));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties), jgetf_scaleX2__cOpenGLESImageProperties(l_openGLESImageProperties));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleY2__cOpenGLESImageProperties(l_openGLESImageProperties), (((jr_d2f(l_height)) / jr_d2f(jm_getHeight_0__h__cOpenGLESImage(l_openGLESImage)))));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jr_setget(jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties), jgetf_scaleY2__cOpenGLESImageProperties(l_openGLESImageProperties));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jm_startsWith_1__hT__cString(jm_getName_0__h__cImage(l_image), this.f_INFORMATION) THEN
+                    jr_setget(jgetf_openGLESImageTranslate__cOpenGLESImage(l_openGLESImage), OpenGLESDeviceImageTranslate__new_0__h());
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_openGLESDeviceImageTranslate := jcast_OpenGLESDeviceImageTranslate(jgetf_openGLESImageTranslate__cOpenGLESImage(l_openGLESImage));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_setget(jgetf_translateX__cOpenGLESDeviceImageTranslate(l_openGLESDeviceImageTranslate), ((jr_d2f(jm_getLastWidth_0__h__cDisplayInfoSingleton(l_displayInfoSingleton)) / 1.4E0) / jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties)));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_setget(jgetf_translateY__cOpenGLESDeviceImageTranslate(l_openGLESDeviceImageTranslate), (jr_d2f(jr_idiv(jm_getLastHeight_0__h__cDisplayInfoSingleton(l_displayInfoSingleton), 4)) / jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties)));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_setget(jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties) * 0.25E0));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_setget(jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties) * 0.25E0));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    jr_setget(jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties) * 0.75E0));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_setget(jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties), (jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties) * 0.75E0));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    IF jm_startsWith_1__hT__cString(jm_getName_0__h__cImage(l_image), this.f_LEADERBOARD) THEN
+                        jr_setget(jgetf_openGLESImageTranslate__cOpenGLESImage(l_openGLESImage), OpenGLESDeviceImageTranslate__new_0__h());
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                        l_openGLESDeviceImageTranslate := jcast_OpenGLESDeviceImageTranslate(jgetf_openGLESImageTranslate__cOpenGLESImage(l_openGLESImage));
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                        jr_setget(jgetf_translateX__cOpenGLESDeviceImageTranslate(l_openGLESDeviceImageTranslate), (jr_d2f(jr_idiv((-jm_getLastWidth_0__h__cDisplayInfoSingleton(l_displayInfoSingleton)), 40)) / jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties)));
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    IF jm_startsWith_1__hT__cString(jm_getName_0__h__cImage(l_image), this.f_LEADERBOARD) THEN
+                    ELSE
+                        jr_setget(jgetf_scaleX__cOpenGLESImageProperties(l_openGLESImageProperties), 1.0E0);
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                        jr_setget(jgetf_scaleY__cOpenGLESImageProperties(l_openGLESImageProperties), 1.0E0);
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_image := SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            IF (jm_isMutable_0__h__cImage(l_originalImage2) & l_mutable) THEN
+                l_originalMutableImage := jcast_SwtMutableImage(l_originalImage2);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jm_getImage_0__h__cSwtMutableImage(l_originalMutableImage) # NIL) THEN
+                    l_imageData2 := jm_getImageData_0__h__cImage(jgetf_image__cSwtMutableImage(l_originalMutableImage));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_imageData := jm_scaledTo_2__hII__cImageData(l_imageData2, l_width, l_height);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_image := SwtMutableImage__new_1__hO(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    l_image := SwtMutableImage__new_2__hTO(jm_getName_0__h__cSwtMutableImage(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1__hO(l_originalMutableImage));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                l_originalImmutableImage := jcast_SwtImmutableImage(l_originalImage2);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jm_getImage_0__h__cSwtImmutableImage(l_originalImmutableImage) # NIL) THEN
+                    l_imageData2 := jm_getImageData_0__h__cImage(jgetf_image__cSwtImmutableImage(l_originalImmutableImage));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_imageData := jm_scaledTo_2__hII__cImageData(l_imageData2, l_width, l_height);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_image := SwtImmutableImage__new_2__hTO(jm_getName_0__h__cImage(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    l_image := SwtImmutableImage__new_2__hTO(jm_getName_0__h__cSwtImmutableImage(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1__hO(l_originalImmutableImage));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_image := SwtOpenGLESImageBridge__s_addImage_2__hOO(this.f_openGLUtil, l_image);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_image;
+    RETURN NIL;
+END m_createImage2_4__pOIIZ_rO;
+PROCEDURE (VAR this: ImageCopyUtilDesc) m_createImageScale_3__pOFZ_rO*(l_originalImage: Object; l_canvasScale: SHORTREAL; l_resize: BOOLEAN): Object, EXTENSIBLE;
+  VAR
+    l_newWidth: INTEGER;
+    l_newHeight: INTEGER;
+    l_image: Object;
+    l_originalImmutableImage: Object;
+    l_originalImageData: Object;
+    l_halfWidthDelta: INTEGER;
+    l_halfHeightDelta: INTEGER;
+    l_originalPixelArray: JIntArray;
+    l_newPixelArray: JIntArray;
+    l_width: INTEGER;
+    l_height: INTEGER;
+    l_i: INTEGER;
+    l_index2: INTEGER;
+    l_index: INTEGER;
+    l_mutableImage2: Object;
+BEGIN
+        IF (~jm_isFeature_1__hO__cFeatures(this.f_features, jgetf_POST_IMAGE_LOADING_MODIFICATION__cGameFeatureFactory(this.f_gameFeatureFactory))) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, this.f_NO_COPY, this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_originalImage;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_newWidth := jr_d2i(((jr_d2f(jm_getWidth_0__h__cImage(l_originalImage)) * l_canvasScale)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_newHeight := jr_d2i(((jr_d2f(jm_getHeight_0__h__cImage(l_originalImage)) * l_canvasScale)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF l_resize THEN
+            IF (l_newWidth < l_newHeight) THEN
+                l_newWidth := l_newHeight;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_newHeight < l_newWidth) THEN
+                l_newHeight := l_newWidth;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        l_image := ImageCopyUtil__u_createImageWH_4__hOIIZ(this.jself, l_originalImage, l_newWidth, l_newHeight, TRUE);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isMutable_0__h__cImage(l_image) THEN
+            l_originalImageData := jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cImage(l_originalImage))));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_mutableImage2 := jcast_SwtMutableImage(l_image);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_halfWidthDelta := jr_idiv(((l_newWidth - jm_getWidth_0__h__cImage(l_originalImage))), 2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_halfHeightDelta := jr_idiv(((l_newHeight - jm_getHeight_0__h__cImage(l_originalImage))), 2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_originalPixelArray := jr_newIntArray((jm_getWidth_0__h__cImage(l_originalImage) * jm_getHeight_0__h__cImage(l_originalImage)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_newPixelArray := jr_newIntArray((jm_getWidth_0__h__cImage(l_image) * jm_getHeight_0__h__cImage(l_image)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_width := jm_getWidth_0__h__cImage(l_originalImage);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_height := jm_getHeight_0__h__cImage(l_originalImage);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_i := 0;
+            WHILE (l_i < l_height) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_getPixels_5__hIIIAII__cImageData(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ((l_i * l_width)));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_i := l_i + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_halfWidthDelta;
+            WHILE (l_index < l_width) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index2 := l_halfHeightDelta;
+            WHILE (l_index2 < l_height) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                    l_newPixelArray.a[(l_index + ((l_index2 * l_width)))] := l_originalPixelArray.a[(((l_index - l_halfWidthDelta)) + ((((l_index2 - l_halfHeightDelta)) * l_width)))];
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                l_index2 := l_index2 + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_setPixels_5__hIIIAII(jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cSwtMutableImage(l_mutableImage2)))), 0, 0, jm_getWidth_0__h__cImage(l_image), l_newPixelArray, 0);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_image;
+        ELSE
+            l_originalImmutableImage := jcast_SwtImmutableImage(l_image);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_originalImageData := jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cImage(l_originalImage))));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_halfWidthDelta := jr_idiv(((l_newWidth - jm_getWidth_0__h__cImage(l_originalImage))), 2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_halfHeightDelta := jr_idiv(((l_newHeight - jm_getHeight_0__h__cImage(l_originalImage))), 2);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_originalPixelArray := jr_newIntArray((jm_getWidth_0__h__cImage(l_originalImage) * jm_getHeight_0__h__cImage(l_originalImage)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_newPixelArray := jr_newIntArray((jm_getWidth_0__h__cImage(l_image) * jm_getHeight_0__h__cImage(l_image)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_width := jm_getWidth_0__h__cImage(l_originalImage);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_height := jm_getHeight_0__h__cImage(l_originalImage);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_i := 0;
+            WHILE (l_i < l_height) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_getPixels_5__hIIIAII__cImageData(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, ((l_i * l_width)));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_i := l_i + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_halfWidthDelta;
+            WHILE (l_index < l_width) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index2 := l_halfHeightDelta;
+            WHILE (l_index2 < l_height) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                    l_newPixelArray.a[(l_index + ((l_index2 * l_width)))] := l_originalPixelArray.a[(((l_index - l_halfWidthDelta)) + ((((l_index2 - l_halfHeightDelta)) * l_width)))];
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                l_index2 := l_index2 + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_setPixels_5__hIIIAII(jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cSwtImmutableImage(l_originalImmutableImage)))), 0, 0, jm_getWidth_0__h__cImage(l_image), l_newPixelArray, 0);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_image;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_createImageScale_3__pOFZ_rO;
+

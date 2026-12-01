@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.identification*)
+
+(*jinterface GroupItemArrayFactoryInterface*)
+(*jabstract GroupItemArrayFactoryInterface m_getInstance_1__pO_rAO*)
+VAR
+  GroupItemArrayFactoryInterface__sinit: BOOLEAN;
+PROCEDURE GroupItemArrayFactoryInterface__clinit*();
+BEGIN
+    IF GroupItemArrayFactoryInterface__sinit THEN RETURN END;
+    GroupItemArrayFactoryInterface__sinit := TRUE;
+END GroupItemArrayFactoryInterface__clinit;
+

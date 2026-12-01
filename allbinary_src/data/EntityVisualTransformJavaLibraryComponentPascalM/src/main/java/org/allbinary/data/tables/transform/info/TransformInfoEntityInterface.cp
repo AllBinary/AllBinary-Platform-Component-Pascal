@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.transform.info*)
+
+(*jinterface TransformInfoEntityInterface extends BasicDataTableInterface*)
+(*jabstract TransformInfoEntityInterface m_get_3__pTOO_rO*)
+(*jabstract TransformInfoEntityInterface m_getObjectConfigs_1__pT_rO*)
+(*jabstract TransformInfoEntityInterface m_getNames_1__pT_rO*)
+(*jabstract TransformInfoEntityInterface m_delete_1__pT_rV*)
+(*jabstract TransformInfoEntityInterface m_insert_1__pO_rV*)
+(*jabstract TransformInfoEntityInterface m_update_1__pO_rV*)
+VAR
+  TransformInfoEntityInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoEntityInterface__clinit*();
+BEGIN
+    IF TransformInfoEntityInterface__sinit THEN RETURN END;
+    TransformInfoEntityInterface__sinit := TRUE;
+END TransformInfoEntityInterface__clinit;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage java.lang.annotation*)
+
+(*jinterface Annotation*)
+(*jabstract Annotation m_annotationType_0__p_rO*)
+VAR
+  Annotation__sinit: BOOLEAN;
+PROCEDURE Annotation__clinit*();
+BEGIN
+    IF Annotation__sinit THEN RETURN END;
+    Annotation__sinit := TRUE;
+END Annotation__clinit;
+

@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.workflow*)
+
+(*jinterface WorkFlowInterface*)
+(*jabstract WorkFlowInterface m_getName_0__p_rT*)
+(*jabstract WorkFlowInterface m_process_0__p_rO*)
+VAR
+  WorkFlowInterface__sinit: BOOLEAN;
+PROCEDURE WorkFlowInterface__clinit*();
+BEGIN
+    IF WorkFlowInterface__sinit THEN RETURN END;
+    WorkFlowInterface__sinit := TRUE;
+END WorkFlowInterface__clinit;
+

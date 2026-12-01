@@ -1,0 +1,133 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item.download*)
+
+(*jclass DownloadItemData extends Object*)
+TYPE
+  DownloadItemData* = POINTER TO DownloadItemDataDesc;
+  DownloadItemDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  DownloadItemData__sinit: BOOLEAN;
+  DownloadItemData__sv_NAME*: Object;
+  DownloadItemData__sv_ID*: Object;
+  DownloadItemData__sv_SYSTEM*: Object;
+  DownloadItemData__sv_PLATFORM*: Object;
+  DownloadItemData__sv_SPECIAL_NAME*: Object;
+  DownloadItemData__sv_VERSION*: Object;
+  DownloadItemData__sv_CHANGES*: Object;
+  DownloadItemData__sv_LICENSE_FILE*: Object;
+  DownloadItemData__sv_FILE*: Object;
+  DownloadItemData__sv_EXTRA_FILES*: Object;
+  DownloadItemData__sv_SIZE*: Object;
+  DownloadItemData__sv_VALID_TIME*: Object;
+  DownloadItemData__sv_VALID_TIME_YEARS*: Object;
+  DownloadItemData__sv_VALID_TIME_MONTHS*: Object;
+  DownloadItemData__sv_VALID_TIME_DAYS*: Object;
+  DownloadItemData__sv_VALID_TIME_HOURS*: Object;
+  DownloadItemData__sv_VALID_TIME_MINUTES*: Object;
+  DownloadItemData__sv_VALID_TIME_SECONDS*: Object;
+  DownloadItemData__sv_RETRIES*: Object;
+PROCEDURE DownloadItemData__sget_NAME*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_NAME END DownloadItemData__sget_NAME;
+PROCEDURE DownloadItemData__sset_NAME*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_NAME := v; RETURN v END DownloadItemData__sset_NAME;
+PROCEDURE DownloadItemData__sget_ID*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_ID END DownloadItemData__sget_ID;
+PROCEDURE DownloadItemData__sset_ID*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_ID := v; RETURN v END DownloadItemData__sset_ID;
+PROCEDURE DownloadItemData__sget_SYSTEM*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_SYSTEM END DownloadItemData__sget_SYSTEM;
+PROCEDURE DownloadItemData__sset_SYSTEM*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_SYSTEM := v; RETURN v END DownloadItemData__sset_SYSTEM;
+PROCEDURE DownloadItemData__sget_PLATFORM*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_PLATFORM END DownloadItemData__sget_PLATFORM;
+PROCEDURE DownloadItemData__sset_PLATFORM*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_PLATFORM := v; RETURN v END DownloadItemData__sset_PLATFORM;
+PROCEDURE DownloadItemData__sget_SPECIAL_NAME*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_SPECIAL_NAME END DownloadItemData__sget_SPECIAL_NAME;
+PROCEDURE DownloadItemData__sset_SPECIAL_NAME*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_SPECIAL_NAME := v; RETURN v END DownloadItemData__sset_SPECIAL_NAME;
+PROCEDURE DownloadItemData__sget_VERSION*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VERSION END DownloadItemData__sget_VERSION;
+PROCEDURE DownloadItemData__sset_VERSION*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VERSION := v; RETURN v END DownloadItemData__sset_VERSION;
+PROCEDURE DownloadItemData__sget_CHANGES*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_CHANGES END DownloadItemData__sget_CHANGES;
+PROCEDURE DownloadItemData__sset_CHANGES*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_CHANGES := v; RETURN v END DownloadItemData__sset_CHANGES;
+PROCEDURE DownloadItemData__sget_LICENSE_FILE*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_LICENSE_FILE END DownloadItemData__sget_LICENSE_FILE;
+PROCEDURE DownloadItemData__sset_LICENSE_FILE*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_LICENSE_FILE := v; RETURN v END DownloadItemData__sset_LICENSE_FILE;
+PROCEDURE DownloadItemData__sget_FILE*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_FILE END DownloadItemData__sget_FILE;
+PROCEDURE DownloadItemData__sset_FILE*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_FILE := v; RETURN v END DownloadItemData__sset_FILE;
+PROCEDURE DownloadItemData__sget_EXTRA_FILES*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_EXTRA_FILES END DownloadItemData__sget_EXTRA_FILES;
+PROCEDURE DownloadItemData__sset_EXTRA_FILES*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_EXTRA_FILES := v; RETURN v END DownloadItemData__sset_EXTRA_FILES;
+PROCEDURE DownloadItemData__sget_SIZE*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_SIZE END DownloadItemData__sget_SIZE;
+PROCEDURE DownloadItemData__sset_SIZE*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_SIZE := v; RETURN v END DownloadItemData__sset_SIZE;
+PROCEDURE DownloadItemData__sget_VALID_TIME*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME END DownloadItemData__sget_VALID_TIME;
+PROCEDURE DownloadItemData__sset_VALID_TIME*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME := v; RETURN v END DownloadItemData__sset_VALID_TIME;
+PROCEDURE DownloadItemData__sget_VALID_TIME_YEARS*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME_YEARS END DownloadItemData__sget_VALID_TIME_YEARS;
+PROCEDURE DownloadItemData__sset_VALID_TIME_YEARS*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME_YEARS := v; RETURN v END DownloadItemData__sset_VALID_TIME_YEARS;
+PROCEDURE DownloadItemData__sget_VALID_TIME_MONTHS*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME_MONTHS END DownloadItemData__sget_VALID_TIME_MONTHS;
+PROCEDURE DownloadItemData__sset_VALID_TIME_MONTHS*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME_MONTHS := v; RETURN v END DownloadItemData__sset_VALID_TIME_MONTHS;
+PROCEDURE DownloadItemData__sget_VALID_TIME_DAYS*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME_DAYS END DownloadItemData__sget_VALID_TIME_DAYS;
+PROCEDURE DownloadItemData__sset_VALID_TIME_DAYS*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME_DAYS := v; RETURN v END DownloadItemData__sset_VALID_TIME_DAYS;
+PROCEDURE DownloadItemData__sget_VALID_TIME_HOURS*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME_HOURS END DownloadItemData__sget_VALID_TIME_HOURS;
+PROCEDURE DownloadItemData__sset_VALID_TIME_HOURS*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME_HOURS := v; RETURN v END DownloadItemData__sset_VALID_TIME_HOURS;
+PROCEDURE DownloadItemData__sget_VALID_TIME_MINUTES*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME_MINUTES END DownloadItemData__sget_VALID_TIME_MINUTES;
+PROCEDURE DownloadItemData__sset_VALID_TIME_MINUTES*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME_MINUTES := v; RETURN v END DownloadItemData__sset_VALID_TIME_MINUTES;
+PROCEDURE DownloadItemData__sget_VALID_TIME_SECONDS*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_VALID_TIME_SECONDS END DownloadItemData__sget_VALID_TIME_SECONDS;
+PROCEDURE DownloadItemData__sset_VALID_TIME_SECONDS*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_VALID_TIME_SECONDS := v; RETURN v END DownloadItemData__sset_VALID_TIME_SECONDS;
+PROCEDURE DownloadItemData__sget_RETRIES*(): Object; BEGIN DownloadItemData__clinit(); RETURN DownloadItemData__sv_RETRIES END DownloadItemData__sget_RETRIES;
+PROCEDURE DownloadItemData__sset_RETRIES*(v: Object): Object; BEGIN DownloadItemData__clinit(); DownloadItemData__sv_RETRIES := v; RETURN v END DownloadItemData__sset_RETRIES;
+PROCEDURE DownloadItemData__clinit*();
+BEGIN
+    IF DownloadItemData__sinit THEN RETURN END;
+    DownloadItemData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_NAME := jr_str("DOWNLOADITEM_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_ID := jr_str("DOWNLOADITEM_ID");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_SYSTEM := jr_str("DOWNLOADITEM_SYSTEM");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_PLATFORM := jr_str("DOWNLOADITEM_PLATFORM");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_SPECIAL_NAME := jr_str("DOWNLOADITEM_SPECIAL_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VERSION := jr_str("DOWNLOADITEM_VERSION");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_CHANGES := jr_str("DOWNLOADITEM_CHANGES");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_LICENSE_FILE := jr_str("DOWNLOADITEM_LICENSE_FILE");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_FILE := jr_str("DOWNLOADITEM_FILE");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_EXTRA_FILES := jr_str("DOWNLOADITEM_EXTRA_FILES");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_SIZE := jr_str("DOWNLOADITEM_SIZE");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME := jr_str("DOWNLOADITEM_VALID_TIME");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME_YEARS := jr_str("DOWNLOADITEM_VALID_TIME_YEAR");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME_MONTHS := jr_str("DOWNLOADITEM_VALID_TIME_MONTH");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME_DAYS := jr_str("DOWNLOADITEM_VALID_TIME_DAY");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME_HOURS := jr_str("DOWNLOADITEM_VALID_TIME_HOUR");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME_MINUTES := jr_str("DOWNLOADITEM_VALID_TIME_MINUTES");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_VALID_TIME_SECONDS := jr_str("DOWNLOADITEM_VALID_TIME_SECONDS");
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__sv_RETRIES := jr_str("DOWNLOADITEM_RETRIES");
+    IF jr_exc # NIL THEN RETURN END;
+END DownloadItemData__clinit;
+PROCEDURE DownloadItemData__initFields*(this: DownloadItemData);
+BEGIN
+END DownloadItemData__initFields;
+PROCEDURE DownloadItemData__init_0__p*(this: DownloadItemData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DownloadItemData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DownloadItemData__init_0__p;
+PROCEDURE DownloadItemData__new_0__p*(): Object;
+  VAR this: DownloadItemData;
+BEGIN
+    DownloadItemData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DownloadItemData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DownloadItemData__new_0__p;
+

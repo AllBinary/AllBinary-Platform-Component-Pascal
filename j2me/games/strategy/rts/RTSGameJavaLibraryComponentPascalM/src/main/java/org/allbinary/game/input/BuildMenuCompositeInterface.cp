@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface BuildMenuCompositeInterface*)
+(*jabstract BuildMenuCompositeInterface m_getCurrentScrollSelectionForm_0__p_rO*)
+(*jabstract BuildMenuCompositeInterface m_setCurrentScrollSelectionForm_1__pO_rV*)
+(*jabstract BuildMenuCompositeInterface m_getBuildingScrollSelectionForm_0__p_rO*)
+VAR
+  BuildMenuCompositeInterface__sinit: BOOLEAN;
+PROCEDURE BuildMenuCompositeInterface__clinit*();
+BEGIN
+    IF BuildMenuCompositeInterface__sinit THEN RETURN END;
+    BuildMenuCompositeInterface__sinit := TRUE;
+END BuildMenuCompositeInterface__clinit;
+

@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.damage*)
+
+(*jinterface DamageableInterface extends NamedInterface*)
+(*jabstract DamageableInterface m_damage_2__pII_rV*)
+(*jabstract DamageableInterface m_getDamage_1__pI_rI*)
+VAR
+  DamageableInterface__sinit: BOOLEAN;
+PROCEDURE DamageableInterface__clinit*();
+BEGIN
+    IF DamageableInterface__sinit THEN RETURN END;
+    DamageableInterface__sinit := TRUE;
+END DamageableInterface__clinit;
+

@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface RTSPlayerLayerInterface extends GameNotificationHudCompositeInterface BuildMenuCompositeInterface PlayerGameInputCompositeInterface DestroyedEventListenerInterface TickableInterface PathFindingLayerInterface*)
+(*jabstract RTSPlayerLayerInterface m_getCapital_0__p_rO*)
+(*jabstract RTSPlayerLayerInterface m_getRTSFormInput_0__p_rO*)
+(*jabstract RTSPlayerLayerInterface m_add_1__pO_rV*)
+(*jabstract RTSPlayerLayerInterface m_getPlayerOwnedRTSLayers_0__p_rO*)
+(*jabstract RTSPlayerLayerInterface m_implmentsArtificialIntelligenceCompositeInterface_0__p_rZ*)
+VAR
+  RTSPlayerLayerInterface__sinit: BOOLEAN;
+PROCEDURE RTSPlayerLayerInterface__clinit*();
+BEGIN
+    IF RTSPlayerLayerInterface__sinit THEN RETURN END;
+    RTSPlayerLayerInterface__sinit := TRUE;
+END RTSPlayerLayerInterface__clinit;
+

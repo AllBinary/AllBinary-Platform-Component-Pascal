@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage bundle.input.automation.module.configuration*)
+
+(*jinterface InputAutomationConfigurationModuleChangeListener*)
+(*jabstract InputAutomationConfigurationModuleChangeListener m_onAdd_1__pO_rV*)
+(*jabstract InputAutomationConfigurationModuleChangeListener m_onRemove_1__pO_rV*)
+VAR
+  InputAutomationConfigurationModuleChangeListener__sinit: BOOLEAN;
+PROCEDURE InputAutomationConfigurationModuleChangeListener__clinit*();
+BEGIN
+    IF InputAutomationConfigurationModuleChangeListener__sinit THEN RETURN END;
+    InputAutomationConfigurationModuleChangeListener__sinit := TRUE;
+END InputAutomationConfigurationModuleChangeListener__clinit;
+

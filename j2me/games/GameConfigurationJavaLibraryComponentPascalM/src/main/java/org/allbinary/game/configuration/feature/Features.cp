@@ -1,0 +1,209 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.feature*)
+
+(*jclass Features extends Object*)
+TYPE
+  Features* = POINTER TO FeaturesDesc;
+  FeaturesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_list*: Object;
+    f_defaultList*: Object;
+  END;
+VAR
+  Features__sinit: BOOLEAN;
+  Features__sv_SINGLETON*: Object;
+PROCEDURE Features__sget_SINGLETON*(): Object; BEGIN Features__clinit(); RETURN Features__sv_SINGLETON END Features__sget_SINGLETON;
+PROCEDURE Features__sset_SINGLETON*(v: Object): Object; BEGIN Features__clinit(); Features__sv_SINGLETON := v; RETURN v END Features__sset_SINGLETON;
+PROCEDURE Features__clinit*();
+BEGIN
+    IF Features__sinit THEN RETURN END;
+    Features__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    Features__sv_SINGLETON := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END Features__clinit;
+PROCEDURE Features__initFields*(this: Features);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END Features__initFields;
+PROCEDURE Features__s_getInstance_0__p*(): Object;
+BEGIN
+    Features__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (Features__sget_SINGLETON() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(Features__sget_SINGLETON(), Features__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_Features(Features__sget_SINGLETON());
+    RETURN NIL;
+END Features__s_getInstance_0__p;
+PROCEDURE Features__init_0__p*(this: Features);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Features__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_list := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_defaultList := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        Features__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END Features__init_0__p;
+PROCEDURE Features__new_0__p*(): Object;
+  VAR this: Features;
+BEGIN
+    Features__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Features__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Features__new_0__p;
+PROCEDURE (VAR this: FeaturesDesc) m_addDefault_1__pO_rV*(l_gameFeature: Object), EXTENSIBLE;
+BEGIN
+        Features__u_add_1__hO(this.jself, l_gameFeature);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (~jm_contains_1__hO__cBasicArrayList(this.f_defaultList, l_gameFeature)) THEN
+            jm_add_1__hO__cBasicArrayList(this.f_defaultList, l_gameFeature);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_addDefault_1__pO_rV;
+PROCEDURE (VAR this: FeaturesDesc) m_add_1__pO_rV*(l_gameFeature: Object), EXTENSIBLE;
+BEGIN
+        IF (~jm_contains_1__hO__cBasicArrayList(this.f_list, l_gameFeature)) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), jm_toString_0__h__cFeature(l_gameFeature))), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_add_1__hO__cBasicArrayList(this.f_list, l_gameFeature);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_fireEvent_1__hO__cGameFeatureEventHandler(GameFeatureEventHandler__s_getInstance_0__h(), GameFeatureEvent__new_2__hOT(l_gameFeature, jm_toString_0__h__cFeature(l_gameFeature)));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_add_1__pO_rV;
+PROCEDURE (VAR this: FeaturesDesc) m_removeDefault_1__pO_rV*(l_gameFeature: Object), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), jm_toString_0__h__cFeature(l_gameFeature))), this.jself, jr_str("removeDefault"));
+        IF jr_exc # NIL THEN RETURN END;
+        Features__u_remove_1__hO(this.jself, l_gameFeature);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_remove_1__hO__cBasicArrayList(this.f_defaultList, l_gameFeature);
+        IF jr_exc # NIL THEN RETURN END;
+END m_removeDefault_1__pO_rV;
+PROCEDURE (VAR this: FeaturesDesc) m_remove_1__pO_rV*(l_gameFeature: Object), EXTENSIBLE;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(this.f_list, l_gameFeature) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_REMOVE__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_remove_1__hO__cBasicArrayList(this.f_list, l_gameFeature);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_fireEvent_1__hO__cGameFeatureEventHandler(GameFeatureEventHandler__s_getInstance_0__h(), GameFeatureEvent__new_2__hOT(l_gameFeature, jm_toString_0__h__cFeature(l_gameFeature)));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_remove_1__pO_rV;
+PROCEDURE (VAR this: FeaturesDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_gameFeatureFactory: Object;
+    l_inputFeatureFactory: Object;
+    l_sensorFeatureFactory: Object;
+    l_touchFeatureFactory: Object;
+    l_operatingSystemInterface: Object;
+    l_e: Object;
+    jres_N71295: Object;
+    jexc_N71295: Object;
+    jtbrk_N71295: BOOLEAN;
+    jtcont_N71295: BOOLEAN;
+  PROCEDURE jtry_N71295();
+  BEGIN
+            l_gameFeatureFactory := GameFeatureFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_inputFeatureFactory := InputFeatureFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_sensorFeatureFactory := SensorFeatureFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_touchFeatureFactory := TouchFeatureFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR__cGameFeatureFactory(l_gameFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR__cGameFeatureFactory(l_gameFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_GAME_INPUT_LAYER_PROCESSOR__cGameFeatureFactory(l_gameFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_TICKABLE_LAYER_PROCESSOR__cGameFeatureFactory(l_gameFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_MULTI_KEY_PRESS__cInputFeatureFactory(l_inputFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_REMOVE_DUPLICATE_KEY_PRESSES__cInputFeatureFactory(l_inputFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_SCREEN_SHAKE__cGameFeatureFactory(l_gameFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_POST_IMAGE_LOADING_MODIFICATION__cGameFeatureFactory(l_gameFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            l_operatingSystemInterface := jm_getOperatingSystemInstance_0__h__cOperatingSystemFactory(OperatingSystemFactory__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_isOverScan_0__h__cGenericOperatingSystem(l_operatingSystemInterface) THEN
+                Features__u_addDefault_1__hO(this.jself, jgetf_NO_ORIENTATION__cSensorFeatureFactory(l_sensorFeatureFactory));
+                IF jr_exc # NIL THEN RETURN END;
+                Features__u_addDefault_1__hO(this.jself, jgetf_HIDE_SCREEN_BUTTONS__cTouchFeatureFactory(l_touchFeatureFactory));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                Features__u_addDefault_1__hO(this.jself, jgetf_ORIENTATION_SENSORS__cSensorFeatureFactory(l_sensorFeatureFactory));
+                IF jr_exc # NIL THEN RETURN END;
+                Features__u_addDefault_1__hO(this.jself, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS__cTouchFeatureFactory(l_touchFeatureFactory));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_TOUCH_ENABLED__cTouchFeatureFactory(l_touchFeatureFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_FULL_SCREEN__cMainFeatureFactory(MainFeatureFactory__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            Features__u_addDefault_1__hO(this.jself, jgetf_LOAD_ONDEMAND__cMainFeatureFactory(MainFeatureFactory__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N71295;
+BEGIN
+        jtbrk_N71295 := FALSE; jtcont_N71295 := FALSE;
+        jtry_N71295(); jres_N71295 := jr_takeExc();
+        IF jres_N71295 # NIL THEN
+            jexc_N71295 := jr_excObj(jres_N71295);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N71295) THEN
+                l_e := jexc_N71295;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N71295);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: FeaturesDesc) m_isDefault_1__pO_rZ*(l_gameFeature: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_contains_1__hO__cBasicArrayList(this.f_defaultList, l_gameFeature);
+    RETURN FALSE;
+END m_isDefault_1__pO_rZ;
+PROCEDURE (VAR this: FeaturesDesc) m_isFeature_1__pO_rZ*(l_gameFeature: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_contains_1__hO__cBasicArrayList(this.f_list, l_gameFeature);
+    RETURN FALSE;
+END m_isFeature_1__pO_rZ;
+PROCEDURE (VAR this: FeaturesDesc) m_toggle_1__pO_rV*(l_gameFeature: Object), EXTENSIBLE;
+BEGIN
+        IF Features__u_isFeature_1__hO(this.jself, l_gameFeature) THEN
+            Features__u_remove_1__hO(this.jself, l_gameFeature);
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            Features__u_add_1__hO(this.jself, l_gameFeature);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_toggle_1__pO_rV;
+

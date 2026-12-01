@@ -1,0 +1,132 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions.script*)
+
+(*jclass ActionScriptItemJPanel extends JPanel*)
+TYPE
+  ActionScriptItemJPanel* = POINTER TO ActionScriptItemJPanelDesc;
+  ActionScriptItemJPanelDesc* = EXTENSIBLE RECORD (JPanelDesc)
+    f_childActionScriptConditionJPanel*: Object;
+    f_newActionScriptConditionJPanel*: Object;
+    f_newActionScriptInputJPanel*: Object;
+    f_removeJPanel*: Object;
+    f_scriptItemJPanel*: Object;
+  END;
+VAR
+  ActionScriptItemJPanel__sinit: BOOLEAN;
+PROCEDURE ActionScriptItemJPanel__clinit*();
+BEGIN
+    IF ActionScriptItemJPanel__sinit THEN RETURN END;
+    ActionScriptItemJPanel__sinit := TRUE;
+    JPanel__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ActionScriptItemJPanel__clinit;
+PROCEDURE ActionScriptItemJPanel__initFields*(this: ActionScriptItemJPanel);
+BEGIN
+END ActionScriptItemJPanel__initFields;
+PROCEDURE ActionScriptItemJPanel__init_0__p*(this: ActionScriptItemJPanel);
+BEGIN
+    JPanel__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ActionScriptItemJPanel__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        ActionScriptItemJPanel__u_initComponents_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END ActionScriptItemJPanel__init_0__p;
+PROCEDURE ActionScriptItemJPanel__new_0__p*(): Object;
+  VAR this: ActionScriptItemJPanel;
+BEGIN
+    ActionScriptItemJPanel__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ActionScriptItemJPanel__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ActionScriptItemJPanel__new_0__p;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_getNewActionScriptInputJPanel_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_newActionScriptInputJPanel;
+    RETURN NIL;
+END m_getNewActionScriptInputJPanel_0__p_rO;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_setNewActionScriptInputJPanel_1__pO_rV*(l_newActionScriptInputJPanel: Object), EXTENSIBLE;
+BEGIN
+        this.f_newActionScriptInputJPanel := l_newActionScriptInputJPanel;
+END m_setNewActionScriptInputJPanel_1__pO_rV;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_getRemoveJPanel_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_removeJPanel;
+    RETURN NIL;
+END m_getRemoveJPanel_0__p_rO;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_setRemoveJPanel_1__pO_rV*(l_removeJPanel: Object), EXTENSIBLE;
+BEGIN
+        this.f_removeJPanel := l_removeJPanel;
+END m_setRemoveJPanel_1__pO_rV;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_getScriptItemJPanel_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_scriptItemJPanel;
+    RETURN NIL;
+END m_getScriptItemJPanel_0__p_rO;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_setScriptItemJPanel_1__pO_rV*(l_scriptItemJPanel: Object), EXTENSIBLE;
+BEGIN
+        this.f_scriptItemJPanel := l_scriptItemJPanel;
+END m_setScriptItemJPanel_1__pO_rV;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_getNewActionScriptConditionJPanel_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_newActionScriptConditionJPanel;
+    RETURN NIL;
+END m_getNewActionScriptConditionJPanel_0__p_rO;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_setNewActionScriptConditionJPanel_1__pO_rV*(l_newActionScriptConditionJPanel: Object), EXTENSIBLE;
+BEGIN
+        this.f_newActionScriptConditionJPanel := l_newActionScriptConditionJPanel;
+END m_setNewActionScriptConditionJPanel_1__pO_rV;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_getChildActionScriptConditionJPanel_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_childActionScriptConditionJPanel;
+    RETURN NIL;
+END m_getChildActionScriptConditionJPanel_0__p_rO;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_setChildActionScriptConditionJPanel_1__pO_rV*(l_childActionScriptConditionJPanel: Object), EXTENSIBLE;
+BEGIN
+        this.f_childActionScriptConditionJPanel := l_childActionScriptConditionJPanel;
+END m_setChildActionScriptConditionJPanel_1__pO_rV;
+PROCEDURE (VAR this: ActionScriptItemJPanelDesc) m_initComponents_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_childActionScriptConditionJPanelLayout: Object;
+    l_layout: Object;
+BEGIN
+        this.f_newActionScriptInputJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_childActionScriptConditionJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_newActionScriptConditionJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_scriptItemJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_removeJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_newActionScriptInputJPanel, GridLayout__new_2__hII(1, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        l_childActionScriptConditionJPanelLayout := GroupLayout__new_1__hO(this.f_childActionScriptConditionJPanel);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_childActionScriptConditionJPanel, l_childActionScriptConditionJPanelLayout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_childActionScriptConditionJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU__cGroupLayout(l_childActionScriptConditionJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 229, Short__sget_MAX_VALUE()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_childActionScriptConditionJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU__cGroupLayout(l_childActionScriptConditionJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 8, Short__sget_MAX_VALUE()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_newActionScriptConditionJPanel, GridLayout__new_2__hII(1, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_scriptItemJPanel, GridLayout__new_2__hII(1, 1));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_removeJPanel, GridLayout__new_2__hII(1, 1));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMinimumSize_1__hO__cJPanel(this.f_removeJPanel, Dimension__new_2__hII(30, 20));
+        IF jr_exc # NIL THEN RETURN END;
+        l_layout := GroupLayout__new_1__hO(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        ActionScriptItemJPanel__u_setLayout_1__hO(this.jself, l_layout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_layout, jm_addComponent_4__hOUUI(jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0__h__cGroupLayout(l_layout), ActionScriptItemJPanel__uget_scriptItemJPanel(this.jself), GroupLayout__sget_PREFERRED_SIZE(), 167, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_removeJPanel(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 56, Short__sget_MAX_VALUE())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this.jself), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0__h__cGroupLayout(l_layout), jm_addComponent_5__hOUUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ActionScriptItemJPanel__uget_scriptItemJPanel(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_removeJPanel(this.jself), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this.jself), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this.jself), GroupLayout__sget_PREFERRED_SIZE(), 28, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this.jself), GroupLayout__sget_PREFERRED_SIZE(), 30, GroupLayout__sget_PREFERRED_SIZE())));
+        IF jr_exc # NIL THEN RETURN END;
+END m_initComponents_0__p_rV;
+

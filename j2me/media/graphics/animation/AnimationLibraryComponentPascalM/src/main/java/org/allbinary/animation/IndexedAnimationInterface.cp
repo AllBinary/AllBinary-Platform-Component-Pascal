@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface IndexedAnimationInterface extends SequentialAnimationInterface*)
+(*jabstract IndexedAnimationInterface m_reset_0__p_rV*)
+(*jabstract IndexedAnimationInterface m_setFrame_1__pI_rV*)
+(*jabstract IndexedAnimationInterface m_getFrame_0__p_rI*)
+VAR
+  IndexedAnimationInterface__sinit: BOOLEAN;
+PROCEDURE IndexedAnimationInterface__clinit*();
+BEGIN
+    IF IndexedAnimationInterface__sinit THEN RETURN END;
+    IndexedAnimationInterface__sinit := TRUE;
+END IndexedAnimationInterface__clinit;
+

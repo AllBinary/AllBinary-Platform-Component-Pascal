@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item*)
+
+(*jclass ItemData extends Object*)
+TYPE
+  ItemData* = POINTER TO ItemDataDesc;
+  ItemDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ItemData__sinit: BOOLEAN;
+  ItemData__sv_ITEM*: Object;
+PROCEDURE ItemData__sget_ITEM*(): Object; BEGIN ItemData__clinit(); RETURN ItemData__sv_ITEM END ItemData__sget_ITEM;
+PROCEDURE ItemData__sset_ITEM*(v: Object): Object; BEGIN ItemData__clinit(); ItemData__sv_ITEM := v; RETURN v END ItemData__sset_ITEM;
+PROCEDURE ItemData__clinit*();
+BEGIN
+    IF ItemData__sinit THEN RETURN END;
+    ItemData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ItemData__sv_ITEM := jr_str("ITEM");
+    IF jr_exc # NIL THEN RETURN END;
+END ItemData__clinit;
+PROCEDURE ItemData__initFields*(this: ItemData);
+BEGIN
+END ItemData__initFields;
+PROCEDURE ItemData__init_0__p*(this: ItemData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ItemData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ItemData__init_0__p;
+PROCEDURE ItemData__new_0__p*(): Object;
+  VAR this: ItemData;
+BEGIN
+    ItemData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ItemData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ItemData__new_0__p;
+

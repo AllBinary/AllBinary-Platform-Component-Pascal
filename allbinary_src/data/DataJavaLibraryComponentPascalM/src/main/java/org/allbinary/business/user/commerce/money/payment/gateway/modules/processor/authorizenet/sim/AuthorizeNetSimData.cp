@@ -1,0 +1,118 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.authorizenet.sim*)
+
+(*jclass AuthorizeNetSimData extends Object*)
+TYPE
+  AuthorizeNetSimData* = POINTER TO AuthorizeNetSimDataDesc;
+  AuthorizeNetSimDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  AuthorizeNetSimData__sinit: BOOLEAN;
+  AuthorizeNetSimData__sv_X_FP_HASH*: Object;
+  AuthorizeNetSimData__sv_X_FP_SEQUENCE*: Object;
+  AuthorizeNetSimData__sv_X_FP_TIMESTAMP*: Object;
+  AuthorizeNetSimData__sv_X_SHOW_FORM*: Object;
+  AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM*: Object;
+  AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM*: Object;
+  AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT*: Object;
+  AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT*: Object;
+  AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT*: Object;
+  AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL*: Object;
+  AuthorizeNetSimData__sv_X_LOGO_URL*: Object;
+  AuthorizeNetSimData__sv_X_BACKGROUND_URL*: Object;
+  AuthorizeNetSimData__sv_X_COLOR_BACKGROUND*: Object;
+  AuthorizeNetSimData__sv_X_COLOR_LINK*: Object;
+  AuthorizeNetSimData__sv_X_COLOR_TEXT*: Object;
+  AuthorizeNetSimData__sv_X_RELAY_URL*: Object;
+PROCEDURE AuthorizeNetSimData__sget_X_FP_HASH*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_FP_HASH END AuthorizeNetSimData__sget_X_FP_HASH;
+PROCEDURE AuthorizeNetSimData__sset_X_FP_HASH*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_FP_HASH := v; RETURN v END AuthorizeNetSimData__sset_X_FP_HASH;
+PROCEDURE AuthorizeNetSimData__sget_X_FP_SEQUENCE*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_FP_SEQUENCE END AuthorizeNetSimData__sget_X_FP_SEQUENCE;
+PROCEDURE AuthorizeNetSimData__sset_X_FP_SEQUENCE*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_FP_SEQUENCE := v; RETURN v END AuthorizeNetSimData__sset_X_FP_SEQUENCE;
+PROCEDURE AuthorizeNetSimData__sget_X_FP_TIMESTAMP*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_FP_TIMESTAMP END AuthorizeNetSimData__sget_X_FP_TIMESTAMP;
+PROCEDURE AuthorizeNetSimData__sset_X_FP_TIMESTAMP*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_FP_TIMESTAMP := v; RETURN v END AuthorizeNetSimData__sset_X_FP_TIMESTAMP;
+PROCEDURE AuthorizeNetSimData__sget_X_SHOW_FORM*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_SHOW_FORM END AuthorizeNetSimData__sget_X_SHOW_FORM;
+PROCEDURE AuthorizeNetSimData__sset_X_SHOW_FORM*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_SHOW_FORM := v; RETURN v END AuthorizeNetSimData__sset_X_SHOW_FORM;
+PROCEDURE AuthorizeNetSimData__sget_X_HEADER_HTML_PAYMENT_FORM*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM END AuthorizeNetSimData__sget_X_HEADER_HTML_PAYMENT_FORM;
+PROCEDURE AuthorizeNetSimData__sset_X_HEADER_HTML_PAYMENT_FORM*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM := v; RETURN v END AuthorizeNetSimData__sset_X_HEADER_HTML_PAYMENT_FORM;
+PROCEDURE AuthorizeNetSimData__sget_X_FOOTER_HTML_PAYMENT_FORM*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM END AuthorizeNetSimData__sget_X_FOOTER_HTML_PAYMENT_FORM;
+PROCEDURE AuthorizeNetSimData__sset_X_FOOTER_HTML_PAYMENT_FORM*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM := v; RETURN v END AuthorizeNetSimData__sset_X_FOOTER_HTML_PAYMENT_FORM;
+PROCEDURE AuthorizeNetSimData__sget_X_HEADER_HTML_RECEIPT*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT END AuthorizeNetSimData__sget_X_HEADER_HTML_RECEIPT;
+PROCEDURE AuthorizeNetSimData__sset_X_HEADER_HTML_RECEIPT*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT := v; RETURN v END AuthorizeNetSimData__sset_X_HEADER_HTML_RECEIPT;
+PROCEDURE AuthorizeNetSimData__sget_X_FOOTER_HTML_RECEIPT*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT END AuthorizeNetSimData__sget_X_FOOTER_HTML_RECEIPT;
+PROCEDURE AuthorizeNetSimData__sset_X_FOOTER_HTML_RECEIPT*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT := v; RETURN v END AuthorizeNetSimData__sset_X_FOOTER_HTML_RECEIPT;
+PROCEDURE AuthorizeNetSimData__sget_X_RECEIPT_LINK_TEXT*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT END AuthorizeNetSimData__sget_X_RECEIPT_LINK_TEXT;
+PROCEDURE AuthorizeNetSimData__sset_X_RECEIPT_LINK_TEXT*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT := v; RETURN v END AuthorizeNetSimData__sset_X_RECEIPT_LINK_TEXT;
+PROCEDURE AuthorizeNetSimData__sget_X_RECEIPT_LINK_URL*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL END AuthorizeNetSimData__sget_X_RECEIPT_LINK_URL;
+PROCEDURE AuthorizeNetSimData__sset_X_RECEIPT_LINK_URL*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL := v; RETURN v END AuthorizeNetSimData__sset_X_RECEIPT_LINK_URL;
+PROCEDURE AuthorizeNetSimData__sget_X_LOGO_URL*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_LOGO_URL END AuthorizeNetSimData__sget_X_LOGO_URL;
+PROCEDURE AuthorizeNetSimData__sset_X_LOGO_URL*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_LOGO_URL := v; RETURN v END AuthorizeNetSimData__sset_X_LOGO_URL;
+PROCEDURE AuthorizeNetSimData__sget_X_BACKGROUND_URL*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_BACKGROUND_URL END AuthorizeNetSimData__sget_X_BACKGROUND_URL;
+PROCEDURE AuthorizeNetSimData__sset_X_BACKGROUND_URL*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_BACKGROUND_URL := v; RETURN v END AuthorizeNetSimData__sset_X_BACKGROUND_URL;
+PROCEDURE AuthorizeNetSimData__sget_X_COLOR_BACKGROUND*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_COLOR_BACKGROUND END AuthorizeNetSimData__sget_X_COLOR_BACKGROUND;
+PROCEDURE AuthorizeNetSimData__sset_X_COLOR_BACKGROUND*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_COLOR_BACKGROUND := v; RETURN v END AuthorizeNetSimData__sset_X_COLOR_BACKGROUND;
+PROCEDURE AuthorizeNetSimData__sget_X_COLOR_LINK*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_COLOR_LINK END AuthorizeNetSimData__sget_X_COLOR_LINK;
+PROCEDURE AuthorizeNetSimData__sset_X_COLOR_LINK*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_COLOR_LINK := v; RETURN v END AuthorizeNetSimData__sset_X_COLOR_LINK;
+PROCEDURE AuthorizeNetSimData__sget_X_COLOR_TEXT*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_COLOR_TEXT END AuthorizeNetSimData__sget_X_COLOR_TEXT;
+PROCEDURE AuthorizeNetSimData__sset_X_COLOR_TEXT*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_COLOR_TEXT := v; RETURN v END AuthorizeNetSimData__sset_X_COLOR_TEXT;
+PROCEDURE AuthorizeNetSimData__sget_X_RELAY_URL*(): Object; BEGIN AuthorizeNetSimData__clinit(); RETURN AuthorizeNetSimData__sv_X_RELAY_URL END AuthorizeNetSimData__sget_X_RELAY_URL;
+PROCEDURE AuthorizeNetSimData__sset_X_RELAY_URL*(v: Object): Object; BEGIN AuthorizeNetSimData__clinit(); AuthorizeNetSimData__sv_X_RELAY_URL := v; RETURN v END AuthorizeNetSimData__sset_X_RELAY_URL;
+PROCEDURE AuthorizeNetSimData__clinit*();
+BEGIN
+    IF AuthorizeNetSimData__sinit THEN RETURN END;
+    AuthorizeNetSimData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_FP_HASH := jr_str("x_fp_hash");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_FP_SEQUENCE := jr_str("x_fp_sequence");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_FP_TIMESTAMP := jr_str("x_fp_timestamp");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_SHOW_FORM := jr_str("x_show_form");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_HEADER_HTML_PAYMENT_FORM := jr_str("x_header_html_payment_form");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_FOOTER_HTML_PAYMENT_FORM := jr_str("x_footer_html_payment_form");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_HEADER_HTML_RECEIPT := jr_str("x_header_html_receipt");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_FOOTER_HTML_RECEIPT := jr_str("x_footer_html_receipt");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_RECEIPT_LINK_TEXT := jr_str("x_receipt_link_text");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_RECEIPT_LINK_URL := jr_str("x_receipt_link_url");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_LOGO_URL := jr_str("x_logo_url");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_BACKGROUND_URL := jr_str("x_background_url");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_COLOR_BACKGROUND := jr_str("x_color_background");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_COLOR_LINK := jr_str("x_color_link");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_COLOR_TEXT := jr_str("x_color_text");
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__sv_X_RELAY_URL := jr_str("x_relay_url");
+    IF jr_exc # NIL THEN RETURN END;
+END AuthorizeNetSimData__clinit;
+PROCEDURE AuthorizeNetSimData__initFields*(this: AuthorizeNetSimData);
+BEGIN
+END AuthorizeNetSimData__initFields;
+PROCEDURE AuthorizeNetSimData__init_0__p*(this: AuthorizeNetSimData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AuthorizeNetSimData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AuthorizeNetSimData__init_0__p;
+PROCEDURE AuthorizeNetSimData__new_0__p*(): Object;
+  VAR this: AuthorizeNetSimData;
+BEGIN
+    AuthorizeNetSimData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AuthorizeNetSimData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AuthorizeNetSimData__new_0__p;
+

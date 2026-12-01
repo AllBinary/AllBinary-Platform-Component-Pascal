@@ -1,0 +1,140 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass J2MEKeyFactory extends Object*)
+TYPE
+  J2MEKeyFactory* = POINTER TO J2MEKeyFactoryDesc;
+  J2MEKeyFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_gameKeyFactory*: Object;
+  END;
+VAR
+  J2MEKeyFactory__sinit: BOOLEAN;
+  J2MEKeyFactory__sv_instance*: Object;
+PROCEDURE J2MEKeyFactory__sget_instance*(): Object; BEGIN J2MEKeyFactory__clinit(); RETURN J2MEKeyFactory__sv_instance END J2MEKeyFactory__sget_instance;
+PROCEDURE J2MEKeyFactory__sset_instance*(v: Object): Object; BEGIN J2MEKeyFactory__clinit(); J2MEKeyFactory__sv_instance := v; RETURN v END J2MEKeyFactory__sset_instance;
+PROCEDURE J2MEKeyFactory__clinit*();
+BEGIN
+    IF J2MEKeyFactory__sinit THEN RETURN END;
+    J2MEKeyFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    J2MEKeyFactory__sv_instance := J2MEKeyFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END J2MEKeyFactory__clinit;
+PROCEDURE J2MEKeyFactory__initFields*(this: J2MEKeyFactory);
+BEGIN
+    this.f_gameKeyFactory := GameKeyFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END J2MEKeyFactory__initFields;
+PROCEDURE J2MEKeyFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    J2MEKeyFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN J2MEKeyFactory__sget_instance();
+    RETURN NIL;
+END J2MEKeyFactory__s_getInstance_0__p;
+PROCEDURE J2MEKeyFactory__init_0__p*(this: J2MEKeyFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    J2MEKeyFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END J2MEKeyFactory__init_0__p;
+PROCEDURE J2MEKeyFactory__new_0__p*(): Object;
+  VAR this: J2MEKeyFactory;
+BEGIN
+    J2MEKeyFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    J2MEKeyFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END J2MEKeyFactory__new_0__p;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_gameKeyArray: JObjArray;
+    l_inputFactory: Object;
+    l_index: INTEGER;
+BEGIN
+        l_gameKeyArray := jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(24), 0, jgetf_DOWN__cGameKeyFactory(this.f_gameKeyFactory)), 1, jgetf_FIRE__cGameKeyFactory(this.f_gameKeyFactory)), 2, jgetf_GAME_A__cGameKeyFactory(this.f_gameKeyFactory)), 3, jgetf_GAME_B__cGameKeyFactory(this.f_gameKeyFactory)), 4, jgetf_GAME_C__cGameKeyFactory(this.f_gameKeyFactory)), 5, jgetf_GAME_D__cGameKeyFactory(this.f_gameKeyFactory)), 6, jgetf_KEY_NUM0__cGameKeyFactory(this.f_gameKeyFactory)), 7, jgetf_KEY_NUM1__cGameKeyFactory(this.f_gameKeyFactory)), 8, jgetf_KEY_NUM2__cGameKeyFactory(this.f_gameKeyFactory)), 9, jgetf_KEY_NUM3__cGameKeyFactory(this.f_gameKeyFactory)), 10, jgetf_KEY_NUM4__cGameKeyFactory(this.f_gameKeyFactory)), 11, jgetf_KEY_NUM5__cGameKeyFactory(this.f_gameKeyFactory)), 12, jgetf_KEY_NUM6__cGameKeyFactory(this.f_gameKeyFactory)), 13, jgetf_KEY_NUM7__cGameKeyFactory(this.f_gameKeyFactory)), 14, jgetf_KEY_NUM8__cGameKeyFactory(this.f_gameKeyFactory)), 15, jgetf_KEY_NUM9__cGameKeyFactory(this.f_gameKeyFactory)), 16, jgetf_KEY_POUND__cGameKeyFactory(this.f_gameKeyFactory)), 17, jgetf_KEY_STAR__cGameKeyFactory(this.f_gameKeyFactory)), 18, jgetf_LEFT__cGameKeyFactory(this.f_gameKeyFactory)), 19, jgetf_LEVEL_DOWN__cGameKeyFactory(this.f_gameKeyFactory)), 20, jgetf_LEVEL_UP__cGameKeyFactory(this.f_gameKeyFactory)), 21, jgetf_NONE__cGameKeyFactory(this.f_gameKeyFactory)), 22, jgetf_RIGHT__cGameKeyFactory(this.f_gameKeyFactory)), 23, jgetf_UP__cGameKeyFactory(this.f_gameKeyFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        l_inputFactory := InputFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := jr_alen(l_gameKeyArray);
+        IF jr_exc # NIL THEN RETURN END;
+        WHILE (jr_predecI(l_index) >= 0) DO
+            IF jr_exc # NIL THEN RETURN END;
+            jm_add_2__hIO__cInputFactory(l_inputFactory, jm_getId_0__h(l_gameKeyArray.a[l_index]), l_gameKeyArray.a[l_index]);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isSubmission_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_FIRE__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isSubmission_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isDelete_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_GAME_D__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isDelete_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isBackSpace_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isBackSpace_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isUp_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_UP__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isUp_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isDown_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_DOWN__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isDown_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isLeft_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_LEFT__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isLeft_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isRight_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_RIGHT__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isRight_1__pO_rZ;
+PROCEDURE (VAR this: J2MEKeyFactoryDesc) m_isEnter_1__pO_rZ*(l_input: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF (l_input = jgetf_FIRE__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isEnter_1__pO_rZ;
+

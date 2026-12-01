@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface PositionInterface*)
+(*jabstract PositionInterface m_setPosition_3__pIII_rV*)
+VAR
+  PositionInterface__sinit: BOOLEAN;
+PROCEDURE PositionInterface__clinit*();
+BEGIN
+    IF PositionInterface__sinit THEN RETURN END;
+    PositionInterface__sinit := TRUE;
+END PositionInterface__clinit;
+

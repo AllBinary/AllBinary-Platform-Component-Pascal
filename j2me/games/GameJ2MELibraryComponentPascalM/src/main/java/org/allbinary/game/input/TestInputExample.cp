@@ -1,0 +1,65 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass TestInputExample extends Object implements TestInputInterface*)
+TYPE
+  TestInputExample* = POINTER TO TestInputExampleDesc;
+  TestInputExampleDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_testValue*: INTEGER;
+  END;
+VAR
+  TestInputExample__sinit: BOOLEAN;
+PROCEDURE TestInputExample__clinit*();
+BEGIN
+    IF TestInputExample__sinit THEN RETURN END;
+    TestInputExample__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TestInputExample__clinit;
+PROCEDURE TestInputExample__initFields*(this: TestInputExample);
+BEGIN
+END TestInputExample__initFields;
+PROCEDURE TestInputExample__init_0__p*(this: TestInputExample);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TestInputExample__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TestInputExample__init_0__p;
+PROCEDURE TestInputExample__new_0__p*(): Object;
+  VAR this: TestInputExample;
+BEGIN
+    TestInputExample__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TestInputExample__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TestInputExample__new_0__p;
+PROCEDURE (VAR this: TestInputExampleDesc) m_up_0__p_rV*(), EXTENSIBLE;
+BEGIN
+END m_up_0__p_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_down_0__p_rV*(), EXTENSIBLE;
+BEGIN
+END m_down_0__p_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_left_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_testValue := this.f_testValue + 1;
+END m_left_0__p_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_right_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_testValue := this.f_testValue - 1;
+END m_right_0__p_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_strafeLeft_0__p_rV*(), EXTENSIBLE;
+BEGIN
+END m_strafeLeft_0__p_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_strafeRight_0__p_rV*(), EXTENSIBLE;
+BEGIN
+END m_strafeRight_0__p_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+END m_paint_1__pO_rV;
+PROCEDURE (VAR this: TestInputExampleDesc) m_paintThreed_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+END m_paintThreed_1__pO_rV;
+

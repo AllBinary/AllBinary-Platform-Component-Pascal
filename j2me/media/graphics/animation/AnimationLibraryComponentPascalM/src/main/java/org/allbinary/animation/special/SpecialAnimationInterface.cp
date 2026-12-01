@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.special*)
+
+(*jinterface SpecialAnimationInterface extends IndexedAnimationInterface*)
+(*jabstract SpecialAnimationInterface m_setLastFrame_0__p_rV*)
+(*jabstract SpecialAnimationInterface m_isComplete_0__p_rZ*)
+VAR
+  SpecialAnimationInterface__sinit: BOOLEAN;
+PROCEDURE SpecialAnimationInterface__clinit*();
+BEGIN
+    IF SpecialAnimationInterface__sinit THEN RETURN END;
+    SpecialAnimationInterface__sinit := TRUE;
+END SpecialAnimationInterface__clinit;
+

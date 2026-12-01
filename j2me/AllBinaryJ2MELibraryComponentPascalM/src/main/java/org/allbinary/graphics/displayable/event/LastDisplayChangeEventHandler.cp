@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.displayable.event*)
+
+(*jclass LastDisplayChangeEventHandler extends BasicEventHandler*)
+TYPE
+  LastDisplayChangeEventHandler* = POINTER TO LastDisplayChangeEventHandlerDesc;
+  LastDisplayChangeEventHandlerDesc* = EXTENSIBLE RECORD (BasicEventHandlerDesc)
+  END;
+VAR
+  LastDisplayChangeEventHandler__sinit: BOOLEAN;
+  LastDisplayChangeEventHandler__sv_SINGLETON*: Object;
+PROCEDURE LastDisplayChangeEventHandler__sget_SINGLETON*(): Object; BEGIN LastDisplayChangeEventHandler__clinit(); RETURN LastDisplayChangeEventHandler__sv_SINGLETON END LastDisplayChangeEventHandler__sget_SINGLETON;
+PROCEDURE LastDisplayChangeEventHandler__sset_SINGLETON*(v: Object): Object; BEGIN LastDisplayChangeEventHandler__clinit(); LastDisplayChangeEventHandler__sv_SINGLETON := v; RETURN v END LastDisplayChangeEventHandler__sset_SINGLETON;
+PROCEDURE LastDisplayChangeEventHandler__clinit*();
+BEGIN
+    IF LastDisplayChangeEventHandler__sinit THEN RETURN END;
+    LastDisplayChangeEventHandler__sinit := TRUE;
+    BasicEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LastDisplayChangeEventHandler__sv_SINGLETON := LastDisplayChangeEventHandler__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LastDisplayChangeEventHandler__clinit;
+PROCEDURE LastDisplayChangeEventHandler__initFields*(this: LastDisplayChangeEventHandler);
+BEGIN
+END LastDisplayChangeEventHandler__initFields;
+PROCEDURE LastDisplayChangeEventHandler__s_getInstance_0__p*(): Object;
+BEGIN
+    LastDisplayChangeEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LastDisplayChangeEventHandler__sget_SINGLETON();
+    RETURN NIL;
+END LastDisplayChangeEventHandler__s_getInstance_0__p;
+PROCEDURE LastDisplayChangeEventHandler__init_0__p*(this: LastDisplayChangeEventHandler);
+BEGIN
+    BasicEventHandler__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LastDisplayChangeEventHandler__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LastDisplayChangeEventHandler__init_0__p;
+PROCEDURE LastDisplayChangeEventHandler__new_0__p*(): Object;
+  VAR this: LastDisplayChangeEventHandler;
+BEGIN
+    LastDisplayChangeEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LastDisplayChangeEventHandler__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LastDisplayChangeEventHandler__new_0__p;
+PROCEDURE (VAR this: LastDisplayChangeEventHandlerDesc) m_process_2__pOO_rV*(l_eventObject: Object; l_eventListenerInterface: Object), EXTENSIBLE;
+  VAR
+    l_displayChangeEventListener: Object;
+BEGIN
+        l_displayChangeEventListener := (jcast_DisplayChangeEventListener(l_eventListenerInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_onDisplayChangeEvent_1__hO__cDisplayChangeEventListener(l_displayChangeEventListener, jcast_DisplayChangeEvent(l_eventObject));
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_2__pOO_rV;
+

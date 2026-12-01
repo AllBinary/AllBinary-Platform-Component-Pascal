@@ -1,0 +1,142 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.business.context*)
+
+(*jclass OverrideObjectConfigRootContextView extends HttpStoreComponentView*)
+TYPE
+  OverrideObjectConfigRootContextView* = POINTER TO OverrideObjectConfigRootContextViewDesc;
+  OverrideObjectConfigRootContextViewDesc* = EXTENSIBLE RECORD (HttpStoreComponentViewDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  OverrideObjectConfigRootContextView__sinit: BOOLEAN;
+PROCEDURE OverrideObjectConfigRootContextView__clinit*();
+BEGIN
+    IF OverrideObjectConfigRootContextView__sinit THEN RETURN END;
+    OverrideObjectConfigRootContextView__sinit := TRUE;
+    HttpStoreComponentView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END OverrideObjectConfigRootContextView__clinit;
+PROCEDURE OverrideObjectConfigRootContextView__initFields*(this: OverrideObjectConfigRootContextView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OverrideObjectConfigRootContextView__initFields;
+PROCEDURE OverrideObjectConfigRootContextView__init_1__pO*(this: OverrideObjectConfigRootContextView; l_transformInfoInterface: Object);
+BEGIN
+        HttpStoreComponentView__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        OverrideObjectConfigRootContextView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("View Name: "), jm_getName_0__h__cTransformInfoInterface(l_transformInfoInterface)), this, jr_str("OverrideObjectRootContextView()"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END OverrideObjectConfigRootContextView__init_1__pO;
+PROCEDURE OverrideObjectConfigRootContextView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: OverrideObjectConfigRootContextView;
+BEGIN
+    OverrideObjectConfigRootContextView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OverrideObjectConfigRootContextView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OverrideObjectConfigRootContextView__new_1__pO;
+PROCEDURE (VAR this: OverrideObjectConfigRootContextViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_rootTransformInfoInterface: Object;
+    l_stringBuffer: Object;
+    l_nameStart: Object;
+    l_overrideObjectConfigDocument: Object;
+    l_transformFactory: Object;
+    l_rootComponentInterface: Object;
+    l_transformTemplateInterface: Object;
+    l_componentInterface: Object;
+    l_transformInfoObjectConfigInterface: Object;
+    l_e: Object;
+    jres_N72889: Object;
+    jexc_N72889: Object;
+    jtbrk_N72889: BOOLEAN;
+    jtcont_N72889: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72889();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("View Name: "), jm_getName_0__h__cTransformInfoInterface(OverrideObjectConfigRootContextView__u_getTransformInfoInterface_0__h(this.jself))), this.jself, jr_str("view()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_rootTransformInfoInterface := jcast_TransformInfoInterface(TransformInfoHttp__new_1__hO(jcast_TransformInfoHttp(OverrideObjectConfigRootContextView__u_getTransformInfoInterface_0__h(this.jself))));
+            IF jr_exc # NIL THEN RETURN END;
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getStoreName_0__h__cTransformInfoInterface(OverrideObjectConfigRootContextView__u_getTransformInfoInterface_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_nameStart := jm_toString_0__h__cStringMaker(l_stringBuffer);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_indexOf_1__hT__cString(jm_getName_0__h__cTransformInfoInterface(OverrideObjectConfigRootContextView__u_getTransformInfoInterface_0__h(this.jself)), GeneratorTransformInfoData__sget_NAME()) > 0) THEN
+                jm_setName_1__hT__cTransformInfoInterface(l_rootTransformInfoInterface, jr_concat(l_nameStart, GeneratorTransformInfoData__sget_NAME()));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (jm_indexOf_1__hT__cString(jm_getName_0__h__cTransformInfoInterface(OverrideObjectConfigRootContextView__u_getTransformInfoInterface_0__h(this.jself)), RootTransformInfoData__sget_NAME()) > 0) THEN
+                jm_setName_1__hT__cTransformInfoInterface(l_rootTransformInfoInterface, jr_concat(l_nameStart, RootTransformInfoData__sget_NAME()));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(Exception__new_1__hT(jr_str("Override Currently Not Supported")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_overrideObjectConfigDocument := jm_toXmlDoc_0__h__cTransformInfoObjectConfigInterface(jm_getObjectConfigInterface_0__h__cTransformInfoInterface(OverrideObjectConfigRootContextView__u_getTransformInfoInterface_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Retrieved OverrideObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_overrideObjectConfigDocument)), this.jself, jr_str("view()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_transformFactory := TransformFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_rootComponentInterface := jm_getInstance_3__hUTO__cTransformFactory(l_transformFactory, this.f_abeClientInformation, jm_getName_0__h__cTransformInfoInterface(l_rootTransformInfoInterface), l_rootTransformInfoInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_transformTemplateInterface := jcast_TransformTemplateInterface(l_rootComponentInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_componentInterface := jm_getInstance_3__hUTU__cTransformFactory(l_transformFactory, this.f_abeClientInformation, jm_getName_0__h__cTransformTemplateInterface(l_transformTemplateInterface), jm_getTransformInfoInterface_0__h__cTransformInterface(l_rootComponentInterface));
+            IF jr_exc # NIL THEN RETURN END;
+            l_transformInfoObjectConfigInterface := jm_getInstance_3__hUUO__cTransformInfoObjectConfigAndManipulatorFactory(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0__h(), this.f_abeClientInformation, jm_getTransformInfoInterface_0__h__cTransformInterface(l_componentInterface), l_overrideObjectConfigDocument);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0__h__cTransformInterface(l_componentInterface), l_transformInfoObjectConfigInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Set OverrideObjectConfig: "), jm_toString_0__h(jm_getObjectConfigInterface_0__h(jm_getTransformInfoInterface_0__h__cTransformInterface(l_componentInterface)))), this.jself, jr_str("view()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_view_0__h__cTransformInterface(l_componentInterface); jret := TRUE; RETURN;
+  END jtry_N72889;
+BEGIN
+        jtbrk_N72889 := FALSE; jtcont_N72889 := FALSE;
+        jtry_N72889(); jres_N72889 := jr_takeExc();
+        IF jres_N72889 # NIL THEN
+            jexc_N72889 := jr_excObj(jres_N72889);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72889) THEN
+                l_e := jexc_N72889;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N72889);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_view_0__p_rT;
+

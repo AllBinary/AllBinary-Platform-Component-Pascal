@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.opengles.shader*)
+
+(*jclass SimpleShaderInitializer extends ShaderInitializer*)
+TYPE
+  SimpleShaderInitializer* = POINTER TO SimpleShaderInitializerDesc;
+  SimpleShaderInitializerDesc* = EXTENSIBLE RECORD (ShaderInitializerDesc)
+  END;
+VAR
+  SimpleShaderInitializer__sinit: BOOLEAN;
+  SimpleShaderInitializer__sv_instanceC*: Object;
+PROCEDURE SimpleShaderInitializer__sget_instanceC*(): Object; BEGIN SimpleShaderInitializer__clinit(); RETURN SimpleShaderInitializer__sv_instanceC END SimpleShaderInitializer__sget_instanceC;
+PROCEDURE SimpleShaderInitializer__sset_instanceC*(v: Object): Object; BEGIN SimpleShaderInitializer__clinit(); SimpleShaderInitializer__sv_instanceC := v; RETURN v END SimpleShaderInitializer__sset_instanceC;
+PROCEDURE SimpleShaderInitializer__clinit*();
+BEGIN
+    IF SimpleShaderInitializer__sinit THEN RETURN END;
+    SimpleShaderInitializer__sinit := TRUE;
+    ShaderInitializer__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SimpleShaderInitializer__sv_instanceC := SimpleShaderInitializer__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SimpleShaderInitializer__clinit;
+PROCEDURE SimpleShaderInitializer__initFields*(this: SimpleShaderInitializer);
+BEGIN
+END SimpleShaderInitializer__initFields;
+PROCEDURE SimpleShaderInitializer__init_0__p*(this: SimpleShaderInitializer);
+BEGIN
+    ShaderInitializer__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SimpleShaderInitializer__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SimpleShaderInitializer__init_0__p;
+PROCEDURE SimpleShaderInitializer__new_0__p*(): Object;
+  VAR this: SimpleShaderInitializer;
+BEGIN
+    SimpleShaderInitializer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SimpleShaderInitializer__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SimpleShaderInitializer__new_0__p;
+PROCEDURE SimpleShaderInitializer__s_getInstance_0__p*(): Object;
+BEGIN
+    SimpleShaderInitializer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SimpleShaderInitializer__sget_instanceC();
+    RETURN NIL;
+END SimpleShaderInitializer__s_getInstance_0__p;
+

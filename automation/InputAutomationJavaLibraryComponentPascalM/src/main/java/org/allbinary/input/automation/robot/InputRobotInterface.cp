@@ -1,0 +1,33 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.robot*)
+
+(*jinterface InputRobotInterface*)
+(*jabstract InputRobotInterface m_getName_0__p_rT*)
+(*jabstract InputRobotInterface m_getHelpSet_0__p_rO*)
+(*jabstract InputRobotInterface m_createScreenCapture_1__pO_rO*)
+(*jabstract InputRobotInterface m_delay_1__pO_rV*)
+(*jabstract InputRobotInterface m_getAutoDelay_0__p_rO*)
+(*jabstract InputRobotInterface m_getPixelColor_2__pOO_rO*)
+(*jabstract InputRobotInterface m_isAutoWaitForIdle_0__p_rZ*)
+(*jabstract InputRobotInterface m_keyPress_1__pO_rV*)
+(*jabstract InputRobotInterface m_keyRelease_1__pO_rV*)
+(*jabstract InputRobotInterface m_getMousePoint_0__p_rO*)
+(*jabstract InputRobotInterface m_mouseMove_2__pOO_rV*)
+(*jabstract InputRobotInterface m_mousePress_1__pO_rV*)
+(*jabstract InputRobotInterface m_mouseRelease_1__pO_rV*)
+(*jabstract InputRobotInterface m_mouseWheel_1__pO_rV*)
+(*jabstract InputRobotInterface m_setAutoDelay_1__pO_rV*)
+(*jabstract InputRobotInterface m_setAutoWaitForIdle_1__pZ_rV*)
+(*jabstract InputRobotInterface m_toString_0__p_rT*)
+(*jabstract InputRobotInterface m_waitForIdle_0__p_rV*)
+(*jabstract InputRobotInterface m_mouseMove_1__pO_rV*)
+(*jabstract InputRobotInterface m_mouseMoveToTarget_1__pO_rV*)
+(*jabstract InputRobotInterface m_mouseMoveToTarget_3__pOOO_rV*)
+VAR
+  InputRobotInterface__sinit: BOOLEAN;
+PROCEDURE InputRobotInterface__clinit*();
+BEGIN
+    IF InputRobotInterface__sinit THEN RETURN END;
+    InputRobotInterface__sinit := TRUE;
+END InputRobotInterface__clinit;
+

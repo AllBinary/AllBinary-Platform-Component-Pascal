@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface VehiclePropertiesCompositeInterface*)
+(*jabstract VehiclePropertiesCompositeInterface m_getVehicleProperties_0__p_rO*)
+VAR
+  VehiclePropertiesCompositeInterface__sinit: BOOLEAN;
+PROCEDURE VehiclePropertiesCompositeInterface__clinit*();
+BEGIN
+    IF VehiclePropertiesCompositeInterface__sinit THEN RETURN END;
+    VehiclePropertiesCompositeInterface__sinit := TRUE;
+END VehiclePropertiesCompositeInterface__clinit;
+

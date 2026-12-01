@@ -1,0 +1,236 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.generic.configuration.profile*)
+
+(*jclass GenericProfiles extends Object implements DomNodeInterface DomDocumentMappingInterface*)
+TYPE
+  GenericProfiles* = POINTER TO GenericProfilesDesc;
+  GenericProfilesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_hashMap*: Object;
+    f_profilesDefaultListModelHelper*: Object;
+    f_fileName*: Object;
+  END;
+VAR
+  GenericProfiles__sinit: BOOLEAN;
+  GenericProfiles__sv_DEFAULT_PROFILES_PATH*: Object;
+  GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH*: Object;
+  GenericProfiles__sv_DEFAULT_FILE*: Object;
+PROCEDURE GenericProfiles__sget_DEFAULT_PROFILES_PATH*(): Object; BEGIN GenericProfiles__clinit(); RETURN GenericProfiles__sv_DEFAULT_PROFILES_PATH END GenericProfiles__sget_DEFAULT_PROFILES_PATH;
+PROCEDURE GenericProfiles__sset_DEFAULT_PROFILES_PATH*(v: Object): Object; BEGIN GenericProfiles__clinit(); GenericProfiles__sv_DEFAULT_PROFILES_PATH := v; RETURN v END GenericProfiles__sset_DEFAULT_PROFILES_PATH;
+PROCEDURE GenericProfiles__sget_DEFAULT_PROFILE_ACTIONS_PATH*(): Object; BEGIN GenericProfiles__clinit(); RETURN GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH END GenericProfiles__sget_DEFAULT_PROFILE_ACTIONS_PATH;
+PROCEDURE GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH*(v: Object): Object; BEGIN GenericProfiles__clinit(); GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH := v; RETURN v END GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH;
+PROCEDURE GenericProfiles__sget_DEFAULT_FILE*(): Object; BEGIN GenericProfiles__clinit(); RETURN GenericProfiles__sv_DEFAULT_FILE END GenericProfiles__sget_DEFAULT_FILE;
+PROCEDURE GenericProfiles__sset_DEFAULT_FILE*(v: Object): Object; BEGIN GenericProfiles__clinit(); GenericProfiles__sv_DEFAULT_FILE := v; RETURN v END GenericProfiles__sset_DEFAULT_FILE;
+PROCEDURE GenericProfiles__clinit*();
+BEGIN
+    IF GenericProfiles__sinit THEN RETURN END;
+    GenericProfiles__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfiles__sv_DEFAULT_PROFILES_PATH := jr_str("./modules/configs/profiles/");
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH := jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str("actions/"));
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfiles__sv_DEFAULT_FILE := jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str("profiles.xml"));
+    IF jr_exc # NIL THEN RETURN END;
+END GenericProfiles__clinit;
+PROCEDURE GenericProfiles__initFields*(this: GenericProfiles);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GenericProfiles__initFields;
+PROCEDURE GenericProfiles__init_1__pT*(this: GenericProfiles; l_fileName: Object);
+  VAR
+    l_bytes: JIntArray;
+    l_idFile: Object;
+    l_length: INTEGER;
+    l_data: Object;
+    l_endIndex: INTEGER;
+    l_document: Object;
+    l_nodeList: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfiles__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_fileName := l_fileName;
+        this.f_profilesDefaultListModelHelper := DefaultListModelHelper__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isFile_0__h__cFile(File__new_1__hT(l_fileName)) THEN
+            l_bytes := jr_newIntArray(100000);
+            IF jr_exc # NIL THEN RETURN END;
+            l_idFile := FileInputStream__new_1__hT(l_fileName);
+            IF jr_exc # NIL THEN RETURN END;
+            l_length := jm_read_1__hAB__cFileInputStream(l_idFile, l_bytes);
+            IF jr_exc # NIL THEN RETURN END;
+            l_data := String__new_1__hAB(l_bytes);
+            IF jr_exc # NIL THEN RETURN END;
+            l_endIndex := jm_lastIndexOf_1__hC__cString(l_data, 62);
+            IF jr_exc # NIL THEN RETURN END;
+            l_document := DomDocumentHelper__s_create_1__hT(jm_substring_2__hII__cString(l_data, 0, (l_endIndex + 1)));
+            IF jr_exc # NIL THEN RETURN END;
+            l_nodeList := jm_getElementsByTagName_1__hT__cDocument(l_document, GenericProfilesData__sget_NAME());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Number Of Profiles Specified: "), jr_strO(jm_getLength_0__h__cNodeList(l_nodeList))), this, jr_str("Contructor"));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_nodeList # NIL) THEN
+                GenericProfiles__u_initProfiles_1__hU(this, jm_item_1__hI__cNodeList(l_nodeList, 0));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(Exception__new_1__hT(jr_concat(GenericProfileActionData__sget_NAME(), jr_str(" Name Node Node Children"))));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_str("Loaded: "), jr_strI(jm_size_0__h__cHashMap(this.f_hashMap))), jr_str(" Configuration Profile Actions")), this, jr_str("Contructor"));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("No Generic Profile: "), l_fileName), this, jr_str("Contructor"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_initDefaultModelList_0__h__cDefaultListModelHelper(GenericProfiles__u_getDefaultListModelHelper_0__h(this));
+        IF jr_exc # NIL THEN RETURN END;
+END GenericProfiles__init_1__pT;
+PROCEDURE GenericProfiles__new_1__pT*(l_fileName: Object): Object;
+  VAR this: GenericProfiles;
+BEGIN
+    GenericProfiles__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GenericProfiles__init_1__pT(this, l_fileName);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericProfiles__new_1__pT;
+PROCEDURE (VAR this: GenericProfilesDesc) m_initProfiles_1__pO_rV*(l_node: Object), EXTENSIBLE;
+  VAR
+    l_nodeList: Object;
+    l_profileNameNode: Object;
+    l_genericProfile: Object;
+    l_index: INTEGER;
+BEGIN
+        l_nodeList := jm_getChildNodes_0__h__cNode(l_node);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < jm_getLength_0__h__cNodeList(l_nodeList)) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_profileNameNode := jm_item_1__hI__cNodeList(l_nodeList, l_index);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_compareTo_1__hT(jm_getNodeName_0__h__cNode(l_profileNameNode), GenericProfileData__sget_NAME()) = 0) THEN
+                l_genericProfile := GenericProfile__new_1__hO(l_profileNameNode);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_put_2__hTO__cHashMap(this.f_hashMap, jm_getName_0__h__cGenericProfile(l_genericProfile), l_genericProfile);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_add_1__hT__cDefaultListModelHelper(GenericProfiles__u_getDefaultListModelHelper_0__h(this.jself), jm_getName_0__h__cGenericProfile(l_genericProfile));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_initProfiles_1__pO_rV;
+PROCEDURE (VAR this: GenericProfilesDesc) m_getDefaultListModelHelper_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_profilesDefaultListModelHelper;
+    RETURN NIL;
+END m_getDefaultListModelHelper_0__p_rO;
+PROCEDURE (VAR this: GenericProfilesDesc) m_get_1__pT_rO*(l_name: Object): Object, EXTENSIBLE;
+  VAR
+    l_genericProfile: Object;
+    l_commonStrings: Object;
+BEGIN
+        l_genericProfile := jcast_GenericProfile(jm_get_1__hT__cHashMap(this.f_hashMap, l_name));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_genericProfile = NIL) THEN
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("No Generic Profile Named: "), l_name), jr_str(" availability was: ")), jr_strO(this.f_hashMap)), this.jself, jgetf_GET__cCommonStrings(l_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_genericProfile;
+    RETURN NIL;
+END m_get_1__pT_rO;
+PROCEDURE (VAR this: GenericProfilesDesc) m_add_1__pT_rV*(l_name: Object), EXTENSIBLE;
+BEGIN
+        jm_put_2__hTO__cHashMap(this.f_hashMap, l_name, GenericProfile__new_1__hT(l_name));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cDefaultListModelHelper(GenericProfiles__u_getDefaultListModelHelper_0__h(this.jself), l_name);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_initDefaultModelList_0__h__cDefaultListModelHelper(GenericProfiles__u_getDefaultListModelHelper_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericProfiles__u_save_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_add_1__pT_rV;
+PROCEDURE (VAR this: GenericProfilesDesc) m_remove_1__pT_rV*(l_name: Object), EXTENSIBLE;
+BEGIN
+        jm_remove_1__hT__cHashMap(this.f_hashMap, l_name);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_remove_1__hT__cDefaultListModelHelper(GenericProfiles__u_getDefaultListModelHelper_0__h(this.jself), l_name);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_initDefaultModelList_0__h__cDefaultListModelHelper(GenericProfiles__u_getDefaultListModelHelper_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericProfiles__u_save_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_remove_1__pT_rV;
+PROCEDURE (VAR this: GenericProfilesDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+    l_set: Object;
+    l_nameArray: JObjArray;
+    l_size: INTEGER;
+    l_genericProfile: Object;
+    l_index: INTEGER;
+BEGIN
+        l_node := jm_createElement_1__hT__cDocument(l_document, GenericProfilesData__sget_NAME());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_set := jm_keySet_0__h__cHashMap(this.f_hashMap);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_nameArray := jm_toArray_0__h__cSet(l_set);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jr_alen(l_nameArray);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_genericProfile := jcast_GenericProfile(jm_get_1__hT__cHashMap(this.f_hashMap, jcast_String(l_nameArray.a[l_index])));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendChild_1__hO__cNode(l_node, jm_toXmlNode_1__hO__cGenericProfile(l_genericProfile, l_document));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+PROCEDURE (VAR this: GenericProfilesDesc) m_toXmlDoc_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_document: Object;
+    l_node: Object;
+BEGIN
+        l_document := DomDocumentHelper__s_create_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_node := GenericProfiles__u_toXmlNode_1__hO(this.jself, l_document);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendChild_1__hO__cDocument(l_document, l_node);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_document;
+    RETURN NIL;
+END m_toXmlDoc_0__p_rO;
+PROCEDURE (VAR this: GenericProfilesDesc) m_save_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_idFile: Object;
+    l_idOutData: Object;
+    l_documentString: Object;
+BEGIN
+        l_idFile := FileOutputStream__new_1__hT(this.f_fileName);
+        IF jr_exc # NIL THEN RETURN END;
+        l_idOutData := DataOutputStream__new_1__hO(l_idFile);
+        IF jr_exc # NIL THEN RETURN END;
+        l_documentString := XmlDocumentHelper__s_toString_1__hO(GenericProfiles__u_toXmlDoc_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_writeBytes_1__hT__cDataOutputStream(l_idOutData, l_documentString);
+        IF jr_exc # NIL THEN RETURN END;
+END m_save_0__p_rV;
+

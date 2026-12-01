@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.canvas*)
+
+(*jclass SpecialMessageUtil extends Object*)
+TYPE
+  SpecialMessageUtil* = POINTER TO SpecialMessageUtilDesc;
+  SpecialMessageUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  SpecialMessageUtil__sinit: BOOLEAN;
+  SpecialMessageUtil__sv_SINGLETON*: Object;
+PROCEDURE SpecialMessageUtil__sget_SINGLETON*(): Object; BEGIN SpecialMessageUtil__clinit(); RETURN SpecialMessageUtil__sv_SINGLETON END SpecialMessageUtil__sget_SINGLETON;
+PROCEDURE SpecialMessageUtil__sset_SINGLETON*(v: Object): Object; BEGIN SpecialMessageUtil__clinit(); SpecialMessageUtil__sv_SINGLETON := v; RETURN v END SpecialMessageUtil__sset_SINGLETON;
+PROCEDURE SpecialMessageUtil__clinit*();
+BEGIN
+    IF SpecialMessageUtil__sinit THEN RETURN END;
+    SpecialMessageUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialMessageUtil__sv_SINGLETON := SpecialMessageUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialMessageUtil__clinit;
+PROCEDURE SpecialMessageUtil__initFields*(this: SpecialMessageUtil);
+BEGIN
+END SpecialMessageUtil__initFields;
+PROCEDURE SpecialMessageUtil__init_0__p*(this: SpecialMessageUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialMessageUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialMessageUtil__init_0__p;
+PROCEDURE SpecialMessageUtil__new_0__p*(): Object;
+  VAR this: SpecialMessageUtil;
+BEGIN
+    SpecialMessageUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SpecialMessageUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SpecialMessageUtil__new_0__p;
+PROCEDURE SpecialMessageUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    SpecialMessageUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SpecialMessageUtil__sget_SINGLETON();
+    RETURN NIL;
+END SpecialMessageUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: SpecialMessageUtilDesc) m_get_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, Memory__s_getInfo_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cAndroidGameStatistics(GameStatisticsFactory__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Option: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isDefault_1__hO__cFeatures(Features__s_getInstance_0__h(), jgetf_OPENGL_AUTO_SELECT__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_AUTO_SELECT__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_MINIMUM__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_get_0__p_rT;
+

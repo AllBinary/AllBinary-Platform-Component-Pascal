@@ -1,0 +1,101 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.direction*)
+
+(*jclass Direction extends Object*)
+TYPE
+  Direction* = POINTER TO DirectionDesc;
+  DirectionDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_name*: Object;
+    f_otherName*: Object;
+    f_value*: INTEGER;
+    f_frameFactor*: INTEGER;
+  END;
+VAR
+  Direction__sinit: BOOLEAN;
+  Direction__sv_directionArray*: JObjArray;
+PROCEDURE Direction__sget_directionArray*(): JObjArray; BEGIN Direction__clinit(); RETURN Direction__sv_directionArray END Direction__sget_directionArray;
+PROCEDURE Direction__sset_directionArray*(v: JObjArray): JObjArray; BEGIN Direction__clinit(); Direction__sv_directionArray := v; RETURN v END Direction__sset_directionArray;
+PROCEDURE Direction__clinit*();
+BEGIN
+    IF Direction__sinit THEN RETURN END;
+    Direction__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    Direction__sv_directionArray := jr_newObjArray(13);
+    IF jr_exc # NIL THEN RETURN END;
+END Direction__clinit;
+PROCEDURE Direction__initFields*(this: Direction);
+BEGIN
+END Direction__initFields;
+PROCEDURE Direction__init_4__pTTII*(this: Direction; l_name: Object; l_otherName: Object; l_value: INTEGER; l_frameFactor: INTEGER);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Direction__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_name := l_name;
+        this.f_otherName := l_otherName;
+        this.f_value := l_value;
+        this.f_frameFactor := l_frameFactor;
+        jr_asetObjArray(Direction__sget_directionArray(), l_value, this);
+        IF jr_exc # NIL THEN RETURN END;
+END Direction__init_4__pTTII;
+PROCEDURE Direction__new_4__pTTII*(l_name: Object; l_otherName: Object; l_value: INTEGER; l_frameFactor: INTEGER): Object;
+  VAR this: Direction;
+BEGIN
+    Direction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Direction__init_4__pTTII(this, l_name, l_otherName, l_value, l_frameFactor);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Direction__new_4__pTTII;
+PROCEDURE Direction__s_getInstance_1__pI*(l_direction: INTEGER): Object;
+BEGIN
+    Direction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jr_elemObjArray(Direction__sget_directionArray(), l_direction);
+    RETURN NIL;
+END Direction__s_getInstance_1__pI;
+PROCEDURE (VAR this: DirectionDesc) m_getValue_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_value;
+    RETURN 0;
+END m_getValue_0__p_rI;
+PROCEDURE (VAR this: DirectionDesc) m_getFrameFactor_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_frameFactor;
+    RETURN 0;
+END m_getFrameFactor_0__p_rI;
+PROCEDURE (VAR this: DirectionDesc) m_getOtherName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_otherName;
+    RETURN NIL;
+END m_getOtherName_0__p_rT;
+PROCEDURE (VAR this: DirectionDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: DirectionDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Direction: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, Direction__u_getName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Or: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hO__cStringMaker(l_stringBuffer, Direction__u_getOtherName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Value: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendint_1__hI__cStringMaker(l_stringBuffer, this.f_value);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

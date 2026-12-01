@@ -1,0 +1,92 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.money.payment.transaction*)
+
+(*jclass TransactionEntityFactory extends Object*)
+TYPE
+  TransactionEntityFactory* = POINTER TO TransactionEntityFactoryDesc;
+  TransactionEntityFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  TransactionEntityFactory__sinit: BOOLEAN;
+  TransactionEntityFactory__sv_instance*: Object;
+PROCEDURE TransactionEntityFactory__sget_instance*(): Object; BEGIN TransactionEntityFactory__clinit(); RETURN TransactionEntityFactory__sv_instance END TransactionEntityFactory__sget_instance;
+PROCEDURE TransactionEntityFactory__sset_instance*(v: Object): Object; BEGIN TransactionEntityFactory__clinit(); TransactionEntityFactory__sv_instance := v; RETURN v END TransactionEntityFactory__sset_instance;
+PROCEDURE TransactionEntityFactory__clinit*();
+BEGIN
+    IF TransactionEntityFactory__sinit THEN RETURN END;
+    TransactionEntityFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransactionEntityFactory__sv_instance := TransactionEntityFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransactionEntityFactory__clinit;
+PROCEDURE TransactionEntityFactory__initFields*(this: TransactionEntityFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransactionEntityFactory__initFields;
+PROCEDURE TransactionEntityFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    TransactionEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransactionEntityFactory__sget_instance();
+    RETURN NIL;
+END TransactionEntityFactory__s_getInstance_0__p;
+PROCEDURE TransactionEntityFactory__init_0__p*(this: TransactionEntityFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransactionEntityFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransactionEntityFactory__init_0__p;
+PROCEDURE TransactionEntityFactory__new_0__p*(): Object;
+  VAR this: TransactionEntityFactory;
+BEGIN
+    TransactionEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransactionEntityFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransactionEntityFactory__new_0__p;
+PROCEDURE (VAR this: TransactionEntityFactoryDesc) m_getTransactionEntityInstance_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N71465: Object;
+    jexc_N71465: Object;
+    jtbrk_N71465: BOOLEAN;
+    jtcont_N71465: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71465();
+  BEGIN
+            jretv := TransactionEntity__new_0__h(); jret := TRUE; RETURN;
+  END jtry_N71465;
+BEGIN
+        jtbrk_N71465 := FALSE; jtcont_N71465 := FALSE;
+        jtry_N71465(); jres_N71465 := jr_takeExc();
+        IF jres_N71465 # NIL THEN
+            jexc_N71465 := jr_excObj(jres_N71465);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71465) THEN
+                l_e := jexc_N71465;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N71465);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getTransactionEntityInstance_0__p_rO;
+

@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.admin.inventory.listings*)
+
+(*jinterface ProductListingInterface*)
+(*jabstract ProductListingInterface m_generateAll_0__p_rT*)
+(*jabstract ProductListingInterface m_generateAll_1__pT_rT*)
+VAR
+  ProductListingInterface__sinit: BOOLEAN;
+PROCEDURE ProductListingInterface__clinit*();
+BEGIN
+    IF ProductListingInterface__sinit THEN RETURN END;
+    ProductListingInterface__sinit := TRUE;
+END ProductListingInterface__clinit;
+

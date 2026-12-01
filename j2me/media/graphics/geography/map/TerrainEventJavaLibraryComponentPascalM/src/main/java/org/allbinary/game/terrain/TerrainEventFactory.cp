@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.terrain*)
+
+(*jclass TerrainEventFactory extends Object implements AllBinaryEventObjectFactoryInterface*)
+TYPE
+  TerrainEventFactory* = POINTER TO TerrainEventFactoryDesc;
+  TerrainEventFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TerrainEventFactory__sinit: BOOLEAN;
+PROCEDURE TerrainEventFactory__clinit*();
+BEGIN
+    IF TerrainEventFactory__sinit THEN RETURN END;
+    TerrainEventFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TerrainEventFactory__clinit;
+PROCEDURE TerrainEventFactory__initFields*(this: TerrainEventFactory);
+BEGIN
+END TerrainEventFactory__initFields;
+PROCEDURE TerrainEventFactory__init_0__p*(this: TerrainEventFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TerrainEventFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TerrainEventFactory__init_0__p;
+PROCEDURE TerrainEventFactory__new_0__p*(): Object;
+  VAR this: TerrainEventFactory;
+BEGIN
+    TerrainEventFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TerrainEventFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TerrainEventFactory__new_0__p;
+PROCEDURE (VAR this: TerrainEventFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN TerrainEvent__new_1__hO(jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h()));
+    RETURN NIL;
+END m_getInstance_0__p_rO;
+

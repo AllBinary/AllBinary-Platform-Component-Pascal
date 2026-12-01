@@ -1,0 +1,92 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.inventory.item.special*)
+
+(*jclass SpecialItemsEntityFactory extends Object*)
+TYPE
+  SpecialItemsEntityFactory* = POINTER TO SpecialItemsEntityFactoryDesc;
+  SpecialItemsEntityFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  SpecialItemsEntityFactory__sinit: BOOLEAN;
+  SpecialItemsEntityFactory__sv_instance*: Object;
+PROCEDURE SpecialItemsEntityFactory__sget_instance*(): Object; BEGIN SpecialItemsEntityFactory__clinit(); RETURN SpecialItemsEntityFactory__sv_instance END SpecialItemsEntityFactory__sget_instance;
+PROCEDURE SpecialItemsEntityFactory__sset_instance*(v: Object): Object; BEGIN SpecialItemsEntityFactory__clinit(); SpecialItemsEntityFactory__sv_instance := v; RETURN v END SpecialItemsEntityFactory__sset_instance;
+PROCEDURE SpecialItemsEntityFactory__clinit*();
+BEGIN
+    IF SpecialItemsEntityFactory__sinit THEN RETURN END;
+    SpecialItemsEntityFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialItemsEntityFactory__sv_instance := SpecialItemsEntityFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialItemsEntityFactory__clinit;
+PROCEDURE SpecialItemsEntityFactory__initFields*(this: SpecialItemsEntityFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialItemsEntityFactory__initFields;
+PROCEDURE SpecialItemsEntityFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    SpecialItemsEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SpecialItemsEntityFactory__sget_instance();
+    RETURN NIL;
+END SpecialItemsEntityFactory__s_getInstance_0__p;
+PROCEDURE SpecialItemsEntityFactory__init_0__p*(this: SpecialItemsEntityFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialItemsEntityFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialItemsEntityFactory__init_0__p;
+PROCEDURE SpecialItemsEntityFactory__new_0__p*(): Object;
+  VAR this: SpecialItemsEntityFactory;
+BEGIN
+    SpecialItemsEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SpecialItemsEntityFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SpecialItemsEntityFactory__new_0__p;
+PROCEDURE (VAR this: SpecialItemsEntityFactoryDesc) m_getSpecialItemsEntityInstance_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N71646: Object;
+    jexc_N71646: Object;
+    jtbrk_N71646: BOOLEAN;
+    jtcont_N71646: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71646();
+  BEGIN
+            jretv := SpecialItemsEntity__new_0__h(); jret := TRUE; RETURN;
+  END jtry_N71646;
+BEGIN
+        jtbrk_N71646 := FALSE; jtcont_N71646 := FALSE;
+        jtry_N71646(); jres_N71646 := jr_takeExc();
+        IF jres_N71646 # NIL THEN
+            jexc_N71646 := jr_excObj(jres_N71646);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71646) THEN
+                l_e := jexc_N71646;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N71646);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getSpecialItemsEntityInstance_0__p_rO;
+

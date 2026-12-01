@@ -1,0 +1,22 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.init*)
+
+(*jinterface InitInfoInterface*)
+(*jabstract InitInfoInterface m_isTesting_0__p_rZ*)
+(*jabstract InitInfoInterface m_getTesting_0__p_rT*)
+(*jabstract InitInfoInterface m_getTestHtmlPath_0__p_rT*)
+(*jabstract InitInfoInterface m_getMainPath_0__p_rT*)
+(*jabstract InitInfoInterface m_setTesting_1__pT_rV*)
+(*jabstract InitInfoInterface m_setTestHtmlPath_1__pO_rV*)
+(*jabstract InitInfoInterface m_setMainPath_1__pO_rV*)
+(*jabstract InitInfoInterface m_isTestingValid_1__pT_rZ*)
+(*jabstract InitInfoInterface m_isTestHtmlPathValid_1__pO_rZ*)
+(*jabstract InitInfoInterface m_isMainPathValid_1__pO_rZ*)
+VAR
+  InitInfoInterface__sinit: BOOLEAN;
+PROCEDURE InitInfoInterface__clinit*();
+BEGIN
+    IF InitInfoInterface__sinit THEN RETURN END;
+    InitInfoInterface__sinit := TRUE;
+END InitInfoInterface__clinit;
+

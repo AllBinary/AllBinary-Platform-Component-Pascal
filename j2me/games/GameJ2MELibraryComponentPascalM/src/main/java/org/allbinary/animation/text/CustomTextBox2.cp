@@ -1,0 +1,40 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.text*)
+
+(*jclass CustomTextBox2 extends CustomTextBox*)
+TYPE
+  CustomTextBox2* = POINTER TO CustomTextBox2Desc;
+  CustomTextBox2Desc* = EXTENSIBLE RECORD (CustomTextBoxDesc)
+  END;
+VAR
+  CustomTextBox2__sinit: BOOLEAN;
+PROCEDURE CustomTextBox2__clinit*();
+BEGIN
+    IF CustomTextBox2__sinit THEN RETURN END;
+    CustomTextBox2__sinit := TRUE;
+    CustomTextBox__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CustomTextBox2__clinit;
+PROCEDURE CustomTextBox2__initFields*(this: CustomTextBox2);
+BEGIN
+END CustomTextBox2__initFields;
+PROCEDURE CustomTextBox2__init_8__pOTTIIOOO*(this: CustomTextBox2; l_cmdListener: Object; l_label: Object; l_text: Object; l_maxSize: INTEGER; l_constraints: INTEGER; l_font: Object; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object);
+BEGIN
+        CustomTextBox__init_8__hOTTIIOOO(this, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        CustomTextBox2__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setFocus_1__hZ__cABTextFieldItem(CustomTextBox2__u_getTextFieldItem_0__h(this), TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+END CustomTextBox2__init_8__pOTTIIOOO;
+PROCEDURE CustomTextBox2__new_8__pOTTIIOOO*(l_cmdListener: Object; l_label: Object; l_text: Object; l_maxSize: INTEGER; l_constraints: INTEGER; l_font: Object; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object): Object;
+  VAR this: CustomTextBox2;
+BEGIN
+    CustomTextBox2__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CustomTextBox2__init_8__pOTTIIOOO(this, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CustomTextBox2__new_8__pOTTIIOOO;
+

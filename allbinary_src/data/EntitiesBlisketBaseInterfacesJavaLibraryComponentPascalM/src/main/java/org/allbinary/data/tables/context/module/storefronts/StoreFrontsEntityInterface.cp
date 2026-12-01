@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.context.module.storefronts*)
+
+(*jinterface StoreFrontsEntityInterface extends BasicDataTableInterface*)
+(*jabstract StoreFrontsEntityInterface m_getStoreFrontInterface_1__pT_rO*)
+(*jabstract StoreFrontsEntityInterface m_getStoreFrontNames_0__p_rO*)
+(*jabstract StoreFrontsEntityInterface m_delete_1__pT_rV*)
+(*jabstract StoreFrontsEntityInterface m_insert_1__pO_rV*)
+(*jabstract StoreFrontsEntityInterface m_update_1__pO_rV*)
+VAR
+  StoreFrontsEntityInterface__sinit: BOOLEAN;
+PROCEDURE StoreFrontsEntityInterface__clinit*();
+BEGIN
+    IF StoreFrontsEntityInterface__sinit THEN RETURN END;
+    StoreFrontsEntityInterface__sinit := TRUE;
+END StoreFrontsEntityInterface__clinit;
+

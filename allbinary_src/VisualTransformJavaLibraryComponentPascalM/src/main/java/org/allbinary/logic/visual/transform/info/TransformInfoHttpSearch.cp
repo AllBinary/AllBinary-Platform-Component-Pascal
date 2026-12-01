@@ -1,0 +1,84 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoHttpSearch extends TransformInfoHttp*)
+TYPE
+  TransformInfoHttpSearch* = POINTER TO TransformInfoHttpSearchDesc;
+  TransformInfoHttpSearchDesc* = EXTENSIBLE RECORD (TransformInfoHttpDesc)
+  END;
+VAR
+  TransformInfoHttpSearch__sinit: BOOLEAN;
+PROCEDURE TransformInfoHttpSearch__clinit*();
+BEGIN
+    IF TransformInfoHttpSearch__sinit THEN RETURN END;
+    TransformInfoHttpSearch__sinit := TRUE;
+    TransformInfoHttp__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttpSearch__clinit;
+PROCEDURE TransformInfoHttpSearch__initFields*(this: TransformInfoHttpSearch);
+BEGIN
+END TransformInfoHttpSearch__initFields;
+PROCEDURE TransformInfoHttpSearch__init_1__pO*(this: TransformInfoHttpSearch; l_searchRequest: Object);
+  VAR
+    l_dataFileName: Object;
+BEGIN
+        TransformInfoHttp__init_2__hOO(this, jm_getPropertiesHashMap_0__h__cSearchRequest(l_searchRequest), jm_getPageContext_0__h__cSearchRequest(l_searchRequest));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttpSearch__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getName_0__h__cStoreFrontInterface(jm_getStoreFront_0__h__cSearchRequest(l_searchRequest)) # NIL) THEN
+            TransformInfoHttpSearch__u_setStoreName_1__hT(this, jm_getName_0__h__cStoreFrontInterface(jm_getStoreFront_0__h__cSearchRequest(l_searchRequest)));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            TransformInfoHttpSearch__u_setStoreName_1__hT(this, jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_dataFileName := jm_getXslFile_0__h__cSearchRequest(l_searchRequest);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttpSearch__u_setTemplateFile_1__hT(this, l_dataFileName);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttpSearch__init_1__pO;
+PROCEDURE TransformInfoHttpSearch__new_1__pO*(l_searchRequest: Object): Object;
+  VAR this: TransformInfoHttpSearch;
+BEGIN
+    TransformInfoHttpSearch__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttpSearch__init_1__pO(this, l_searchRequest);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttpSearch__new_1__pO;
+PROCEDURE (VAR this: TransformInfoHttpSearchDesc) m_getPath_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, URLGLOBALS__s_getMainPath_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, TransformInfoHttpSearch__u_getStoreName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_getPath_0__p_rT;
+PROCEDURE (VAR this: TransformInfoHttpSearchDesc) m_getTemplateFilePath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AbPath__new_2__hOT(TransformInfoHttpSearch__u_getPath_0__h(this.jself), TransformInfoHttpSearch__u_getTemplateFile_0__h(this.jself));
+    RETURN NIL;
+END m_getTemplateFilePath_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpSearchDesc) m_getObjectConfigFilePath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AbPath__new_2__hOT(TransformInfoHttpSearch__u_getPath_0__h(this.jself), TransformInfoHttpSearch__u_getObjectConfigFile_0__h(this.jself));
+    RETURN NIL;
+END m_getObjectConfigFilePath_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpSearchDesc) m_getDataFilePath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AbPath__new_2__hOT(TransformInfoHttpSearch__u_getPath_0__h(this.jself), TransformInfoHttpSearch__u_getDataFile_0__h(this.jself));
+    RETURN NIL;
+END m_getDataFilePath_0__p_rO;
+

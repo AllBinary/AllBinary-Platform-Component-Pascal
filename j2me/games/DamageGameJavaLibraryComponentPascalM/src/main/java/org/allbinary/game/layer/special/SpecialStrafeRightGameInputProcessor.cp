@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.special*)
+
+(*jclass SpecialStrafeRightGameInputProcessor extends SpecialGameInputProcessor*)
+TYPE
+  SpecialStrafeRightGameInputProcessor* = POINTER TO SpecialStrafeRightGameInputProcessorDesc;
+  SpecialStrafeRightGameInputProcessorDesc* = EXTENSIBLE RECORD (SpecialGameInputProcessorDesc)
+  END;
+VAR
+  SpecialStrafeRightGameInputProcessor__sinit: BOOLEAN;
+PROCEDURE SpecialStrafeRightGameInputProcessor__clinit*();
+BEGIN
+    IF SpecialStrafeRightGameInputProcessor__sinit THEN RETURN END;
+    SpecialStrafeRightGameInputProcessor__sinit := TRUE;
+    SpecialGameInputProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialStrafeRightGameInputProcessor__clinit;
+PROCEDURE SpecialStrafeRightGameInputProcessor__initFields*(this: SpecialStrafeRightGameInputProcessor);
+BEGIN
+END SpecialStrafeRightGameInputProcessor__initFields;
+PROCEDURE SpecialStrafeRightGameInputProcessor__init_1__pO*(this: SpecialStrafeRightGameInputProcessor; l_collidableDestroyableDamageableLayer: Object);
+BEGIN
+        SpecialGameInputProcessor__init_1__hO(this, l_collidableDestroyableDamageableLayer);
+        IF jr_exc # NIL THEN RETURN END;
+        SpecialStrafeRightGameInputProcessor__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END SpecialStrafeRightGameInputProcessor__init_1__pO;
+PROCEDURE SpecialStrafeRightGameInputProcessor__new_1__pO*(l_collidableDestroyableDamageableLayer: Object): Object;
+  VAR this: SpecialStrafeRightGameInputProcessor;
+BEGIN
+    SpecialStrafeRightGameInputProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SpecialStrafeRightGameInputProcessor__init_1__pO(this, l_collidableDestroyableDamageableLayer);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SpecialStrafeRightGameInputProcessor__new_1__pO;
+PROCEDURE (VAR this: SpecialStrafeRightGameInputProcessorDesc) m_processEvent_2__pOO_rV*(l_allbinaryLayerManager: Object; l_gameKeyEvent: Object), EXTENSIBLE;
+BEGIN
+        jm_strafeRight_0__h__cCollidableDestroyableDamageableLayer(this.f_collidableDestroyableDamageableLayer);
+        IF jr_exc # NIL THEN RETURN END;
+END m_processEvent_2__pOO_rV;
+

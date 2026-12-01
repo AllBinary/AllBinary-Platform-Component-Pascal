@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jinterface TransformInfoFactoryInterface*)
+(*jabstract TransformInfoFactoryInterface m_getInstance_3__pOOO_rO*)
+VAR
+  TransformInfoFactoryInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoFactoryInterface__clinit*();
+BEGIN
+    IF TransformInfoFactoryInterface__sinit THEN RETURN END;
+    TransformInfoFactoryInterface__sinit := TRUE;
+END TransformInfoFactoryInterface__clinit;
+

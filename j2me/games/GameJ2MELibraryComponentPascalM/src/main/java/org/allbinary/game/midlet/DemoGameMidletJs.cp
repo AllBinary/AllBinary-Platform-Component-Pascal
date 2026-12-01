@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.midlet*)
+
+(*jinterface DemoGameMidletJs*)
+(*jabstract DemoGameMidletJs m_createDemoGameCanvasRunnableInterface_0__p_rO*)
+VAR
+  DemoGameMidletJs__sinit: BOOLEAN;
+PROCEDURE DemoGameMidletJs__clinit*();
+BEGIN
+    IF DemoGameMidletJs__sinit THEN RETURN END;
+    DemoGameMidletJs__sinit := TRUE;
+END DemoGameMidletJs__clinit;
+

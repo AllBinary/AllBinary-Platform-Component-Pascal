@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.configuration*)
+
+(*jclass BlankModuleConfigurationJPanel extends JPanel*)
+TYPE
+  BlankModuleConfigurationJPanel* = POINTER TO BlankModuleConfigurationJPanelDesc;
+  BlankModuleConfigurationJPanelDesc* = EXTENSIBLE RECORD (JPanelDesc)
+    f_jLabel1*: Object;
+  END;
+VAR
+  BlankModuleConfigurationJPanel__sinit: BOOLEAN;
+PROCEDURE BlankModuleConfigurationJPanel__clinit*();
+BEGIN
+    IF BlankModuleConfigurationJPanel__sinit THEN RETURN END;
+    BlankModuleConfigurationJPanel__sinit := TRUE;
+    JPanel__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BlankModuleConfigurationJPanel__clinit;
+PROCEDURE BlankModuleConfigurationJPanel__initFields*(this: BlankModuleConfigurationJPanel);
+BEGIN
+END BlankModuleConfigurationJPanel__initFields;
+PROCEDURE BlankModuleConfigurationJPanel__init_0__p*(this: BlankModuleConfigurationJPanel);
+BEGIN
+    JPanel__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BlankModuleConfigurationJPanel__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        BlankModuleConfigurationJPanel__u_initComponents_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END BlankModuleConfigurationJPanel__init_0__p;
+PROCEDURE BlankModuleConfigurationJPanel__new_0__p*(): Object;
+  VAR this: BlankModuleConfigurationJPanel;
+BEGIN
+    BlankModuleConfigurationJPanel__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BlankModuleConfigurationJPanel__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BlankModuleConfigurationJPanel__new_0__p;
+PROCEDURE (VAR this: BlankModuleConfigurationJPanelDesc) m_initComponents_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_layout: Object;
+BEGIN
+        this.f_jLabel1 := JLabel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJLabel(this.f_jLabel1, jr_str("No Configuration Available"));
+        IF jr_exc # NIL THEN RETURN END;
+        l_layout := GroupLayout__new_1__hO(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        BlankModuleConfigurationJPanel__u_setLayout_1__hO(this.jself, l_layout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addContainerGap_2__hII(jm_createSequentialGroup_0__h__cGroupLayout(l_layout), 231, Short__sget_MAX_VALUE()), BlankModuleConfigurationJPanel__uget_jLabel1(this.jself)), 225, 225, 225)));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addContainerGap_0__h(jm_createSequentialGroup_0__h__cGroupLayout(l_layout)), BlankModuleConfigurationJPanel__uget_jLabel1(this.jself)), 362, Short__sget_MAX_VALUE())));
+        IF jr_exc # NIL THEN RETURN END;
+END m_initComponents_0__p_rV;
+

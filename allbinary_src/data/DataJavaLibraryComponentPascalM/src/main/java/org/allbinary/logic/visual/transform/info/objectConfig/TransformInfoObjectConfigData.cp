@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info.objectConfig*)
+
+(*jclass TransformInfoObjectConfigData extends Object*)
+TYPE
+  TransformInfoObjectConfigData* = POINTER TO TransformInfoObjectConfigDataDesc;
+  TransformInfoObjectConfigDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_VARKEY*: Object;
+    f_UNCRYPTED_EXTENSION*: Object;
+    f_ENCRYPTED_EXTENSION*: Object;
+  END;
+VAR
+  TransformInfoObjectConfigData__sinit: BOOLEAN;
+  TransformInfoObjectConfigData__sv_instance*: Object;
+PROCEDURE TransformInfoObjectConfigData__sget_instance*(): Object; BEGIN TransformInfoObjectConfigData__clinit(); RETURN TransformInfoObjectConfigData__sv_instance END TransformInfoObjectConfigData__sget_instance;
+PROCEDURE TransformInfoObjectConfigData__sset_instance*(v: Object): Object; BEGIN TransformInfoObjectConfigData__clinit(); TransformInfoObjectConfigData__sv_instance := v; RETURN v END TransformInfoObjectConfigData__sset_instance;
+PROCEDURE TransformInfoObjectConfigData__clinit*();
+BEGIN
+    IF TransformInfoObjectConfigData__sinit THEN RETURN END;
+    TransformInfoObjectConfigData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoObjectConfigData__sv_instance := TransformInfoObjectConfigData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoObjectConfigData__clinit;
+PROCEDURE TransformInfoObjectConfigData__initFields*(this: TransformInfoObjectConfigData);
+BEGIN
+    this.f_NAME := jr_str("OBJECTCONFIG_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VARKEY := jr_str("$");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UNCRYPTED_EXTENSION := jgetf_UNCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ENCRYPTED_EXTENSION := jgetf_ENCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoObjectConfigData__initFields;
+PROCEDURE TransformInfoObjectConfigData__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformInfoObjectConfigData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformInfoObjectConfigData__sget_instance();
+    RETURN NIL;
+END TransformInfoObjectConfigData__s_getInstance_0__p;
+PROCEDURE TransformInfoObjectConfigData__init_0__p*(this: TransformInfoObjectConfigData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoObjectConfigData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoObjectConfigData__init_0__p;
+PROCEDURE TransformInfoObjectConfigData__new_0__p*(): Object;
+  VAR this: TransformInfoObjectConfigData;
+BEGIN
+    TransformInfoObjectConfigData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoObjectConfigData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoObjectConfigData__new_0__p;
+

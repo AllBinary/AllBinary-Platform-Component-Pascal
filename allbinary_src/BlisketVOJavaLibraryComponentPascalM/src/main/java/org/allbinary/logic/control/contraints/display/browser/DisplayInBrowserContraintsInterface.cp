@@ -1,0 +1,20 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.contraints.display.browser*)
+
+(*jinterface DisplayInBrowserContraintsInterface*)
+(*jabstract DisplayInBrowserContraintsInterface m_isMountable_0__p_rZ*)
+(*jabstract DisplayInBrowserContraintsInterface m_isFrameable_0__p_rZ*)
+(*jabstract DisplayInBrowserContraintsInterface m_isQuickFrameable_0__p_rZ*)
+(*jabstract DisplayInBrowserContraintsInterface m_setMountable_1__pZ_rV*)
+(*jabstract DisplayInBrowserContraintsInterface m_setFrameable_1__pZ_rV*)
+(*jabstract DisplayInBrowserContraintsInterface m_setQuickFrameable_1__pZ_rV*)
+(*jabstract DisplayInBrowserContraintsInterface m_setMountedLink_1__pT_rV*)
+(*jabstract DisplayInBrowserContraintsInterface m_getMountedLink_0__p_rT*)
+VAR
+  DisplayInBrowserContraintsInterface__sinit: BOOLEAN;
+PROCEDURE DisplayInBrowserContraintsInterface__clinit*();
+BEGIN
+    IF DisplayInBrowserContraintsInterface__sinit THEN RETURN END;
+    DisplayInBrowserContraintsInterface__sinit := TRUE;
+END DisplayInBrowserContraintsInterface__clinit;
+

@@ -1,0 +1,120 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom.document*)
+
+(*jclass DocumentToNode extends Object*)
+TYPE
+  DocumentToNode* = POINTER TO DocumentToNodeDesc;
+  DocumentToNodeDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  DocumentToNode__sinit: BOOLEAN;
+  DocumentToNode__sv_XMLROOT*: Object;
+  DocumentToNode__sv_XMLROOTSTART*: Object;
+  DocumentToNode__sv_XMLROOTEND*: Object;
+  DocumentToNode__sv_XMLJSPROOTSTART*: Object;
+  DocumentToNode__sv_XMLEND*: Object;
+  DocumentToNode__sv_XMLJSPROOTENDSTART*: Object;
+PROCEDURE DocumentToNode__sget_XMLROOT*(): Object; BEGIN DocumentToNode__clinit(); RETURN DocumentToNode__sv_XMLROOT END DocumentToNode__sget_XMLROOT;
+PROCEDURE DocumentToNode__sset_XMLROOT*(v: Object): Object; BEGIN DocumentToNode__clinit(); DocumentToNode__sv_XMLROOT := v; RETURN v END DocumentToNode__sset_XMLROOT;
+PROCEDURE DocumentToNode__sget_XMLROOTSTART*(): Object; BEGIN DocumentToNode__clinit(); RETURN DocumentToNode__sv_XMLROOTSTART END DocumentToNode__sget_XMLROOTSTART;
+PROCEDURE DocumentToNode__sset_XMLROOTSTART*(v: Object): Object; BEGIN DocumentToNode__clinit(); DocumentToNode__sv_XMLROOTSTART := v; RETURN v END DocumentToNode__sset_XMLROOTSTART;
+PROCEDURE DocumentToNode__sget_XMLROOTEND*(): Object; BEGIN DocumentToNode__clinit(); RETURN DocumentToNode__sv_XMLROOTEND END DocumentToNode__sget_XMLROOTEND;
+PROCEDURE DocumentToNode__sset_XMLROOTEND*(v: Object): Object; BEGIN DocumentToNode__clinit(); DocumentToNode__sv_XMLROOTEND := v; RETURN v END DocumentToNode__sset_XMLROOTEND;
+PROCEDURE DocumentToNode__sget_XMLJSPROOTSTART*(): Object; BEGIN DocumentToNode__clinit(); RETURN DocumentToNode__sv_XMLJSPROOTSTART END DocumentToNode__sget_XMLJSPROOTSTART;
+PROCEDURE DocumentToNode__sset_XMLJSPROOTSTART*(v: Object): Object; BEGIN DocumentToNode__clinit(); DocumentToNode__sv_XMLJSPROOTSTART := v; RETURN v END DocumentToNode__sset_XMLJSPROOTSTART;
+PROCEDURE DocumentToNode__sget_XMLEND*(): Object; BEGIN DocumentToNode__clinit(); RETURN DocumentToNode__sv_XMLEND END DocumentToNode__sget_XMLEND;
+PROCEDURE DocumentToNode__sset_XMLEND*(v: Object): Object; BEGIN DocumentToNode__clinit(); DocumentToNode__sv_XMLEND := v; RETURN v END DocumentToNode__sset_XMLEND;
+PROCEDURE DocumentToNode__sget_XMLJSPROOTENDSTART*(): Object; BEGIN DocumentToNode__clinit(); RETURN DocumentToNode__sv_XMLJSPROOTENDSTART END DocumentToNode__sget_XMLJSPROOTENDSTART;
+PROCEDURE DocumentToNode__sset_XMLJSPROOTENDSTART*(v: Object): Object; BEGIN DocumentToNode__clinit(); DocumentToNode__sv_XMLJSPROOTENDSTART := v; RETURN v END DocumentToNode__sset_XMLJSPROOTENDSTART;
+PROCEDURE DocumentToNode__clinit*();
+BEGIN
+    IF DocumentToNode__sinit THEN RETURN END;
+    DocumentToNode__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__sv_XMLROOT := jr_strx('<?xml version=\"1.0\" encoding=\"UTF-8\"?>');
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__sv_XMLROOTSTART := jr_str("<?xml");
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__sv_XMLROOTEND := jr_str("?>");
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__sv_XMLJSPROOTSTART := jr_str("<jsp:root");
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__sv_XMLEND := jr_str(">");
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__sv_XMLJSPROOTENDSTART := jr_str("</jsp:root");
+    IF jr_exc # NIL THEN RETURN END;
+END DocumentToNode__clinit;
+PROCEDURE DocumentToNode__initFields*(this: DocumentToNode);
+BEGIN
+END DocumentToNode__initFields;
+PROCEDURE DocumentToNode__init_0__p*(this: DocumentToNode);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DocumentToNode__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DocumentToNode__init_0__p;
+PROCEDURE DocumentToNode__new_0__p*(): Object;
+  VAR this: DocumentToNode;
+BEGIN
+    DocumentToNode__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DocumentToNode__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DocumentToNode__new_0__p;
+PROCEDURE DocumentToNode__s_convertDocumentToNodeString_1__pT*(l_documentString: Object): Object;
+  VAR
+    l_replaceXmlRoot: Object;
+BEGIN
+    DocumentToNode__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_documentString := DocumentToNode__s_remove_3__hTTT(l_documentString, DocumentToNode__sget_XMLJSPROOTSTART(), DocumentToNode__sget_XMLEND());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_documentString := DocumentToNode__s_remove_3__hTTT(l_documentString, DocumentToNode__sget_XMLJSPROOTENDSTART(), DocumentToNode__sget_XMLEND());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_replaceXmlRoot := Replace__new_2__hTT(DocumentToNode__uget_XMLROOT(NIL), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_all_1__hT__cReplace(l_replaceXmlRoot, l_documentString);
+    RETURN NIL;
+END DocumentToNode__s_convertDocumentToNodeString_1__pT;
+PROCEDURE DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pT*(l_documentString: Object): Object;
+BEGIN
+    DocumentToNode__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DocumentToNode__s_remove_3__hTTT(l_documentString, DocumentToNode__uget_XMLROOTSTART(NIL), DocumentToNode__uget_XMLROOTEND(NIL));
+    RETURN NIL;
+END DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pT;
+PROCEDURE DocumentToNode__s_remove_3__pTTT*(l_documentString: Object; l_start: Object; l_end: Object): Object;
+  VAR
+    l_startIndex: INTEGER;
+    l_endIndex: INTEGER;
+    l_startString: Object;
+    l_resultString: Object;
+BEGIN
+    DocumentToNode__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        
+        WHILE ((jr_setI(l_startIndex, jm_indexOf_1__hT__cString(l_documentString, l_start))) # (-1)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_startIndex >= 0) THEN
+                l_endIndex := jm_indexOf_2__hTI__cString(l_documentString, l_end, l_startIndex);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (l_endIndex >= 0) THEN
+                    l_startString := jm_substring_2__hII__cString(l_documentString, 0, l_startIndex);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    l_resultString := jm_substring_1__hI__cString(l_documentString, (l_endIndex + 1));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    RETURN jr_concat(l_startString, l_resultString);
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_documentString;
+    RETURN NIL;
+END DocumentToNode__s_remove_3__pTTT;
+

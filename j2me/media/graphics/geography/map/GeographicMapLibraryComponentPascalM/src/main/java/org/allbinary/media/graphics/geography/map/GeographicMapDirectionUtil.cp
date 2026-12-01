@@ -1,0 +1,254 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map*)
+
+(*jclass GeographicMapDirectionUtil extends Object*)
+TYPE
+  GeographicMapDirectionUtil* = POINTER TO GeographicMapDirectionUtilDesc;
+  GeographicMapDirectionUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_MESSAGE*: Object;
+    f_ERROR*: Object;
+    f_EQUAL*: Object;
+  END;
+VAR
+  GeographicMapDirectionUtil__sinit: BOOLEAN;
+  GeographicMapDirectionUtil__sv_instance*: Object;
+PROCEDURE GeographicMapDirectionUtil__sget_instance*(): Object; BEGIN GeographicMapDirectionUtil__clinit(); RETURN GeographicMapDirectionUtil__sv_instance END GeographicMapDirectionUtil__sget_instance;
+PROCEDURE GeographicMapDirectionUtil__sset_instance*(v: Object): Object; BEGIN GeographicMapDirectionUtil__clinit(); GeographicMapDirectionUtil__sv_instance := v; RETURN v END GeographicMapDirectionUtil__sset_instance;
+PROCEDURE GeographicMapDirectionUtil__clinit*();
+BEGIN
+    IF GeographicMapDirectionUtil__sinit THEN RETURN END;
+    GeographicMapDirectionUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GeographicMapDirectionUtil__sv_instance := GeographicMapDirectionUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GeographicMapDirectionUtil__clinit;
+PROCEDURE GeographicMapDirectionUtil__initFields*(this: GeographicMapDirectionUtil);
+BEGIN
+    this.f_MESSAGE := jr_str("Cell Position should have been cached!!!");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ERROR := jr_str("Error: ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_EQUAL := jr_str(" == ");
+    IF jr_exc # NIL THEN RETURN END;
+END GeographicMapDirectionUtil__initFields;
+PROCEDURE GeographicMapDirectionUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    GeographicMapDirectionUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GeographicMapDirectionUtil__sget_instance();
+    RETURN NIL;
+END GeographicMapDirectionUtil__s_getInstance_0__p;
+PROCEDURE GeographicMapDirectionUtil__init_0__p*(this: GeographicMapDirectionUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GeographicMapDirectionUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GeographicMapDirectionUtil__init_0__p;
+PROCEDURE GeographicMapDirectionUtil__new_0__p*(): Object;
+  VAR this: GeographicMapDirectionUtil;
+BEGIN
+    GeographicMapDirectionUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GeographicMapDirectionUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GeographicMapDirectionUtil__new_0__p;
+PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO_rO*(l_fromGeographicMapCellPosition: Object; l_toGeographicMapCellPosition: Object): Object, EXTENSIBLE;
+  VAR
+    l_fromColumn: INTEGER;
+    l_fromRow: INTEGER;
+    l_goColumn: INTEGER;
+    l_goRow: INTEGER;
+    l_directionFactory: Object;
+BEGIN
+        l_fromColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_fromRow := jm_getRow_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goRow := jm_getRow_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_directionFactory := DirectionFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF ((l_fromColumn - 1) = l_goColumn) THEN
+            RETURN jgetf_LEFT__cDirectionFactory(l_directionFactory);
+        ELSIF ((l_fromColumn + 1) = l_goColumn) THEN
+            RETURN jgetf_RIGHT__cDirectionFactory(l_directionFactory);
+        ELSIF ((l_fromRow - 1) = l_goRow) THEN
+            RETURN jgetf_UP__cDirectionFactory(l_directionFactory);
+        ELSIF ((l_fromRow + 1) = l_goRow) THEN
+            RETURN jgetf_DOWN__cDirectionFactory(l_directionFactory);
+        ELSIF (l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) THEN
+            RETURN jgetf_NO_DIRECTION__cDirectionFactory(l_directionFactory);
+        ELSIF ((l_fromRow = l_goRow) & (l_fromColumn = l_goColumn)) THEN
+            jr_throw(Exception__new_1__hT(this.f_MESSAGE));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jgetf_NOT_BORDERED_WITH__cDirectionFactory(l_directionFactory);
+    RETURN NIL;
+END m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO_rO;
+PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO_rO*(l_fromGeographicMapCellPosition: Object; l_toGeographicMapCellPosition: Object): Object, EXTENSIBLE;
+  VAR
+    l_fromColumn: INTEGER;
+    l_fromRow: INTEGER;
+    l_goColumn: INTEGER;
+    l_goRow: INTEGER;
+    l_directionFactory: Object;
+BEGIN
+        l_fromColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_fromRow := jm_getRow_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goRow := jm_getRow_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_directionFactory := DirectionFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_fromRow = l_goRow) THEN
+            IF ((l_fromColumn - 1) = l_goColumn) THEN
+                RETURN jgetf_LEFT__cDirectionFactory(l_directionFactory);
+            ELSIF ((l_fromColumn + 1) = l_goColumn) THEN
+                RETURN jgetf_RIGHT__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF ((l_fromRow - 1) = l_goRow) THEN
+            IF (l_fromColumn = l_goColumn) THEN
+                RETURN jgetf_UP__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF ((l_fromColumn - 1) = l_goColumn) THEN
+                RETURN jgetf_UP_LEFT__cDirectionFactory(l_directionFactory);
+            ELSIF ((l_fromColumn + 1) = l_goColumn) THEN
+                RETURN jgetf_UP_RIGHT__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF ((l_fromRow + 1) = l_goRow) THEN
+            IF (l_fromColumn = l_goColumn) THEN
+                RETURN jgetf_DOWN__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF ((l_fromColumn - 1) = l_goColumn) THEN
+                RETURN jgetf_DOWN_LEFT__cDirectionFactory(l_directionFactory);
+            ELSIF ((l_fromColumn + 1) = l_goColumn) THEN
+                RETURN jgetf_DOWN_RIGHT__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF (l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) THEN
+            RETURN jgetf_NO_DIRECTION__cDirectionFactory(l_directionFactory);
+        ELSIF ((l_fromRow = l_goRow) & (l_fromColumn = l_goColumn)) THEN
+            jr_throw(Exception__new_1__hT(this.f_MESSAGE));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jgetf_NOT_BORDERED_WITH__cDirectionFactory(l_directionFactory);
+    RETURN NIL;
+END m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO_rO;
+PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m_getDirectionFromCellPositionToCellPosition_2__pOO_rO*(l_fromGeographicMapCellPosition: Object; l_toGeographicMapCellPosition: Object): Object, EXTENSIBLE;
+  VAR
+    l_fromColumn: INTEGER;
+    l_fromRow: INTEGER;
+    l_goColumn: INTEGER;
+    l_goRow: INTEGER;
+    l_directionFactory: Object;
+    l_stringMaker: Object;
+    l_string: Object;
+BEGIN
+        l_fromColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_fromRow := jm_getRow_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goRow := jm_getRow_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_directionFactory := DirectionFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_fromColumn > l_goColumn) THEN
+            RETURN jgetf_LEFT__cDirectionFactory(l_directionFactory);
+        ELSIF (l_fromColumn < l_goColumn) THEN
+            RETURN jgetf_RIGHT__cDirectionFactory(l_directionFactory);
+        ELSIF (l_fromRow > l_goRow) THEN
+            RETURN jgetf_UP__cDirectionFactory(l_directionFactory);
+        ELSIF (l_fromRow < l_goRow) THEN
+            RETURN jgetf_DOWN__cDirectionFactory(l_directionFactory);
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringMaker := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_string := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(" == ")), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_delete_2__hII__cStringMaker(l_stringMaker, 0, jm_length_0__h__cStringMaker(l_stringMaker));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, jr_str("Error: ")), l_string))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getDirectionFromCellPositionToCellPosition_2__pOO_rO;
+PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m_getEightDirectionFromCellPositionToCellPosition_2__pOO_rO*(l_fromGeographicMapCellPosition: Object; l_toGeographicMapCellPosition: Object): Object, EXTENSIBLE;
+  VAR
+    l_fromColumn: INTEGER;
+    l_fromRow: INTEGER;
+    l_goColumn: INTEGER;
+    l_goRow: INTEGER;
+    l_directionFactory: Object;
+    l_stringBuffer: Object;
+BEGIN
+        l_fromColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_fromRow := jm_getRow_0__h__cGeographicMapCellPosition(l_fromGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goColumn := jm_getColumn_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_goRow := jm_getRow_0__h__cGeographicMapCellPosition(l_toGeographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_directionFactory := DirectionFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_fromGeographicMapCellPosition = l_toGeographicMapCellPosition) THEN
+            RETURN jgetf_NO_DIRECTION__cDirectionFactory(l_directionFactory);
+        ELSIF (l_fromRow = l_goRow) THEN
+            IF (l_fromColumn > l_goColumn) THEN
+                RETURN jgetf_LEFT__cDirectionFactory(l_directionFactory);
+            ELSIF (l_fromColumn < l_goColumn) THEN
+                RETURN jgetf_RIGHT__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF (l_fromRow > l_goRow) THEN
+            IF (l_fromColumn > l_goColumn) THEN
+                RETURN jgetf_UP_LEFT__cDirectionFactory(l_directionFactory);
+            ELSIF (l_fromColumn < l_goColumn) THEN
+                RETURN jgetf_UP_RIGHT__cDirectionFactory(l_directionFactory);
+            ELSIF (l_fromColumn = l_goColumn) THEN
+                RETURN jgetf_UP__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF (l_fromRow < l_goRow) THEN
+            IF (l_fromColumn > l_goColumn) THEN
+                RETURN jgetf_DOWN_LEFT__cDirectionFactory(l_directionFactory);
+            ELSIF (l_fromColumn < l_goColumn) THEN
+                RETURN jgetf_DOWN_RIGHT__cDirectionFactory(l_directionFactory);
+            ELSIF (l_fromColumn = l_goColumn) THEN
+                RETURN jgetf_DOWN__cDirectionFactory(l_directionFactory);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_ERROR);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_EQUAL);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getEightDirectionFromCellPositionToCellPosition_2__pOO_rO;
+

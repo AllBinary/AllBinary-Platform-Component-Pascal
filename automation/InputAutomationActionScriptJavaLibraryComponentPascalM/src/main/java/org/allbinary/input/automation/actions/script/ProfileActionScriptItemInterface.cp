@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script*)
+
+(*jinterface ProfileActionScriptItemInterface*)
+(*jabstract ProfileActionScriptItemInterface m_process_1__pO_rV*)
+VAR
+  ProfileActionScriptItemInterface__sinit: BOOLEAN;
+PROCEDURE ProfileActionScriptItemInterface__clinit*();
+BEGIN
+    IF ProfileActionScriptItemInterface__sinit THEN RETURN END;
+    ProfileActionScriptItemInterface__sinit := TRUE;
+END ProfileActionScriptItemInterface__clinit;
+

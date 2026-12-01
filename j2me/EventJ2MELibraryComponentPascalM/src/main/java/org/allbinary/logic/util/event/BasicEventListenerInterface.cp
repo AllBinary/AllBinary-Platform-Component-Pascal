@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.event*)
+
+(*jinterface BasicEventListenerInterface extends EventListenerInterface*)
+VAR
+  BasicEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE BasicEventListenerInterface__clinit*();
+BEGIN
+    IF BasicEventListenerInterface__sinit THEN RETURN END;
+    BasicEventListenerInterface__sinit := TRUE;
+END BasicEventListenerInterface__clinit;
+

@@ -1,0 +1,383 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.generic.inventory*)
+
+(*jclass InventorySearchUtil extends Object*)
+TYPE
+  InventorySearchUtil* = POINTER TO InventorySearchUtilDesc;
+  InventorySearchUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_commonPhoneStrings*: Object;
+    f_basicItemData*: Object;
+  END;
+VAR
+  InventorySearchUtil__sinit: BOOLEAN;
+  InventorySearchUtil__sv_instance*: Object;
+PROCEDURE InventorySearchUtil__sget_instance*(): Object; BEGIN InventorySearchUtil__clinit(); RETURN InventorySearchUtil__sv_instance END InventorySearchUtil__sget_instance;
+PROCEDURE InventorySearchUtil__sset_instance*(v: Object): Object; BEGIN InventorySearchUtil__clinit(); InventorySearchUtil__sv_instance := v; RETURN v END InventorySearchUtil__sset_instance;
+PROCEDURE InventorySearchUtil__clinit*();
+BEGIN
+    IF InventorySearchUtil__sinit THEN RETURN END;
+    InventorySearchUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    InventorySearchUtil__sv_instance := InventorySearchUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InventorySearchUtil__clinit;
+PROCEDURE InventorySearchUtil__initFields*(this: InventorySearchUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonPhoneStrings := CommonPhoneStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_basicItemData := BasicItemData__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InventorySearchUtil__initFields;
+PROCEDURE InventorySearchUtil__init_0__p*(this: InventorySearchUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    InventorySearchUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END InventorySearchUtil__init_0__p;
+PROCEDURE InventorySearchUtil__new_0__p*(): Object;
+  VAR this: InventorySearchUtil;
+BEGIN
+    InventorySearchUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InventorySearchUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InventorySearchUtil__new_0__p;
+PROCEDURE InventorySearchUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    InventorySearchUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN InventorySearchUtil__sget_instance();
+    RETURN NIL;
+END InventorySearchUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: InventorySearchUtilDesc) m_getBasicItemIdColumn_1__pO_rO*(l_searchRequest: Object): Object, EXTENSIBLE;
+  VAR
+    l_inventoryEntityInterface: Object;
+    l_storeFrontInterface: Object;
+    l_inventorySearchUtil: Object;
+    l_column: Object;
+    l_subStoreVector: Object;
+    l_size: INTEGER;
+    l_subStore: Object;
+    l_substoreIdColumn: Object;
+    l_index: INTEGER;
+BEGIN
+        l_inventoryEntityInterface := jm_getInventoryEntityInstance_0__h__cInventoryEntityFactory(InventoryEntityFactory__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_storeFrontInterface := jm_getStoreFront_0__h__cSearchRequest(l_searchRequest);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_inventorySearchUtil := InventoryColumnUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_column := jm_getColumnWhereLike_3__hOTT__cInventoryColumnUtil(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0__h__cStoreFrontInterface(l_storeFrontInterface), jgetf_ID__cBasicItemData(InventorySearchUtil__uget_basicItemData(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Number Of Items Found: "), jr_strI(jm_size_0__h__cBasicArrayList(l_column))), this.jself, jr_str("search"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_subStoreVector := jm_getSubStores_0__h__cStoreFrontInterface(l_storeFrontInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_subStoreVector);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_subStore := jcast_String(jm_get_1__hI__cBasicArrayList(l_subStoreVector, l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_substoreIdColumn := jm_getColumnWhereLike_3__hOTT__cInventoryColumnUtil(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID__cBasicItemData(InventorySearchUtil__uget_basicItemData(this.jself)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_addAllList_1__hO__cBasicArrayList(l_column, l_substoreIdColumn);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Number Of Items Found Including SubStores: "), jr_strI(jm_size_0__h__cBasicArrayList(l_column))), this.jself, jr_str("search"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_column;
+    RETURN NIL;
+END m_getBasicItemIdColumn_1__pO_rO;
+PROCEDURE (VAR this: InventorySearchUtilDesc) m_getNoResults_2__pOO_rT*(l_viewDocumentInterface: Object; l_inventoryNode: Object): Object, EXTENSIBLE;
+  VAR
+    l_success: Object;
+BEGIN
+        jm_appendChild_1__hO__cNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO__cCommonPhoneStrings(this.f_commonPhoneStrings)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendChild_1__hO__cNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS(), jgetf_ZERO__cCommonPhoneStrings(this.f_commonPhoneStrings)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_success := XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("No Results Xml: "), l_success), this.jself, jr_str("search"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_success;
+    RETURN NIL;
+END m_getNoResults_2__pOO_rT;
+PROCEDURE (VAR this: InventorySearchUtilDesc) m_search_3__pOOO_rAT*(l_abeClientInformation: Object; l_searchRequest: Object; l_column: Object): JObjArray, EXTENSIBLE;
+  VAR
+    l_inventoryEntityInterface: Object;
+    l_searchParams: Object;
+    l_startPage: INTEGER;
+    l_endPage: INTEGER;
+    l_pageLength: INTEGER;
+    l_savedPagesInRange: INTEGER;
+    l_columnValueHashMap: Object;
+    l_keyword: Object;
+    l_stringBuffer: Object;
+    l_MAXPAGES: INTEGER;
+    l_productListingPages: JObjArray;
+    l_documents: JObjArray;
+    l_inventoryNodes: JObjArray;
+    l_lastPage: INTEGER;
+    l_numberOfResultsOnCurrentPage: INTEGER;
+    l_numberOfResults: INTEGER;
+    l_viewDocumentInterface: Object;
+    l_inventoryNode: Object;
+    l_currentPage: INTEGER;
+    l_size: INTEGER;
+    l_product: Object;
+    l_itemInterface: Object;
+    l_keywords: Object;
+    l_itemNode: Object;
+    l_index: INTEGER;
+    l_tempDocument: Object;
+    l_pageIndex: INTEGER;
+    l_success: Object;
+    l_result: Object;
+    l_e: Object;
+    jres_N80952: Object;
+    jexc_N80952: Object;
+    jtbrk_N80952: BOOLEAN;
+    jtcont_N80952: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: JObjArray;
+  PROCEDURE jtry_N80952();
+  BEGIN
+            l_inventoryEntityInterface := jm_getInventoryEntityInstance_0__h__cInventoryEntityFactory(InventoryEntityFactory__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            l_searchParams := jm_getParams_0__h__cSearchRequest(l_searchRequest);
+            IF jr_exc # NIL THEN RETURN END;
+            l_startPage := jm_intValue_0__h__cInteger(jm_getStartPageInt_0__h__cSearchParams(l_searchParams));
+            IF jr_exc # NIL THEN RETURN END;
+            l_endPage := jm_intValue_0__h__cInteger(jm_getEndPageInt_0__h__cSearchParams(l_searchParams));
+            IF jr_exc # NIL THEN RETURN END;
+            l_pageLength := jm_intValue_0__h__cInteger(jm_getLengthInt_0__h__cSearchParams(l_searchParams));
+            IF jr_exc # NIL THEN RETURN END;
+            l_savedPagesInRange := 0;
+            l_columnValueHashMap := jm_get_0__h__cSearchParams(l_searchParams);
+            IF jr_exc # NIL THEN RETURN END;
+            l_keyword := jm_all_1__hT__cReplace(Replace__new_2__hTT(jr_str("-"), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), jcast_String(jm_get_1__hT__cHashMap(l_columnValueHashMap, jgetf_KEYWORDS__cBasicItemData(InventorySearchUtil__uget_basicItemData(this.jself)))));
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_isEmpty_1__hT__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), l_keyword) THEN
+                jretv := NIL; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_startPage >= 0) THEN
+                IF (l_pageLength = 0) THEN
+                    l_pageLength := SearchData__sget_DEFAULT_PAGE_LENGTH();
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_MAXPAGES := 100;
+                l_productListingPages := jr_newObjArray(l_MAXPAGES);
+                IF jr_exc # NIL THEN RETURN END;
+                l_documents := jr_newObjArray(l_MAXPAGES);
+                IF jr_exc # NIL THEN RETURN END;
+                l_inventoryNodes := jr_newObjArray(l_MAXPAGES);
+                IF jr_exc # NIL THEN RETURN END;
+                l_keyword := jm_toUpperCase_0__h__cString(l_keyword);
+                IF jr_exc # NIL THEN RETURN END;
+                l_lastPage := (-1);
+                IF jr_exc # NIL THEN RETURN END;
+                l_numberOfResultsOnCurrentPage := 0;
+                l_numberOfResults := 0;
+                l_viewDocumentInterface := TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest);
+                IF jr_exc # NIL THEN RETURN END;
+                l_inventoryNode := jm_createElement_1__hT__cDocument(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), InventoryData__sget_INVENTORY());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_appendChild_1__hO__cNode(jm_getBaseNode_0__h__cTransformDocumentInterface(l_viewDocumentInterface), l_inventoryNode);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_appendChild_1__hO__cNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0__h__cInteger(Integer__new_1__hI(l_startPage))));
+                IF jr_exc # NIL THEN RETURN END;
+                IF (jm_getFileBaseName_0__h__cSearchRequest(l_searchRequest) # NIL) THEN
+                    jm_appendChild_1__hO__cNode(l_inventoryNode, jm_getFileBaseNameNode_1__hO__cSearchRequest(l_searchRequest, jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface)));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_currentPage := (-1);
+                IF jr_exc # NIL THEN RETURN END;
+                l_size := jm_size_0__h__cBasicArrayList(l_column);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := 0;
+                LOOP
+                    IF ~((l_index < l_size)) THEN EXIT END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_product := String__new_1__hT(jcast_String(jm_get_1__hI__cBasicArrayList(l_column, l_index)));
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_itemInterface := jm_getItem_1__hT__cInventoryEntity(l_inventoryEntityInterface, l_product);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_keywords := jm_getKeywords_0__h__cItemInterface(l_itemInterface);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_keywords := jm_toUpperCase_0__h__cString(l_keywords);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF (jm_indexOf_1__hT__cString(l_keywords, l_keyword) # (-1)) THEN
+                        IF (((l_currentPage + 1) >= l_startPage) & ((l_currentPage + 1) <= l_endPage)) THEN
+                            l_itemNode := jm_toXmlNode_1__hO__cBasicItemView(BasicItemView__new_2__hOO(l_itemInterface, BasicArrayListD__new_0__h()), jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface));
+                            IF jr_exc # NIL THEN RETURN END;
+                            jm_appendChild_1__hO__cNode(l_itemNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), BasketData__sget_ITEMTOTALINBASKET(), jgetf_ONE__cCommonPhoneStrings(this.f_commonPhoneStrings)));
+                            IF jr_exc # NIL THEN RETURN END;
+                            jm_appendChild_1__hU__cNode(l_inventoryNode, jm_cloneNode_1__hZ__cNode(l_itemNode, TRUE));
+                            IF jr_exc # NIL THEN RETURN END;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_currentPage := ((jr_idiv(((l_numberOfResults + 1)), l_pageLength)) - 1);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_numberOfResultsOnCurrentPage := l_numberOfResultsOnCurrentPage + 1;
+                        IF (l_lastPage < l_currentPage) THEN
+                            IF ((l_currentPage >= l_startPage) & (l_currentPage <= l_endPage)) THEN
+                                jm_appendChild_1__hO__cNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0__h__cInteger(Integer__new_1__hI(l_numberOfResultsOnCurrentPage))));
+                                IF jr_exc # NIL THEN RETURN END;
+                                l_documents.a[l_currentPage] := jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface);
+                                IF jr_exc # NIL THEN RETURN END;
+                                l_inventoryNodes.a[l_currentPage] := l_inventoryNode;
+                                l_savedPagesInRange := l_savedPagesInRange + 1;
+                                l_viewDocumentInterface := TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest);
+                                IF jr_exc # NIL THEN RETURN END;
+                                l_inventoryNode := jm_createElement_1__hT__cDocument(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), InventoryData__sget_INVENTORY());
+                                IF jr_exc # NIL THEN RETURN END;
+                                jm_appendChild_1__hO__cNode(jm_getBaseNode_0__h__cTransformDocumentInterface(l_viewDocumentInterface), l_inventoryNode);
+                                IF jr_exc # NIL THEN RETURN END;
+                                jm_appendChild_1__hO__cNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0__h__cInteger(Integer__new_1__hI((l_currentPage + 1)))));
+                                IF jr_exc # NIL THEN RETURN END;
+                                IF (jm_getFileBaseName_0__h__cSearchRequest(l_searchRequest) # NIL) THEN
+                                    jm_appendChild_1__hO__cNode(l_inventoryNode, jm_getFileBaseNameNode_1__hO__cSearchRequest(l_searchRequest, jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface)));
+                                    IF jr_exc # NIL THEN RETURN END;
+                                END;
+                                IF jr_exc # NIL THEN RETURN END;
+                            END;
+                            IF jr_exc # NIL THEN RETURN END;
+                            l_lastPage := l_currentPage;
+                            l_numberOfResultsOnCurrentPage := 0;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_numberOfResults := l_numberOfResults + 1;
+                        IF (l_lastPage >= (l_MAXPAGES - 1)) THEN
+                            EXIT;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index := l_index + 1;
+                END;
+                IF ((l_numberOfResultsOnCurrentPage > 0) & ((((l_currentPage + 1) >= l_startPage) & ((l_currentPage + 1) <= l_endPage)))) THEN
+                    jm_appendChild_1__hO__cNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOTT(jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0__h__cInteger(Integer__new_1__hI((l_numberOfResultsOnCurrentPage - 1)))));
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_documents.a[(l_lastPage + 1)] := jm_getDoc_0__h__cTransformDocumentInterface(l_viewDocumentInterface);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_inventoryNodes.a[(l_lastPage + 1)] := l_inventoryNode;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_savedPagesInRange := l_savedPagesInRange + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_numberOfResultsOnCurrentPage > 0) THEN
+                    l_lastPage := l_lastPage + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_endPage > (l_MAXPAGES - 1)) THEN
+                    l_endPage := (l_MAXPAGES - 1);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_startPage;
+                WHILE (l_index <= l_endPage) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF (l_index <= l_lastPage) THEN
+                        l_tempDocument := l_documents.a[l_index];
+                        jm_appendChild_1__hO(l_inventoryNodes.a[l_index], ModDomHelper__s_createNameValueNodes_3__hOTT(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0__h__cInteger(Integer__new_1__hI((l_lastPage + 1)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        jm_appendChild_1__hO(l_inventoryNodes.a[l_index], ModDomHelper__s_createNameValueNodes_3__hOTT(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0__h__cInteger(Integer__new_1__hI(l_numberOfResults))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_pageIndex := 0;
+                WHILE (l_pageIndex <= l_lastPage) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                            jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+                            IF jr_exc # NIL THEN RETURN END;
+                            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getFileBaseName_0__h__cSearchRequest(l_searchRequest));
+                            IF jr_exc # NIL THEN RETURN END;
+                            IF (jm_length_0__h__cStringMaker(l_stringBuffer) > 0) THEN
+                                IF (l_pageIndex # 0) THEN
+                                    jm_append_1__hT__cStringMaker(l_stringBuffer, Integer__s_toString_1__hI(l_pageIndex));
+                                    IF jr_exc # NIL THEN RETURN END;
+                                END;
+                                IF jr_exc # NIL THEN RETURN END;
+                                jm_appendChild_1__hO(l_inventoryNodes.a[l_index], ModDomHelper__s_createNameValueNodes_4__hOTTT(l_tempDocument, SearchData__sget_PAGE_INFO(), Integer__s_toString_1__hI(l_pageIndex), jm_toString_0__h__cStringMaker(l_stringBuffer)));
+                                IF jr_exc # NIL THEN RETURN END;
+                            ELSE
+                                jm_appendChild_1__hO(l_inventoryNodes.a[l_index], ModDomHelper__s_createNameValueNodes_4__hOTTT(l_tempDocument, SearchData__sget_PAGE_INFO(), Integer__s_toString_1__hI(l_pageIndex), SearchData__sget_SEARCH()));
+                                IF jr_exc # NIL THEN RETURN END;
+                            END;
+                            IF jr_exc # NIL THEN RETURN END;
+                    l_pageIndex := l_pageIndex + 1;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_success := XmlDocumentHelper__s_toString_1__hO(l_tempDocument);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_productListingPages.a[l_index] := jm_translate_1__hT__cStoreTransformer(StoreTransformer__new_2__hOO(l_abeClientInformation, jcast_TransformInfoInterface(TransformInfoHttpSearch__new_1__hO(l_searchRequest))), l_success);
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index := l_index + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_savedPagesInRange = 0) THEN
+                    l_result := InventorySearchUtil__u_getNoResults_2__hOO(this.jself, l_viewDocumentInterface, l_inventoryNode);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_productListingPages.a[0] := jm_translate_1__hT__cStoreTransformer(StoreTransformer__new_2__hOO(l_abeClientInformation, TransformInfoHttpSearch__new_1__hO(l_searchRequest)), l_result);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := l_productListingPages; jret := TRUE; RETURN;
+            ELSE
+                jretv := NIL; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N80952;
+BEGIN
+        jtbrk_N80952 := FALSE; jtcont_N80952 := FALSE;
+        jtry_N80952(); jres_N80952 := jr_takeExc();
+        IF jres_N80952 # NIL THEN
+            jexc_N80952 := jr_excObj(jres_N80952);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N80952) THEN
+                l_e := jexc_N80952;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("search"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N80952);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_search_3__pOOO_rAT;
+

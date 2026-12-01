@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.persistance*)
+
+(*jclass GameConfigurationPersistanceSingleton extends KeyValuePersistance*)
+TYPE
+  GameConfigurationPersistanceSingleton* = POINTER TO GameConfigurationPersistanceSingletonDesc;
+  GameConfigurationPersistanceSingletonDesc* = EXTENSIBLE RECORD (KeyValuePersistanceDesc)
+  END;
+VAR
+  GameConfigurationPersistanceSingleton__sinit: BOOLEAN;
+  GameConfigurationPersistanceSingleton__sv_GAME_PERSISTANCE*: Object;
+PROCEDURE GameConfigurationPersistanceSingleton__sget_GAME_PERSISTANCE*(): Object; BEGIN GameConfigurationPersistanceSingleton__clinit(); RETURN GameConfigurationPersistanceSingleton__sv_GAME_PERSISTANCE END GameConfigurationPersistanceSingleton__sget_GAME_PERSISTANCE;
+PROCEDURE GameConfigurationPersistanceSingleton__sset_GAME_PERSISTANCE*(v: Object): Object; BEGIN GameConfigurationPersistanceSingleton__clinit(); GameConfigurationPersistanceSingleton__sv_GAME_PERSISTANCE := v; RETURN v END GameConfigurationPersistanceSingleton__sset_GAME_PERSISTANCE;
+PROCEDURE GameConfigurationPersistanceSingleton__clinit*();
+BEGIN
+    IF GameConfigurationPersistanceSingleton__sinit THEN RETURN END;
+    GameConfigurationPersistanceSingleton__sinit := TRUE;
+    KeyValuePersistance__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameConfigurationPersistanceSingleton__sv_GAME_PERSISTANCE := GameConfigurationPersistanceSingleton__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameConfigurationPersistanceSingleton__clinit;
+PROCEDURE GameConfigurationPersistanceSingleton__initFields*(this: GameConfigurationPersistanceSingleton);
+BEGIN
+END GameConfigurationPersistanceSingleton__initFields;
+PROCEDURE GameConfigurationPersistanceSingleton__s_getInstance_0__p*(): Object;
+BEGIN
+    GameConfigurationPersistanceSingleton__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameConfigurationPersistanceSingleton__sget_GAME_PERSISTANCE();
+    RETURN NIL;
+END GameConfigurationPersistanceSingleton__s_getInstance_0__p;
+PROCEDURE GameConfigurationPersistanceSingleton__init_0__p*(this: GameConfigurationPersistanceSingleton);
+BEGIN
+        KeyValuePersistance__init_1__hT(this, jgetf_SAVED_GAME_CONFIGURATION_RECORD_ID__cGamePersistanceStrings(GamePersistanceStrings__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        GameConfigurationPersistanceSingleton__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GameConfigurationPersistanceSingleton__init_0__p;
+PROCEDURE GameConfigurationPersistanceSingleton__new_0__p*(): Object;
+  VAR this: GameConfigurationPersistanceSingleton;
+BEGIN
+    GameConfigurationPersistanceSingleton__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameConfigurationPersistanceSingleton__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameConfigurationPersistanceSingleton__new_0__p;
+

@@ -1,0 +1,24 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface RTSInterface*)
+(*jabstract RTSInterface m_isSelfUpgradeable_0__p_rZ*)
+(*jabstract RTSInterface m_isCompleted_0__p_rZ*)
+(*jabstract RTSInterface m_getPercentComplete_0__p_rI*)
+(*jabstract RTSInterface m_getLevel_0__p_rI*)
+(*jabstract RTSInterface m_getMaxLevel_0__p_rI*)
+(*jabstract RTSInterface m_getCost_0__p_rI*)
+(*jabstract RTSInterface m_downgrade_0__p_rV*)
+(*jabstract RTSInterface m_getDowngradeCost_0__p_rI*)
+(*jabstract RTSInterface m_isDowngradeable_0__p_rZ*)
+(*jabstract RTSInterface m_getUpgradeCost_0__p_rI*)
+(*jabstract RTSInterface m_isUpgradeable_0__p_rZ*)
+(*jabstract RTSInterface m_upgrade_0__p_rV*)
+VAR
+  RTSInterface__sinit: BOOLEAN;
+PROCEDURE RTSInterface__clinit*();
+BEGIN
+    IF RTSInterface__sinit THEN RETURN END;
+    RTSInterface__sinit := TRUE;
+END RTSInterface__clinit;
+

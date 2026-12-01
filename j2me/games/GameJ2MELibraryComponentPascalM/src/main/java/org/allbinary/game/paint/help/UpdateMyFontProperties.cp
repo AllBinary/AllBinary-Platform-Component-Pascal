@@ -1,0 +1,57 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.paint.help*)
+
+(*jclass UpdateMyFontProperties extends Object*)
+TYPE
+  UpdateMyFontProperties* = POINTER TO UpdateMyFontPropertiesDesc;
+  UpdateMyFontPropertiesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_actionStringArray*: JObjArray;
+    f_keymappingBeginWidthArray*: JIntArray;
+    f_actionStringDeltaXArray*: JIntArray;
+    f_inputDeltaXArray*: JObjArray;
+    f_sepArray*: JObjArray;
+    f_sepWidthArray*: JObjArray;
+    f_charHeight*: INTEGER;
+  END;
+VAR
+  UpdateMyFontProperties__sinit: BOOLEAN;
+PROCEDURE UpdateMyFontProperties__clinit*();
+BEGIN
+    IF UpdateMyFontProperties__sinit THEN RETURN END;
+    UpdateMyFontProperties__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END UpdateMyFontProperties__clinit;
+PROCEDURE UpdateMyFontProperties__initFields*(this: UpdateMyFontProperties);
+BEGIN
+    this.f_actionStringArray := jm_getArrayInstance_0__h__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_keymappingBeginWidthArray := jgetf_NULL_INT_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_actionStringDeltaXArray := jgetf_NULL_INT_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_inputDeltaXArray := jgetf_NULL_INT_ARRAY_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_sepArray := jgetf_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_sepWidthArray := jgetf_NULL_INT_ARRAY_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END UpdateMyFontProperties__initFields;
+PROCEDURE UpdateMyFontProperties__init_0__p*(this: UpdateMyFontProperties);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UpdateMyFontProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END UpdateMyFontProperties__init_0__p;
+PROCEDURE UpdateMyFontProperties__new_0__p*(): Object;
+  VAR this: UpdateMyFontProperties;
+BEGIN
+    UpdateMyFontProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UpdateMyFontProperties__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UpdateMyFontProperties__new_0__p;
+

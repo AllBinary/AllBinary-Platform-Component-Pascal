@@ -1,0 +1,209 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.input.motion.api5*)
+
+(*jclass GameInputMotionEventProcessorAPI5 extends BaseGameInputMotionEventProcessor*)
+TYPE
+  GameInputMotionEventProcessorAPI5* = POINTER TO GameInputMotionEventProcessorAPI5Desc;
+  GameInputMotionEventProcessorAPI5Desc* = EXTENSIBLE RECORD (BaseGameInputMotionEventProcessorDesc)
+    f_logUtil*: Object;
+    f_displayInfo*: Object;
+    f_motionRecognizerArray*: JObjArray;
+    f_TOTAL_MINUS_ONE*: INTEGER;
+  END;
+VAR
+  GameInputMotionEventProcessorAPI5__sinit: BOOLEAN;
+  GameInputMotionEventProcessorAPI5__sv_instance*: Object;
+PROCEDURE GameInputMotionEventProcessorAPI5__sget_instance*(): Object; BEGIN GameInputMotionEventProcessorAPI5__clinit(); RETURN GameInputMotionEventProcessorAPI5__sv_instance END GameInputMotionEventProcessorAPI5__sget_instance;
+PROCEDURE GameInputMotionEventProcessorAPI5__sset_instance*(v: Object): Object; BEGIN GameInputMotionEventProcessorAPI5__clinit(); GameInputMotionEventProcessorAPI5__sv_instance := v; RETURN v END GameInputMotionEventProcessorAPI5__sset_instance;
+PROCEDURE GameInputMotionEventProcessorAPI5__clinit*();
+BEGIN
+    IF GameInputMotionEventProcessorAPI5__sinit THEN RETURN END;
+    GameInputMotionEventProcessorAPI5__sinit := TRUE;
+    BaseGameInputMotionEventProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameInputMotionEventProcessorAPI5__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameInputMotionEventProcessorAPI5__clinit;
+PROCEDURE GameInputMotionEventProcessorAPI5__initFields*(this: GameInputMotionEventProcessorAPI5);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_displayInfo := DisplayInfoSingleton__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameInputMotionEventProcessorAPI5__initFields;
+PROCEDURE GameInputMotionEventProcessorAPI5__s_getInstance_0__p*(): Object;
+BEGIN
+    GameInputMotionEventProcessorAPI5__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (GameInputMotionEventProcessorAPI5__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(GameInputMotionEventProcessorAPI5__sget_instance(), GameInputMotionEventProcessorAPI5__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameInputMotionEventProcessorAPI5(GameInputMotionEventProcessorAPI5__sget_instance());
+    RETURN NIL;
+END GameInputMotionEventProcessorAPI5__s_getInstance_0__p;
+PROCEDURE GameInputMotionEventProcessorAPI5__init_0__p*(this: GameInputMotionEventProcessorAPI5);
+  VAR
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+    BaseGameInputMotionEventProcessor__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameInputMotionEventProcessorAPI5__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_size := jgetf_MAX_POINTERS__cGameInputMotionInfoAPI5(GameInputMotionInfoAPI5__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_motionRecognizerArray := jr_newObjArray(l_size);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_TOTAL_MINUS_ONE := l_size;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_motionRecognizerArray.a[l_index] := AllMotionRecognizer__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END GameInputMotionEventProcessorAPI5__init_0__p;
+PROCEDURE GameInputMotionEventProcessorAPI5__new_0__p*(): Object;
+  VAR this: GameInputMotionEventProcessorAPI5;
+BEGIN
+    GameInputMotionEventProcessorAPI5__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameInputMotionEventProcessorAPI5__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameInputMotionEventProcessorAPI5__new_0__p;
+PROCEDURE (VAR this: GameInputMotionEventProcessorAPI5Desc) m_isValid_1__pI_rZ*(l_pointerId: INTEGER): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_message: Object;
+BEGIN
+        IF (l_pointerId > this.f_TOTAL_MINUS_ONE) THEN
+            l_message := jr_str("Log that the pointer Ids are not what would be expected or Android has more than what I set my stuff to support pointerId: ");
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            ForcedLogUtil__s_log_2__hTO(jr_concat(l_message, jr_strI(l_pointerId)), this.jself);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            RETURN FALSE;
+        ELSE
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+    RETURN FALSE;
+END m_isValid_1__pI_rZ;
+PROCEDURE (VAR this: GameInputMotionEventProcessorAPI5Desc) m_process_1__pO_rV*(l_motionEvent: Object), EXTENSIBLE;
+  VAR
+    l_action: INTEGER;
+    l_total: INTEGER;
+    l_message: Object;
+    l_totalMinusOne: INTEGER;
+    l_pointerId: INTEGER;
+    l_scalableListener: Object;
+    l_x: INTEGER;
+    l_y: INTEGER;
+    l_pointerIndex: INTEGER;
+    l_e: Object;
+    jres_N70086: Object;
+    jexc_N70086: Object;
+    jtbrk_N70086: BOOLEAN;
+    jtcont_N70086: BOOLEAN;
+  PROCEDURE jtry_N70086();
+  BEGIN
+            l_action := jm_getAction_0__h__cMotionEvent(l_motionEvent);
+            IF jr_exc # NIL THEN RETURN END;
+            l_total := jr_alen(this.f_motionRecognizerArray);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_total > jm_getPointerCount_0__h__cMotionEvent(l_motionEvent)) THEN
+                l_total := jm_getPointerCount_0__h__cMotionEvent(l_motionEvent);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                l_message := jr_str("Log that Android has more pointers than I have expected so increase it motionEvent.getPointerCount(): ");
+                IF jr_exc # NIL THEN RETURN END;
+                ForcedLogUtil__s_log_2__hTO(jr_concat(l_message, jr_strO(jm_getPointerCount_0__h__cMotionEvent(l_motionEvent))), this.jself);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_totalMinusOne := (l_total - 1);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_action = MotionEvent__sget_ACTION_DOWN()) THEN
+                l_pointerIndex := l_totalMinusOne;
+                WHILE (l_pointerIndex >= 0) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_pointerId := jm_getPointerId_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF GameInputMotionEventProcessorAPI5__u_isValid_1__hI(this.jself, l_pointerId) THEN
+                        l_scalableListener := jm_getScalableListener_0__h__cDisplayInfoSingleton(this.f_displayInfo);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_x := jr_l2i(((((jm_getX_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex) - jm_getLeft_0__h__cDisplayInfoSingleton(this.f_displayInfo))) / jm_getRatio_1__hF__cScalableListener(l_scalableListener, jm_getRatio_0__h__cDisplayInfoSingleton(this.f_displayInfo)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_y := jr_l2i(((((jm_getY_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex) - jm_getTop_0__h__cDisplayInfoSingleton(this.f_displayInfo))) / jm_getRatio_1__hF__cScalableListener(l_scalableListener, jm_getRatio_0__h__cDisplayInfoSingleton(this.f_displayInfo)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        jm_processStartMotionEvent_4__hIIUI(this.f_motionRecognizerArray.a[l_pointerId], l_x, l_y, jm_getDeviceId_0__h__cMotionEvent(l_motionEvent), 0);
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_pointerIndex := l_pointerIndex - 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF ((l_action = MotionEvent__sget_ACTION_UP()) OR (l_action = MotionEvent__sget_ACTION_CANCEL())) THEN
+                l_pointerIndex := l_totalMinusOne;
+                WHILE (l_pointerIndex >= 0) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_pointerId := jm_getPointerId_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF GameInputMotionEventProcessorAPI5__u_isValid_1__hI(this.jself, l_pointerId) THEN
+                        l_scalableListener := jm_getScalableListener_0__h__cDisplayInfoSingleton(this.f_displayInfo);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_x := jr_l2i(((((jm_getX_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex) - jm_getLeft_0__h__cDisplayInfoSingleton(this.f_displayInfo))) / jm_getRatio_1__hF__cScalableListener(l_scalableListener, jm_getRatio_0__h__cDisplayInfoSingleton(this.f_displayInfo)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_y := jr_l2i(((((jm_getY_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex) - jm_getTop_0__h__cDisplayInfoSingleton(this.f_displayInfo))) / jm_getRatio_1__hF__cScalableListener(l_scalableListener, jm_getRatio_0__h__cDisplayInfoSingleton(this.f_displayInfo)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        jm_processEndMotionEvent_4__hIIUI(this.f_motionRecognizerArray.a[l_pointerId], l_x, l_y, jm_getDeviceId_0__h__cMotionEvent(l_motionEvent), 0);
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_pointerIndex := l_pointerIndex - 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_action = MotionEvent__sget_ACTION_MOVE()) THEN
+                l_pointerIndex := l_totalMinusOne;
+                WHILE (l_pointerIndex >= 0) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_pointerId := jm_getPointerId_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF GameInputMotionEventProcessorAPI5__u_isValid_1__hI(this.jself, l_pointerId) THEN
+                        l_scalableListener := jm_getScalableListener_0__h__cDisplayInfoSingleton(this.f_displayInfo);
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_x := jr_l2i(((((jm_getX_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex) - jm_getLeft_0__h__cDisplayInfoSingleton(this.f_displayInfo))) / jm_getRatio_1__hF__cScalableListener(l_scalableListener, jm_getRatio_0__h__cDisplayInfoSingleton(this.f_displayInfo)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_y := jr_l2i(((((jm_getY_1__hI__cMotionEvent(l_motionEvent, l_pointerIndex) - jm_getTop_0__h__cDisplayInfoSingleton(this.f_displayInfo))) / jm_getRatio_1__hF__cScalableListener(l_scalableListener, jm_getRatio_0__h__cDisplayInfoSingleton(this.f_displayInfo)))));
+                        IF jr_exc # NIL THEN RETURN END;
+                        jm_processDraggedMotionEvent_4__hIIUI(this.f_motionRecognizerArray.a[l_pointerId], l_x, l_y, jm_getDeviceId_0__h__cMotionEvent(l_motionEvent), 0);
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_pointerIndex := l_pointerIndex - 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N70086;
+BEGIN
+        jtbrk_N70086 := FALSE; jtcont_N70086 := FALSE;
+        jtry_N70086(); jres_N70086 := jr_takeExc();
+        IF jres_N70086 # NIL THEN
+            jexc_N70086 := jr_excObj(jres_N70086);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N70086) THEN
+                l_e := jexc_N70086;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PROCESS__cCommonStrings(this.f_commonStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N70086);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_process_1__pO_rV;
+

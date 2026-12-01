@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.loader*)
+
+(*jinterface SecuredNativeLibraryInterface*)
+(*jabstract SecuredNativeLibraryInterface m_load_0__p_rV*)
+(*jabstract SecuredNativeLibraryInterface m_unload_0__p_rV*)
+(*jabstract SecuredNativeLibraryInterface m_unlock_1__pT_rZ*)
+(*jabstract SecuredNativeLibraryInterface m_getLibraryName_0__p_rT*)
+(*jabstract SecuredNativeLibraryInterface m_getName_0__p_rT*)
+VAR
+  SecuredNativeLibraryInterface__sinit: BOOLEAN;
+PROCEDURE SecuredNativeLibraryInterface__clinit*();
+BEGIN
+    IF SecuredNativeLibraryInterface__sinit THEN RETURN END;
+    SecuredNativeLibraryInterface__sinit := TRUE;
+END SecuredNativeLibraryInterface__clinit;
+

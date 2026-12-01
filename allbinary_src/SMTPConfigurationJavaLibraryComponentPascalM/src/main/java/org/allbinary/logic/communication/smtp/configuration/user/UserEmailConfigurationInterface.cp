@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.configuration.user*)
+
+(*jinterface UserEmailConfigurationInterface*)
+(*jabstract UserEmailConfigurationInterface m_getUserEmailEventsConfigurationInterface_0__p_rO*)
+(*jabstract UserEmailConfigurationInterface m_setUserEmailEventsConfigurationInterface_1__pO_rV*)
+VAR
+  UserEmailConfigurationInterface__sinit: BOOLEAN;
+PROCEDURE UserEmailConfigurationInterface__clinit*();
+BEGIN
+    IF UserEmailConfigurationInterface__sinit THEN RETURN END;
+    UserEmailConfigurationInterface__sinit := TRUE;
+END UserEmailConfigurationInterface__clinit;
+

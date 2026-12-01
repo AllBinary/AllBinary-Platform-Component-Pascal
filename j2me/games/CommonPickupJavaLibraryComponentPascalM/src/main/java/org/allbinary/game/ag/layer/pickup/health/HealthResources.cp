@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.pickup.health*)
+
+(*jclass HealthResources extends Object*)
+TYPE
+  HealthResources* = POINTER TO HealthResourcesDesc;
+  HealthResourcesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_RESOURCE*: Object;
+  END;
+VAR
+  HealthResources__sinit: BOOLEAN;
+  HealthResources__sv_SINGLETON*: Object;
+PROCEDURE HealthResources__sget_SINGLETON*(): Object; BEGIN HealthResources__clinit(); RETURN HealthResources__sv_SINGLETON END HealthResources__sget_SINGLETON;
+PROCEDURE HealthResources__sset_SINGLETON*(v: Object): Object; BEGIN HealthResources__clinit(); HealthResources__sv_SINGLETON := v; RETURN v END HealthResources__sset_SINGLETON;
+PROCEDURE HealthResources__clinit*();
+BEGIN
+    IF HealthResources__sinit THEN RETURN END;
+    HealthResources__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HealthResources__sv_SINGLETON := HealthResources__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HealthResources__clinit;
+PROCEDURE HealthResources__initFields*(this: HealthResources);
+BEGIN
+    this.f_RESOURCE := jr_str("health_drop_20_by_20.png");
+    IF jr_exc # NIL THEN RETURN END;
+END HealthResources__initFields;
+PROCEDURE HealthResources__init_0__p*(this: HealthResources);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HealthResources__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HealthResources__init_0__p;
+PROCEDURE HealthResources__new_0__p*(): Object;
+  VAR this: HealthResources;
+BEGIN
+    HealthResources__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HealthResources__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HealthResources__new_0__p;
+PROCEDURE HealthResources__s_getInstance_0__p*(): Object;
+BEGIN
+    HealthResources__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HealthResources__sget_SINGLETON();
+    RETURN NIL;
+END HealthResources__s_getInstance_0__p;
+

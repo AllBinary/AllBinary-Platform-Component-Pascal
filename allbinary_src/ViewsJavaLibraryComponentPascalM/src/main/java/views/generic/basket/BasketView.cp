@@ -1,0 +1,221 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.generic.basket*)
+
+(*jclass BasketView extends HttpStoreComponentView implements DomNodeInterface*)
+TYPE
+  BasketView* = POINTER TO BasketViewDesc;
+  BasketViewDesc* = EXTENSIBLE RECORD (HttpStoreComponentViewDesc)
+    f_logUtil*: Object;
+    f_request*: Object;
+  END;
+VAR
+  BasketView__sinit: BOOLEAN;
+PROCEDURE BasketView__clinit*();
+BEGIN
+    IF BasketView__sinit THEN RETURN END;
+    BasketView__sinit := TRUE;
+    HttpStoreComponentView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasketView__clinit;
+PROCEDURE BasketView__initFields*(this: BasketView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasketView__initFields;
+PROCEDURE BasketView__init_1__pO*(this: BasketView; l_transformInfoInterface: Object);
+BEGIN
+        HttpStoreComponentView__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        BasketView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_request := jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(BasketView__u_getPageContext_0__h(this)));
+        IF jr_exc # NIL THEN RETURN END;
+END BasketView__init_1__pO;
+PROCEDURE BasketView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: BasketView;
+BEGIN
+    BasketView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasketView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasketView__new_1__pO;
+PROCEDURE (VAR this: BasketViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_inventoryEntity: Object;
+    l_basketInterface: Object;
+    l_basketNode: Object;
+    l_itemsAndNumberInBasket: Object;
+    l_numberOfResults: INTEGER;
+    l_items: Object;
+    l_productArray: JObjArray;
+    l_size: INTEGER;
+    l_product: Object;
+    l_itemInterface: Object;
+    l_basicItemView: Object;
+    l_node: Object;
+    l_numberInBasket: Object;
+    l_itemPrice: Object;
+    l_itemTotal: Object;
+    l_index: INTEGER;
+    l_totalNumberNode: Object;
+    l_totalNumberTextNode: Object;
+    l_totalWeightNode: Object;
+    l_totalWeightTextNode: Object;
+    l_subTotalNode: Object;
+    l_subTotalTextNode: Object;
+    l_e: Object;
+    jres_N76973: Object;
+    jexc_N76973: Object;
+    jtbrk_N76973: BOOLEAN;
+    jtcont_N76973: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N76973();
+  BEGIN
+            l_inventoryEntity := jm_getInventoryEntityInstance_0__h__cInventoryEntityFactory(InventoryEntityFactory__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            l_basketInterface := jm_getBasket_0__h__cOrderInterface(jm_getOrder_0__h__cWeblisketSession(BasketView__u_getWeblisketSession_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            l_basketNode := jm_createElement_1__hT__cDocument(l_document, BasketData__sget_BASKET());
+            IF jr_exc # NIL THEN RETURN END;
+            l_itemsAndNumberInBasket := jm_getItems_0__h__cBasketInterface(l_basketInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_numberOfResults := 1;
+            l_items := jm_keySet_0__h__cHashMap(l_itemsAndNumberInBasket);
+            IF jr_exc # NIL THEN RETURN END;
+            l_productArray := jm_toArray_0__h__cSet(l_items);
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jr_alen(l_productArray);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_product := String__new_1__hT(jcast_String(l_productArray.a[l_index]));
+                IF jr_exc # NIL THEN RETURN END;
+                l_itemInterface := jm_getItem_1__hT__cInventoryEntity(l_inventoryEntity, l_product);
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_itemInterface # NIL) THEN
+                    l_basicItemView := BasicItemView__new_2__hOO(l_itemInterface, BasicArrayListD__new_0__h());
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_node := jm_toXmlNode_1__hO__cBasicItemView(l_basicItemView, l_document);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_numberInBasket := jm_toString_0__h__cInteger(jm_getNumberOf_1__hT__cBasketInterface(l_basketInterface, l_product));
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_appendChild_1__hO__cNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOTT(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket));
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_itemPrice := jm_getPrice_0__h__cItemInterface(l_itemInterface);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_itemTotal := Money__new_1__hO(l_itemPrice);
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_multiply_1__hI__cMoney(l_itemTotal, jm_intValue_0__h__cInteger(jm_getNumberOf_1__hT__cBasketInterface(l_basketInterface, l_product)));
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_appendChild_1__hO__cNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOTT(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0__h__cMoney(l_itemTotal)));
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_appendChild_1__hO__cNode(l_basketNode, l_node);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Product Failed: "), l_product), this.jself, jr_str("toXmlNode"));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_numberOfResults := l_numberOfResults + 1;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_totalNumberNode := jm_createElement_1__hT__cDocument(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS());
+            IF jr_exc # NIL THEN RETURN END;
+            l_totalNumberTextNode := jm_createTextNode_1__hT__cDocument(l_document, jm_toString_0__h__cInteger(jm_getNumberOfItems_0__h__cBasketInterface(l_basketInterface)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_totalNumberNode, l_totalNumberTextNode);
+            IF jr_exc # NIL THEN RETURN END;
+            l_totalWeightNode := jm_createElement_1__hT__cDocument(l_document, BasketData__sget_TOTALWEIGHT());
+            IF jr_exc # NIL THEN RETURN END;
+            l_totalWeightTextNode := jm_createTextNode_1__hT__cDocument(l_document, jm_toString_0__h__cString(jm_getTotalWeight_0__h__cBasketInterface(l_basketInterface)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_totalWeightNode, l_totalWeightTextNode);
+            IF jr_exc # NIL THEN RETURN END;
+            l_subTotalNode := jm_createElement_1__hT__cDocument(l_document, BasketData__sget_SUBTOTAL());
+            IF jr_exc # NIL THEN RETURN END;
+            l_subTotalTextNode := jm_createTextNode_1__hT__cDocument(l_document, jm_toString_0__h__cMoney(jm_getSubTotal_0__h__cBasketInterface(l_basketInterface)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_subTotalNode, l_subTotalTextNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_basketNode, l_totalNumberNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_basketNode, l_totalWeightNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_basketNode, l_subTotalNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_basketNode; jret := TRUE; RETURN;
+  END jtry_N76973;
+BEGIN
+        jtbrk_N76973 := FALSE; jtcont_N76973 := FALSE;
+        jtry_N76973(); jres_N76973 := jr_takeExc();
+        IF jres_N76973 # NIL THEN
+            jexc_N76973 := jr_excObj(jres_N76973);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N76973) THEN
+                l_e := jexc_N76973;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N76973);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+PROCEDURE (VAR this: BasketViewDesc) m_addDomNodeInterfaces_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        BasketView__u_addDomNodeInterface_1__hO(this.jself, jcast_DomNodeInterface(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+END m_addDomNodeInterfaces_0__p_rV;
+PROCEDURE (VAR this: BasketViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N79066: Object;
+    jexc_N79066: Object;
+    jtbrk_N79066: BOOLEAN;
+    jtcont_N79066: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N79066();
+  BEGIN
+            BasketView__u_addDomNodeInterfaces_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := BasketView__super_view_0__h(this.jself); jret := TRUE; RETURN;
+  END jtry_N79066;
+BEGIN
+        jtbrk_N79066 := FALSE; jtcont_N79066 := FALSE;
+        jtry_N79066(); jres_N79066 := jr_takeExc();
+        IF jres_N79066 # NIL THEN
+            jexc_N79066 := jr_excObj(jres_N79066);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N79066) THEN
+                l_e := jexc_N79066;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N79066);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_view_0__p_rT;
+

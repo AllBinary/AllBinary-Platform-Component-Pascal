@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jinterface RaceTrackGeographicMapInterfaceFactoryInterface*)
+(*jabstract RaceTrackGeographicMapInterfaceFactoryInterface m_getLevelInstance_1__pO_rO*)
+(*jabstract RaceTrackGeographicMapInterfaceFactoryInterface m_getTrackInstance_1__pO_rO*)
+VAR
+  RaceTrackGeographicMapInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE RaceTrackGeographicMapInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF RaceTrackGeographicMapInterfaceFactoryInterface__sinit THEN RETURN END;
+    RaceTrackGeographicMapInterfaceFactoryInterface__sinit := TRUE;
+END RaceTrackGeographicMapInterfaceFactoryInterface__clinit;
+

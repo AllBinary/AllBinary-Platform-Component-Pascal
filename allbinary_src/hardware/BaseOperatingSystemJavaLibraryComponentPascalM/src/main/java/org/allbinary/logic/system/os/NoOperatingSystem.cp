@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.os*)
+
+(*jclass NoOperatingSystem extends GenericOperatingSystem*)
+TYPE
+  NoOperatingSystem* = POINTER TO NoOperatingSystemDesc;
+  NoOperatingSystemDesc* = EXTENSIBLE RECORD (GenericOperatingSystemDesc)
+  END;
+VAR
+  NoOperatingSystem__sinit: BOOLEAN;
+  NoOperatingSystem__sv_NO_OPERATING_SYSTEM*: Object;
+PROCEDURE NoOperatingSystem__sget_NO_OPERATING_SYSTEM*(): Object; BEGIN NoOperatingSystem__clinit(); RETURN NoOperatingSystem__sv_NO_OPERATING_SYSTEM END NoOperatingSystem__sget_NO_OPERATING_SYSTEM;
+PROCEDURE NoOperatingSystem__sset_NO_OPERATING_SYSTEM*(v: Object): Object; BEGIN NoOperatingSystem__clinit(); NoOperatingSystem__sv_NO_OPERATING_SYSTEM := v; RETURN v END NoOperatingSystem__sset_NO_OPERATING_SYSTEM;
+PROCEDURE NoOperatingSystem__clinit*();
+BEGIN
+    IF NoOperatingSystem__sinit THEN RETURN END;
+    NoOperatingSystem__sinit := TRUE;
+    GenericOperatingSystem__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM := GenericOperatingSystem__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NoOperatingSystem__clinit;
+PROCEDURE NoOperatingSystem__initFields*(this: NoOperatingSystem);
+BEGIN
+END NoOperatingSystem__initFields;
+PROCEDURE NoOperatingSystem__init_0__p*(this: NoOperatingSystem);
+BEGIN
+    GenericOperatingSystem__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NoOperatingSystem__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NoOperatingSystem__init_0__p;
+PROCEDURE NoOperatingSystem__new_0__p*(): Object;
+  VAR this: NoOperatingSystem;
+BEGIN
+    NoOperatingSystem__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NoOperatingSystem__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NoOperatingSystem__new_0__p;
+

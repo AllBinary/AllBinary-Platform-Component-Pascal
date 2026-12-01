@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage bundle.input.automation.robot*)
+
+(*jinterface InputAutomationRobotChangeListener*)
+(*jabstract InputAutomationRobotChangeListener m_onAdd_1__pO_rV*)
+(*jabstract InputAutomationRobotChangeListener m_onRemove_1__pO_rV*)
+VAR
+  InputAutomationRobotChangeListener__sinit: BOOLEAN;
+PROCEDURE InputAutomationRobotChangeListener__clinit*();
+BEGIN
+    IF InputAutomationRobotChangeListener__sinit THEN RETURN END;
+    InputAutomationRobotChangeListener__sinit := TRUE;
+END InputAutomationRobotChangeListener__clinit;
+

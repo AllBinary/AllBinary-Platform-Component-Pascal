@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage taghelpers*)
+
+(*jinterface TagHelperFactoryInterface*)
+(*jabstract TagHelperFactoryInterface m_getInstance_2__pOO_rO*)
+VAR
+  TagHelperFactoryInterface__sinit: BOOLEAN;
+PROCEDURE TagHelperFactoryInterface__clinit*();
+BEGIN
+    IF TagHelperFactoryInterface__sinit THEN RETURN END;
+    TagHelperFactoryInterface__sinit := TRUE;
+END TagHelperFactoryInterface__clinit;
+

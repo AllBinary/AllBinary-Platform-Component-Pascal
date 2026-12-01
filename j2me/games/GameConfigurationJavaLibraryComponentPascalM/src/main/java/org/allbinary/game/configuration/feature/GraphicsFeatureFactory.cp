@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.feature*)
+
+(*jclass GraphicsFeatureFactory extends Object*)
+TYPE
+  GraphicsFeatureFactory* = POINTER TO GraphicsFeatureFactoryDesc;
+  GraphicsFeatureFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NONE*: Object;
+    f_TRANSPARENT_IMAGE_CREATION*: Object;
+    f_IMAGE_GRAPHICS*: Object;
+    f_IMAGE_ROTATION_ON_THE_FLY*: Object;
+    f_IMAGE_TO_ARRAY_GRAPHICS*: Object;
+    f_SPRITE_QUARTER_ROTATION_GRAPHICS*: Object;
+    f_SPRITE_FULL_GRAPHICS*: Object;
+    f_VECTOR_GRAPHICS*: Object;
+    f_VECTOR_TO_IMAGE_GRAPHICS*: Object;
+  END;
+VAR
+  GraphicsFeatureFactory__sinit: BOOLEAN;
+  GraphicsFeatureFactory__sv_instance*: Object;
+PROCEDURE GraphicsFeatureFactory__sget_instance*(): Object; BEGIN GraphicsFeatureFactory__clinit(); RETURN GraphicsFeatureFactory__sv_instance END GraphicsFeatureFactory__sget_instance;
+PROCEDURE GraphicsFeatureFactory__sset_instance*(v: Object): Object; BEGIN GraphicsFeatureFactory__clinit(); GraphicsFeatureFactory__sv_instance := v; RETURN v END GraphicsFeatureFactory__sset_instance;
+PROCEDURE GraphicsFeatureFactory__clinit*();
+BEGIN
+    IF GraphicsFeatureFactory__sinit THEN RETURN END;
+    GraphicsFeatureFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GraphicsFeatureFactory__sv_instance := GraphicsFeatureFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GraphicsFeatureFactory__clinit;
+PROCEDURE GraphicsFeatureFactory__initFields*(this: GraphicsFeatureFactory);
+BEGIN
+    this.f_NONE := GraphicsFeature__new_1__hT(jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TRANSPARENT_IMAGE_CREATION := GraphicsFeature__new_1__hT(jr_str("Transparent Image Creation"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IMAGE_GRAPHICS := GraphicsFeature__new_1__hT(jr_str("Image Graphics"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IMAGE_ROTATION_ON_THE_FLY := GraphicsFeature__new_1__hT(jr_str("Image Rotated On The Fly"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IMAGE_TO_ARRAY_GRAPHICS := GraphicsFeature__new_1__hT(jr_str("Image To Array Graphics"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SPRITE_QUARTER_ROTATION_GRAPHICS := GraphicsFeature__new_1__hT(jr_str("Sprite Quarter Rotation Graphics"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SPRITE_FULL_GRAPHICS := GraphicsFeature__new_1__hT(jr_str("Sprite Full Rotation Graphics"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VECTOR_GRAPHICS := GraphicsFeature__new_1__hT(jr_str("BasicArrayList Graphics"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VECTOR_TO_IMAGE_GRAPHICS := GraphicsFeature__new_1__hT(jr_str("BasicArrayList To Image Graphics"));
+    IF jr_exc # NIL THEN RETURN END;
+END GraphicsFeatureFactory__initFields;
+PROCEDURE GraphicsFeatureFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    GraphicsFeatureFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GraphicsFeatureFactory__sget_instance();
+    RETURN NIL;
+END GraphicsFeatureFactory__s_getInstance_0__p;
+PROCEDURE GraphicsFeatureFactory__init_0__p*(this: GraphicsFeatureFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GraphicsFeatureFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GraphicsFeatureFactory__init_0__p;
+PROCEDURE GraphicsFeatureFactory__new_0__p*(): Object;
+  VAR this: GraphicsFeatureFactory;
+BEGIN
+    GraphicsFeatureFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GraphicsFeatureFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GraphicsFeatureFactory__new_0__p;
+

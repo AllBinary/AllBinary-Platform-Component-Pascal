@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map*)
+
+(*jinterface GeographicMapCellPositionFactoryInitVisitorInterface*)
+(*jabstract GeographicMapCellPositionFactoryInitVisitorInterface m_visit_2__pOO_rV*)
+VAR
+  GeographicMapCellPositionFactoryInitVisitorInterface__sinit: BOOLEAN;
+PROCEDURE GeographicMapCellPositionFactoryInitVisitorInterface__clinit*();
+BEGIN
+    IF GeographicMapCellPositionFactoryInitVisitorInterface__sinit THEN RETURN END;
+    GeographicMapCellPositionFactoryInitVisitorInterface__sinit := TRUE;
+END GeographicMapCellPositionFactoryInitVisitorInterface__clinit;
+

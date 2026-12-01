@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jclass UpgradableWideRTSLayerPaintable extends RTSLayerCompositePaintable*)
+TYPE
+  UpgradableWideRTSLayerPaintable* = POINTER TO UpgradableWideRTSLayerPaintableDesc;
+  UpgradableWideRTSLayerPaintableDesc* = EXTENSIBLE RECORD (RTSLayerCompositePaintableDesc)
+    f_cost*: Object;
+  END;
+VAR
+  UpgradableWideRTSLayerPaintable__sinit: BOOLEAN;
+PROCEDURE UpgradableWideRTSLayerPaintable__clinit*();
+BEGIN
+    IF UpgradableWideRTSLayerPaintable__sinit THEN RETURN END;
+    UpgradableWideRTSLayerPaintable__sinit := TRUE;
+    RTSLayerCompositePaintable__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END UpgradableWideRTSLayerPaintable__clinit;
+PROCEDURE UpgradableWideRTSLayerPaintable__initFields*(this: UpgradableWideRTSLayerPaintable);
+BEGIN
+    this.f_cost := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END UpgradableWideRTSLayerPaintable__initFields;
+PROCEDURE UpgradableWideRTSLayerPaintable__init_1__pO*(this: UpgradableWideRTSLayerPaintable; l_upgradableRTSLayerHudPaintable: Object);
+BEGIN
+        RTSLayerCompositePaintable__init_1__hO(this, l_upgradableRTSLayerHudPaintable);
+        IF jr_exc # NIL THEN RETURN END;
+        UpgradableWideRTSLayerPaintable__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END UpgradableWideRTSLayerPaintable__init_1__pO;
+PROCEDURE UpgradableWideRTSLayerPaintable__new_1__pO*(l_upgradableRTSLayerHudPaintable: Object): Object;
+  VAR this: UpgradableWideRTSLayerPaintable;
+BEGIN
+    UpgradableWideRTSLayerPaintable__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UpgradableWideRTSLayerPaintable__init_1__pO(this, l_upgradableRTSLayerHudPaintable);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UpgradableWideRTSLayerPaintable__new_1__pO;
+PROCEDURE (VAR this: UpgradableWideRTSLayerPaintableDesc) m_update_1__pO_rV*(l_rtsLayer: Object), EXTENSIBLE;
+BEGIN
+        UpgradableWideRTSLayerPaintable__super_update_1__hO(this.jself, l_rtsLayer);
+        IF jr_exc # NIL THEN RETURN END;
+        UpgradableWideRTSLayerPaintable__u_setCost_1__hT(this.jself, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), UpgradableWideRTSLayerPaintable__u_getUpgradeCost_0__h(this.jself)), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), UpgradableWideRTSLayerPaintable__u_getDownGradeCost_0__h(this.jself))));
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_1__pO_rV;
+PROCEDURE (VAR this: UpgradableWideRTSLayerPaintableDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+        jm_drawString_4__hOIII__cGraphics(l_graphics, UpgradableWideRTSLayerPaintable__u_getCost_0__h(this.jself), jgetf_textX__cUpgradableRTSLayerHudPaintable(this.f_upgradableRTSLayerHudPaintable), jgetf_costY__cUpgradableRTSLayerHudPaintable(this.f_upgradableRTSLayerHudPaintable), 0);
+        IF jr_exc # NIL THEN RETURN END;
+END m_paint_1__pO_rV;
+PROCEDURE (VAR this: UpgradableWideRTSLayerPaintableDesc) m_setCost_1__pT_rV*(l_cost: Object), EXTENSIBLE;
+BEGIN
+        this.f_cost := l_cost;
+END m_setCost_1__pT_rV;
+PROCEDURE (VAR this: UpgradableWideRTSLayerPaintableDesc) m_getCost_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_cost;
+    RETURN NIL;
+END m_getCost_0__p_rT;
+

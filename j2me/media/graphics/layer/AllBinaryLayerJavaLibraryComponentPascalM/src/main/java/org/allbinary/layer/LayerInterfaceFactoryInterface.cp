@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface LayerInterfaceFactoryInterface*)
+(*jabstract LayerInterfaceFactoryInterface m_getNextInstance_4__pOIII_rO*)
+VAR
+  LayerInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE LayerInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF LayerInterfaceFactoryInterface__sinit THEN RETURN END;
+    LayerInterfaceFactoryInterface__sinit := TRUE;
+END LayerInterfaceFactoryInterface__clinit;
+

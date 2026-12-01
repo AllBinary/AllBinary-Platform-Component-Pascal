@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface VectorAnimationInterface extends IndexedAnimationInterface ColorCompositeInterface*)
+(*jabstract VectorAnimationInterface m_getPoints_1__pI_rAI2*)
+VAR
+  VectorAnimationInterface__sinit: BOOLEAN;
+PROCEDURE VectorAnimationInterface__clinit*();
+BEGIN
+    IF VectorAnimationInterface__sinit THEN RETURN END;
+    VectorAnimationInterface__sinit := TRUE;
+END VectorAnimationInterface__clinit;
+

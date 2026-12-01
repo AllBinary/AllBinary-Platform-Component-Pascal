@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.apache.xmlrpc*)
+
+(*jinterface XmlRpcHandler*)
+(*jabstract XmlRpcHandler m_execute_2__pTO_rO*)
+VAR
+  XmlRpcHandler__sinit: BOOLEAN;
+PROCEDURE XmlRpcHandler__clinit*();
+BEGIN
+    IF XmlRpcHandler__sinit THEN RETURN END;
+    XmlRpcHandler__sinit := TRUE;
+END XmlRpcHandler__clinit;
+

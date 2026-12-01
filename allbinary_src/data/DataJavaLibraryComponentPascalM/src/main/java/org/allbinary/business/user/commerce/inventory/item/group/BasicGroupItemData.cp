@@ -1,0 +1,88 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item.group*)
+
+(*jclass BasicGroupItemData extends Object*)
+TYPE
+  BasicGroupItemData* = POINTER TO BasicGroupItemDataDesc;
+  BasicGroupItemDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  BasicGroupItemData__sinit: BOOLEAN;
+  BasicGroupItemData__sv_ITEM_ONE*: Object;
+  BasicGroupItemData__sv_ITEM_TWO*: Object;
+  BasicGroupItemData__sv_ITEM_THREE*: Object;
+  BasicGroupItemData__sv_ITEM_FOUR*: Object;
+  BasicGroupItemData__sv_ITEM_FIVE*: Object;
+  BasicGroupItemData__sv_ITEM_SIX*: Object;
+  BasicGroupItemData__sv_ITEM_SEVEN*: Object;
+  BasicGroupItemData__sv_ITEM_EIGHT*: Object;
+  BasicGroupItemData__sv_ITEM_NINE*: Object;
+  BasicGroupItemData__sv_ITEM_TEN*: Object;
+PROCEDURE BasicGroupItemData__sget_ITEM_ONE*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_ONE END BasicGroupItemData__sget_ITEM_ONE;
+PROCEDURE BasicGroupItemData__sset_ITEM_ONE*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_ONE := v; RETURN v END BasicGroupItemData__sset_ITEM_ONE;
+PROCEDURE BasicGroupItemData__sget_ITEM_TWO*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_TWO END BasicGroupItemData__sget_ITEM_TWO;
+PROCEDURE BasicGroupItemData__sset_ITEM_TWO*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_TWO := v; RETURN v END BasicGroupItemData__sset_ITEM_TWO;
+PROCEDURE BasicGroupItemData__sget_ITEM_THREE*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_THREE END BasicGroupItemData__sget_ITEM_THREE;
+PROCEDURE BasicGroupItemData__sset_ITEM_THREE*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_THREE := v; RETURN v END BasicGroupItemData__sset_ITEM_THREE;
+PROCEDURE BasicGroupItemData__sget_ITEM_FOUR*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_FOUR END BasicGroupItemData__sget_ITEM_FOUR;
+PROCEDURE BasicGroupItemData__sset_ITEM_FOUR*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_FOUR := v; RETURN v END BasicGroupItemData__sset_ITEM_FOUR;
+PROCEDURE BasicGroupItemData__sget_ITEM_FIVE*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_FIVE END BasicGroupItemData__sget_ITEM_FIVE;
+PROCEDURE BasicGroupItemData__sset_ITEM_FIVE*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_FIVE := v; RETURN v END BasicGroupItemData__sset_ITEM_FIVE;
+PROCEDURE BasicGroupItemData__sget_ITEM_SIX*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_SIX END BasicGroupItemData__sget_ITEM_SIX;
+PROCEDURE BasicGroupItemData__sset_ITEM_SIX*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_SIX := v; RETURN v END BasicGroupItemData__sset_ITEM_SIX;
+PROCEDURE BasicGroupItemData__sget_ITEM_SEVEN*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_SEVEN END BasicGroupItemData__sget_ITEM_SEVEN;
+PROCEDURE BasicGroupItemData__sset_ITEM_SEVEN*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_SEVEN := v; RETURN v END BasicGroupItemData__sset_ITEM_SEVEN;
+PROCEDURE BasicGroupItemData__sget_ITEM_EIGHT*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_EIGHT END BasicGroupItemData__sget_ITEM_EIGHT;
+PROCEDURE BasicGroupItemData__sset_ITEM_EIGHT*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_EIGHT := v; RETURN v END BasicGroupItemData__sset_ITEM_EIGHT;
+PROCEDURE BasicGroupItemData__sget_ITEM_NINE*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_NINE END BasicGroupItemData__sget_ITEM_NINE;
+PROCEDURE BasicGroupItemData__sset_ITEM_NINE*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_NINE := v; RETURN v END BasicGroupItemData__sset_ITEM_NINE;
+PROCEDURE BasicGroupItemData__sget_ITEM_TEN*(): Object; BEGIN BasicGroupItemData__clinit(); RETURN BasicGroupItemData__sv_ITEM_TEN END BasicGroupItemData__sget_ITEM_TEN;
+PROCEDURE BasicGroupItemData__sset_ITEM_TEN*(v: Object): Object; BEGIN BasicGroupItemData__clinit(); BasicGroupItemData__sv_ITEM_TEN := v; RETURN v END BasicGroupItemData__sset_ITEM_TEN;
+PROCEDURE BasicGroupItemData__clinit*();
+BEGIN
+    IF BasicGroupItemData__sinit THEN RETURN END;
+    BasicGroupItemData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_ONE := jr_str("BASICGROUPITEM_ONE");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_TWO := jr_str("BASICGROUPITEM_TWO");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_THREE := jr_str("BASICGROUPITEM_THREE");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_FOUR := jr_str("BASICGROUPITEM_FOUR");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_FIVE := jr_str("BASICGROUPITEM_FIVE");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_SIX := jr_str("BASICGROUPITEM_SIX");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_SEVEN := jr_str("BASICGROUPITEM_SEVEN");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_EIGHT := jr_str("BASICGROUPITEM_EIGHT");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_NINE := jr_str("BASICGROUPITEM_NINE");
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__sv_ITEM_TEN := jr_str("BASICGROUPITEM_TEN");
+    IF jr_exc # NIL THEN RETURN END;
+END BasicGroupItemData__clinit;
+PROCEDURE BasicGroupItemData__initFields*(this: BasicGroupItemData);
+BEGIN
+END BasicGroupItemData__initFields;
+PROCEDURE BasicGroupItemData__init_0__p*(this: BasicGroupItemData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGroupItemData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicGroupItemData__init_0__p;
+PROCEDURE BasicGroupItemData__new_0__p*(): Object;
+  VAR this: BasicGroupItemData;
+BEGIN
+    BasicGroupItemData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicGroupItemData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicGroupItemData__new_0__p;
+

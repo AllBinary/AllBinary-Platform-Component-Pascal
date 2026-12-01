@@ -1,0 +1,76 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.content*)
+
+(*jclass NotificationUtil extends Object*)
+TYPE
+  NotificationUtil* = POINTER TO NotificationUtilDesc;
+  NotificationUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_notificationManager*: Object;
+  END;
+VAR
+  NotificationUtil__sinit: BOOLEAN;
+  NotificationUtil__sv_SINGLETON*: Object;
+PROCEDURE NotificationUtil__sget_SINGLETON*(): Object; BEGIN NotificationUtil__clinit(); RETURN NotificationUtil__sv_SINGLETON END NotificationUtil__sget_SINGLETON;
+PROCEDURE NotificationUtil__sset_SINGLETON*(v: Object): Object; BEGIN NotificationUtil__clinit(); NotificationUtil__sv_SINGLETON := v; RETURN v END NotificationUtil__sset_SINGLETON;
+PROCEDURE NotificationUtil__clinit*();
+BEGIN
+    IF NotificationUtil__sinit THEN RETURN END;
+    NotificationUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NotificationUtil__sv_SINGLETON := NotificationUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationUtil__clinit;
+PROCEDURE NotificationUtil__initFields*(this: NotificationUtil);
+BEGIN
+    this.f_notificationManager := jcast_NotificationManager(jm_getSystemService_1__hU__cContext(jm_getContext_0__h__cResourceUtil(ResourceUtil__s_getInstance_0__h()), Context__sget_NOTIFICATION_SERVICE()));
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationUtil__initFields;
+PROCEDURE NotificationUtil__init_0__p*(this: NotificationUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NotificationUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationUtil__init_0__p;
+PROCEDURE NotificationUtil__new_0__p*(): Object;
+  VAR this: NotificationUtil;
+BEGIN
+    NotificationUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NotificationUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NotificationUtil__new_0__p;
+PROCEDURE NotificationUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    NotificationUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN NotificationUtil__sget_SINGLETON();
+    RETURN NIL;
+END NotificationUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: NotificationUtilDesc) m_notify_3__pOTT_rV*(l_command: Object; l_resource: Object; l_message: Object), EXTENSIBLE;
+  VAR
+    l_context: Object;
+    l_intent: Object;
+    l_integer: Object;
+    l_notification: Object;
+    l_pendingIntent: Object;
+BEGIN
+        l_context := jm_getContext_0__h__cResourceUtil(ResourceUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        l_intent := jm_getIntent_1__hO__cCommandUriAction(CommandUriAction__s_getInstance_0__h(), l_command);
+        IF jr_exc # NIL THEN RETURN END;
+        l_integer := jm_getResourceId_1__hT__cResourceUtil(ResourceUtil__s_getInstance_0__h(), l_resource);
+        IF jr_exc # NIL THEN RETURN END;
+        l_notification := Notification__new_3__hITJ(jm_intValue_0__h__cInteger(l_integer), l_message, System__s_currentTimeMillis_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        l_pendingIntent := PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLatestEventInfo_4__hOTTO__cNotification(l_notification, l_context, jm_getLabel_0__h__cCommand(l_command), l_message, l_pendingIntent);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_notify_2__hIO__cNotificationManager(this.f_notificationManager, jm_hashCode_1__hO__cTsUtil(TsUtil__s_getInstance_0__h(), l_command), l_notification);
+        IF jr_exc # NIL THEN RETURN END;
+END m_notify_3__pOTT_rV;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jinterface AllBinaryGameCanvasInterface extends DisplayableInterface*)
+(*jabstract AllBinaryGameCanvasInterface m_getLayerManager_0__p_rO*)
+VAR
+  AllBinaryGameCanvasInterface__sinit: BOOLEAN;
+PROCEDURE AllBinaryGameCanvasInterface__clinit*();
+BEGIN
+    IF AllBinaryGameCanvasInterface__sinit THEN RETURN END;
+    AllBinaryGameCanvasInterface__sinit := TRUE;
+END AllBinaryGameCanvasInterface__clinit;
+

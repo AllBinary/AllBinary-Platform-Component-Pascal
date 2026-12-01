@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.pathfinding*)
+
+(*jinterface PathGeneratorInterface*)
+(*jabstract PathGeneratorInterface m_createList_4__pOOOI_rO*)
+VAR
+  PathGeneratorInterface__sinit: BOOLEAN;
+PROCEDURE PathGeneratorInterface__clinit*();
+BEGIN
+    IF PathGeneratorInterface__sinit THEN RETURN END;
+    PathGeneratorInterface__sinit := TRUE;
+END PathGeneratorInterface__clinit;
+

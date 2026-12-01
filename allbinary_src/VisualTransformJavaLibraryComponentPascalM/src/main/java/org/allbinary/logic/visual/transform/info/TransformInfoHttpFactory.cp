@@ -1,0 +1,100 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoHttpFactory extends Object*)
+TYPE
+  TransformInfoHttpFactory* = POINTER TO TransformInfoHttpFactoryDesc;
+  TransformInfoHttpFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TransformInfoHttpFactory__sinit: BOOLEAN;
+PROCEDURE TransformInfoHttpFactory__clinit*();
+BEGIN
+    IF TransformInfoHttpFactory__sinit THEN RETURN END;
+    TransformInfoHttpFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttpFactory__clinit;
+PROCEDURE TransformInfoHttpFactory__initFields*(this: TransformInfoHttpFactory);
+BEGIN
+END TransformInfoHttpFactory__initFields;
+PROCEDURE TransformInfoHttpFactory__init_0__p*(this: TransformInfoHttpFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoHttpFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttpFactory__init_0__p;
+PROCEDURE TransformInfoHttpFactory__new_0__p*(): Object;
+  VAR this: TransformInfoHttpFactory;
+BEGIN
+    TransformInfoHttpFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttpFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttpFactory__new_0__p;
+PROCEDURE TransformInfoHttpFactory__s_getInstance_2__pOO*(l_propertiesHashMap: Object; l_pageContext: Object): Object;
+  VAR
+    l_logUtil: Object;
+    l_weblisketSession: Object;
+    l_storeFrontInterface: Object;
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N72289: Object;
+    jexc_N72289: Object;
+    jtbrk_N72289: BOOLEAN;
+    jtcont_N72289: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72289();
+  BEGIN
+            l_weblisketSession := WeblisketSession__new_2__hOO(l_propertiesHashMap, l_pageContext);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~jm_isEmpty_1__hT__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), jm_getStoreName_0__h__cWeblisketSession(l_weblisketSession))) THEN
+                l_storeFrontInterface := StoreFrontFactory__s_getInstance_1__hT(jm_getStoreName_0__h__cWeblisketSession(l_weblisketSession));
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_storeFrontInterface # NIL) THEN
+                    jretv := jcast_TransformInfoInterface(TransformInfoHttpStore__new_3__hOOO(l_storeFrontInterface, l_propertiesHashMap, l_pageContext)); jret := TRUE; RETURN;
+                ELSE
+                    jr_throw(Exception__new_1__hT(jr_concat(jr_str("No StoreFront with: "), jm_getStoreName_0__h__cWeblisketSession(l_weblisketSession))));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jretv := jcast_TransformInfoInterface(TransformInfoHttpContext__new_2__hOO(l_propertiesHashMap, l_pageContext)); jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N72289;
+BEGIN
+    TransformInfoHttpFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jtbrk_N72289 := FALSE; jtcont_N72289 := FALSE;
+        jtry_N72289(); jres_N72289 := jr_takeExc();
+        IF jres_N72289 # NIL THEN
+            jexc_N72289 := jr_excObj(jres_N72289);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72289) THEN
+                l_e := jexc_N72289;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                l_commonStrings := CommonStrings__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_put_4__hTTTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), jr_str("TransformInfoFactory"), jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N72289);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END TransformInfoHttpFactory__s_getInstance_2__pOO;
+

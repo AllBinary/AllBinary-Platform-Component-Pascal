@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.advertisement.campaign.internal*)
+
+(*jinterface AdvertisementCampaignInternalEntityInterface extends BasicDataTableInterface*)
+(*jabstract AdvertisementCampaignInternalEntityInterface m_delete_1__pT_rV*)
+(*jabstract AdvertisementCampaignInternalEntityInterface m_insert_1__pO_rV*)
+(*jabstract AdvertisementCampaignInternalEntityInterface m_update_1__pO_rV*)
+VAR
+  AdvertisementCampaignInternalEntityInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementCampaignInternalEntityInterface__clinit*();
+BEGIN
+    IF AdvertisementCampaignInternalEntityInterface__sinit THEN RETURN END;
+    AdvertisementCampaignInternalEntityInterface__sinit := TRUE;
+END AdvertisementCampaignInternalEntityInterface__clinit;
+

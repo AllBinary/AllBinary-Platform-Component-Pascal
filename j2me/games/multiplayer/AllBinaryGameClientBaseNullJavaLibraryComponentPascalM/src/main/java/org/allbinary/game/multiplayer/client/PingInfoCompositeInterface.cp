@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.multiplayer.client*)
+
+(*jinterface PingInfoCompositeInterface*)
+(*jabstract PingInfoCompositeInterface m_setPingInfo_1__pZ_rV*)
+VAR
+  PingInfoCompositeInterface__sinit: BOOLEAN;
+PROCEDURE PingInfoCompositeInterface__clinit*();
+BEGIN
+    IF PingInfoCompositeInterface__sinit THEN RETURN END;
+    PingInfoCompositeInterface__sinit := TRUE;
+END PingInfoCompositeInterface__clinit;
+

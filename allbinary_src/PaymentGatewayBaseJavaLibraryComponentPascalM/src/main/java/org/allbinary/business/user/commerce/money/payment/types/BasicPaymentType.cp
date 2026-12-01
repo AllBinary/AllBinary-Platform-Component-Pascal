@@ -1,0 +1,155 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.types*)
+
+(*jclass BasicPaymentType extends Object*)
+TYPE
+  BasicPaymentType* = POINTER TO BasicPaymentTypeDesc;
+  BasicPaymentTypeDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_name*: Object;
+    f_value*: Object;
+    f_paymentGatewayInterfaceFactoryInterface*: Object;
+    f_paymentGatewayDomNodeFactoryInterface*: Object;
+  END;
+VAR
+  BasicPaymentType__sinit: BOOLEAN;
+PROCEDURE BasicPaymentType__clinit*();
+BEGIN
+    IF BasicPaymentType__sinit THEN RETURN END;
+    BasicPaymentType__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicPaymentType__clinit;
+PROCEDURE BasicPaymentType__initFields*(this: BasicPaymentType);
+BEGIN
+END BasicPaymentType__initFields;
+PROCEDURE BasicPaymentType__init_1__pT*(this: BasicPaymentType; l_paymentMethod: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicPaymentType__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        BasicPaymentType__u_init_1__hT(this, l_paymentMethod);
+        IF jr_exc # NIL THEN RETURN END;
+END BasicPaymentType__init_1__pT;
+PROCEDURE BasicPaymentType__new_1__pT*(l_paymentMethod: Object): Object;
+  VAR this: BasicPaymentType;
+BEGIN
+    BasicPaymentType__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicPaymentType__init_1__pT(this, l_paymentMethod);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicPaymentType__new_1__pT;
+PROCEDURE BasicPaymentType__init_3__pTOO*(this: BasicPaymentType; l_paymentMethod: Object; l_paymentGatewayInterfaceFactoryInterface: Object; l_paymentGatewayDomNodeFactoryInterface: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicPaymentType__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        BasicPaymentType__u_init_1__hT(this, l_paymentMethod);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_paymentGatewayInterfaceFactoryInterface := l_paymentGatewayInterfaceFactoryInterface;
+        this.f_paymentGatewayDomNodeFactoryInterface := l_paymentGatewayDomNodeFactoryInterface;
+END BasicPaymentType__init_3__pTOO;
+PROCEDURE BasicPaymentType__new_3__pTOO*(l_paymentMethod: Object; l_paymentGatewayInterfaceFactoryInterface: Object; l_paymentGatewayDomNodeFactoryInterface: Object): Object;
+  VAR this: BasicPaymentType;
+BEGIN
+    BasicPaymentType__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicPaymentType__init_3__pTOO(this, l_paymentMethod, l_paymentGatewayInterfaceFactoryInterface, l_paymentGatewayDomNodeFactoryInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicPaymentType__new_3__pTOO;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_init_1__pT_rV*(l_paymentMethod: Object), EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_UNDERSCORE: Object;
+    l_replace: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        l_UNDERSCORE := jr_str("_");
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()), l_UNDERSCORE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h()), l_UNDERSCORE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jr_str("-"), l_UNDERSCORE);
+        IF jr_exc # NIL THEN RETURN END;
+        l_replace := Replace__new_1__hO(l_hashMap);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_name := jm_all_1__hT__cReplace(l_replace, l_paymentMethod);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_value := l_paymentMethod;
+        jm_add_1__hO__cBasicPaymentTypeUtil(BasicPaymentTypeUtil__s_getInstance_0__h(), this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_1__pT_rV;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_getValue_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_value;
+    RETURN NIL;
+END m_getValue_0__p_rT;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_getPaymentGatewayInterfaceFactoryInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        IF (this.f_paymentGatewayInterfaceFactoryInterface = NIL) THEN
+            jr_throw(Exception__new_1__hT(jr_str("PaymentGatewayInterfaceFactoryInterface is Null")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN this.f_paymentGatewayInterfaceFactoryInterface;
+    RETURN NIL;
+END m_getPaymentGatewayInterfaceFactoryInterface_0__p_rO;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_getPaymentGatewayDomNodeFactoryInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        IF (this.f_paymentGatewayDomNodeFactoryInterface = NIL) THEN
+            jr_throw(Exception__new_1__hT(jr_str("PaymentGatewayDomNodeFactoryInterface is Null")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN this.f_paymentGatewayDomNodeFactoryInterface;
+    RETURN NIL;
+END m_getPaymentGatewayDomNodeFactoryInterface_0__p_rO;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicPaymentType__u_getName_0__h(this.jself);
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_vector: Object;
+BEGIN
+        l_vector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_name);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_value);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_vector;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cPaymentGatewayData(PaymentGatewayData__sget_NAME()), this.f_name);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cPaymentGatewayData(PaymentGatewayData__sget_VALUE()), this.f_value);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: BasicPaymentTypeDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_toString_0__p_rT;
+

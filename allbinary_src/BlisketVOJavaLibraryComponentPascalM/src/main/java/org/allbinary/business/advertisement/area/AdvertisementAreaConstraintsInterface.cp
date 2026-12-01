@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.area*)
+
+(*jinterface AdvertisementAreaConstraintsInterface*)
+(*jabstract AdvertisementAreaConstraintsInterface m_getDisplayInBrowserContraints_0__p_rO*)
+(*jabstract AdvertisementAreaConstraintsInterface m_getTwoDimensionContraints_0__p_rO*)
+VAR
+  AdvertisementAreaConstraintsInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementAreaConstraintsInterface__clinit*();
+BEGIN
+    IF AdvertisementAreaConstraintsInterface__sinit THEN RETURN END;
+    AdvertisementAreaConstraintsInterface__sinit := TRUE;
+END AdvertisementAreaConstraintsInterface__clinit;
+

@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.resource*)
+
+(*jclass TouchButtonDowngradeResource extends TouchButtonResource*)
+TYPE
+  TouchButtonDowngradeResource* = POINTER TO TouchButtonDowngradeResourceDesc;
+  TouchButtonDowngradeResourceDesc* = EXTENSIBLE RECORD (TouchButtonResourceDesc)
+  END;
+VAR
+  TouchButtonDowngradeResource__sinit: BOOLEAN;
+  TouchButtonDowngradeResource__sv_instance*: Object;
+PROCEDURE TouchButtonDowngradeResource__sget_instance*(): Object; BEGIN TouchButtonDowngradeResource__clinit(); RETURN TouchButtonDowngradeResource__sv_instance END TouchButtonDowngradeResource__sget_instance;
+PROCEDURE TouchButtonDowngradeResource__sset_instance*(v: Object): Object; BEGIN TouchButtonDowngradeResource__clinit(); TouchButtonDowngradeResource__sv_instance := v; RETURN v END TouchButtonDowngradeResource__sset_instance;
+PROCEDURE TouchButtonDowngradeResource__clinit*();
+BEGIN
+    IF TouchButtonDowngradeResource__sinit THEN RETURN END;
+    TouchButtonDowngradeResource__sinit := TRUE;
+    TouchButtonResource__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonDowngradeResource__sv_instance := TouchButtonDowngradeResource__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonDowngradeResource__clinit;
+PROCEDURE TouchButtonDowngradeResource__initFields*(this: TouchButtonDowngradeResource);
+BEGIN
+END TouchButtonDowngradeResource__initFields;
+PROCEDURE TouchButtonDowngradeResource__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchButtonDowngradeResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchButtonDowngradeResource__sget_instance();
+    RETURN NIL;
+END TouchButtonDowngradeResource__s_getInstance_0__p;
+PROCEDURE TouchButtonDowngradeResource__init_0__p*(this: TouchButtonDowngradeResource);
+BEGIN
+        TouchButtonResource__init_2__hTT(this, jr_str("/touch_button_downgrade_64_by_64.png"), jr_str("/touch_button_downgrade_hint_64_by_64.png"));
+        IF jr_exc # NIL THEN RETURN END;
+        TouchButtonDowngradeResource__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TouchButtonDowngradeResource__init_0__p;
+PROCEDURE TouchButtonDowngradeResource__new_0__p*(): Object;
+  VAR this: TouchButtonDowngradeResource;
+BEGIN
+    TouchButtonDowngradeResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonDowngradeResource__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonDowngradeResource__new_0__p;
+

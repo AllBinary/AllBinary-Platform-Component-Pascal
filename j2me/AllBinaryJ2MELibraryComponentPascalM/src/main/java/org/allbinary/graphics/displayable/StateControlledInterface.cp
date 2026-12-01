@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.displayable*)
+
+(*jinterface StateControlledInterface*)
+(*jabstract StateControlledInterface m_setState_1__pI_rV*)
+VAR
+  StateControlledInterface__sinit: BOOLEAN;
+PROCEDURE StateControlledInterface__clinit*();
+BEGIN
+    IF StateControlledInterface__sinit THEN RETURN END;
+    StateControlledInterface__sinit := TRUE;
+END StateControlledInterface__clinit;
+

@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.modules.admin.store.web.wizard*)
+
+(*jclass WizardWebStoreAdminUserFactory extends Object implements UserFactoryInterface*)
+TYPE
+  WizardWebStoreAdminUserFactory* = POINTER TO WizardWebStoreAdminUserFactoryDesc;
+  WizardWebStoreAdminUserFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  WizardWebStoreAdminUserFactory__sinit: BOOLEAN;
+PROCEDURE WizardWebStoreAdminUserFactory__clinit*();
+BEGIN
+    IF WizardWebStoreAdminUserFactory__sinit THEN RETURN END;
+    WizardWebStoreAdminUserFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END WizardWebStoreAdminUserFactory__clinit;
+PROCEDURE WizardWebStoreAdminUserFactory__initFields*(this: WizardWebStoreAdminUserFactory);
+BEGIN
+END WizardWebStoreAdminUserFactory__initFields;
+PROCEDURE WizardWebStoreAdminUserFactory__init_0__p*(this: WizardWebStoreAdminUserFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    WizardWebStoreAdminUserFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END WizardWebStoreAdminUserFactory__init_0__p;
+PROCEDURE WizardWebStoreAdminUserFactory__new_0__p*(): Object;
+  VAR this: WizardWebStoreAdminUserFactory;
+BEGIN
+    WizardWebStoreAdminUserFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WizardWebStoreAdminUserFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WizardWebStoreAdminUserFactory__new_0__p;
+PROCEDURE (VAR this: WizardWebStoreAdminUserFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN WizardWebStoreAdminUser__new_0__h();
+    RETURN NIL;
+END m_getInstance_0__p_rO;
+PROCEDURE (VAR this: WizardWebStoreAdminUserFactoryDesc) m_getInstance_1__pO_rO*(l_hashMap: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN WizardWebStoreAdminUser__new_1__hO(l_hashMap);
+    RETURN NIL;
+END m_getInstance_1__pO_rO;
+

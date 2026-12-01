@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jinterface TransformInfoHttpStoreInterface extends TransformInfoHttpInterface*)
+(*jabstract TransformInfoHttpStoreInterface m_setStoreName_1__pT_rV*)
+(*jabstract TransformInfoHttpStoreInterface m_getStoreName_0__p_rT*)
+VAR
+  TransformInfoHttpStoreInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoHttpStoreInterface__clinit*();
+BEGIN
+    IF TransformInfoHttpStoreInterface__sinit THEN RETURN END;
+    TransformInfoHttpStoreInterface__sinit := TRUE;
+END TransformInfoHttpStoreInterface__clinit;
+

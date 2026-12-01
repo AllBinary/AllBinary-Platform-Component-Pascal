@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.touch.action*)
+
+(*jclass DiagonalDownLeftTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent*)
+TYPE
+  DiagonalDownLeftTouchInputToGameKeyEventAction* = POINTER TO DiagonalDownLeftTouchInputToGameKeyEventActionDesc;
+  DiagonalDownLeftTouchInputToGameKeyEventActionDesc* = EXTENSIBLE RECORD (GameKeyCompleteMotionGestureInputEventDesc)
+  END;
+VAR
+  DiagonalDownLeftTouchInputToGameKeyEventAction__sinit: BOOLEAN;
+  DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance*: Object;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance*(): Object; BEGIN DiagonalDownLeftTouchInputToGameKeyEventAction__clinit(); RETURN DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance END DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance*(v: Object): Object; BEGIN DiagonalDownLeftTouchInputToGameKeyEventAction__clinit(); DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance := v; RETURN v END DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__clinit*();
+BEGIN
+    IF DiagonalDownLeftTouchInputToGameKeyEventAction__sinit THEN RETURN END;
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sinit := TRUE;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END DiagonalDownLeftTouchInputToGameKeyEventAction__clinit;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__initFields*(this: DiagonalDownLeftTouchInputToGameKeyEventAction);
+BEGIN
+END DiagonalDownLeftTouchInputToGameKeyEventAction__initFields;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0__p*(): Object;
+BEGIN
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance(), DiagonalDownLeftTouchInputToGameKeyEventAction__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameKeyCompleteMotionGestureInputEvent(DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance());
+    RETURN NIL;
+END DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0__p;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__init_0__p*(this: DiagonalDownLeftTouchInputToGameKeyEventAction);
+BEGIN
+        GameKeyCompleteMotionGestureInputEvent__init_3__hTOU(this, jr_str("Diagonal Down Left Action"), jgetf_DIAGONAL_DOWN_LEFT__cTouchMotionGestureFactory(TouchMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END DiagonalDownLeftTouchInputToGameKeyEventAction__init_0__p;
+PROCEDURE DiagonalDownLeftTouchInputToGameKeyEventAction__new_0__p*(): Object;
+  VAR this: DiagonalDownLeftTouchInputToGameKeyEventAction;
+BEGIN
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DiagonalDownLeftTouchInputToGameKeyEventAction__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DiagonalDownLeftTouchInputToGameKeyEventAction__new_0__p;
+

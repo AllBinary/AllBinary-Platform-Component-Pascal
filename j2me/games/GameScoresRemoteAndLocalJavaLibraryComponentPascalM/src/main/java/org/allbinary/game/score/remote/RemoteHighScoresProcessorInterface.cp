@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score.remote*)
+
+(*jinterface RemoteHighScoresProcessorInterface*)
+(*jabstract RemoteHighScoresProcessorInterface m_process_3__pOOO_rV*)
+VAR
+  RemoteHighScoresProcessorInterface__sinit: BOOLEAN;
+PROCEDURE RemoteHighScoresProcessorInterface__clinit*();
+BEGIN
+    IF RemoteHighScoresProcessorInterface__sinit THEN RETURN END;
+    RemoteHighScoresProcessorInterface__sinit := TRUE;
+END RemoteHighScoresProcessorInterface__clinit;
+

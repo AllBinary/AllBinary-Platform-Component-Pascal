@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.displayable*)
+
+(*jinterface DisplayableInterface*)
+(*jabstract DisplayableInterface m_addCommand_1__pO_rV*)
+(*jabstract DisplayableInterface m_getHeight_0__p_rI*)
+(*jabstract DisplayableInterface m_getWidth_0__p_rI*)
+(*jabstract DisplayableInterface m_removeCommand_1__pO_rV*)
+(*jabstract DisplayableInterface m_setCommandListener_1__pO_rV*)
+VAR
+  DisplayableInterface__sinit: BOOLEAN;
+PROCEDURE DisplayableInterface__clinit*();
+BEGIN
+    IF DisplayableInterface__sinit THEN RETURN END;
+    DisplayableInterface__sinit := TRUE;
+END DisplayableInterface__clinit;
+

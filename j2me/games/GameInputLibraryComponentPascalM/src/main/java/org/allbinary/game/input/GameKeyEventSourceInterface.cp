@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface GameKeyEventSourceInterface*)
+(*jabstract GameKeyEventSourceInterface m_getSourceId_0__p_rI*)
+VAR
+  GameKeyEventSourceInterface__sinit: BOOLEAN;
+PROCEDURE GameKeyEventSourceInterface__clinit*();
+BEGIN
+    IF GameKeyEventSourceInterface__sinit THEN RETURN END;
+    GameKeyEventSourceInterface__sinit := TRUE;
+END GameKeyEventSourceInterface__clinit;
+

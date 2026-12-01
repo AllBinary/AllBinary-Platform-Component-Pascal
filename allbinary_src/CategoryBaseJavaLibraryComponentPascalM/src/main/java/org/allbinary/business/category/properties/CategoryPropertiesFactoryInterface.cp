@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category.properties*)
+
+(*jinterface CategoryPropertiesFactoryInterface*)
+(*jabstract CategoryPropertiesFactoryInterface m_getInstance_0__p_rO*)
+VAR
+  CategoryPropertiesFactoryInterface__sinit: BOOLEAN;
+PROCEDURE CategoryPropertiesFactoryInterface__clinit*();
+BEGIN
+    IF CategoryPropertiesFactoryInterface__sinit THEN RETURN END;
+    CategoryPropertiesFactoryInterface__sinit := TRUE;
+END CategoryPropertiesFactoryInterface__clinit;
+

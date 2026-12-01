@@ -1,0 +1,667 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.installer*)
+
+(*jclass Initializer extends Object*)
+TYPE
+  Initializer* = POINTER TO InitializerDesc;
+  InitializerDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_userJdbcDriver*: Object;
+    f_userName*: Object;
+    f_userUserName*: Object;
+    f_userPassword*: Object;
+    f_userSchema*: Object;
+    f_userServer*: Object;
+    f_userPort*: Object;
+    f_historyJdbcDriver*: Object;
+    f_historyName*: Object;
+    f_historyUserName*: Object;
+    f_historyPassword*: Object;
+    f_historySchema*: Object;
+    f_historyServer*: Object;
+    f_historyPort*: Object;
+    f_logJdbcDriver*: Object;
+    f_logName*: Object;
+    f_logUserName*: Object;
+    f_logPassword*: Object;
+    f_logSchema*: Object;
+    f_logServer*: Object;
+    f_logPort*: Object;
+    f_inventoryJdbcDriver*: Object;
+    f_inventoryName*: Object;
+    f_inventoryUserName*: Object;
+    f_inventoryPassword*: Object;
+    f_inventorySchema*: Object;
+    f_inventoryServer*: Object;
+    f_inventoryPort*: Object;
+    f_staticPagesJdbcDriver*: Object;
+    f_staticPagesName*: Object;
+    f_staticPagesUserName*: Object;
+    f_staticPagesPassword*: Object;
+    f_staticPagesSchema*: Object;
+    f_staticPagesServer*: Object;
+    f_staticPagesPort*: Object;
+  END;
+VAR
+  Initializer__sinit: BOOLEAN;
+  Initializer__sv_MAXDB*: INTEGER;
+  Initializer__sv_MAX*: INTEGER;
+  Initializer__sv_MIN*: INTEGER;
+  Initializer__sv_MINPASSWORD*: INTEGER;
+PROCEDURE Initializer__sget_MAXDB*(): INTEGER; BEGIN Initializer__clinit(); RETURN Initializer__sv_MAXDB END Initializer__sget_MAXDB;
+PROCEDURE Initializer__sset_MAXDB*(v: INTEGER): INTEGER; BEGIN Initializer__clinit(); Initializer__sv_MAXDB := v; RETURN v END Initializer__sset_MAXDB;
+PROCEDURE Initializer__sget_MAX*(): INTEGER; BEGIN Initializer__clinit(); RETURN Initializer__sv_MAX END Initializer__sget_MAX;
+PROCEDURE Initializer__sset_MAX*(v: INTEGER): INTEGER; BEGIN Initializer__clinit(); Initializer__sv_MAX := v; RETURN v END Initializer__sset_MAX;
+PROCEDURE Initializer__sget_MIN*(): INTEGER; BEGIN Initializer__clinit(); RETURN Initializer__sv_MIN END Initializer__sget_MIN;
+PROCEDURE Initializer__sset_MIN*(v: INTEGER): INTEGER; BEGIN Initializer__clinit(); Initializer__sv_MIN := v; RETURN v END Initializer__sset_MIN;
+PROCEDURE Initializer__sget_MINPASSWORD*(): INTEGER; BEGIN Initializer__clinit(); RETURN Initializer__sv_MINPASSWORD END Initializer__sget_MINPASSWORD;
+PROCEDURE Initializer__sset_MINPASSWORD*(v: INTEGER): INTEGER; BEGIN Initializer__clinit(); Initializer__sv_MINPASSWORD := v; RETURN v END Initializer__sset_MINPASSWORD;
+PROCEDURE Initializer__clinit*();
+BEGIN
+    IF Initializer__sinit THEN RETURN END;
+    Initializer__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    Initializer__sv_MAXDB := 30;
+    Initializer__sv_MAX := 16;
+    Initializer__sv_MIN := 4;
+    Initializer__sv_MINPASSWORD := 0;
+END Initializer__clinit;
+PROCEDURE Initializer__initFields*(this: Initializer);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END Initializer__initFields;
+PROCEDURE Initializer__init_1__pO*(this: Initializer; l_map: Object);
+  VAR
+    l_stringBuffer: Object;
+    l_hashMap: Object;
+    l_keys: Object;
+    l_keyArray: JObjArray;
+    l_size: INTEGER;
+    l_key: Object;
+    l_values: JObjArray;
+    l_index: INTEGER;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Initializer__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        l_keys := jm_keySet_0__h__cMap(l_map);
+        IF jr_exc # NIL THEN RETURN END;
+        l_keyArray := jm_toArray_0__h__cSet(l_keys);
+        IF jr_exc # NIL THEN RETURN END;
+        l_size := jr_alen(l_keyArray);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_key := jcast_String(l_keyArray.a[l_index]);
+            IF jr_exc # NIL THEN RETURN END;
+            l_values := jr_toObjArray(jm_get_1__hT__cMap(l_map, l_key));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_2__hOO__cHashMap(l_hashMap, String__new_1__hT(l_key), String__new_1__hT(l_values.a[0]));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("key: "));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_key);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Value: "));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_values.a[0]);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(l_stringBuffer), this, jr_str("getFormData()"));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        Initializer__u_getFormData_1__hO(this, l_hashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END Initializer__init_1__pO;
+PROCEDURE Initializer__new_1__pO*(l_map: Object): Object;
+  VAR this: Initializer;
+BEGIN
+    Initializer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Initializer__init_1__pO(this, l_map);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Initializer__new_1__pO;
+PROCEDURE Initializer__init_1__pO*(this: Initializer; l_initHashMap: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Initializer__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        Initializer__u_getFormData_1__hO(this, l_initHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END Initializer__init_1__pO;
+PROCEDURE Initializer__new_1__pO*(l_initHashMap: Object): Object;
+  VAR this: Initializer;
+BEGIN
+    Initializer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Initializer__init_1__pO(this, l_initHashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Initializer__new_1__pO;
+PROCEDURE (VAR this: InitializerDesc) m_getFormData_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
+  VAR
+    l_initializerData: Object;
+    l_e: Object;
+    jres_N75246: Object;
+    jexc_N75246: Object;
+    jtbrk_N75246: BOOLEAN;
+    jtcont_N75246: BOOLEAN;
+  PROCEDURE jtry_N75246();
+  BEGIN
+            l_initializerData := InitializerData__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userJdbcDriver := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERJDBCDRIVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userUserName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERUSERNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userPassword := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERPASSWORD__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userSchema := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERSCHEMA__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userServer := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERSERVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_userPort := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_CUSTOMERPORT__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historyJdbcDriver := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYJDBCDRIVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historyName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historyUserName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYUSERNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historyPassword := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYPASSWORD__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historySchema := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYSCHEMA__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historyServer := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYSERVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_historyPort := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HISTORYPORT__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logJdbcDriver := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGJDBCDRIVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logUserName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGUSERNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logPassword := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGPASSWORD__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logSchema := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGSCHEMA__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logServer := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGSERVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_logPort := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_LOGPORT__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventoryJdbcDriver := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYJDBCDRIVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventoryName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventoryUserName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYUSERNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventoryPassword := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYPASSWORD__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventorySchema := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYSCHEMA__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventoryServer := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYSERVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_inventoryPort := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_INVENTORYPORT__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesJdbcDriver := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESJDBCDRIVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesUserName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESUSERNAME__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesPassword := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESPASSWORD__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesSchema := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESSCHEMA__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesServer := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESSERVER__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_staticPagesPort := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_STATICPAGESPORT__cInitializerData(l_initializerData)));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N75246;
+BEGIN
+        jtbrk_N75246 := FALSE; jtcont_N75246 := FALSE;
+        jtry_N75246(); jres_N75246 := jr_takeExc();
+        IF jres_N75246 # NIL THEN
+            jexc_N75246 := jr_excObj(jres_N75246);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N75246) THEN
+                l_e := jexc_N75246;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Unable to get form data"), this.jself, jr_str("getFormData()"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N75246);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_getFormData_1__pO_rV;
+PROCEDURE (VAR this: InitializerDesc) m_isJdbcDriverValid_1__pT_rZ*(l_jdbcDriverClassPathString: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N77766: Object;
+    jexc_N77766: Object;
+    jtbrk_N77766: BOOLEAN;
+    jtcont_N77766: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: BOOLEAN;
+  PROCEDURE jtry_N77766();
+  BEGIN
+            jm_newInstance_0__h__cClass(Class__s_forName_1__hT(l_jdbcDriverClassPathString));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := TRUE; jret := TRUE; RETURN;
+  END jtry_N77766;
+BEGIN
+        jtbrk_N77766 := FALSE; jtcont_N77766 := FALSE;
+        jtry_N77766(); jres_N77766 := jr_takeExc();
+        IF jres_N77766 # NIL THEN
+            jexc_N77766 := jr_excObj(jres_N77766);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jisa_Exception(jexc_N77766) THEN
+                l_e := jexc_N77766;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                l_commonStrings := CommonStrings__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_IS_VALID__cCommonStrings(l_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N77766);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN FALSE;
+END m_isJdbcDriverValid_1__pT_rZ;
+PROCEDURE (VAR this: InitializerDesc) m_isValid_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_isValid: BOOLEAN;
+    l_stringValidationUtil: Object;
+BEGIN
+        l_isValid := TRUE;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_userJdbcDriver)) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_userName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_userUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_userPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_historyJdbcDriver)) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_historyName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_historyUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_historyPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_logJdbcDriver)) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_logName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_logUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_logPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_inventoryJdbcDriver)) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_inventoryName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_inventoryUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_inventoryPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_staticPagesJdbcDriver)) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_staticPagesName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_staticPagesUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_staticPagesPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            l_isValid := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN l_isValid;
+    RETURN FALSE;
+END m_isValid_0__p_rZ;
+PROCEDURE (VAR this: InitializerDesc) m_getJdbcDriverValidationInfo_1__pT_rT*(l_jdbcDriver: Object): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("The JDBC driver ("));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, l_jdbcDriver);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(") you have provided is not valid.<br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_getJdbcDriverValidationInfo_1__pT_rT;
+PROCEDURE (VAR this: InitializerDesc) m_getJdbcDriverSolutionInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("The following describes the possible problems and solutions regarding the Jdbc Driver error(s):<p/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("1. A JDBC driver you specified is not in your classpath.<br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Solution 1: Move the JDBC driver into any directory specified in the existing classpath. <br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Solution 2: Add the directory that contains the JDBC driver to the classpath.<br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Solution 3: Add the JDBC driver to the WEB-INF/lib directory where you installed this webapp.<br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("2. The JDBC driver you specified does not exit.<br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Solution: Get a JDBC driver. <br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("3. The JDBC driver you specified is not valid.<br/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Solution: Use a valid JDBC driver.<p/>"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_getJdbcDriverSolutionInfo_0__p_rT;
+PROCEDURE (VAR this: InitializerDesc) m_getInvalidInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_isJdbcDriversValid: BOOLEAN;
+    l_stringBuffer: Object;
+    l_stringValidationUtil: Object;
+BEGIN
+        l_isJdbcDriversValid := TRUE;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_userJdbcDriver)) THEN
+            l_isJdbcDriversValid := FALSE;
+            jm_append_1__hO__cStringMaker(l_stringBuffer, Initializer__u_getJdbcDriverValidationInfo_1__hT(this.jself, this.f_userJdbcDriver));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_userName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("User db name should be < "), jr_strI(Initializer__sget_MAXDB())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_userUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("User db username should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_userPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("User DB password should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_historyJdbcDriver)) THEN
+            l_isJdbcDriversValid := FALSE;
+            jm_append_1__hO__cStringMaker(l_stringBuffer, Initializer__u_getJdbcDriverValidationInfo_1__hT(this.jself, this.f_historyJdbcDriver));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_historyName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("History db should be < "), jr_strI(Initializer__sget_MAXDB())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_historyUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("History db username should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_historyPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("History db password should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_logJdbcDriver)) THEN
+            l_isJdbcDriversValid := FALSE;
+            jm_append_1__hO__cStringMaker(l_stringBuffer, Initializer__u_getJdbcDriverValidationInfo_1__hT(this.jself, this.f_logJdbcDriver));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_logName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Log db should be < "), jr_strI(Initializer__sget_MAXDB())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_logUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Log db username should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_logPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Log db password should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_inventoryJdbcDriver)) THEN
+            l_isJdbcDriversValid := FALSE;
+            jm_append_1__hO__cStringMaker(l_stringBuffer, Initializer__u_getJdbcDriverValidationInfo_1__hT(this.jself, this.f_inventoryJdbcDriver));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_inventoryName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Inventory db should be < "), jr_strI(Initializer__sget_MAXDB())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_inventoryUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Inventory db username should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_inventoryPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Inventory DB password should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~Initializer__u_isJdbcDriverValid_1__hT(this.jself, this.f_staticPagesJdbcDriver)) THEN
+            l_isJdbcDriversValid := FALSE;
+            jm_append_1__hO__cStringMaker(l_stringBuffer, Initializer__u_getJdbcDriverValidationInfo_1__hT(this.jself, this.f_staticPagesJdbcDriver));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_staticPagesName, Initializer__sget_MIN(), Initializer__sget_MAXDB())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Static Pages db should be < "), jr_strI(Initializer__sget_MAXDB())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_staticPagesUserName, Initializer__sget_MIN(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Static Pages db username should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MIN())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isValidNotRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, this.f_staticPagesPassword, Initializer__sget_MINPASSWORD(), Initializer__sget_MAX())) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Static Pages DB password should be < "), jr_strI(Initializer__sget_MAX())), jr_str(" and > ")), jr_strI(Initializer__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~l_isJdbcDriversValid) THEN
+            jm_append_1__hO__cStringMaker(l_stringBuffer, Initializer__u_getJdbcDriverSolutionInfo_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_getInvalidInfo_0__p_rT;
+PROCEDURE (VAR this: InitializerDesc) m_set_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_userDbInitInfo: Object;
+    l_historyDbInitInfo: Object;
+    l_logDbInitInfo: Object;
+    l_staticPagesDbInitInfo: Object;
+    l_inventoryDbInitInfo: Object;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Creating DB connection files"), this.jself, jr_str("set()"));
+        IF jr_exc # NIL THEN RETURN END;
+        l_userDbInitInfo := UserDbInitInfo__new_1__hZ(FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setJdbcDriver_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userJdbcDriver);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setName_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setUserName_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userUserName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPassword_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userPassword);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSchema_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userSchema);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setServer_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userServer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPort_1__hT__cUserDbInitInfo(l_userDbInitInfo, this.f_userPort);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHasRead_1__hZ__cUserDbInitInfo(l_userDbInitInfo, TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_write_0__h__cUserDbInitInfo(l_userDbInitInfo);
+        IF jr_exc # NIL THEN RETURN END;
+        l_historyDbInitInfo := HistoryDbInitInfo__new_1__hZ(FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setJdbcDriver_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historyJdbcDriver);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setName_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historyName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setUserName_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historyUserName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPassword_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historyPassword);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSchema_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historySchema);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setServer_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historyServer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPort_1__hT__cHistoryDbInitInfo(l_historyDbInitInfo, this.f_historyPort);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHasRead_1__hZ__cHistoryDbInitInfo(l_historyDbInitInfo, TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_write_0__h__cHistoryDbInitInfo(l_historyDbInitInfo);
+        IF jr_exc # NIL THEN RETURN END;
+        l_logDbInitInfo := LogDbInitInfo__new_1__hZ(FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setJdbcDriver_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logJdbcDriver);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setName_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setUserName_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logUserName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPassword_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logPassword);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSchema_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logSchema);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setServer_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logServer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPort_1__hT__cLogDbInitInfo(l_logDbInitInfo, this.f_logPort);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHasRead_1__hZ__cLogDbInitInfo(l_logDbInitInfo, TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_write_0__h__cLogDbInitInfo(l_logDbInitInfo);
+        IF jr_exc # NIL THEN RETURN END;
+        l_staticPagesDbInitInfo := StaticPagesDbInitInfo__new_1__hZ(FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setJdbcDriver_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesJdbcDriver);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setName_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setUserName_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesUserName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPassword_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesPassword);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSchema_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesSchema);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setServer_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesServer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPort_1__hT__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, this.f_staticPagesPort);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHasRead_1__hZ__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo, TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_write_0__h__cStaticPagesDbInitInfo(l_staticPagesDbInitInfo);
+        IF jr_exc # NIL THEN RETURN END;
+        l_inventoryDbInitInfo := InventoryDbInitInfo__new_1__hZ(FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setJdbcDriver_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventoryJdbcDriver);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setName_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventoryName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setUserName_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventoryUserName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPassword_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventoryPassword);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSchema_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventorySchema);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setServer_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventoryServer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPort_1__hT__cInventoryDbInitInfo(l_inventoryDbInitInfo, this.f_inventoryPort);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHasRead_1__hZ__cInventoryDbInitInfo(l_inventoryDbInitInfo, TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_write_0__h__cInventoryDbInitInfo(l_inventoryDbInitInfo);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Created DB connection files"), this.jself, jr_str("set()"));
+        IF jr_exc # NIL THEN RETURN END;
+END m_set_0__p_rV;
+

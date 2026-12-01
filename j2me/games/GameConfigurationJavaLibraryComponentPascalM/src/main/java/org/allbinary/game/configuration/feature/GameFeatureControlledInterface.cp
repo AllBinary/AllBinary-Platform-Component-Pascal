@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.feature*)
+
+(*jinterface GameFeatureControlledInterface*)
+(*jabstract GameFeatureControlledInterface m_init_1__pI_rV*)
+(*jabstract GameFeatureControlledInterface m_isFeature_0__p_rZ*)
+(*jabstract GameFeatureControlledInterface m_isLoadingLevel_1__pI_rZ*)
+VAR
+  GameFeatureControlledInterface__sinit: BOOLEAN;
+PROCEDURE GameFeatureControlledInterface__clinit*();
+BEGIN
+    IF GameFeatureControlledInterface__sinit THEN RETURN END;
+    GameFeatureControlledInterface__sinit := TRUE;
+END GameFeatureControlledInterface__clinit;
+

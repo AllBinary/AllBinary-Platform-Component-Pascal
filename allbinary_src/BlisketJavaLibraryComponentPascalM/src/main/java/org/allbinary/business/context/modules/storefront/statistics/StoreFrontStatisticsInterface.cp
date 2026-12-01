@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefront.statistics*)
+
+(*jinterface StoreFrontStatisticsInterface*)
+(*jabstract StoreFrontStatisticsInterface m_getAdvertisements_0__p_rO*)
+(*jabstract StoreFrontStatisticsInterface m_getUsers_0__p_rO*)
+(*jabstract StoreFrontStatisticsInterface m_getInventory_0__p_rO*)
+(*jabstract StoreFrontStatisticsInterface m_getOrders_0__p_rO*)
+VAR
+  StoreFrontStatisticsInterface__sinit: BOOLEAN;
+PROCEDURE StoreFrontStatisticsInterface__clinit*();
+BEGIN
+    IF StoreFrontStatisticsInterface__sinit THEN RETURN END;
+    StoreFrontStatisticsInterface__sinit := TRUE;
+END StoreFrontStatisticsInterface__clinit;
+

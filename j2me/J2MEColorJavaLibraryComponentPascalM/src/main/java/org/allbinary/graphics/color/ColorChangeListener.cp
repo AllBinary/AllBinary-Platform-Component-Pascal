@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.color*)
+
+(*jinterface ColorChangeListener extends EventListenerInterface*)
+VAR
+  ColorChangeListener__sinit: BOOLEAN;
+PROCEDURE ColorChangeListener__clinit*();
+BEGIN
+    IF ColorChangeListener__sinit THEN RETURN END;
+    ColorChangeListener__sinit := TRUE;
+END ColorChangeListener__clinit;
+

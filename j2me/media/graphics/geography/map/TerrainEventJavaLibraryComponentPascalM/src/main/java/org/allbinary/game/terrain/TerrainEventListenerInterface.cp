@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.terrain*)
+
+(*jinterface TerrainEventListenerInterface extends EventListenerInterface*)
+(*jabstract TerrainEventListenerInterface m_onTerrainEvent_1__pO_rV*)
+VAR
+  TerrainEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE TerrainEventListenerInterface__clinit*();
+BEGIN
+    IF TerrainEventListenerInterface__sinit THEN RETURN END;
+    TerrainEventListenerInterface__sinit := TRUE;
+END TerrainEventListenerInterface__clinit;
+

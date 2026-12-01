@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface AnimationListener extends EventListenerInterface*)
+(*jabstract AnimationListener m_onEnd_0__p_rV*)
+VAR
+  AnimationListener__sinit: BOOLEAN;
+PROCEDURE AnimationListener__clinit*();
+BEGIN
+    IF AnimationListener__sinit THEN RETURN END;
+    AnimationListener__sinit := TRUE;
+END AnimationListener__clinit;
+

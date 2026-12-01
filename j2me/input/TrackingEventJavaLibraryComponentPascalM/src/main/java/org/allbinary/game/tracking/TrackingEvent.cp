@@ -1,0 +1,79 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.tracking*)
+
+(*jclass TrackingEvent extends AllBinaryEventObject*)
+TYPE
+  TrackingEvent* = POINTER TO TrackingEventDesc;
+  TrackingEventDesc* = EXTENSIBLE RECORD (AllBinaryEventObjectDesc)
+    f_layerInterface*: Object;
+  END;
+VAR
+  TrackingEvent__sinit: BOOLEAN;
+PROCEDURE TrackingEvent__clinit*();
+BEGIN
+    IF TrackingEvent__sinit THEN RETURN END;
+    TrackingEvent__sinit := TRUE;
+    AllBinaryEventObject__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TrackingEvent__clinit;
+PROCEDURE TrackingEvent__initFields*(this: TrackingEvent);
+BEGIN
+    this.f_layerInterface := AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+    IF jr_exc # NIL THEN RETURN END;
+END TrackingEvent__initFields;
+PROCEDURE TrackingEvent__init_1__pO*(this: TrackingEvent; l_allBinaryLayerInterface: Object);
+BEGIN
+        AllBinaryEventObject__init_1__hO(this, l_allBinaryLayerInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        TrackingEvent__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_allBinaryLayerInterface # TrackingEventHandler__s_getInstance_0__h()) THEN
+            TrackingEvent__u_setLayerInterface_1__hO(this, jcast_AllBinaryLayer(l_allBinaryLayerInterface));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END TrackingEvent__init_1__pO;
+PROCEDURE TrackingEvent__new_1__pO*(l_allBinaryLayerInterface: Object): Object;
+  VAR this: TrackingEvent;
+BEGIN
+    TrackingEvent__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TrackingEvent__init_1__pO(this, l_allBinaryLayerInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TrackingEvent__new_1__pO;
+PROCEDURE (VAR this: TrackingEventDesc) m_init_1__pO_rV*(l_anyType: Object), EXTENSIBLE;
+BEGIN
+        TrackingEvent__u_setSource_1__hO(this.jself, l_anyType);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_1__pO_rV;
+PROCEDURE (VAR this: TrackingEventDesc) m_getLayerInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_layerInterface;
+    RETURN NIL;
+END m_getLayerInterface_0__p_rO;
+PROCEDURE (VAR this: TrackingEventDesc) m_setLayerInterface_1__pO_rV*(l_layerInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_layerInterface := l_layerInterface;
+END m_setLayerInterface_1__pO_rV;
+PROCEDURE (VAR this: TrackingEventDesc) m_setLayerInterfaceForCircularStaticPool_1__pO_rV*(l_layerInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_layerInterface := l_layerInterface;
+END m_setLayerInterfaceForCircularStaticPool_1__pO_rV;
+PROCEDURE (VAR this: TrackingEventDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_strx("TrackingEvent: \n"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("LayerInterface: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cAllBinaryLayer(this.f_layerInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

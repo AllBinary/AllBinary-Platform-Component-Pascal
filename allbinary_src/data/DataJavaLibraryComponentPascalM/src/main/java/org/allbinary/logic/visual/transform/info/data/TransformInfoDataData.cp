@@ -1,0 +1,56 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info.data*)
+
+(*jclass TransformInfoDataData extends Object*)
+TYPE
+  TransformInfoDataData* = POINTER TO TransformInfoDataDataDesc;
+  TransformInfoDataDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_UNCRYPTED_EXTENSION*: Object;
+    f_ENCRYPTED_EXTENSION*: Object;
+  END;
+VAR
+  TransformInfoDataData__sinit: BOOLEAN;
+  TransformInfoDataData__sv_instance*: Object;
+PROCEDURE TransformInfoDataData__sget_instance*(): Object; BEGIN TransformInfoDataData__clinit(); RETURN TransformInfoDataData__sv_instance END TransformInfoDataData__sget_instance;
+PROCEDURE TransformInfoDataData__sset_instance*(v: Object): Object; BEGIN TransformInfoDataData__clinit(); TransformInfoDataData__sv_instance := v; RETURN v END TransformInfoDataData__sset_instance;
+PROCEDURE TransformInfoDataData__clinit*();
+BEGIN
+    IF TransformInfoDataData__sinit THEN RETURN END;
+    TransformInfoDataData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoDataData__sv_instance := TransformInfoDataData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDataData__clinit;
+PROCEDURE TransformInfoDataData__initFields*(this: TransformInfoDataData);
+BEGIN
+    this.f_UNCRYPTED_EXTENSION := jgetf_UNCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ENCRYPTED_EXTENSION := jgetf_ENCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDataData__initFields;
+PROCEDURE TransformInfoDataData__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformInfoDataData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformInfoDataData__sget_instance();
+    RETURN NIL;
+END TransformInfoDataData__s_getInstance_0__p;
+PROCEDURE TransformInfoDataData__init_0__p*(this: TransformInfoDataData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoDataData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDataData__init_0__p;
+PROCEDURE TransformInfoDataData__new_0__p*(): Object;
+  VAR this: TransformInfoDataData;
+BEGIN
+    TransformInfoDataData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoDataData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoDataData__new_0__p;
+

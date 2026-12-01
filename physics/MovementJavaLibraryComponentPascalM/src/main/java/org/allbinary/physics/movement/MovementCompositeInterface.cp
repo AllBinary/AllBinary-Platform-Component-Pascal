@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.physics.movement*)
+
+(*jinterface MovementCompositeInterface*)
+(*jabstract MovementCompositeInterface m_getMovement_0__p_rO*)
+VAR
+  MovementCompositeInterface__sinit: BOOLEAN;
+PROCEDURE MovementCompositeInterface__clinit*();
+BEGIN
+    IF MovementCompositeInterface__sinit THEN RETURN END;
+    MovementCompositeInterface__sinit := TRUE;
+END MovementCompositeInterface__clinit;
+

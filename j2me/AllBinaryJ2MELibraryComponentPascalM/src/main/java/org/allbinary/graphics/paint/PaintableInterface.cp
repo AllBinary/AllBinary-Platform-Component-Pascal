@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.paint*)
+
+(*jinterface PaintableInterface*)
+(*jabstract PaintableInterface m_paint_1__pO_rV*)
+(*jabstract PaintableInterface m_paintThreed_1__pO_rV*)
+VAR
+  PaintableInterface__sinit: BOOLEAN;
+PROCEDURE PaintableInterface__clinit*();
+BEGIN
+    IF PaintableInterface__sinit THEN RETURN END;
+    PaintableInterface__sinit := TRUE;
+END PaintableInterface__clinit;
+

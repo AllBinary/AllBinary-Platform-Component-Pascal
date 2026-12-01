@@ -1,0 +1,184 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.weapon*)
+
+(*jclass WeaponProperties extends SimpleWeaponProperties*)
+TYPE
+  WeaponProperties* = POINTER TO WeaponPropertiesDesc;
+  WeaponPropertiesDesc* = EXTENSIBLE RECORD (SimpleWeaponPropertiesDesc)
+    f_reloadTime*: LONGINT;
+    f_targetingTime*: LONGINT;
+    f_speed*: Object;
+    f_MAX*: LONGINT;
+    f_ZERO*: INTEGER;
+  END;
+VAR
+  WeaponProperties__sinit: BOOLEAN;
+  WeaponProperties__sv_NULL_WEAPON_PROPERTIES*: Object;
+  WeaponProperties__sv_messageSent*: BOOLEAN;
+  WeaponProperties__sv_DAMAGE*: Object;
+  WeaponProperties__sv_RANGE*: Object;
+  WeaponProperties__sv_RELOAD*: Object;
+PROCEDURE WeaponProperties__sget_NULL_WEAPON_PROPERTIES*(): Object; BEGIN WeaponProperties__clinit(); RETURN WeaponProperties__sv_NULL_WEAPON_PROPERTIES END WeaponProperties__sget_NULL_WEAPON_PROPERTIES;
+PROCEDURE WeaponProperties__sset_NULL_WEAPON_PROPERTIES*(v: Object): Object; BEGIN WeaponProperties__clinit(); WeaponProperties__sv_NULL_WEAPON_PROPERTIES := v; RETURN v END WeaponProperties__sset_NULL_WEAPON_PROPERTIES;
+PROCEDURE WeaponProperties__sget_messageSent*(): BOOLEAN; BEGIN WeaponProperties__clinit(); RETURN WeaponProperties__sv_messageSent END WeaponProperties__sget_messageSent;
+PROCEDURE WeaponProperties__sset_messageSent*(v: BOOLEAN): BOOLEAN; BEGIN WeaponProperties__clinit(); WeaponProperties__sv_messageSent := v; RETURN v END WeaponProperties__sset_messageSent;
+PROCEDURE WeaponProperties__sget_DAMAGE*(): Object; BEGIN WeaponProperties__clinit(); RETURN WeaponProperties__sv_DAMAGE END WeaponProperties__sget_DAMAGE;
+PROCEDURE WeaponProperties__sset_DAMAGE*(v: Object): Object; BEGIN WeaponProperties__clinit(); WeaponProperties__sv_DAMAGE := v; RETURN v END WeaponProperties__sset_DAMAGE;
+PROCEDURE WeaponProperties__sget_RANGE*(): Object; BEGIN WeaponProperties__clinit(); RETURN WeaponProperties__sv_RANGE END WeaponProperties__sget_RANGE;
+PROCEDURE WeaponProperties__sset_RANGE*(v: Object): Object; BEGIN WeaponProperties__clinit(); WeaponProperties__sv_RANGE := v; RETURN v END WeaponProperties__sset_RANGE;
+PROCEDURE WeaponProperties__sget_RELOAD*(): Object; BEGIN WeaponProperties__clinit(); RETURN WeaponProperties__sv_RELOAD END WeaponProperties__sget_RELOAD;
+PROCEDURE WeaponProperties__sset_RELOAD*(v: Object): Object; BEGIN WeaponProperties__clinit(); WeaponProperties__sv_RELOAD := v; RETURN v END WeaponProperties__sset_RELOAD;
+PROCEDURE WeaponProperties__clinit*();
+BEGIN
+    IF WeaponProperties__sinit THEN RETURN END;
+    WeaponProperties__sinit := TRUE;
+    SimpleWeaponProperties__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponProperties__sv_NULL_WEAPON_PROPERTIES := WeaponProperties__new_5__hJJJII(jr_long(0), jr_long(0), jr_long(0), 0, jr_i16(0));
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponProperties__sv_messageSent := FALSE;
+    WeaponProperties__sv_DAMAGE := jr_str("Damage: ");
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponProperties__sv_RANGE := jr_str("Range: ");
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponProperties__sv_RELOAD := jr_str("Reload: ");
+    IF jr_exc # NIL THEN RETURN END;
+END WeaponProperties__clinit;
+PROCEDURE WeaponProperties__initFields*(this: WeaponProperties);
+BEGIN
+    this.f_speed := BasicDecimal__sget_ZERO_BIGDECIMAL();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX := jr_long(10240);
+    this.f_ZERO := 0;
+END WeaponProperties__initFields;
+PROCEDURE WeaponProperties__init_5__pJJJII*(this: WeaponProperties; l_reloadTime: LONGINT; l_targetingTime: LONGINT; l_speed: LONGINT; l_damage: INTEGER; l_dissipation: INTEGER);
+  VAR
+    l_MESSAGE: Object;
+    l_commonStrings: Object;
+    l_unscaledDamage: LONGINT;
+    l_scaledDissipation: INTEGER;
+    l_value: LONGINT;
+BEGIN
+    SimpleWeaponProperties__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        IF (((l_speed < this.f_MAX) & (l_speed # jr_long(0))) & (~WeaponProperties__sget_messageSent())) THEN
+            l_MESSAGE := jr_str("Danger Danger Danger: Speed probably to slow if using 1 degree calculations as velocity for a single axis could be below 1024: ");
+            IF jr_exc # NIL THEN RETURN END;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_appendlong_1__hJ__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jr_setget(WeaponProperties__sget_messageSent(), TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponProperties__u_setReloadTime_1__hJ(this, l_reloadTime);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponProperties__u_setTargetingTime_1__hJ(this, l_targetingTime);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponProperties__u_setDamage_1__hI(this, l_damage);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponProperties__u_setDissipation_1__hI(this, l_dissipation);
+        IF jr_exc # NIL THEN RETURN END;
+        WeaponProperties__u_setSpeed_1__hO(this, BasicDecimal__new_1__hJ(l_speed));
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_dissipation # this.f_ZERO) THEN
+            l_unscaledDamage := (jm_getUnscaled_0__h__cBasicDecimal(this.f_speed) * l_damage);
+            IF jr_exc # NIL THEN RETURN END;
+            l_scaledDissipation := (l_dissipation * jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_speed));
+            IF jr_exc # NIL THEN RETURN END;
+            l_value := (jr_ldiv(l_unscaledDamage, l_scaledDissipation));
+            IF jr_exc # NIL THEN RETURN END;
+            WeaponProperties__u_setRange_1__hI(this, jr_idiv(jr_l2i(((l_value * 9))), 10));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END WeaponProperties__init_5__pJJJII;
+PROCEDURE WeaponProperties__new_5__pJJJII*(l_reloadTime: LONGINT; l_targetingTime: LONGINT; l_speed: LONGINT; l_damage: INTEGER; l_dissipation: INTEGER): Object;
+  VAR this: WeaponProperties;
+BEGIN
+    WeaponProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WeaponProperties__init_5__pJJJII(this, l_reloadTime, l_targetingTime, l_speed, l_damage, l_dissipation);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WeaponProperties__new_5__pJJJII;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_setReloadTime_1__pJ_rV*(l_reloadTime: LONGINT), EXTENSIBLE;
+BEGIN
+        this.f_reloadTime := l_reloadTime;
+END m_setReloadTime_1__pJ_rV;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_getReloadTime_0__p_rJ*(): LONGINT, EXTENSIBLE;
+BEGIN
+        RETURN this.f_reloadTime;
+    RETURN 0;
+END m_getReloadTime_0__p_rJ;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_setTargetingTime_1__pJ_rV*(l_targetingTime: LONGINT), EXTENSIBLE;
+BEGIN
+        this.f_targetingTime := l_targetingTime;
+END m_setTargetingTime_1__pJ_rV;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_getTargetingTime_0__p_rJ*(): LONGINT, EXTENSIBLE;
+BEGIN
+        RETURN this.f_targetingTime;
+    RETURN 0;
+END m_getTargetingTime_0__p_rJ;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_getSpeed_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_speed;
+    RETURN NIL;
+END m_getSpeed_0__p_rO;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_setSpeed_1__pO_rV*(l_speed: Object), EXTENSIBLE;
+BEGIN
+        this.f_speed := l_speed;
+END m_setSpeed_1__pO_rV;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_getDamageI_1__pI_rI*(l_range: INTEGER): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN (WeaponProperties__u_getDamage_0__h(this.jself) - (jr_idiv(((WeaponProperties__u_getDissipation_0__h(this.jself) * l_range)), jm_getScaled_0__h__cBasicDecimal(this.f_speed))));
+    RETURN 0;
+END m_getDamageI_1__pI_rI;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_toStringArray_0__p_rAT*(): JObjArray, EXTENSIBLE;
+  VAR
+    l_index: INTEGER;
+    l_stringArray: JObjArray;
+    l_stringBuffer: Object;
+BEGIN
+        l_index := 0;
+        l_stringArray := jr_newObjArray(3);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringArray.a[jr_postincI(l_index)] := jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, WeaponProperties__sget_DAMAGE()), WeaponProperties__u_getDamage_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringArray.a[jr_postincI(l_index)] := jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, WeaponProperties__sget_RANGE()), WeaponProperties__u_getRange_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringArray.a[jr_postincI(l_index)] := jm_toString_0__h__cStringMaker(jm_appendlong_1__hJ__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, WeaponProperties__sget_RELOAD()), WeaponProperties__u_getReloadTime_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_stringArray;
+    RETURN NIL;
+END m_toStringArray_0__p_rAT;
+PROCEDURE (VAR this: WeaponPropertiesDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, WeaponProperties__sget_DAMAGE()), WeaponProperties__u_getDamage_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, WeaponProperties__sget_RANGE()), WeaponProperties__u_getRange_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendlong_1__hJ__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, WeaponProperties__sget_RELOAD()), WeaponProperties__u_getReloadTime_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

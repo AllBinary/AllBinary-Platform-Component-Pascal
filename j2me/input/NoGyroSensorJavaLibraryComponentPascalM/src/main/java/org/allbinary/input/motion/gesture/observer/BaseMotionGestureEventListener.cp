@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.gesture.observer*)
+
+(*jinterface BaseMotionGestureEventListener extends EventListenerInterface*)
+(*jabstract BaseMotionGestureEventListener m_onMotionGestureEvent_1__pO_rV*)
+(*jabstract BaseMotionGestureEventListener m_onScrolledMotionGestureEvent_1__pO_rV*)
+VAR
+  BaseMotionGestureEventListener__sinit: BOOLEAN;
+PROCEDURE BaseMotionGestureEventListener__clinit*();
+BEGIN
+    IF BaseMotionGestureEventListener__sinit THEN RETURN END;
+    BaseMotionGestureEventListener__sinit := TRUE;
+END BaseMotionGestureEventListener__clinit;
+

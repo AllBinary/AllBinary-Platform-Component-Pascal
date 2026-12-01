@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables*)
+
+(*jinterface TableMappingInterface*)
+(*jabstract TableMappingInterface m_getKey_0__p_rO*)
+(*jabstract TableMappingInterface m_toVector_0__p_rO*)
+(*jabstract TableMappingInterface m_toHashMap_0__p_rO*)
+VAR
+  TableMappingInterface__sinit: BOOLEAN;
+PROCEDURE TableMappingInterface__clinit*();
+BEGIN
+    IF TableMappingInterface__sinit THEN RETURN END;
+    TableMappingInterface__sinit := TRUE;
+END TableMappingInterface__clinit;
+

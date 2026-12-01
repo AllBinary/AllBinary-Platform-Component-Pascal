@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.ftp.configuration*)
+
+(*jclass FtpConfigurationData extends Object*)
+TYPE
+  FtpConfigurationData* = POINTER TO FtpConfigurationDataDesc;
+  FtpConfigurationDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  FtpConfigurationData__sinit: BOOLEAN;
+  FtpConfigurationData__sv_NAME*: Object;
+  FtpConfigurationData__sv_SERVER*: Object;
+  FtpConfigurationData__sv_PATH*: Object;
+  FtpConfigurationData__sv_USERNAME*: Object;
+  FtpConfigurationData__sv_PASSWORD*: Object;
+PROCEDURE FtpConfigurationData__sget_NAME*(): Object; BEGIN FtpConfigurationData__clinit(); RETURN FtpConfigurationData__sv_NAME END FtpConfigurationData__sget_NAME;
+PROCEDURE FtpConfigurationData__sset_NAME*(v: Object): Object; BEGIN FtpConfigurationData__clinit(); FtpConfigurationData__sv_NAME := v; RETURN v END FtpConfigurationData__sset_NAME;
+PROCEDURE FtpConfigurationData__sget_SERVER*(): Object; BEGIN FtpConfigurationData__clinit(); RETURN FtpConfigurationData__sv_SERVER END FtpConfigurationData__sget_SERVER;
+PROCEDURE FtpConfigurationData__sset_SERVER*(v: Object): Object; BEGIN FtpConfigurationData__clinit(); FtpConfigurationData__sv_SERVER := v; RETURN v END FtpConfigurationData__sset_SERVER;
+PROCEDURE FtpConfigurationData__sget_PATH*(): Object; BEGIN FtpConfigurationData__clinit(); RETURN FtpConfigurationData__sv_PATH END FtpConfigurationData__sget_PATH;
+PROCEDURE FtpConfigurationData__sset_PATH*(v: Object): Object; BEGIN FtpConfigurationData__clinit(); FtpConfigurationData__sv_PATH := v; RETURN v END FtpConfigurationData__sset_PATH;
+PROCEDURE FtpConfigurationData__sget_USERNAME*(): Object; BEGIN FtpConfigurationData__clinit(); RETURN FtpConfigurationData__sv_USERNAME END FtpConfigurationData__sget_USERNAME;
+PROCEDURE FtpConfigurationData__sset_USERNAME*(v: Object): Object; BEGIN FtpConfigurationData__clinit(); FtpConfigurationData__sv_USERNAME := v; RETURN v END FtpConfigurationData__sset_USERNAME;
+PROCEDURE FtpConfigurationData__sget_PASSWORD*(): Object; BEGIN FtpConfigurationData__clinit(); RETURN FtpConfigurationData__sv_PASSWORD END FtpConfigurationData__sget_PASSWORD;
+PROCEDURE FtpConfigurationData__sset_PASSWORD*(v: Object): Object; BEGIN FtpConfigurationData__clinit(); FtpConfigurationData__sv_PASSWORD := v; RETURN v END FtpConfigurationData__sset_PASSWORD;
+PROCEDURE FtpConfigurationData__clinit*();
+BEGIN
+    IF FtpConfigurationData__sinit THEN RETURN END;
+    FtpConfigurationData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationData__sv_NAME := jr_str("FTP_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationData__sv_SERVER := jr_str("FTP_SERVER");
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationData__sv_PATH := jr_str("FTP_PATH");
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationData__sv_USERNAME := jr_str("FTP_USERNAME");
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationData__sv_PASSWORD := jr_str("FTP_PASSWORD");
+    IF jr_exc # NIL THEN RETURN END;
+END FtpConfigurationData__clinit;
+PROCEDURE FtpConfigurationData__initFields*(this: FtpConfigurationData);
+BEGIN
+END FtpConfigurationData__initFields;
+PROCEDURE FtpConfigurationData__init_0__p*(this: FtpConfigurationData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END FtpConfigurationData__init_0__p;
+PROCEDURE FtpConfigurationData__new_0__p*(): Object;
+  VAR this: FtpConfigurationData;
+BEGIN
+    FtpConfigurationData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FtpConfigurationData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FtpConfigurationData__new_0__p;
+

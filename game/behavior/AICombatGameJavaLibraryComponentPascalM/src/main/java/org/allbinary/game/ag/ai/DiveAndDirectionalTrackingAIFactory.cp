@@ -1,0 +1,60 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai*)
+
+(*jclass DiveAndDirectionalTrackingAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface*)
+TYPE
+  DiveAndDirectionalTrackingAIFactory* = POINTER TO DiveAndDirectionalTrackingAIFactoryDesc;
+  DiveAndDirectionalTrackingAIFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  DiveAndDirectionalTrackingAIFactory__sinit: BOOLEAN;
+PROCEDURE DiveAndDirectionalTrackingAIFactory__clinit*();
+BEGIN
+    IF DiveAndDirectionalTrackingAIFactory__sinit THEN RETURN END;
+    DiveAndDirectionalTrackingAIFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END DiveAndDirectionalTrackingAIFactory__clinit;
+PROCEDURE DiveAndDirectionalTrackingAIFactory__initFields*(this: DiveAndDirectionalTrackingAIFactory);
+BEGIN
+END DiveAndDirectionalTrackingAIFactory__initFields;
+PROCEDURE DiveAndDirectionalTrackingAIFactory__init_0__p*(this: DiveAndDirectionalTrackingAIFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DiveAndDirectionalTrackingAIFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DiveAndDirectionalTrackingAIFactory__init_0__p;
+PROCEDURE DiveAndDirectionalTrackingAIFactory__new_0__p*(): Object;
+  VAR this: DiveAndDirectionalTrackingAIFactory;
+BEGIN
+    DiveAndDirectionalTrackingAIFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DiveAndDirectionalTrackingAIFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DiveAndDirectionalTrackingAIFactory__new_0__p;
+PROCEDURE (VAR this: DiveAndDirectionalTrackingAIFactoryDesc) m_getInstance_3__pOOO_rO*(l_hashtable: Object; l_ownerLayerInterface: Object; l_gameInput: Object): Object, EXTENSIBLE;
+  VAR
+    l_visitorCanBeNull: Object;
+    l_hashtable2: Object;
+    l_artificialIntelligenceInterface: Object;
+BEGIN
+        l_visitorCanBeNull := jm_get_1__hO__cABHashtable(l_hashtable, BasicAI__sget_AI_VISITOR());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_visitorCanBeNull = NIL) THEN
+            l_visitorCanBeNull := ThrustAIVisitorFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashtable2 := jm_getInstance_0__h__cBasicProbabilityAIDataFactory(BasicProbabilityAIDataFactory__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hOO__cABHashtable(l_hashtable2, BasicAI__sget_AI_VISITOR(), LastKeyAIVisitorFactory__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_artificialIntelligenceInterface := jm_getInstance_3__hOOO__cBasicRandomAIFactory(BasicRandomAIFactory__new_0__h(), l_hashtable2, l_ownerLayerInterface, l_gameInput);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DiveAndDirectionalTrackingAI__new_4__hOOOO(l_ownerLayerInterface, l_artificialIntelligenceInterface, l_gameInput, jcast_Visitor(l_visitorCanBeNull));
+    RETURN NIL;
+END m_getInstance_3__pOOO_rO;
+

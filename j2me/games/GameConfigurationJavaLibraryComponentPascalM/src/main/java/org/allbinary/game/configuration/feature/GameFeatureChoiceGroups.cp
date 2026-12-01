@@ -1,0 +1,75 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.feature*)
+
+(*jclass GameFeatureChoiceGroups extends Object*)
+TYPE
+  GameFeatureChoiceGroups* = POINTER TO GameFeatureChoiceGroupsDesc;
+  GameFeatureChoiceGroupsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_hashtable*: Object;
+  END;
+VAR
+  GameFeatureChoiceGroups__sinit: BOOLEAN;
+  GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive*: Object;
+  GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple*: Object;
+PROCEDURE GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive*(): Object; BEGIN GameFeatureChoiceGroups__clinit(); RETURN GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive END GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive;
+PROCEDURE GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive*(v: Object): Object; BEGIN GameFeatureChoiceGroups__clinit(); GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive := v; RETURN v END GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive;
+PROCEDURE GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple*(): Object; BEGIN GameFeatureChoiceGroups__clinit(); RETURN GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple END GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple;
+PROCEDURE GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple*(v: Object): Object; BEGIN GameFeatureChoiceGroups__clinit(); GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple := v; RETURN v END GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple;
+PROCEDURE GameFeatureChoiceGroups__clinit*();
+BEGIN
+    IF GameFeatureChoiceGroups__sinit THEN RETURN END;
+    GameFeatureChoiceGroups__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive := GameFeatureChoiceGroups__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple := GameFeatureChoiceGroups__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureChoiceGroups__clinit;
+PROCEDURE GameFeatureChoiceGroups__initFields*(this: GameFeatureChoiceGroups);
+BEGIN
+    this.f_hashtable := jm_createHashtable_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureChoiceGroups__initFields;
+PROCEDURE GameFeatureChoiceGroups__init_0__p*(this: GameFeatureChoiceGroups);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameFeatureChoiceGroups__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureChoiceGroups__init_0__p;
+PROCEDURE GameFeatureChoiceGroups__new_0__p*(): Object;
+  VAR this: GameFeatureChoiceGroups;
+BEGIN
+    GameFeatureChoiceGroups__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameFeatureChoiceGroups__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameFeatureChoiceGroups__new_0__p;
+PROCEDURE GameFeatureChoiceGroups__s_getExclusiveInstance_0__p*(): Object;
+BEGIN
+    GameFeatureChoiceGroups__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive();
+    RETURN NIL;
+END GameFeatureChoiceGroups__s_getExclusiveInstance_0__p;
+PROCEDURE GameFeatureChoiceGroups__s_getMultipleInstance_0__p*(): Object;
+BEGIN
+    GameFeatureChoiceGroups__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple();
+    RETURN NIL;
+END GameFeatureChoiceGroups__s_getMultipleInstance_0__p;
+PROCEDURE (VAR this: GameFeatureChoiceGroupsDesc) m_get_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_hashtable;
+    RETURN NIL;
+END m_get_0__p_rO;
+PROCEDURE (VAR this: GameFeatureChoiceGroupsDesc) m_add_2__pTO_rV*(l_name: Object; l_list: Object), EXTENSIBLE;
+BEGIN
+        jm_put_2__hTO__cABHashtable(this.f_hashtable, l_name, l_list);
+        IF jr_exc # NIL THEN RETURN END;
+END m_add_2__pTO_rV;
+

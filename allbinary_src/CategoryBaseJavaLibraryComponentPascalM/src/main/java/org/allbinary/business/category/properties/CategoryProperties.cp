@@ -1,0 +1,245 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category.properties*)
+
+(*jclass CategoryProperties extends Object implements CategoryPropertiesInterface*)
+TYPE
+  CategoryProperties* = POINTER TO CategoryPropertiesDesc;
+  CategoryPropertiesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_category*: Object;
+  END;
+VAR
+  CategoryProperties__sinit: BOOLEAN;
+  CategoryProperties__sv_MAXDEPTH*: INTEGER;
+PROCEDURE CategoryProperties__sget_MAXDEPTH*(): INTEGER; BEGIN CategoryProperties__clinit(); RETURN CategoryProperties__sv_MAXDEPTH END CategoryProperties__sget_MAXDEPTH;
+PROCEDURE CategoryProperties__sset_MAXDEPTH*(v: INTEGER): INTEGER; BEGIN CategoryProperties__clinit(); CategoryProperties__sv_MAXDEPTH := v; RETURN v END CategoryProperties__sset_MAXDEPTH;
+PROCEDURE CategoryProperties__clinit*();
+BEGIN
+    IF CategoryProperties__sinit THEN RETURN END;
+    CategoryProperties__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryProperties__sv_MAXDEPTH := 100;
+END CategoryProperties__clinit;
+PROCEDURE CategoryProperties__initFields*(this: CategoryProperties);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryProperties__initFields;
+PROCEDURE CategoryProperties__init_1__pT*(this: CategoryProperties; l_name: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_category := l_name;
+END CategoryProperties__init_1__pT;
+PROCEDURE CategoryProperties__new_1__pT*(l_name: Object): Object;
+  VAR this: CategoryProperties;
+BEGIN
+    CategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CategoryProperties__init_1__pT(this, l_name);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CategoryProperties__new_1__pT;
+PROCEDURE CategoryProperties__init_1__pO*(this: CategoryProperties; l_node: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_category := CategoryUtil__s_getNameFromNode_1__hO(l_node);
+        IF jr_exc # NIL THEN RETURN END;
+END CategoryProperties__init_1__pO;
+PROCEDURE CategoryProperties__new_1__pO*(l_node: Object): Object;
+  VAR this: CategoryProperties;
+BEGIN
+    CategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CategoryProperties__init_1__pO(this, l_node);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CategoryProperties__new_1__pO;
+PROCEDURE CategoryProperties__init_1__pO*(this: CategoryProperties; l_categoryPropertiesHashMap: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_category := String__new_1__hT(jcast_String(jm_get_1__hT__cHashMap(l_categoryPropertiesHashMap, jgetf_NAME__cCategoryData(CategoryData__s_getInstance_0__h()))));
+        IF jr_exc # NIL THEN RETURN END;
+END CategoryProperties__init_1__pO;
+PROCEDURE CategoryProperties__new_1__pO*(l_categoryPropertiesHashMap: Object): Object;
+  VAR this: CategoryProperties;
+BEGIN
+    CategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CategoryProperties__init_1__pO(this, l_categoryPropertiesHashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CategoryProperties__new_1__pO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_isRealRoot_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isRealRoot_0__p_rZ;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_isRoot_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isRoot_0__p_rZ;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN CategoryProperties__u_getValue_0__h(this.jself);
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_getValue_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_category;
+    RETURN NIL;
+END m_getValue_0__p_rT;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_getPath_1__pO_rO*(l_categoryHierarchyInterface: Object): Object, EXTENSIBLE;
+  VAR
+    l_abPathData: Object;
+    l_pathStringBuffer: Object;
+    l_list: Object;
+    l_nextParentCategoryInterface: Object;
+    l_depthIndex: INTEGER;
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_abPathData := AbPathData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_pathStringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_list := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_nextParentCategoryInterface := jm_getParent_0__h__cCategoryHierarchyInterface(l_categoryHierarchyInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (this.jself # jm_getProperties_0__h__cCategoryInterface(l_nextParentCategoryInterface)) THEN
+            l_depthIndex := 0;
+            LOOP
+                IF ~((l_nextParentCategoryInterface # NIL)) THEN EXIT END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jm_isRealRoot_0__h__cCategoryPropertiesInterface(jm_getProperties_0__h__cCategoryInterface(l_nextParentCategoryInterface)) THEN
+                    EXIT;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jm_isRoot_0__h__cCategoryPropertiesInterface(jm_getProperties_0__h__cCategoryInterface(l_nextParentCategoryInterface)) THEN
+                    jm_addAt_2__hIT__cBasicArrayList(l_list, 0, jm_toString_0__h__cAbPath(jm_getPath_0__h__cCategoryInterface(l_nextParentCategoryInterface)));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    jm_delete_2__hII__cStringMaker(l_pathStringBuffer, 0, jm_length_0__h__cStringMaker(l_pathStringBuffer));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_addAt_2__hIT__cBasicArrayList(l_list, 0, jm_toString_0__h__cStringMaker(jm_append_1__hU__cStringMaker(jm_append_1__hT__cStringMaker(l_pathStringBuffer, jgetf_SEPARATOR__cAbPathData(l_abPathData)), jm_getValue_0__h__cCategoryPropertiesInterface(jm_getProperties_0__h__cCategoryInterface(l_nextParentCategoryInterface)))));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (l_nextParentCategoryInterface = jm_getParent_0__h__cCategoryHierarchyInterface(jm_getHierarchy_0__h__cCategoryInterface(l_nextParentCategoryInterface))) THEN
+                    EXIT;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_nextParentCategoryInterface := jm_getParent_0__h__cCategoryHierarchyInterface(jm_getHierarchy_0__h__cCategoryInterface(l_nextParentCategoryInterface));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_depthIndex := l_depthIndex + 1;
+                IF (l_depthIndex > CategoryProperties__sget_MAXDEPTH()) THEN
+                    jr_throw(Exception__new_1__hT(jr_str("Probably Major Error")));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_delete_2__hII__cStringMaker(l_pathStringBuffer, 0, jm_length_0__h__cStringMaker(l_pathStringBuffer));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hO__cStringMaker(jm_append_1__hT__cStringMaker(l_pathStringBuffer, jgetf_SEPARATOR__cAbPathData(l_abPathData)), CategoryProperties__u_getValue_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_pathStringBuffer, jcast_String(jm_get_1__hI__cBasicArrayList(l_list, l_index)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_pathStringBuffer, jgetf_SEPARATOR__cAbPathData(l_abPathData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("path = "), jm_toString_0__h__cStringMaker(l_pathStringBuffer)), this.jself, jr_str("getPath"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbPath__new_2__hTT(jm_toString_0__h__cStringMaker(l_pathStringBuffer), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+    RETURN NIL;
+END m_getPath_1__pO_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_getFileName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_concat(jr_concat(jr_strO(CategoryProperties__u_getValue_0__h(this.jself)), jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h())), jgetf_UNCRYPTED_EXTENSION__cCategoryData(CategoryData__s_getInstance_0__h()));
+    RETURN NIL;
+END m_getFileName_0__p_rT;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_getWebAppPath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        jr_throw(Exception__new_1__hT(jr_str("Not Root")));
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getWebAppPath_0__p_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_setValue_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_category := l_value;
+END m_setValue_1__pT_rV;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_returnBoolean: Object;
+BEGIN
+        l_returnBoolean := FALSE;
+        IF jm_isValidRequired_3__hTII__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), this.f_category, 1, AbSqlData__sget_MAXSTRING()) THEN
+            l_returnBoolean := TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_returnBoolean;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_categoryHashMap: Object;
+BEGIN
+        l_categoryHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_categoryHashMap, jgetf_NAME__cCategoryData(CategoryData__s_getInstance_0__h()), this.f_category);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_categoryHashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_categoryVector: Object;
+BEGIN
+        l_categoryVector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_categoryVector, this.f_category);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_categoryVector;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+PROCEDURE (VAR this: CategoryPropertiesDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+

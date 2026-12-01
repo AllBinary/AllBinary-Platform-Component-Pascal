@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game*)
+
+(*jinterface HitPointGameObjectInterface extends MeteredGameObjectInterface*)
+(*jabstract HitPointGameObjectInterface m_isMoreThan_1__pF_rZ*)
+(*jabstract HitPointGameObjectInterface m_isCloseDeath_0__p_rZ*)
+(*jabstract HitPointGameObjectInterface m_isDamaged_0__p_rZ*)
+VAR
+  HitPointGameObjectInterface__sinit: BOOLEAN;
+PROCEDURE HitPointGameObjectInterface__clinit*();
+BEGIN
+    IF HitPointGameObjectInterface__sinit THEN RETURN END;
+    HitPointGameObjectInterface__sinit := TRUE;
+END HitPointGameObjectInterface__clinit;
+

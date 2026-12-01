@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.identification*)
+
+(*jinterface GroupInterfaceCompositeInterface*)
+(*jabstract GroupInterfaceCompositeInterface m_getGroupInterface_0__p_rAO*)
+VAR
+  GroupInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE GroupInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF GroupInterfaceCompositeInterface__sinit THEN RETURN END;
+    GroupInterfaceCompositeInterface__sinit := TRUE;
+END GroupInterfaceCompositeInterface__clinit;
+

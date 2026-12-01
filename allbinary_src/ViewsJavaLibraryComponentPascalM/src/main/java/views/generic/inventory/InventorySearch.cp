@@ -1,0 +1,187 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.generic.inventory*)
+
+(*jclass InventorySearch extends Object implements InventoryViewSearchInterface*)
+TYPE
+  InventorySearch* = POINTER TO InventorySearchDesc;
+  InventorySearchDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_basicItemData*: Object;
+    f_searchRequest*: Object;
+  END;
+VAR
+  InventorySearch__sinit: BOOLEAN;
+PROCEDURE InventorySearch__clinit*();
+BEGIN
+    IF InventorySearch__sinit THEN RETURN END;
+    InventorySearch__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END InventorySearch__clinit;
+PROCEDURE InventorySearch__initFields*(this: InventorySearch);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_basicItemData := BasicItemData__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InventorySearch__initFields;
+PROCEDURE InventorySearch__init_1__pO*(this: InventorySearch; l_searchRequest: Object);
+BEGIN
+        Object__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        InventorySearch__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_searchRequest := l_searchRequest;
+END InventorySearch__init_1__pO;
+PROCEDURE InventorySearch__new_1__pO*(l_searchRequest: Object): Object;
+  VAR this: InventorySearch;
+BEGIN
+    InventorySearch__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InventorySearch__init_1__pO(this, l_searchRequest);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InventorySearch__new_1__pO;
+PROCEDURE (VAR this: InventorySearchDesc) m_searchSingleStaticPage_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_storeFront: Object;
+    l_searchParams: Object;
+    l_columnValueHashMap: Object;
+    l_file: Object;
+    l_stringBuffer: Object;
+    l_filePath: Object;
+    l_e: Object;
+    jres_N75497: Object;
+    jexc_N75497: Object;
+    jtbrk_N75497: BOOLEAN;
+    jtcont_N75497: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N75497();
+  BEGIN
+            l_storeFront := jm_getStoreFront_0__h__cSearchRequest(this.f_searchRequest);
+            IF jr_exc # NIL THEN RETURN END;
+            l_searchParams := jm_getParams_0__h__cSearchRequest(this.f_searchRequest);
+            IF jr_exc # NIL THEN RETURN END;
+            l_columnValueHashMap := jm_get_0__h__cSearchParams(l_searchParams);
+            IF jr_exc # NIL THEN RETURN END;
+            l_file := jm_getFile_2__hTT__cStaticPagesEntity(StaticPagesEntity__new_0__h(), jm_getName_0__h__cStoreFrontInterface(l_storeFront), jm_all_1__hT__cReplace(Replace__new_2__hTT(jr_str("-"), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), jcast_String(jm_get_1__hT__cHashMap(l_columnValueHashMap, jgetf_KEYWORDS__cBasicItemData(InventorySearch__uget_basicItemData(this.jself))))));
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_isEmpty_1__hT__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), l_file) THEN
+                jretv := NIL; jret := TRUE; RETURN;
+            ELSE
+                l_stringBuffer := StringMaker__new_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getCurrentHostName_0__h__cStoreFrontInterface(l_storeFront));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getCurrentHostNamePath_0__h__cStoreFrontInterface(l_storeFront));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getStaticPath_0__h__cStoreFrontInterface(l_storeFront));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, l_file);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getEndPage_0__h__cSearchParams(jm_getParams_0__h__cSearchRequest(this.f_searchRequest)));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_DEFAULT__cInputOutputTypeData(InputOutputTypeData__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN END;
+                l_filePath := jm_all_1__hT__cReplace(Replace__new_2__hTT(jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()), jr_str("%20")), jm_toString_0__h__cStringMaker(l_stringBuffer));
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := l_filePath; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N75497;
+BEGIN
+        jtbrk_N75497 := FALSE; jtcont_N75497 := FALSE;
+        jtry_N75497(); jres_N75497 := jr_takeExc();
+        IF jres_N75497 # NIL THEN
+            jexc_N75497 := jr_excObj(jres_N75497);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N75497) THEN
+                l_e := jexc_N75497;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("searchSingleStaticPage"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(Exception__new_1__hT(jr_str("Failed retrieve Single Product Page Static")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N75497);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_searchSingleStaticPage_0__p_rT;
+PROCEDURE (VAR this: InventorySearchDesc) m_searchSingleDynamicPage_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_str: JObjArray;
+    l_e: Object;
+    jres_N76531: Object;
+    jexc_N76531: Object;
+    jtbrk_N76531: BOOLEAN;
+    jtcont_N76531: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N76531();
+  BEGIN
+            l_str := InventorySearch__u_search_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_str.a[jm_intValue_0__h__cInteger(jm_getStartPageInt_0__h__cSearchParams(jm_getParams_0__h__cSearchRequest(this.f_searchRequest)))]; jret := TRUE; RETURN;
+  END jtry_N76531;
+BEGIN
+        jtbrk_N76531 := FALSE; jtcont_N76531 := FALSE;
+        jtry_N76531(); jres_N76531 := jr_takeExc();
+        IF jres_N76531 # NIL THEN
+            jexc_N76531 := jr_excObj(jres_N76531);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N76531) THEN
+                l_e := jexc_N76531;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("searchSingleDynamicPage"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(Exception__new_1__hT(jr_str("Failed retrieve Single Product Page Dynamically")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N76531);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_searchSingleDynamicPage_0__p_rT;
+PROCEDURE (VAR this: InventorySearchDesc) m_search_0__p_rAT*(): JObjArray, EXTENSIBLE;
+  VAR
+    l_abeClientInformation: Object;
+    l_inventorySearchUtil: Object;
+    l_vector: Object;
+BEGIN
+        l_abeClientInformation := ServiceClientInformationInterfaceFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_inventorySearchUtil := InventorySearchUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_vector := jm_getBasicItemIdColumn_1__hO__cInventorySearchUtil(l_inventorySearchUtil, this.f_searchRequest);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_search_3__hOOO__cInventorySearchUtil(l_inventorySearchUtil, l_abeClientInformation, InventorySearch__uget_searchRequest(this.jself), l_vector);
+    RETURN NIL;
+END m_search_0__p_rAT;
+PROCEDURE (VAR this: InventorySearchDesc) m_getProduct_1__pT_rT*(l_product: Object): Object, EXTENSIBLE;
+  VAR
+    l_abeClientInformation: Object;
+BEGIN
+        l_abeClientInformation := ServiceClientInformationInterfaceFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_getProduct_3__hOOT__cInventorySearchProductUtil(InventorySearchProductUtil__s_getInstance_0__h(), l_abeClientInformation, this.f_searchRequest, l_product);
+    RETURN NIL;
+END m_getProduct_1__pT_rT;
+

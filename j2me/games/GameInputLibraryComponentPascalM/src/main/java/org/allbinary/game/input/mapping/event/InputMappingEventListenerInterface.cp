@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.mapping.event*)
+
+(*jinterface InputMappingEventListenerInterface extends EventListenerInterface*)
+(*jabstract InputMappingEventListenerInterface m_onInputMappingEvent_1__pO_rV*)
+VAR
+  InputMappingEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE InputMappingEventListenerInterface__clinit*();
+BEGIN
+    IF InputMappingEventListenerInterface__sinit THEN RETURN END;
+    InputMappingEventListenerInterface__sinit := TRUE;
+END InputMappingEventListenerInterface__clinit;
+

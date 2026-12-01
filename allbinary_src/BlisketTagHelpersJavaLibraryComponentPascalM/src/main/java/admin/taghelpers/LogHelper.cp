@@ -1,0 +1,225 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass LogHelper extends BasicTable*)
+TYPE
+  LogHelper* = POINTER TO LogHelperDesc;
+  LogHelperDesc* = EXTENSIBLE RECORD (BasicTableDesc)
+    f_logUtil*: Object;
+    f_portion*: Object;
+  END;
+VAR
+  LogHelper__sinit: BOOLEAN;
+PROCEDURE LogHelper__clinit*();
+BEGIN
+    IF LogHelper__sinit THEN RETURN END;
+    LogHelper__sinit := TRUE;
+    BasicTable__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LogHelper__clinit;
+PROCEDURE LogHelper__initFields*(this: LogHelper);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LogHelper__initFields;
+PROCEDURE LogHelper__init_2__pOO*(this: LogHelper; l_hashMap: Object; l_pageContext: Object);
+BEGIN
+    BasicTable__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LogHelper__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_portion := Portion__new_1__hO(l_hashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END LogHelper__init_2__pOO;
+PROCEDURE LogHelper__new_2__pOO*(l_hashMap: Object; l_pageContext: Object): Object;
+  VAR this: LogHelper;
+BEGIN
+    LogHelper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogHelper__init_2__pOO(this, l_hashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogHelper__new_2__pOO;
+PROCEDURE (VAR this: LogHelperDesc) m_drop_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_error: Object;
+    l_e: Object;
+    jres_N72521: Object;
+    jexc_N72521: Object;
+    jtbrk_N72521: BOOLEAN;
+    jtcont_N72521: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72521();
+  BEGIN
+            jretv := jm_dropTable_0__h__cLogTableEntity(jm_getLogTableEntityInstance_0__h__cLogTableEntityFactory(LogTableEntityFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
+  END jtry_N72521;
+BEGIN
+        jtbrk_N72521 := FALSE; jtcont_N72521 := FALSE;
+        jtry_N72521(); jres_N72521 := jr_takeExc();
+        IF jres_N72521 # NIL THEN
+            jexc_N72521 := jr_excObj(jres_N72521);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72521) THEN
+                l_e := jexc_N72521;
+            l_error := jr_str("Failed to drop log table");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_DROP__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_error;
+            ELSE
+                jr_throw(jres_N72521);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_drop_0__p_rT;
+PROCEDURE (VAR this: LogHelperDesc) m_create_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_error: Object;
+    l_e: Object;
+    jres_N72809: Object;
+    jexc_N72809: Object;
+    jtbrk_N72809: BOOLEAN;
+    jtcont_N72809: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72809();
+  BEGIN
+            jretv := jm_createTable_0__h__cLogTableEntity(jm_getLogTableEntityInstance_0__h__cLogTableEntityFactory(LogTableEntityFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
+  END jtry_N72809;
+BEGIN
+        jtbrk_N72809 := FALSE; jtcont_N72809 := FALSE;
+        jtry_N72809(); jres_N72809 := jr_takeExc();
+        IF jres_N72809 # NIL THEN
+            jexc_N72809 := jr_excObj(jres_N72809);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72809) THEN
+                l_e := jexc_N72809;
+            l_error := jr_str("Failed to create new log table");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("create()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_error;
+            ELSE
+                jr_throw(jres_N72809);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_create_0__p_rT;
+PROCEDURE (VAR this: LogHelperDesc) m_restore_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_success: Object;
+    l_logTableEntity: Object;
+    l_result: Object;
+    l_error: Object;
+    l_e: Object;
+    jres_N73082: Object;
+    jexc_N73082: Object;
+    jtbrk_N73082: BOOLEAN;
+    jtcont_N73082: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N73082();
+  BEGIN
+            l_success := jr_str("Restore Successful");
+            IF jr_exc # NIL THEN RETURN END;
+            l_logTableEntity := jm_getLogTableEntityInstance_0__h__cLogTableEntityFactory(LogTableEntityFactory__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            l_result := jm_restoreTable_2__hOO__cAbSqlTableUtil(AbSqlTableUtil__s_getInstance_0__h(), l_logTableEntity, this.f_portion);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_success, this.jself, jr_str("restore()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_result; jret := TRUE; RETURN;
+  END jtry_N73082;
+BEGIN
+        jtbrk_N73082 := FALSE; jtcont_N73082 := FALSE;
+        jtry_N73082(); jres_N73082 := jr_takeExc();
+        IF jres_N73082 # NIL THEN
+            jexc_N73082 := jr_excObj(jres_N73082);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N73082) THEN
+                l_e := jexc_N73082;
+            l_error := jr_str("Failed to restore backup");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("restore()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_error;
+            ELSE
+                jr_throw(jres_N73082);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_restore_0__p_rT;
+PROCEDURE (VAR this: LogHelperDesc) m_backup_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_success: Object;
+    l_result: Object;
+    l_error: Object;
+    l_e: Object;
+    jres_N73610: Object;
+    jexc_N73610: Object;
+    jtbrk_N73610: BOOLEAN;
+    jtcont_N73610: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N73610();
+  BEGIN
+            l_success := jr_str("Backup Successful");
+            IF jr_exc # NIL THEN RETURN END;
+            l_result := jm_backupTable_1__hO__cAbSqlTableUtil(AbSqlTableUtil__s_getInstance_0__h(), jm_getLogTableEntityInstance_0__h__cLogTableEntityFactory(LogTableEntityFactory__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_success, this.jself, jr_str("backup()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_result; jret := TRUE; RETURN;
+  END jtry_N73610;
+BEGIN
+        jtbrk_N73610 := FALSE; jtcont_N73610 := FALSE;
+        jtry_N73610(); jres_N73610 := jr_takeExc();
+        IF jres_N73610 # NIL THEN
+            jexc_N73610 := jr_excObj(jres_N73610);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N73610) THEN
+                l_e := jexc_N73610;
+            l_error := jr_str("Failed to make backup");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("backup()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_error;
+            ELSE
+                jr_throw(jres_N73610);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_backup_0__p_rT;
+

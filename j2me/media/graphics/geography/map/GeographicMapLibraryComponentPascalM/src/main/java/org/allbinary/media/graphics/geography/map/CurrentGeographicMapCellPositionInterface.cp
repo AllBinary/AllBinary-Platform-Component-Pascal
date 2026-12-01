@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map*)
+
+(*jinterface CurrentGeographicMapCellPositionInterface*)
+(*jabstract CurrentGeographicMapCellPositionInterface m_getCurrentGeographicMapCellPosition_0__p_rO*)
+VAR
+  CurrentGeographicMapCellPositionInterface__sinit: BOOLEAN;
+PROCEDURE CurrentGeographicMapCellPositionInterface__clinit*();
+BEGIN
+    IF CurrentGeographicMapCellPositionInterface__sinit THEN RETURN END;
+    CurrentGeographicMapCellPositionInterface__sinit := TRUE;
+END CurrentGeographicMapCellPositionInterface__clinit;
+

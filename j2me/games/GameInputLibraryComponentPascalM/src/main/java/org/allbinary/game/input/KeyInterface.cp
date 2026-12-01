@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface KeyInterface*)
+(*jabstract KeyInterface m_keyPressed_1__pI_rV*)
+(*jabstract KeyInterface m_keyReleased_1__pI_rV*)
+(*jabstract KeyInterface m_keyPressedByDevice_2__pII_rV*)
+(*jabstract KeyInterface m_keyReleasedByDevice_2__pII_rV*)
+VAR
+  KeyInterface__sinit: BOOLEAN;
+PROCEDURE KeyInterface__clinit*();
+BEGIN
+    IF KeyInterface__sinit THEN RETURN END;
+    KeyInterface__sinit := TRUE;
+END KeyInterface__clinit;
+

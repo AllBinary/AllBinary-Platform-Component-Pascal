@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass OrderItemsRequestHelperFactory extends TagHelperFactory*)
+TYPE
+  OrderItemsRequestHelperFactory* = POINTER TO OrderItemsRequestHelperFactoryDesc;
+  OrderItemsRequestHelperFactoryDesc* = EXTENSIBLE RECORD (TagHelperFactoryDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  OrderItemsRequestHelperFactory__sinit: BOOLEAN;
+PROCEDURE OrderItemsRequestHelperFactory__clinit*();
+BEGIN
+    IF OrderItemsRequestHelperFactory__sinit THEN RETURN END;
+    OrderItemsRequestHelperFactory__sinit := TRUE;
+    TagHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END OrderItemsRequestHelperFactory__clinit;
+PROCEDURE OrderItemsRequestHelperFactory__initFields*(this: OrderItemsRequestHelperFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OrderItemsRequestHelperFactory__initFields;
+PROCEDURE OrderItemsRequestHelperFactory__init_0__p*(this: OrderItemsRequestHelperFactory);
+BEGIN
+    TagHelperFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OrderItemsRequestHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OrderItemsRequestHelperFactory__init_0__p;
+PROCEDURE OrderItemsRequestHelperFactory__new_0__p*(): Object;
+  VAR this: OrderItemsRequestHelperFactory;
+BEGIN
+    OrderItemsRequestHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OrderItemsRequestHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OrderItemsRequestHelperFactory__new_0__p;
+PROCEDURE (VAR this: OrderItemsRequestHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69021: Object;
+    jexc_N69021: Object;
+    jtbrk_N69021: BOOLEAN;
+    jtcont_N69021: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N69021();
+  BEGIN
+            jretv := OrderItemsRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
+  END jtry_N69021;
+BEGIN
+        jtbrk_N69021 := FALSE; jtcont_N69021 := FALSE;
+        jtry_N69021(); jres_N69021 := jr_takeExc();
+        IF jres_N69021 # NIL THEN
+            jexc_N69021 := jr_excObj(jres_N69021);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N69021) THEN
+                l_e := jexc_N69021;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N69021);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

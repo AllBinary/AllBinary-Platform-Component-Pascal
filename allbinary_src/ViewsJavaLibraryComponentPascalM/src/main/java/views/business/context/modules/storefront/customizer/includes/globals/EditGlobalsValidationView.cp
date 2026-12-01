@@ -1,0 +1,133 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.business.context.modules.storefront.customizer.includes.globals*)
+
+(*jclass EditGlobalsValidationView extends GlobalsView implements ValidationComponentInterface*)
+TYPE
+  EditGlobalsValidationView* = POINTER TO EditGlobalsValidationViewDesc;
+  EditGlobalsValidationViewDesc* = EXTENSIBLE RECORD (GlobalsViewDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  EditGlobalsValidationView__sinit: BOOLEAN;
+PROCEDURE EditGlobalsValidationView__clinit*();
+BEGIN
+    IF EditGlobalsValidationView__sinit THEN RETURN END;
+    EditGlobalsValidationView__sinit := TRUE;
+    GlobalsView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END EditGlobalsValidationView__clinit;
+PROCEDURE EditGlobalsValidationView__initFields*(this: EditGlobalsValidationView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END EditGlobalsValidationView__initFields;
+PROCEDURE EditGlobalsValidationView__init_1__pO*(this: EditGlobalsValidationView; l_transformInfoInterface: Object);
+BEGIN
+        GlobalsView__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        EditGlobalsValidationView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END EditGlobalsValidationView__init_1__pO;
+PROCEDURE EditGlobalsValidationView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: EditGlobalsValidationView;
+BEGIN
+    EditGlobalsValidationView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    EditGlobalsValidationView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END EditGlobalsValidationView__new_1__pO;
+PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_isValid: Object;
+    l_e: Object;
+    jres_N72062: Object;
+    jexc_N72062: Object;
+    jtbrk_N72062: BOOLEAN;
+    jtcont_N72062: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72062();
+  BEGIN
+            l_isValid := TRUE;
+            jretv := l_isValid; jret := TRUE; RETURN;
+  END jtry_N72062;
+BEGIN
+        jtbrk_N72062 := FALSE; jtcont_N72062 := FALSE;
+        jtry_N72062(); jres_N72062 := jr_takeExc();
+        IF jres_N72062 # NIL THEN
+            jexc_N72062 := jr_excObj(jres_N72062);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72062) THEN
+                l_e := jexc_N72062;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N72062);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N72335: Object;
+    jexc_N72335: Object;
+    jtbrk_N72335: BOOLEAN;
+    jtcont_N72335: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72335();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N72335;
+BEGIN
+        jtbrk_N72335 := FALSE; jtcont_N72335 := FALSE;
+        jtry_N72335(); jres_N72335 := jr_takeExc();
+        IF jres_N72335 # NIL THEN
+            jexc_N72335 := jr_excObj(jres_N72335);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72335) THEN
+                l_e := jexc_N72335;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_str("Error Getting Validation Info");
+            ELSE
+                jr_throw(jres_N72335);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_getTransformInfoInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN EditGlobalsValidationView__super_getTransformInfoInterface_0__h(this.jself);
+    RETURN NIL;
+END m_getTransformInfoInterface_0__p_rO;
+

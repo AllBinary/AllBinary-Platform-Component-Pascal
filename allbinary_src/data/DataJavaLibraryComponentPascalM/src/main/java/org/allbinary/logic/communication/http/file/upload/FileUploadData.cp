@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.file.upload*)
+
+(*jclass FileUploadData extends Object*)
+TYPE
+  FileUploadData* = POINTER TO FileUploadDataDesc;
+  FileUploadDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_FILE*: Object;
+    f_UPLOAD_TO_FILE_PATH*: Object;
+    f_FILE_DATA*: Object;
+  END;
+VAR
+  FileUploadData__sinit: BOOLEAN;
+  FileUploadData__sv_instance*: Object;
+PROCEDURE FileUploadData__sget_instance*(): Object; BEGIN FileUploadData__clinit(); RETURN FileUploadData__sv_instance END FileUploadData__sget_instance;
+PROCEDURE FileUploadData__sset_instance*(v: Object): Object; BEGIN FileUploadData__clinit(); FileUploadData__sv_instance := v; RETURN v END FileUploadData__sset_instance;
+PROCEDURE FileUploadData__clinit*();
+BEGIN
+    IF FileUploadData__sinit THEN RETURN END;
+    FileUploadData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    FileUploadData__sv_instance := FileUploadData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END FileUploadData__clinit;
+PROCEDURE FileUploadData__initFields*(this: FileUploadData);
+BEGIN
+    this.f_FILE := jr_str("download_file_permissions.xml");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UPLOAD_TO_FILE_PATH := jr_str("FILE_UPLOAD_UPLOAD_TO_FILE_PATH");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FILE_DATA := jr_str("FILE_UPLOAD_FILE_DATA");
+    IF jr_exc # NIL THEN RETURN END;
+END FileUploadData__initFields;
+PROCEDURE FileUploadData__init_0__p*(this: FileUploadData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FileUploadData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END FileUploadData__init_0__p;
+PROCEDURE FileUploadData__new_0__p*(): Object;
+  VAR this: FileUploadData;
+BEGIN
+    FileUploadData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FileUploadData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FileUploadData__new_0__p;
+PROCEDURE FileUploadData__s_getInstance_0__p*(): Object;
+BEGIN
+    FileUploadData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN FileUploadData__sget_instance();
+    RETURN NIL;
+END FileUploadData__s_getInstance_0__p;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jinterface J2SECacheInterface extends AutomaticCacheInterface*)
+(*jabstract J2SECacheInterface m_keySet_0__p_rO*)
+VAR
+  J2SECacheInterface__sinit: BOOLEAN;
+PROCEDURE J2SECacheInterface__clinit*();
+BEGIN
+    IF J2SECacheInterface__sinit THEN RETURN END;
+    J2SECacheInterface__sinit := TRUE;
+END J2SECacheInterface__clinit;
+

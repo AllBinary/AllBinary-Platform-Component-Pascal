@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.canvas*)
+
+(*jinterface FullScreenInterface*)
+VAR
+  FullScreenInterface__sinit: BOOLEAN;
+PROCEDURE FullScreenInterface__clinit*();
+BEGIN
+    IF FullScreenInterface__sinit THEN RETURN END;
+    FullScreenInterface__sinit := TRUE;
+END FullScreenInterface__clinit;
+

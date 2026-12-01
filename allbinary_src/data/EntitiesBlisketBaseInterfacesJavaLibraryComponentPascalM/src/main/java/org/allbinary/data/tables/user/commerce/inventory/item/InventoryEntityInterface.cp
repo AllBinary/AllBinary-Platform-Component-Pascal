@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.inventory.item*)
+
+(*jinterface InventoryEntityInterface extends BasicDataTableInterface*)
+(*jabstract InventoryEntityInterface m_getItem_1__pT_rO*)
+(*jabstract InventoryEntityInterface m_getItems_1__pO_rO*)
+(*jabstract InventoryEntityInterface m_getWeight_1__pT_rT*)
+(*jabstract InventoryEntityInterface m_deleteWhere_2__pTT_rV*)
+(*jabstract InventoryEntityInterface m_insert_1__pO_rV*)
+(*jabstract InventoryEntityInterface m_update_1__pO_rV*)
+VAR
+  InventoryEntityInterface__sinit: BOOLEAN;
+PROCEDURE InventoryEntityInterface__clinit*();
+BEGIN
+    IF InventoryEntityInterface__sinit THEN RETURN END;
+    InventoryEntityInterface__sinit := TRUE;
+END InventoryEntityInterface__clinit;
+

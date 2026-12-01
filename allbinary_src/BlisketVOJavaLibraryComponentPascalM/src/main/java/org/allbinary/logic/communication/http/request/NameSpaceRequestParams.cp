@@ -1,0 +1,549 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jclass NameSpaceRequestParams extends RequestParams*)
+TYPE
+  NameSpaceRequestParams* = POINTER TO NameSpaceRequestParamsDesc;
+  NameSpaceRequestParamsDesc* = EXTENSIBLE RECORD (RequestParamsDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  NameSpaceRequestParams__sinit: BOOLEAN;
+PROCEDURE NameSpaceRequestParams__clinit*();
+BEGIN
+    IF NameSpaceRequestParams__sinit THEN RETURN END;
+    NameSpaceRequestParams__sinit := TRUE;
+    RequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParams__clinit;
+PROCEDURE NameSpaceRequestParams__initFields*(this: NameSpaceRequestParams);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParams__initFields;
+PROCEDURE NameSpaceRequestParams__init_0__p*(this: NameSpaceRequestParams);
+BEGIN
+        RequestParams__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        NameSpaceRequestParams__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Constructing empty"), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParams__init_0__p;
+PROCEDURE NameSpaceRequestParams__new_0__p*(): Object;
+  VAR this: NameSpaceRequestParams;
+BEGIN
+    NameSpaceRequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NameSpaceRequestParams__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NameSpaceRequestParams__new_0__p;
+PROCEDURE NameSpaceRequestParams__init_1__pO*(this: NameSpaceRequestParams; l_httpServletRequest: Object);
+BEGIN
+        RequestParams__init_1__hO(this, l_httpServletRequest);
+        IF jr_exc # NIL THEN RETURN END;
+        NameSpaceRequestParams__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Constructing from HttpServletRequest"), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParams__init_1__pO;
+PROCEDURE NameSpaceRequestParams__new_1__pO*(l_httpServletRequest: Object): Object;
+  VAR this: NameSpaceRequestParams;
+BEGIN
+    NameSpaceRequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NameSpaceRequestParams__init_1__pO(this, l_httpServletRequest);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NameSpaceRequestParams__new_1__pO;
+PROCEDURE NameSpaceRequestParams__init_1__pO*(this: NameSpaceRequestParams; l_pageContext: Object);
+BEGIN
+        RequestParams__init_1__hO(this, l_pageContext);
+        IF jr_exc # NIL THEN RETURN END;
+        NameSpaceRequestParams__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Constructing from PageContext"), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END NameSpaceRequestParams__init_1__pO;
+PROCEDURE NameSpaceRequestParams__new_1__pO*(l_pageContext: Object): Object;
+  VAR this: NameSpaceRequestParams;
+BEGIN
+    NameSpaceRequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NameSpaceRequestParams__init_1__pO(this, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NameSpaceRequestParams__new_1__pO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_createPackageNode_3__pOTO_rO*(l_document: Object; l_packageName: Object; l_packagePropertiesHashMap: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+    l_propertyKeySet: Object;
+    l_propertyKeySetArray: JObjArray;
+    l_size: INTEGER;
+    l_propertyName: Object;
+    l_propertyValue: Object;
+    l_propertyNode: Object;
+    l_index: INTEGER;
+BEGIN
+        l_node := jm_createElement_1__hT__cDocument(l_document, l_packageName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_propertyKeySet := jm_keySet_0__h__cHashMap(l_packagePropertiesHashMap);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_propertyKeySetArray := jm_toArray_0__h__cSet(l_propertyKeySet);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jr_alen(l_propertyKeySetArray);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_propertyName := jcast_String(l_propertyKeySetArray.a[l_index]);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_propertyValue := jcast_String(jm_get_1__hT__cHashMap(l_packagePropertiesHashMap, l_propertyName));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_propertyNode := ModDomHelper__s_createTextNode_3__hOTT(l_document, l_propertyName, l_propertyValue);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendChild_1__hO__cNode(l_node, l_propertyNode);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_createPackageNode_3__pOTO_rO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_createPackageMultiNode_4__pOOTO_rO*(l_document: Object; l_nameSpaceRequestParam: Object; l_packageName: Object; l_packagePropertiesHashMap: Object): Object, EXTENSIBLE;
+  VAR
+    l_beginIndex: INTEGER;
+    l_indexValue: Object;
+    l_multiElementPackage: Object;
+    l_selectedValue: Object;
+    l_propertyValue: Object;
+    l_nextNode: Object;
+    l_indexNode: Object;
+BEGIN
+        l_beginIndex := jm_indexOf_1__hC__cString(l_packageName, 91);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_indexValue := jm_substring_2__hII__cString(l_packageName, (l_beginIndex + 1), (jm_length_0__h__cString(l_packageName) - 1));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_multiElementPackage := jm_substring_2__hII__cString(l_packageName, 0, l_beginIndex);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_selectedValue := jm_getValue_0__h__cNameSpaceRequestParam(l_nameSpaceRequestParam);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_propertyValue := jcast_String(jm_get_1__hT__cHashMap(l_packagePropertiesHashMap, DomData__sget_VALUE()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (jm_compareTo_1__hT__cString(l_propertyValue, NameSpaceRequestParamData__sget_VALUE()) # 0) THEN
+            l_selectedValue := l_propertyValue;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_strx("\nAppending Multinode Element: "), l_multiElementPackage), jr_str("[")), l_indexValue), jr_str("] ")), l_selectedValue), this.jself, jr_str("createPackageMultiNode"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_nextNode := ModDomHelper__s_createNameValueNodes_3__hOTT(l_document, l_multiElementPackage, l_selectedValue);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_indexNode := ModDomHelper__s_createTextNode_3__hOTT(l_document, DomData__sget_INDEX(), l_indexValue);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendChild_1__hO__cNode(l_nextNode, l_indexNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_nextNode;
+    RETURN NIL;
+END m_createPackageMultiNode_4__pOOTO_rO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_getRootNode_3__pTOO_rO*(l_rootElementPackage: Object; l_packagePropertiesHashMap: Object; l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_rootNode: Object;
+    l_node: Object;
+BEGIN
+        l_rootNode := DomSearchHelper__s_getNodeNoThrow_2__hTU(l_rootElementPackage, jm_getChildNodes_0__h__cDocument(l_document));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_rootNode = NIL) THEN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_concat(jr_strx("\nAppending Document Root: "), jr_strx("\nElementName: ")), l_rootElementPackage), jr_strx("\nProperties: ")), jm_toString_0__h__cHashMap(l_packagePropertiesHashMap)), this.jself, jr_str("getRootNode"));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_node := NameSpaceRequestParams__u_createPackageNode_3__hOTO(this.jself, l_document, l_rootElementPackage, l_packagePropertiesHashMap);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendChild_1__hO__cDocument(l_document, l_node);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_strx("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this.jself, jr_str("getRootNode"));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_node;
+        ELSE
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_strx("\nUsing Existing Root Node"), this.jself, jr_str("getRootNode"));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_rootNode;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getRootNode_3__pTOO_rO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_addNewProperties_3__pOOO_rO*(l_document: Object; l_node: Object; l_nextPackagePropertiesHashMap: Object): Object, EXTENSIBLE;
+  VAR
+    l_propertyNameSet: Object;
+    l_propertyNameSetArray: JObjArray;
+    l_size: INTEGER;
+    l_nextPropertyName: Object;
+    l_propertyValue: Object;
+    l_valueNode: Object;
+    l_newPropertyNode: Object;
+    l_existingElementNodeTextNodeValue: Object;
+    l_index: INTEGER;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hU__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_strx("\nAdding Any New Properties: ")), jm_toString_0__h__cHashMap(l_nextPackagePropertiesHashMap)), jr_strx("\nto node: ")), jm_getNodeName_0__h__cNode(l_node))), this.jself, jr_str("addNewProperties"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_propertyNameSet := jm_keySet_0__h__cHashMap(l_nextPackagePropertiesHashMap);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_propertyNameSetArray := jm_toArray_0__h__cSet(l_propertyNameSet);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jr_alen(l_propertyNameSetArray);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_nextPropertyName := jcast_String(l_propertyNameSetArray.a[l_index]);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_propertyValue := jm_getNonNull_1__hT__cStringUtil(StringUtil__s_getInstance_0__h(), jcast_String(jm_get_1__hT__cHashMap(l_nextPackagePropertiesHashMap, l_nextPropertyName)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_valueNode := DomSearchHelper__s_getNodeNoThrow_2__hTU(l_nextPropertyName, jm_getChildNodes_0__h__cNode(l_node));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_valueNode # NIL) THEN
+                l_existingElementNodeTextNodeValue := DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_strx('\nIf property: \"'), l_nextPropertyName), jr_strx(" is the same as:\n")), jr_str("Node: ")), jr_strO(jm_getNodeName_0__h__cNode(l_node))), jr_str(" then: ")), l_propertyValue), jr_str("==")), l_existingElementNodeTextNodeValue), this.jself, jr_str("addNewProperties"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jm_compareTo_1__hT__cString(l_propertyValue, l_existingElementNodeTextNodeValue) # 0) THEN
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("At least one Property from NameSpaceRequest Package was different from Node"), this.jself, jr_str("addNewProperties"));
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jr_throw(Exception__new_1__hT(jr_str("Property Modifications Should Not Occur")));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("Adding a new Property: "), l_nextPropertyName), jr_str("=")), l_propertyValue), this.jself, jr_str("addNewProperties"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_newPropertyNode := ModDomHelper__s_createTextNode_3__hOTT(l_document, l_nextPropertyName, l_propertyValue);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_appendChild_1__hO__cNode(l_node, l_newPropertyNode);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_addNewProperties_3__pOOO_rO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_isElementValueTextNodeEqual_2__pOO_rZ*(l_nextPackagePropertiesHashMap: Object; l_node: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_propertyValue: Object;
+    l_valueNode: Object;
+    l_existingElementNodeTextNodeValue: Object;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_strx("\nComparing the value property in: "), jm_toString_0__h__cHashMap(l_nextPackagePropertiesHashMap)), jr_strx("\nto node child leaves of node: ")), jr_strO(jm_getNodeName_0__h__cNode(l_node))), this.jself, jr_str("isElementValueTextNodeEqual"));
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_propertyValue := jcast_String(jm_get_1__hT__cHashMap(l_nextPackagePropertiesHashMap, DomData__sget_VALUE()));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_valueNode := DomSearchHelper__s_getNodeNoThrow_2__hTU(DomData__sget_VALUE(), jm_getChildNodes_0__h__cNode(l_node));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF (l_valueNode # NIL) THEN
+            l_existingElementNodeTextNodeValue := DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF (jm_compareTo_1__hT__cString(l_propertyValue, l_existingElementNodeTextNodeValue) = 0) THEN
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Value Node is the same"), this.jself, jr_str("isElementValueTextNodeEqual"));
+                    IF jr_exc # NIL THEN RETURN FALSE END;
+                END;
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                RETURN TRUE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        ELSE
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isElementValueTextNodeEqual_2__pOO_rZ;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_isElementValueTextNodeUnique_2__pOO_rI*(l_nextPackagePropertiesHashMap: Object; l_elementNodeVector: Object): INTEGER, EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_existingElementNode: Object;
+    l_index: INTEGER;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_strx("\nComparing Properties of: "), jr_strI(jm_size_0__h__cBasicArrayList(l_elementNodeVector))), jr_str(" Nodes")), this.jself, jr_str("isElementValueTextNodeUnique"));
+            IF jr_exc # NIL THEN RETURN 0 END;
+        END;
+        IF jr_exc # NIL THEN RETURN 0 END;
+        l_size := jm_size_0__h__cBasicArrayList(l_elementNodeVector);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN 0 END;
+            l_existingElementNode := jcast_Node(jm_get_1__hI__cBasicArrayList(l_elementNodeVector, l_index));
+            IF jr_exc # NIL THEN RETURN 0 END;
+            IF NameSpaceRequestParams__u_isElementValueTextNodeEqual_2__hOO(this.jself, l_nextPackagePropertiesHashMap, l_existingElementNode) THEN
+                RETURN l_index;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN (-1);
+    RETURN 0;
+END m_isElementValueTextNodeUnique_2__pOO_rI;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_addChildren_3__pOOO_rO*(l_document: Object; l_rootNode: Object; l_nameSpaceRequestParam: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+    l_packageVector: Object;
+    l_size: INTEGER;
+    l_nextPackageName: Object;
+    l_nextPackagePropertiesHashMap: Object;
+    l_elementNodeVector: Object;
+    l_isElementValueTextNodeUniqueIndex: INTEGER;
+    l_nodeNameDuplicateNode: Object;
+    l_nextNode: Object;
+    l_index: INTEGER;
+BEGIN
+        l_node := l_rootNode;
+        l_packageVector := jm_getPackages_0__h__cNameSpaceRequestParam(l_nameSpaceRequestParam);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_packageVector);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 1;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_nextPackageName := jcast_String(jm_get_1__hI__cBasicArrayList(l_packageVector, l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hU__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_strx("\nTrying to Add Child to Node: ")), jm_getNodeName_0__h__cNode(l_node)), jr_strx("\nwith new PackageName: ")), l_nextPackageName)), this.jself, jr_str("addChildren"));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_nextPackagePropertiesHashMap := jm_getPackageProperties_1__hI__cNameSpaceRequestParam(l_nameSpaceRequestParam, l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_elementNodeVector := DomSearchHelper__s_getAllNodesNoThrow_2__hTU(l_nextPackageName, jm_getChildNodes_0__h__cNode(l_node));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_strx("\nDocument Contains "), jr_strI(jm_size_0__h__cBasicArrayList(l_elementNodeVector))), jr_str(" Node(s) With Same Name")), this.jself, jr_str("addChildren"));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_isElementValueTextNodeUniqueIndex := NameSpaceRequestParams__u_isElementValueTextNodeUnique_2__hOO(this.jself, l_nextPackagePropertiesHashMap, l_elementNodeVector);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF ((((jm_size_0__h__cBasicArrayList(l_elementNodeVector) = 0) OR (l_isElementValueTextNodeUniqueIndex = (-1)))) & (~jm_endsWith_1__hT__cString(l_nextPackageName, jgetf_BRACKET_CLOSE__cCommonSeps(CommonSeps__s_getInstance_0__h())))) THEN
+                l_nextNode := NameSpaceRequestParams__u_createPackageNode_3__hOTO(this.jself, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_appendChild_1__hO__cNode(l_node, l_nextNode);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_node := l_nextNode;
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_strx("\nAppended Package: "), jr_strO(jm_getNodeName_0__h__cNode(l_node))), this.jself, jr_str("addChildren"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_strx("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this.jself, jr_str("addChildren"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF jm_endsWith_1__hT__cString(l_nextPackageName, jgetf_BRACKET_CLOSE__cCommonSeps(CommonSeps__s_getInstance_0__h())) THEN
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Package is MultiNode: just append"), this.jself, jr_str("addChildren"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_nextNode := NameSpaceRequestParams__u_createPackageMultiNode_4__hOOTO(this.jself, l_document, l_nameSpaceRequestParam, l_nextPackageName, l_nextPackagePropertiesHashMap);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_appendChild_1__hO__cNode(l_node, l_nextNode);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_node := l_nextNode;
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_strx("\nAppended Multinode Element: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this.jself, jr_str("addChildren"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Value Node already exists: Now compare (properties to leaf nodes)"), this.jself, jr_str("addChildren"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_nodeNameDuplicateNode := jcast_Node(jm_get_1__hI__cBasicArrayList(l_elementNodeVector, l_isElementValueTextNodeUniqueIndex));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_node := NameSpaceRequestParams__u_addNewProperties_3__hOOO(this.jself, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_strx("\nDuplicate Node Found: Moving to next child ^"), this.jself, jr_str("addChildre"));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_document;
+    RETURN NIL;
+END m_addChildren_3__pOOO_rO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_addNameSpace_3__pTTO_rO*(l_key: Object; l_value: Object; l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_nameSpaceRequestParam: Object;
+    l_packageVector: Object;
+    l_size: INTEGER;
+    l_packageName: Object;
+    l_packagePropertiesHashMap: Object;
+    l_rootNode: Object;
+    l_index: INTEGER;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("NameSpace key: ")), l_key), jr_str(" Value: ")), l_value)), this.jself, jr_str("addNameSpace"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_nameSpaceRequestParam := NameSpaceRequestParam__new_2__hTT(l_key, l_value);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_packageVector := jm_getPackages_0__h__cNameSpaceRequestParam(l_nameSpaceRequestParam);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_packageVector);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_packageName := jcast_String(jm_get_1__hI__cBasicArrayList(l_packageVector, l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_packagePropertiesHashMap := jm_getPackageProperties_1__hI__cNameSpaceRequestParam(l_nameSpaceRequestParam, jm_indexOf_1__hT__cBasicArrayList(l_packageVector, l_packageName));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_rootNode := NameSpaceRequestParams__u_getRootNode_3__hTOO(this.jself, l_packageName, l_packagePropertiesHashMap, l_document);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_index < (l_size - 1)) THEN
+                RETURN NameSpaceRequestParams__u_addChildren_3__hOOO(this.jself, l_document, jcast_Node(l_rootNode), l_nameSpaceRequestParam);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_document;
+    RETURN NIL;
+END m_addNameSpace_3__pTTO_rO;
+PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_document: Object;
+    l_hashMap: Object;
+    l_keys: Object;
+    l_keyArray: JObjArray;
+    l_keySize: INTEGER;
+    l_key: Object;
+    l_anyType: Object;
+    l_className: Object;
+    l_values: JObjArray;
+    l_value: Object;
+    l_i: INTEGER;
+BEGIN
+        l_document := DomDocumentHelper__s_create_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_keys := jm_keySet_0__h__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_keyArray := jm_toArray_0__h__cSet(l_keys);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_keySize := jr_alen(l_keyArray);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("NameSpace Request Size: "), jr_strI(jm_size_0__h__cSet(l_keys))), this.jself, jr_str("toHashMap"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i := 0;
+        WHILE (l_i < l_keySize) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_key := jcast_String(l_keyArray.a[l_i]);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_anyType := jm_get_1__hT__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself), l_key);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_className := jcast_String(jm_getName_0__h__cClass(jr_classOf(l_anyType)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Request Param Class: "), l_className), this.jself, jr_str("toHashMap"));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_String(jm_get_1__hT__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself), l_key)) THEN
+                l_value := jcast_String(jm_get_1__hT__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself), l_key));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jm_indexOf_1__hT__cString(l_key, NameSpaceRequestParamData__sget_NAME()) < 0) THEN
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("Not NameSpace key: "), l_key), jr_str(" Value: ")), l_value), this.jself, jr_str("toHashMap()"));
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_put_2__hOO__cHashMap(l_hashMap, String__new_1__hT(l_key), String__new_1__hT(l_value));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    l_document := NameSpaceRequestParams__u_addNameSpace_3__hOOO(this.jself, String__new_1__hT(l_key), String__new_1__hT(l_value), l_document);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF jr_isArray(jm_get_1__hT__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself), l_key)) THEN
+                l_values := jr_toObjArray(jm_get_1__hT__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself), l_key));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jm_indexOf_1__hT__cString(l_key, NameSpaceRequestParamData__sget_NAME()) < 0) THEN
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("Not NameSpace key: "), l_key), jr_str(" Value: ")), l_values.a[0]), this.jself, jr_str("toHashMap()"));
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_put_2__hOO__cHashMap(l_hashMap, String__new_1__hT(l_key), String__new_1__hT(l_values.a[0]));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                    l_document := NameSpaceRequestParams__u_addNameSpace_3__hOOO(this.jself, String__new_1__hT(l_key), String__new_1__hT(l_values.a[0]), l_document);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_i := l_i + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("NameSpaceRequestParams: "), jm_toString_0__h__cMap(NameSpaceRequestParams__u_getMap_0__h(this.jself))), jr_strx("\ntoHashMap(): ")), jm_toString_0__h__cHashMap(l_hashMap)), jr_strx("\nDocument Created: ")), XmlDocumentHelper__s_toString_1__hO(l_document)), this.jself, jr_str("toHashMap()"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTO__cHashMap(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT(), l_document);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+

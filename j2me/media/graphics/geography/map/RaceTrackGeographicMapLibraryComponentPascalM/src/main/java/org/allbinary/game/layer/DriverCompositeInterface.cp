@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface DriverCompositeInterface*)
+(*jabstract DriverCompositeInterface m_getDriver_0__p_rO*)
+VAR
+  DriverCompositeInterface__sinit: BOOLEAN;
+PROCEDURE DriverCompositeInterface__clinit*();
+BEGIN
+    IF DriverCompositeInterface__sinit THEN RETURN END;
+    DriverCompositeInterface__sinit := TRUE;
+END DriverCompositeInterface__clinit;
+

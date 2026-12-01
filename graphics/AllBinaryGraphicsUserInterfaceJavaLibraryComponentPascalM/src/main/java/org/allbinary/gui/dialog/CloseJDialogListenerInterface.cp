@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.gui.dialog*)
+
+(*jinterface CloseJDialogListenerInterface*)
+(*jabstract CloseJDialogListenerInterface m_onClose_0__p_rV*)
+VAR
+  CloseJDialogListenerInterface__sinit: BOOLEAN;
+PROCEDURE CloseJDialogListenerInterface__clinit*();
+BEGIN
+    IF CloseJDialogListenerInterface__sinit THEN RETURN END;
+    CloseJDialogListenerInterface__sinit := TRUE;
+END CloseJDialogListenerInterface__clinit;
+

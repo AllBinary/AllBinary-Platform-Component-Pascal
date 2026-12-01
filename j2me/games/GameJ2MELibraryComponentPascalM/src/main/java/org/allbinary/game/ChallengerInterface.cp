@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game*)
+
+(*jinterface ChallengerInterface*)
+(*jabstract ChallengerInterface m_setWinner_1__pZ_rV*)
+VAR
+  ChallengerInterface__sinit: BOOLEAN;
+PROCEDURE ChallengerInterface__clinit*();
+BEGIN
+    IF ChallengerInterface__sinit THEN RETURN END;
+    ChallengerInterface__sinit := TRUE;
+END ChallengerInterface__clinit;
+

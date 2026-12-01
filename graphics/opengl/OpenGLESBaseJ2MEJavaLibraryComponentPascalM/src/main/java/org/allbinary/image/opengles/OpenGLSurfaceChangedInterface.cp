@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image.opengles*)
+
+(*jinterface OpenGLSurfaceChangedInterface*)
+(*jabstract OpenGLSurfaceChangedInterface m_set_1__pO_rV*)
+VAR
+  OpenGLSurfaceChangedInterface__sinit: BOOLEAN;
+PROCEDURE OpenGLSurfaceChangedInterface__clinit*();
+BEGIN
+    IF OpenGLSurfaceChangedInterface__sinit THEN RETURN END;
+    OpenGLSurfaceChangedInterface__sinit := TRUE;
+END OpenGLSurfaceChangedInterface__clinit;
+

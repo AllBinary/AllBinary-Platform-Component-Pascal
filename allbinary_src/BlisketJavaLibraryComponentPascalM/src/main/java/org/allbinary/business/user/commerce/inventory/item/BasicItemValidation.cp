@@ -1,0 +1,336 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item*)
+
+(*jclass BasicItemValidation extends Validation*)
+TYPE
+  BasicItemValidation* = POINTER TO BasicItemValidationDesc;
+  BasicItemValidationDesc* = EXTENSIBLE RECORD (ValidationDesc)
+    f_logUtil*: Object;
+    f_MAXWEIGHT*: INTEGER;
+    f_MAXPRICE*: INTEGER;
+    f_itemInterface*: Object;
+  END;
+VAR
+  BasicItemValidation__sinit: BOOLEAN;
+PROCEDURE BasicItemValidation__clinit*();
+BEGIN
+    IF BasicItemValidation__sinit THEN RETURN END;
+    BasicItemValidation__sinit := TRUE;
+    Validation__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicItemValidation__clinit;
+PROCEDURE BasicItemValidation__initFields*(this: BasicItemValidation);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAXWEIGHT := 14;
+    this.f_MAXPRICE := 14;
+END BasicItemValidation__initFields;
+PROCEDURE BasicItemValidation__init_1__pO*(this: BasicItemValidation; l_itemInterface: Object);
+BEGIN
+    Validation__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicItemValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_itemInterface := l_itemInterface;
+END BasicItemValidation__init_1__pO;
+PROCEDURE BasicItemValidation__new_1__pO*(l_itemInterface: Object): Object;
+  VAR this: BasicItemValidation;
+BEGIN
+    BasicItemValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicItemValidation__init_1__pO(this, l_itemInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicItemValidation__new_1__pO;
+PROCEDURE (VAR this: BasicItemValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_stringValidationUtil: Object;
+    l_e: Object;
+    jres_N71893: Object;
+    jexc_N71893: Object;
+    jtbrk_N71893: BOOLEAN;
+    jtcont_N71893: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71893();
+  BEGIN
+            IF (((jm_getId_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getId_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getId_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getId_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getId_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getNumber_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getNumber_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getNumber_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getNumber_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getNumber_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getWeight_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getWeight_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getWeight_0__h__cItemInterface(this.f_itemInterface)) > this.f_MAXWEIGHT)) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getWeight_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getWeight_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getEnabled_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getEnabled_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getEnabled_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getNewOrUsed_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getNewOrUsed_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getNewOrUsed_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getSummary_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getSummary_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getSummary_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getDescription_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getDescription_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getDescription_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXBLOB())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getKeywords_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getKeywords_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getKeywords_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getCategory_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getCategory_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getCategory_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getType_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getType_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getType_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getPrice_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (~jm_isValid_0__h__cMoney(jm_getPrice_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getCustoms_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getCustoms_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getCustoms_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getDownloads_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getDownloads_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getDownloads_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getGroups_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getGroups_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getGroups_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getOptions_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getOptions_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getOptions_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getPermissions_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getPermissions_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getPermissions_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getSpecials_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getSpecials_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getSpecials_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jretv := FALSE; jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := TRUE; jret := TRUE; RETURN;
+  END jtry_N71893;
+BEGIN
+        jtbrk_N71893 := FALSE; jtcont_N71893 := FALSE;
+        jtry_N71893(); jres_N71893 := jr_takeExc();
+        IF jres_N71893 # NIL THEN
+            jexc_N71893 := jr_excObj(jres_N71893);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71893) THEN
+                l_e := jexc_N71893;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate form"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N71893);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: BasicItemValidationDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_stringValidationUtil: Object;
+    l_e: Object;
+    jres_N75280: Object;
+    jexc_N75280: Object;
+    jtbrk_N75280: BOOLEAN;
+    jtcont_N75280: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N75280();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getId_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getId_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getId_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Id is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getId_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getId_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Id is invalid. Must be > 0.<br />"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getNumber_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getNumber_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getNumber_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Number of items is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getNumber_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getNumber_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Number of items value is not a valid number.<br />"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Number in baskets is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getInBaskets_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("In Baskets value is not a valid number.<br />"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getWeight_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getWeight_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getWeight_0__h__cItemInterface(this.f_itemInterface)) > this.f_MAXWEIGHT)) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Weight value is invalid. Must be < "), jr_strI(this.f_MAXWEIGHT)), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getWeight_0__h__cItemInterface(this.f_itemInterface) # NIL) & (~jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, jm_getWeight_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Weight value is not a valid number.<br />"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getEnabled_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getEnabled_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getEnabled_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("For Sale value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getNewOrUsed_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getNewOrUsed_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getNewOrUsed_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("New Or Used value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getSummary_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getSummary_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getSummary_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Summary value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getDescription_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getDescription_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getDescription_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXBLOB())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Description value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXBLOB())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getKeywords_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getKeywords_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getKeywords_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Keywords value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getCategory_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getCategory_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getCategory_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Category value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getType_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getType_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getType_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXSTRING())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Type value is invalid. Must be < "), jr_strI(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jm_getPrice_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (~jm_isValid_0__h__cMoney(jm_getPrice_0__h__cItemInterface(this.f_itemInterface)))) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Price value is invalid. Must be < "), jr_strI(this.f_MAXPRICE)), jr_str(" and > 0 in length.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getCustoms_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getCustoms_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getCustoms_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Custom items value is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getDownloads_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getDownloads_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getDownloads_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Downloadable item value is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getGroups_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getGroups_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getGroups_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Group item value is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getOptions_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getOptions_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getOptions_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Option item value is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getPermissions_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getPermissions_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getPermissions_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Permission item value is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (((jm_getSpecials_0__h__cItemInterface(this.f_itemInterface) = NIL) OR (jm_length_0__h__cString(jm_getSpecials_0__h__cItemInterface(this.f_itemInterface)) < 1)) OR (jm_length_0__h__cString(jm_getSpecials_0__h__cItemInterface(this.f_itemInterface)) > AbSqlData__sget_MAXNUM())) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_concat(jr_concat(jr_str("Special item value is invalid. Must be number < "), jr_strI(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N75280;
+BEGIN
+        jtbrk_N75280 := FALSE; jtcont_N75280 := FALSE;
+        jtry_N75280(); jres_N75280 := jr_takeExc();
+        IF jres_N75280 # NIL THEN
+            jexc_N75280 := jr_excObj(jres_N75280);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N75280) THEN
+                l_e := jexc_N75280;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_str("Error Validating Form");
+            ELSE
+                jr_throw(jres_N75280);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+PROCEDURE (VAR this: BasicItemValidationDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: BasicItemValidationDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+

@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.hud.event*)
+
+(*jclass GameNotificationEvent extends AllBinaryEventObject*)
+TYPE
+  GameNotificationEvent* = POINTER TO GameNotificationEventDesc;
+  GameNotificationEventDesc* = EXTENSIBLE RECORD (AllBinaryEventObjectDesc)
+    f_string*: Object;
+    f_seconds*: Object;
+    f_basicColor*: Object;
+    f_removeable*: Object;
+  END;
+VAR
+  GameNotificationEvent__sinit: BOOLEAN;
+PROCEDURE GameNotificationEvent__clinit*();
+BEGIN
+    IF GameNotificationEvent__sinit THEN RETURN END;
+    GameNotificationEvent__sinit := TRUE;
+    AllBinaryEventObject__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END GameNotificationEvent__clinit;
+PROCEDURE GameNotificationEvent__initFields*(this: GameNotificationEvent);
+BEGIN
+    this.f_string := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_basicColor := jgetf_BLACK__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameNotificationEvent__initFields;
+PROCEDURE GameNotificationEvent__init_5__pOTOOO*(this: GameNotificationEvent; l_anyType: Object; l_string: Object; l_seconds: Object; l_basicColor: Object; l_permanent: Object);
+BEGIN
+        AllBinaryEventObject__init_1__hO(this, l_anyType);
+        IF jr_exc # NIL THEN RETURN END;
+        GameNotificationEvent__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        GameNotificationEvent__u_setString_1__hT(this, l_string);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_seconds := l_seconds;
+        GameNotificationEvent__u_setBasicColorP_1__hO(this, l_basicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_removeable := l_permanent;
+END GameNotificationEvent__init_5__pOTOOO;
+PROCEDURE GameNotificationEvent__new_5__pOTOOO*(l_anyType: Object; l_string: Object; l_seconds: Object; l_basicColor: Object; l_permanent: Object): Object;
+  VAR this: GameNotificationEvent;
+BEGIN
+    GameNotificationEvent__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameNotificationEvent__init_5__pOTOOO(this, l_anyType, l_string, l_seconds, l_basicColor, l_permanent);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameNotificationEvent__new_5__pOTOOO;
+PROCEDURE (VAR this: GameNotificationEventDesc) m_getString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_string;
+    RETURN NIL;
+END m_getString_0__p_rT;
+PROCEDURE (VAR this: GameNotificationEventDesc) m_getSeconds_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_seconds;
+    RETURN NIL;
+END m_getSeconds_0__p_rO;
+PROCEDURE (VAR this: GameNotificationEventDesc) m_getBasicColorP_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_basicColor;
+    RETURN NIL;
+END m_getBasicColorP_0__p_rO;
+PROCEDURE (VAR this: GameNotificationEventDesc) m_getPermanent_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_removeable;
+    RETURN NIL;
+END m_getPermanent_0__p_rO;
+PROCEDURE (VAR this: GameNotificationEventDesc) m_setString_1__pT_rV*(l_string: Object), EXTENSIBLE;
+BEGIN
+        this.f_string := l_string;
+END m_setString_1__pT_rV;
+PROCEDURE (VAR this: GameNotificationEventDesc) m_setBasicColorP_1__pO_rV*(l_basicColor: Object), EXTENSIBLE;
+BEGIN
+        this.f_basicColor := l_basicColor;
+END m_setBasicColorP_1__pO_rV;
+

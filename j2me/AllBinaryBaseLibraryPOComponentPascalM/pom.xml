@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMComponentPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMComponentPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryComponentPascalM</module>
+        <module>../TempBaseJavaLibraryComponentPascalM</module>
+        
+        <module>../../allbinary_src/LogComponentPascalM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcComponentPascalM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryComponentPascalM</module>
+
+        <module>../ExceptionHTMLJavaLibraryComponentPascalM</module>
+        <module>../J2MEExceptionLibraryComponentPascalM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryComponentPascalM</module>
+        <module>../J2MEUtilJavaLibraryComponentPascalM</module>
+        <module>../J2MEColorJavaLibraryComponentPascalM</module>
+        <module>../EventJ2MELibraryComponentPascalM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryComponentPascalM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryComponentPascalM</module>-->
+        <module>../logging/LoggingNoneComponentPascalM</module>
+        <module>../logging/LoggingJ2MEAllComponentPascalM</module>
+        <module>../logging/LoggingJ2MEExceptionComponentPascalM</module>
+        <!--<module>../logging/LoggingAndroidAllComponentPascalM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionComponentPascalM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryComponentPascalM</module>
+        
+        <module>../lib/BaseMathLibraryComponentPascalM</module>
+        <module>../lib/BasicMathLibraryComponentPascalM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryComponentPascalM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryComponentPascalM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryComponentPascalM</module>
+        <module>../time/TimeJavaLibraryComponentPascalM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryComponentPascalM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryComponentPascalM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryComponentPascalM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryComponentPascalM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryComponentPascalM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOComponentPascalM</module>
+
+        <module>../lib/TrigBaseLibraryComponentPascalM</module>
+
+    </modules>
+
+</project>
+

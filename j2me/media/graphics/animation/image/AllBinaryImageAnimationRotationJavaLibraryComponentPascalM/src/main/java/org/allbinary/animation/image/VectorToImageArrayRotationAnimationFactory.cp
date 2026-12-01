@@ -1,0 +1,73 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.image*)
+
+(*jclass VectorToImageArrayRotationAnimationFactory extends BaseImageAnimationFactory*)
+TYPE
+  VectorToImageArrayRotationAnimationFactory* = POINTER TO VectorToImageArrayRotationAnimationFactoryDesc;
+  VectorToImageArrayRotationAnimationFactoryDesc* = EXTENSIBLE RECORD (BaseImageAnimationFactoryDesc)
+    f_imageArray*: JObjArray;
+    f_angleIncrement*: INTEGER;
+  END;
+VAR
+  VectorToImageArrayRotationAnimationFactory__sinit: BOOLEAN;
+PROCEDURE VectorToImageArrayRotationAnimationFactory__clinit*();
+BEGIN
+    IF VectorToImageArrayRotationAnimationFactory__sinit THEN RETURN END;
+    VectorToImageArrayRotationAnimationFactory__sinit := TRUE;
+    BaseImageAnimationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END VectorToImageArrayRotationAnimationFactory__clinit;
+PROCEDURE VectorToImageArrayRotationAnimationFactory__initFields*(this: VectorToImageArrayRotationAnimationFactory);
+BEGIN
+    this.f_imageArray := NullImage__sget_NULL_IMAGE_ARRAY();
+    IF jr_exc # NIL THEN RETURN END;
+END VectorToImageArrayRotationAnimationFactory__initFields;
+PROCEDURE VectorToImageArrayRotationAnimationFactory__init_3__pOOO*(this: VectorToImageArrayRotationAnimationFactory; l_vectorInfo: Object; l_basicColor: Object; l_animationBehaviorFactory: Object);
+BEGIN
+        BaseImageAnimationFactory__init_7__hOAIIIIIO(this, jm_getInstanceTranslate_3__hIIO__cAnimationFrameToImageUtil(AnimationFrameToImageUtil__s_getInstance_0__h(), jm_getWidth_0__h__cVectorInfo(l_vectorInfo), jm_getHeight_0__h__cVectorInfo(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hAI2OO(jm_getPoints_0__h__cVectorInfo(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0__h(), 0, 0, 0, 0, l_animationBehaviorFactory);
+        IF jr_exc # NIL THEN RETURN END;
+        VectorToImageArrayRotationAnimationFactory__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        VectorToImageArrayRotationAnimationFactory__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END VectorToImageArrayRotationAnimationFactory__init_3__pOOO;
+PROCEDURE VectorToImageArrayRotationAnimationFactory__new_3__pOOO*(l_vectorInfo: Object; l_basicColor: Object; l_animationBehaviorFactory: Object): Object;
+  VAR this: VectorToImageArrayRotationAnimationFactory;
+BEGIN
+    VectorToImageArrayRotationAnimationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    VectorToImageArrayRotationAnimationFactory__init_3__pOOO(this, l_vectorInfo, l_basicColor, l_animationBehaviorFactory);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END VectorToImageArrayRotationAnimationFactory__new_3__pOOO;
+PROCEDURE (VAR this: VectorToImageArrayRotationAnimationFactoryDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_angleFactory: Object;
+BEGIN
+        l_angleFactory := AngleFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_angleIncrement := jr_idiv(jgetf_TOTAL_ANGLE__cAngleFactory(l_angleFactory), jm_getGameControlFidelity_0__h__cGameConfigurationCentral(GameConfigurationCentral__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_imageArray := jm_generate_3__hOII__cImageToRotationImageArrayUtil(ImageToRotationImageArrayUtil__s_getInstance_0__h(), VectorToImageArrayRotationAnimationFactory__u_getImage_0__h(this.jself), VectorToImageArrayRotationAnimationFactory__u_getAngleIncrement_0__h(this.jself), jgetf_TOTAL_ANGLE__cAngleFactory(l_angleFactory));
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: VectorToImageArrayRotationAnimationFactoryDesc) m_getInstance_1__pI_rO*(l_instanceId: INTEGER): Object, EXTENSIBLE;
+BEGIN
+        IF ((jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0) OR (jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0)) THEN
+            RETURN AdjustedImageArrayRotationAnimation__new_6__hAOOIIIU(this.f_imageArray, AngleInfo__s_getInstance_1__hI(jr_i16(VectorToImageArrayRotationAnimationFactory__u_getAngleIncrement_0__h(this.jself))), jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+        ELSE
+            RETURN AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAOOIU(this.f_imageArray, AngleInfo__s_getInstance_1__hI(jr_i16(this.f_angleIncrement)), jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getInstance_1__pI_rO;
+PROCEDURE (VAR this: VectorToImageArrayRotationAnimationFactoryDesc) m_getAngleIncrement_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_angleIncrement;
+    RETURN 0;
+END m_getAngleIncrement_0__p_rI;
+PROCEDURE (VAR this: VectorToImageArrayRotationAnimationFactoryDesc) m_setInitialScale_1__pO_rV*(l_scaleProperties: Object), EXTENSIBLE;
+BEGIN
+END m_setInitialScale_1__pO_rV;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score*)
+
+(*jinterface HighScoresCanvasInputProcessorFactoryInterface*)
+(*jabstract HighScoresCanvasInputProcessorFactoryInterface m_getInstance_1__pO_rO*)
+VAR
+  HighScoresCanvasInputProcessorFactoryInterface__sinit: BOOLEAN;
+PROCEDURE HighScoresCanvasInputProcessorFactoryInterface__clinit*();
+BEGIN
+    IF HighScoresCanvasInputProcessorFactoryInterface__sinit THEN RETURN END;
+    HighScoresCanvasInputProcessorFactoryInterface__sinit := TRUE;
+END HighScoresCanvasInputProcessorFactoryInterface__clinit;
+

@@ -1,0 +1,155 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.admin.payment.gateways*)
+
+(*jclass PaymentGatewaysView extends HttpStoreComponentView implements DomNodeInterface*)
+TYPE
+  PaymentGatewaysView* = POINTER TO PaymentGatewaysViewDesc;
+  PaymentGatewaysViewDesc* = EXTENSIBLE RECORD (HttpStoreComponentViewDesc)
+    f_logUtil*: Object;
+    f_paymentGatewayVector*: Object;
+  END;
+VAR
+  PaymentGatewaysView__sinit: BOOLEAN;
+PROCEDURE PaymentGatewaysView__clinit*();
+BEGIN
+    IF PaymentGatewaysView__sinit THEN RETURN END;
+    PaymentGatewaysView__sinit := TRUE;
+    HttpStoreComponentView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PaymentGatewaysView__clinit;
+PROCEDURE PaymentGatewaysView__initFields*(this: PaymentGatewaysView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PaymentGatewaysView__initFields;
+PROCEDURE PaymentGatewaysView__init_2__pOO*(this: PaymentGatewaysView; l_transformInfoInterface: Object; l_gatewayVector: Object);
+BEGIN
+        HttpStoreComponentView__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        PaymentGatewaysView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_paymentGatewayVector := l_gatewayVector;
+END PaymentGatewaysView__init_2__pOO;
+PROCEDURE PaymentGatewaysView__new_2__pOO*(l_transformInfoInterface: Object; l_gatewayVector: Object): Object;
+  VAR this: PaymentGatewaysView;
+BEGIN
+    PaymentGatewaysView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PaymentGatewaysView__init_2__pOO(this, l_transformInfoInterface, l_gatewayVector);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PaymentGatewaysView__new_2__pOO;
+PROCEDURE (VAR this: PaymentGatewaysViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_storeName: Object;
+    l_paymentGatewaysNode: Object;
+    l_size: INTEGER;
+    l_paymentType: Object;
+    l_hashMap: Object;
+    l_paymentGatewayNode: Object;
+    l_index: INTEGER;
+    l_e: Object;
+    jres_N72963: Object;
+    jexc_N72963: Object;
+    jtbrk_N72963: BOOLEAN;
+    jtcont_N72963: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72963();
+  BEGIN
+            l_storeName := jm_getStoreName_0__h__cTransformInfoInterface(PaymentGatewaysView__u_getTransformInfoInterface_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN END;
+            l_paymentGatewaysNode := jm_createElement_1__hT__cDocument(l_document, PaymentGatewaysData__sget_NAME());
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jm_size_0__h__cBasicArrayList(this.f_paymentGatewayVector);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_paymentType := jcast_BasicPaymentType(jm_get_1__hI__cBasicArrayList(this.f_paymentGatewayVector, l_index));
+                IF jr_exc # NIL THEN RETURN END;
+                l_hashMap := jm_toHashMap_0__h__cBasicPaymentType(l_paymentType);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_put_2__hTT__cHashMap(l_hashMap, jgetf_DEFAULT__cEntryData(EntryData__s_getInstance_0__h()), jm_getName_0__h__cBasicPaymentType(jm_getBasicPaymentType_0__h__cPaymentType(jm_getDefault_1__hT__cPaymentTypeUtil(PaymentTypeUtil__s_getInstance_0__h(), l_storeName))));
+                IF jr_exc # NIL THEN RETURN END;
+                l_paymentGatewayNode := ModDomHelper__s_createNodeWithValueNodes_3__hOTO(l_document, jm_toString_0__h__cPaymentGatewayData(PaymentGatewayData__sget_NAME()), l_hashMap);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_appendChild_1__hO__cNode(l_paymentGatewaysNode, l_paymentGatewayNode);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_paymentGatewaysNode; jret := TRUE; RETURN;
+  END jtry_N72963;
+BEGIN
+        jtbrk_N72963 := FALSE; jtcont_N72963 := FALSE;
+        jtry_N72963(); jres_N72963 := jr_takeExc();
+        IF jres_N72963 # NIL THEN
+            jexc_N72963 := jr_excObj(jres_N72963);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72963) THEN
+                l_e := jexc_N72963;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N72963);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+PROCEDURE (VAR this: PaymentGatewaysViewDesc) m_addDomNodeInterfaces_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        PaymentGatewaysView__u_addDomNodeInterface_1__hO(this.jself, jcast_DomNodeInterface(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+END m_addDomNodeInterfaces_0__p_rV;
+PROCEDURE (VAR this: PaymentGatewaysViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_error: Object;
+    l_e: Object;
+    jres_N73825: Object;
+    jexc_N73825: Object;
+    jtbrk_N73825: BOOLEAN;
+    jtcont_N73825: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N73825();
+  BEGIN
+            PaymentGatewaysView__u_addDomNodeInterfaces_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := PaymentGatewaysView__super_view_0__h(this.jself); jret := TRUE; RETURN;
+  END jtry_N73825;
+BEGIN
+        jtbrk_N73825 := FALSE; jtcont_N73825 := FALSE;
+        jtry_N73825(); jres_N73825 := jr_takeExc();
+        IF jres_N73825 # NIL THEN
+            jexc_N73825 := jr_excObj(jres_N73825);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N73825) THEN
+                l_e := jexc_N73825;
+            l_error := jr_str("Failed to view payment gateways");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_error;
+            ELSE
+                jr_throw(jres_N73825);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_view_0__p_rT;
+

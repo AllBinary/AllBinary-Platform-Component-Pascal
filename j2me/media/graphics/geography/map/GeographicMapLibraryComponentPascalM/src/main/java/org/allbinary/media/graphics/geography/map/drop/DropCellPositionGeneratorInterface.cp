@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.drop*)
+
+(*jinterface DropCellPositionGeneratorInterface*)
+(*jabstract DropCellPositionGeneratorInterface m_getName_0__p_rT*)
+(*jabstract DropCellPositionGeneratorInterface m_update_2__pOO_rV*)
+(*jabstract DropCellPositionGeneratorInterface m_processTick_1__pO_rV*)
+(*jabstract DropCellPositionGeneratorInterface m_isDropAllowedAt_1__pO_rZ*)
+VAR
+  DropCellPositionGeneratorInterface__sinit: BOOLEAN;
+PROCEDURE DropCellPositionGeneratorInterface__clinit*();
+BEGIN
+    IF DropCellPositionGeneratorInterface__sinit THEN RETURN END;
+    DropCellPositionGeneratorInterface__sinit := TRUE;
+END DropCellPositionGeneratorInterface__clinit;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface AnimationInterfaceCompositeInterface*)
+(*jabstract AnimationInterfaceCompositeInterface m_getAnimationInterface_0__p_rO*)
+VAR
+  AnimationInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE AnimationInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF AnimationInterfaceCompositeInterface__sinit THEN RETURN END;
+    AnimationInterfaceCompositeInterface__sinit := TRUE;
+END AnimationInterfaceCompositeInterface__clinit;
+

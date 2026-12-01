@@ -1,0 +1,22 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.area*)
+
+(*jinterface AdvertisementAreaInterface*)
+(*jabstract AdvertisementAreaInterface m_getName_0__p_rT*)
+(*jabstract AdvertisementAreaInterface m_getStoreName_0__p_rT*)
+(*jabstract AdvertisementAreaInterface m_getDescription_0__p_rT*)
+(*jabstract AdvertisementAreaInterface m_getConstraints_0__p_rO*)
+(*jabstract AdvertisementAreaInterface m_getCampaign_0__p_rT*)
+(*jabstract AdvertisementAreaInterface m_setName_1__pT_rV*)
+(*jabstract AdvertisementAreaInterface m_setStoreName_1__pT_rV*)
+(*jabstract AdvertisementAreaInterface m_setDescription_1__pT_rV*)
+(*jabstract AdvertisementAreaInterface m_setConstraints_1__pO_rV*)
+(*jabstract AdvertisementAreaInterface m_setCampaign_1__pT_rV*)
+VAR
+  AdvertisementAreaInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementAreaInterface__clinit*();
+BEGIN
+    IF AdvertisementAreaInterface__sinit THEN RETURN END;
+    AdvertisementAreaInterface__sinit := TRUE;
+END AdvertisementAreaInterface__clinit;
+

@@ -1,0 +1,137 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.tax*)
+
+(*jclass TaxFactory extends Object*)
+TYPE
+  TaxFactory* = POINTER TO TaxFactoryDesc;
+  TaxFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_TAXATIONFILENAME*: Object;
+  END;
+VAR
+  TaxFactory__sinit: BOOLEAN;
+  TaxFactory__sv_instance*: Object;
+PROCEDURE TaxFactory__sget_instance*(): Object; BEGIN TaxFactory__clinit(); RETURN TaxFactory__sv_instance END TaxFactory__sget_instance;
+PROCEDURE TaxFactory__sset_instance*(v: Object): Object; BEGIN TaxFactory__clinit(); TaxFactory__sv_instance := v; RETURN v END TaxFactory__sset_instance;
+PROCEDURE TaxFactory__clinit*();
+BEGIN
+    IF TaxFactory__sinit THEN RETURN END;
+    TaxFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TaxFactory__sv_instance := TaxFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TaxFactory__clinit;
+PROCEDURE TaxFactory__initFields*(this: TaxFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TAXATIONFILENAME := jr_str("taxationMethod.xml");
+    IF jr_exc # NIL THEN RETURN END;
+END TaxFactory__initFields;
+PROCEDURE TaxFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    TaxFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TaxFactory__sget_instance();
+    RETURN NIL;
+END TaxFactory__s_getInstance_0__p;
+PROCEDURE TaxFactory__init_0__p*(this: TaxFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TaxFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TaxFactory__init_0__p;
+PROCEDURE TaxFactory__new_0__p*(): Object;
+  VAR this: TaxFactory;
+BEGIN
+    TaxFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TaxFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TaxFactory__new_0__p;
+PROCEDURE (VAR this: TaxFactoryDesc) m_getInstance_2__pOO_rO*(l_abeClientInformation: Object; l_storeFrontInterface: Object): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_abPath: Object;
+    l_transformInfoObjectConfigData: Object;
+    l_data: Object;
+    l_document: Object;
+    l_taxNameNodeList: Object;
+    l_node: Object;
+    l_nodeList: Object;
+    l_classNameNode: Object;
+    l_className: Object;
+    l_index: INTEGER;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, URLGLOBALS__s_getMainPath_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cStoreFrontInterface(l_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("generic"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("taxes"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_abPath := AbPath__new_2__hTT(jm_toString_0__h__cStringMaker(l_stringBuffer), TaxFactory__uget_TAXATIONFILENAME(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_transformInfoObjectConfigData := TransformInfoObjectConfigData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_data := jm_get_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cTransformInfoObjectConfigData(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION__cTransformInfoObjectConfigData(l_transformInfoObjectConfigData)), l_abPath);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_document := DomDocumentHelper__s_create_1__hT(l_data);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_taxNameNodeList := jm_getElementsByTagName_1__hT__cDocument(l_document, TaxData__sget_NAME());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < jm_getLength_0__h__cNodeList(l_taxNameNodeList)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_node := jm_item_1__hI__cNodeList(l_taxNameNodeList, l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_nodeList := jm_getChildNodes_0__h__cNode(l_node);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_nodeList # NIL) THEN
+                l_classNameNode := DomSearchHelper__s_getNode_2__hTO(DynamicObjectData__sget_NAME(), l_nodeList);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (l_classNameNode # NIL) THEN
+                    l_className := DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    RETURN jcast_TaxModuleInterface(jm_getInstance_2__hOT__cAbeFactory(AbeFactory__s_getInstance_0__h(), l_abeClientInformation, l_className));
+                ELSE
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAX__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Class Node Null"), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                        IF jr_exc # NIL THEN RETURN NIL END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAX__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Tax Name Node Node Children"), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_TaxModuleInterface(SimpleStateTaxModule__new_0__h());
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

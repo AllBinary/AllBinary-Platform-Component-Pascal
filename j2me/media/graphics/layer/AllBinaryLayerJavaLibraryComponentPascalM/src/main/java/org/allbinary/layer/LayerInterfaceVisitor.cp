@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface LayerInterfaceVisitor*)
+(*jabstract LayerInterfaceVisitor m_visit_1__pO_rV*)
+VAR
+  LayerInterfaceVisitor__sinit: BOOLEAN;
+PROCEDURE LayerInterfaceVisitor__clinit*();
+BEGIN
+    IF LayerInterfaceVisitor__sinit THEN RETURN END;
+    LayerInterfaceVisitor__sinit := TRUE;
+END LayerInterfaceVisitor__clinit;
+

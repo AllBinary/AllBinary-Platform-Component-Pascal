@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.licensing*)
+
+(*jclass LicenseStrings extends Object*)
+TYPE
+  LicenseStrings* = POINTER TO LicenseStringsDesc;
+  LicenseStringsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_LOCKED*: Object;
+  END;
+VAR
+  LicenseStrings__sinit: BOOLEAN;
+  LicenseStrings__sv_instance*: Object;
+PROCEDURE LicenseStrings__sget_instance*(): Object; BEGIN LicenseStrings__clinit(); RETURN LicenseStrings__sv_instance END LicenseStrings__sget_instance;
+PROCEDURE LicenseStrings__sset_instance*(v: Object): Object; BEGIN LicenseStrings__clinit(); LicenseStrings__sv_instance := v; RETURN v END LicenseStrings__sset_instance;
+PROCEDURE LicenseStrings__clinit*();
+BEGIN
+    IF LicenseStrings__sinit THEN RETURN END;
+    LicenseStrings__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LicenseStrings__sv_instance := LicenseStrings__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LicenseStrings__clinit;
+PROCEDURE LicenseStrings__initFields*(this: LicenseStrings);
+BEGIN
+    this.f_LOCKED := jr_str("Demo Locked Feature");
+    IF jr_exc # NIL THEN RETURN END;
+END LicenseStrings__initFields;
+PROCEDURE LicenseStrings__init_0__p*(this: LicenseStrings);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LicenseStrings__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LicenseStrings__init_0__p;
+PROCEDURE LicenseStrings__new_0__p*(): Object;
+  VAR this: LicenseStrings;
+BEGIN
+    LicenseStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LicenseStrings__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LicenseStrings__new_0__p;
+PROCEDURE LicenseStrings__s_getInstance_0__p*(): Object;
+BEGIN
+    LicenseStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LicenseStrings__sget_instance();
+    RETURN NIL;
+END LicenseStrings__s_getInstance_0__p;
+

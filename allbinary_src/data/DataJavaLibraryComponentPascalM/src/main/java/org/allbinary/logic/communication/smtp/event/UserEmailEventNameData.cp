@@ -1,0 +1,208 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.event*)
+
+(*jclass UserEmailEventNameData extends Object*)
+TYPE
+  UserEmailEventNameData* = POINTER TO UserEmailEventNameDataDesc;
+  UserEmailEventNameDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_eventNameId*: INTEGER;
+    f_eventHandlerName*: Object;
+  END;
+VAR
+  UserEmailEventNameData__sinit: BOOLEAN;
+  UserEmailEventNameData__sv_userNameEvenNameHashMap*: Object;
+  UserEmailEventNameData__sv_nextId*: INTEGER;
+  UserEmailEventNameData__sv_INSTALLER*: Object;
+  UserEmailEventNameData__sv_EXCEPTION*: Object;
+  UserEmailEventNameData__sv_LOGGEDEXCEPTION*: Object;
+  UserEmailEventNameData__sv_ERROR*: Object;
+  UserEmailEventNameData__sv_OUTOFMEMORY*: Object;
+  UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES*: Object;
+  UserEmailEventNameData__sv_STOREERROROCCURRED*: Object;
+  UserEmailEventNameData__sv_STOREOUTOFMEMORY*: Object;
+  UserEmailEventNameData__sv_STORECREATED*: Object;
+  UserEmailEventNameData__sv_STOREOPENED*: Object;
+  UserEmailEventNameData__sv_STORECLOSED*: Object;
+  UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES*: Object;
+  UserEmailEventNameData__sv_PRODUCTISOUT*: Object;
+  UserEmailEventNameData__sv_PRODUCTISAVAILABLE*: Object;
+  UserEmailEventNameData__sv_PRODUCTISOLD*: Object;
+  UserEmailEventNameData__sv_PRODUCTISONSALE*: Object;
+  UserEmailEventNameData__sv_PRODUCTSALEISOVER*: Object;
+  UserEmailEventNameData__sv_ORDERPREPROCESSING*: Object;
+  UserEmailEventNameData__sv_ORDERPROCESSING*: Object;
+  UserEmailEventNameData__sv_ORDERCANCELLED*: Object;
+  UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED*: Object;
+  UserEmailEventNameData__sv_ORDERSHIPPED*: Object;
+  UserEmailEventNameData__sv_QUOTEREQUEST*: Object;
+  UserEmailEventNameData__sv_NEWPASSWORD*: Object;
+PROCEDURE UserEmailEventNameData__sget_userNameEvenNameHashMap*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_userNameEvenNameHashMap END UserEmailEventNameData__sget_userNameEvenNameHashMap;
+PROCEDURE UserEmailEventNameData__sset_userNameEvenNameHashMap*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_userNameEvenNameHashMap := v; RETURN v END UserEmailEventNameData__sset_userNameEvenNameHashMap;
+PROCEDURE UserEmailEventNameData__sget_nextId*(): INTEGER; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_nextId END UserEmailEventNameData__sget_nextId;
+PROCEDURE UserEmailEventNameData__sset_nextId*(v: INTEGER): INTEGER; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_nextId := v; RETURN v END UserEmailEventNameData__sset_nextId;
+PROCEDURE UserEmailEventNameData__sget_INSTALLER*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_INSTALLER END UserEmailEventNameData__sget_INSTALLER;
+PROCEDURE UserEmailEventNameData__sset_INSTALLER*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_INSTALLER := v; RETURN v END UserEmailEventNameData__sset_INSTALLER;
+PROCEDURE UserEmailEventNameData__sget_EXCEPTION*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_EXCEPTION END UserEmailEventNameData__sget_EXCEPTION;
+PROCEDURE UserEmailEventNameData__sset_EXCEPTION*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_EXCEPTION := v; RETURN v END UserEmailEventNameData__sset_EXCEPTION;
+PROCEDURE UserEmailEventNameData__sget_LOGGEDEXCEPTION*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_LOGGEDEXCEPTION END UserEmailEventNameData__sget_LOGGEDEXCEPTION;
+PROCEDURE UserEmailEventNameData__sset_LOGGEDEXCEPTION*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_LOGGEDEXCEPTION := v; RETURN v END UserEmailEventNameData__sset_LOGGEDEXCEPTION;
+PROCEDURE UserEmailEventNameData__sget_ERROR*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ERROR END UserEmailEventNameData__sget_ERROR;
+PROCEDURE UserEmailEventNameData__sset_ERROR*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ERROR := v; RETURN v END UserEmailEventNameData__sset_ERROR;
+PROCEDURE UserEmailEventNameData__sget_OUTOFMEMORY*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_OUTOFMEMORY END UserEmailEventNameData__sget_OUTOFMEMORY;
+PROCEDURE UserEmailEventNameData__sset_OUTOFMEMORY*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_OUTOFMEMORY := v; RETURN v END UserEmailEventNameData__sset_OUTOFMEMORY;
+PROCEDURE UserEmailEventNameData__sget_ADMINGENERATINGSTATICPAGES*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES END UserEmailEventNameData__sget_ADMINGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES := v; RETURN v END UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData__sget_STOREERROROCCURRED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_STOREERROROCCURRED END UserEmailEventNameData__sget_STOREERROROCCURRED;
+PROCEDURE UserEmailEventNameData__sset_STOREERROROCCURRED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_STOREERROROCCURRED := v; RETURN v END UserEmailEventNameData__sset_STOREERROROCCURRED;
+PROCEDURE UserEmailEventNameData__sget_STOREOUTOFMEMORY*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_STOREOUTOFMEMORY END UserEmailEventNameData__sget_STOREOUTOFMEMORY;
+PROCEDURE UserEmailEventNameData__sset_STOREOUTOFMEMORY*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_STOREOUTOFMEMORY := v; RETURN v END UserEmailEventNameData__sset_STOREOUTOFMEMORY;
+PROCEDURE UserEmailEventNameData__sget_STORECREATED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_STORECREATED END UserEmailEventNameData__sget_STORECREATED;
+PROCEDURE UserEmailEventNameData__sset_STORECREATED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_STORECREATED := v; RETURN v END UserEmailEventNameData__sset_STORECREATED;
+PROCEDURE UserEmailEventNameData__sget_STOREOPENED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_STOREOPENED END UserEmailEventNameData__sget_STOREOPENED;
+PROCEDURE UserEmailEventNameData__sset_STOREOPENED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_STOREOPENED := v; RETURN v END UserEmailEventNameData__sset_STOREOPENED;
+PROCEDURE UserEmailEventNameData__sget_STORECLOSED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_STORECLOSED END UserEmailEventNameData__sget_STORECLOSED;
+PROCEDURE UserEmailEventNameData__sset_STORECLOSED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_STORECLOSED := v; RETURN v END UserEmailEventNameData__sset_STORECLOSED;
+PROCEDURE UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES END UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES := v; RETURN v END UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData__sget_PRODUCTISOUT*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_PRODUCTISOUT END UserEmailEventNameData__sget_PRODUCTISOUT;
+PROCEDURE UserEmailEventNameData__sset_PRODUCTISOUT*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_PRODUCTISOUT := v; RETURN v END UserEmailEventNameData__sset_PRODUCTISOUT;
+PROCEDURE UserEmailEventNameData__sget_PRODUCTISAVAILABLE*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_PRODUCTISAVAILABLE END UserEmailEventNameData__sget_PRODUCTISAVAILABLE;
+PROCEDURE UserEmailEventNameData__sset_PRODUCTISAVAILABLE*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_PRODUCTISAVAILABLE := v; RETURN v END UserEmailEventNameData__sset_PRODUCTISAVAILABLE;
+PROCEDURE UserEmailEventNameData__sget_PRODUCTISOLD*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_PRODUCTISOLD END UserEmailEventNameData__sget_PRODUCTISOLD;
+PROCEDURE UserEmailEventNameData__sset_PRODUCTISOLD*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_PRODUCTISOLD := v; RETURN v END UserEmailEventNameData__sset_PRODUCTISOLD;
+PROCEDURE UserEmailEventNameData__sget_PRODUCTISONSALE*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_PRODUCTISONSALE END UserEmailEventNameData__sget_PRODUCTISONSALE;
+PROCEDURE UserEmailEventNameData__sset_PRODUCTISONSALE*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_PRODUCTISONSALE := v; RETURN v END UserEmailEventNameData__sset_PRODUCTISONSALE;
+PROCEDURE UserEmailEventNameData__sget_PRODUCTSALEISOVER*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_PRODUCTSALEISOVER END UserEmailEventNameData__sget_PRODUCTSALEISOVER;
+PROCEDURE UserEmailEventNameData__sset_PRODUCTSALEISOVER*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_PRODUCTSALEISOVER := v; RETURN v END UserEmailEventNameData__sset_PRODUCTSALEISOVER;
+PROCEDURE UserEmailEventNameData__sget_ORDERPREPROCESSING*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ORDERPREPROCESSING END UserEmailEventNameData__sget_ORDERPREPROCESSING;
+PROCEDURE UserEmailEventNameData__sset_ORDERPREPROCESSING*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ORDERPREPROCESSING := v; RETURN v END UserEmailEventNameData__sset_ORDERPREPROCESSING;
+PROCEDURE UserEmailEventNameData__sget_ORDERPROCESSING*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ORDERPROCESSING END UserEmailEventNameData__sget_ORDERPROCESSING;
+PROCEDURE UserEmailEventNameData__sset_ORDERPROCESSING*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ORDERPROCESSING := v; RETURN v END UserEmailEventNameData__sset_ORDERPROCESSING;
+PROCEDURE UserEmailEventNameData__sget_ORDERCANCELLED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ORDERCANCELLED END UserEmailEventNameData__sget_ORDERCANCELLED;
+PROCEDURE UserEmailEventNameData__sset_ORDERCANCELLED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ORDERCANCELLED := v; RETURN v END UserEmailEventNameData__sset_ORDERCANCELLED;
+PROCEDURE UserEmailEventNameData__sget_ORDERPARTIALLYSHIPPED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED END UserEmailEventNameData__sget_ORDERPARTIALLYSHIPPED;
+PROCEDURE UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED := v; RETURN v END UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED;
+PROCEDURE UserEmailEventNameData__sget_ORDERSHIPPED*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_ORDERSHIPPED END UserEmailEventNameData__sget_ORDERSHIPPED;
+PROCEDURE UserEmailEventNameData__sset_ORDERSHIPPED*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_ORDERSHIPPED := v; RETURN v END UserEmailEventNameData__sset_ORDERSHIPPED;
+PROCEDURE UserEmailEventNameData__sget_QUOTEREQUEST*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_QUOTEREQUEST END UserEmailEventNameData__sget_QUOTEREQUEST;
+PROCEDURE UserEmailEventNameData__sset_QUOTEREQUEST*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_QUOTEREQUEST := v; RETURN v END UserEmailEventNameData__sset_QUOTEREQUEST;
+PROCEDURE UserEmailEventNameData__sget_NEWPASSWORD*(): Object; BEGIN UserEmailEventNameData__clinit(); RETURN UserEmailEventNameData__sv_NEWPASSWORD END UserEmailEventNameData__sget_NEWPASSWORD;
+PROCEDURE UserEmailEventNameData__sset_NEWPASSWORD*(v: Object): Object; BEGIN UserEmailEventNameData__clinit(); UserEmailEventNameData__sv_NEWPASSWORD := v; RETURN v END UserEmailEventNameData__sset_NEWPASSWORD;
+PROCEDURE UserEmailEventNameData__clinit*();
+BEGIN
+    IF UserEmailEventNameData__sinit THEN RETURN END;
+    UserEmailEventNameData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_userNameEvenNameHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_nextId := 0;
+    UserEmailEventNameData__sv_INSTALLER := UserEmailEventNameData__new_1__hT(jr_str("Installer"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_EXCEPTION := UserEmailEventNameData__new_1__hT(jr_str("Exception"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_LOGGEDEXCEPTION := UserEmailEventNameData__new_1__hT(jr_str("Logged Exception"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ERROR := UserEmailEventNameData__new_1__hT(jr_str("Error"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_OUTOFMEMORY := UserEmailEventNameData__new_1__hT(jr_str("Out Of Memory Error"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES := UserEmailEventNameData__new_1__hT(jr_str("Admin Generating Static Pages"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_STOREERROROCCURRED := UserEmailEventNameData__new_1__hT(jr_str("Store Error Occurred"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_STOREOUTOFMEMORY := UserEmailEventNameData__new_1__hT(jr_str("Store Out Of Memory Error"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_STORECREATED := UserEmailEventNameData__new_1__hT(jr_str("Store Created"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_STOREOPENED := UserEmailEventNameData__new_1__hT(jr_str("Store Opened"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_STORECLOSED := UserEmailEventNameData__new_1__hT(jr_str("Store Closed"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES := UserEmailEventNameData__new_1__hT(jr_str("Store Generating Static Pages"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_PRODUCTISOUT := UserEmailEventNameData__new_1__hT(jr_str("Product Is Out"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_PRODUCTISAVAILABLE := UserEmailEventNameData__new_1__hT(jr_str("Product Is Available"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_PRODUCTISOLD := UserEmailEventNameData__new_1__hT(jr_str("Product Is Old"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_PRODUCTISONSALE := UserEmailEventNameData__new_1__hT(jr_str("Product Is On Sale"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_PRODUCTSALEISOVER := UserEmailEventNameData__new_1__hT(jr_str("Product Sale Is Over"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ORDERPREPROCESSING := UserEmailEventNameData__new_1__hT(OrderHistoryData__sget_PREPROCESSING());
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ORDERPROCESSING := UserEmailEventNameData__new_1__hT(OrderHistoryData__sget_PROCESSING());
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ORDERCANCELLED := UserEmailEventNameData__new_1__hT(OrderHistoryData__sget_CANCELLED());
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED := UserEmailEventNameData__new_1__hT(OrderHistoryData__sget_PARTIALLYSHIPPED());
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_ORDERSHIPPED := UserEmailEventNameData__new_1__hT(OrderHistoryData__sget_SHIPPED());
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_QUOTEREQUEST := UserEmailEventNameData__new_1__hT(jr_str("Quote Request"));
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__sv_NEWPASSWORD := UserEmailEventNameData__new_1__hT(jr_str("New Password"));
+    IF jr_exc # NIL THEN RETURN END;
+END UserEmailEventNameData__clinit;
+PROCEDURE UserEmailEventNameData__initFields*(this: UserEmailEventNameData);
+BEGIN
+END UserEmailEventNameData__initFields;
+PROCEDURE UserEmailEventNameData__init_1__pT*(this: UserEmailEventNameData; l_eventHandlerName: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventNameData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_eventHandlerName := l_eventHandlerName;
+        UserEmailEventNameData__u_initNextId_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTO__cHashMap(UserEmailEventNameData__sget_userNameEvenNameHashMap(), this.f_eventHandlerName, this);
+        IF jr_exc # NIL THEN RETURN END;
+END UserEmailEventNameData__init_1__pT;
+PROCEDURE UserEmailEventNameData__new_1__pT*(l_eventHandlerName: Object): Object;
+  VAR this: UserEmailEventNameData;
+BEGIN
+    UserEmailEventNameData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserEmailEventNameData__init_1__pT(this, l_eventHandlerName);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserEmailEventNameData__new_1__pT;
+PROCEDURE (VAR this: UserEmailEventNameDataDesc) m_initNextId_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_eventNameId := UserEmailEventNameData__sget_nextId();
+        IF jr_exc # NIL THEN RETURN END;
+        jr_setget(UserEmailEventNameData__sget_nextId(), UserEmailEventNameData__sget_nextId() + 1);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initNextId_0__p_rV;
+PROCEDURE (VAR this: UserEmailEventNameDataDesc) m_isEvent_1__pT_rZ*(l_userEmailEventNameString: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_containsKey_1__hT__cHashMap(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString);
+    RETURN FALSE;
+END m_isEvent_1__pT_rZ;
+PROCEDURE UserEmailEventNameData__s_getInstance_1__pT*(l_userEmailEventNameString: Object): Object;
+  VAR
+    l_userEmailEventNameData: Object;
+BEGIN
+    UserEmailEventNameData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_userEmailEventNameData := jcast_UserEmailEventNameData(jm_get_1__hT__cHashMap(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_userEmailEventNameData = NIL) THEN
+            jr_throw(Exception__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            RETURN l_userEmailEventNameData;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END UserEmailEventNameData__s_getInstance_1__pT;
+PROCEDURE (VAR this: UserEmailEventNameDataDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_eventHandlerName;
+    RETURN NIL;
+END m_toString_0__p_rT;
+

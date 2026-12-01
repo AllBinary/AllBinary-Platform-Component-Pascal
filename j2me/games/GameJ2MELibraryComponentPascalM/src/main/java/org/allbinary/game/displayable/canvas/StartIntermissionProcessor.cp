@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jclass StartIntermissionProcessor extends Processor*)
+TYPE
+  StartIntermissionProcessor* = POINTER TO StartIntermissionProcessorDesc;
+  StartIntermissionProcessorDesc* = EXTENSIBLE RECORD (ProcessorDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_gameCanvas*: Object;
+    f_WAIT*: LONGINT;
+  END;
+VAR
+  StartIntermissionProcessor__sinit: BOOLEAN;
+PROCEDURE StartIntermissionProcessor__clinit*();
+BEGIN
+    IF StartIntermissionProcessor__sinit THEN RETURN END;
+    StartIntermissionProcessor__sinit := TRUE;
+    Processor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StartIntermissionProcessor__clinit;
+PROCEDURE StartIntermissionProcessor__initFields*(this: StartIntermissionProcessor);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WAIT := 5000;
+END StartIntermissionProcessor__initFields;
+PROCEDURE StartIntermissionProcessor__init_1__pO*(this: StartIntermissionProcessor; l_gameCanvas: Object);
+BEGIN
+    Processor__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StartIntermissionProcessor__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_gameCanvas := l_gameCanvas;
+END StartIntermissionProcessor__init_1__pO;
+PROCEDURE StartIntermissionProcessor__new_1__pO*(l_gameCanvas: Object): Object;
+  VAR this: StartIntermissionProcessor;
+BEGIN
+    StartIntermissionProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StartIntermissionProcessor__init_1__pO(this, l_gameCanvas);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StartIntermissionProcessor__new_1__pO;
+PROCEDURE (VAR this: StartIntermissionProcessorDesc) m_process_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        IF jm_isElapsedTNT_1__hJ__cTimeDelayHelper(jm_getTimeDelayHelper_0__h__cIntermissionInterface(jm_getStartIntermissionInterface_0__h__cAllBinaryGameCanvas(this.f_gameCanvas)), this.f_WAIT) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Intermission End"), this.jself, jgetf_PROCESS__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setEnabled_1__hZ__cIntermissionInterface(jm_getStartIntermissionInterface_0__h__cAllBinaryGameCanvas(this.f_gameCanvas), FALSE);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_0__p_rV;
+

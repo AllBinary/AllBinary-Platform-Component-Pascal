@@ -1,0 +1,171 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.resources*)
+
+(*jclass GameGraphicsResourceUtil extends Object*)
+TYPE
+  GameGraphicsResourceUtil* = POINTER TO GameGraphicsResourceUtilDesc;
+  GameGraphicsResourceUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_SPRITE*: Object;
+    f_QUARTER*: Object;
+    f_name*: Object;
+  END;
+VAR
+  GameGraphicsResourceUtil__sinit: BOOLEAN;
+  GameGraphicsResourceUtil__sv_instance*: Object;
+PROCEDURE GameGraphicsResourceUtil__sget_instance*(): Object; BEGIN GameGraphicsResourceUtil__clinit(); RETURN GameGraphicsResourceUtil__sv_instance END GameGraphicsResourceUtil__sget_instance;
+PROCEDURE GameGraphicsResourceUtil__sset_instance*(v: Object): Object; BEGIN GameGraphicsResourceUtil__clinit(); GameGraphicsResourceUtil__sv_instance := v; RETURN v END GameGraphicsResourceUtil__sset_instance;
+PROCEDURE GameGraphicsResourceUtil__clinit*();
+BEGIN
+    IF GameGraphicsResourceUtil__sinit THEN RETURN END;
+    GameGraphicsResourceUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameGraphicsResourceUtil__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameGraphicsResourceUtil__clinit;
+PROCEDURE GameGraphicsResourceUtil__initFields*(this: GameGraphicsResourceUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SPRITE := jr_str("_sprite");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_QUARTER := jr_str("_quarter");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_name := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameGraphicsResourceUtil__initFields;
+PROCEDURE GameGraphicsResourceUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    GameGraphicsResourceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (GameGraphicsResourceUtil__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(GameGraphicsResourceUtil__sget_instance(), GameGraphicsResourceUtil__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameGraphicsResourceUtil(GameGraphicsResourceUtil__sget_instance());
+    RETURN NIL;
+END GameGraphicsResourceUtil__s_getInstance_0__p;
+PROCEDURE GameGraphicsResourceUtil__init_0__p*(this: GameGraphicsResourceUtil);
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N69345: Object;
+    jexc_N69345: Object;
+    jtbrk_N69345: BOOLEAN;
+    jtcont_N69345: BOOLEAN;
+  PROCEDURE jtry_N69345();
+  BEGIN
+            this.f_name := GameGraphicsResourceUtil__u_getString_0__h(this);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N69345;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameGraphicsResourceUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N69345 := FALSE; jtcont_N69345 := FALSE;
+        jtry_N69345(); jres_N69345 := jr_takeExc();
+        IF jres_N69345 # NIL THEN
+            jexc_N69345 := jr_excObj(jres_N69345);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N69345) THEN
+                l_e := jexc_N69345;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N69345);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END GameGraphicsResourceUtil__init_0__p;
+PROCEDURE GameGraphicsResourceUtil__new_0__p*(): Object;
+  VAR this: GameGraphicsResourceUtil;
+BEGIN
+    GameGraphicsResourceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameGraphicsResourceUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameGraphicsResourceUtil__new_0__p;
+PROCEDURE (VAR this: GameGraphicsResourceUtilDesc) m_getString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_graphicsFeatureFactory: Object;
+    l_graphicsFeature: Object;
+    l_features: Object;
+BEGIN
+        l_graphicsFeatureFactory := GraphicsFeatureFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_graphicsFeature := jgetf_NONE__cGraphicsFeatureFactory(l_graphicsFeatureFactory);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_features := Features__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isFeature_1__hO__cFeatures(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+            l_graphicsFeature := jgetf_IMAGE_TO_ARRAY_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF jm_isFeature_1__hO__cFeatures(l_features, jgetf_SPRITE_FULL_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+            l_graphicsFeature := jgetf_SPRITE_FULL_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF jm_isFeature_1__hO__cFeatures(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+            l_graphicsFeature := jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF jm_isFeature_1__hO__cFeatures(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+            l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY__cGraphicsFeatureFactory(l_graphicsFeatureFactory);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameGraphicsResourceUtil__u_getStringForFeature_1__hO(this.jself, l_graphicsFeature);
+    RETURN NIL;
+END m_getString_0__p_rT;
+PROCEDURE (VAR this: GameGraphicsResourceUtilDesc) m_getStringForFeature_1__pO_rT*(l_graphicsFeature: Object): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_graphicsFeatureFactory: Object;
+    l_features: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_graphicsFeatureFactory := GraphicsFeatureFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_features := Features__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isFeature_1__hO__cFeatures(l_features, jgetf_VECTOR_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+        ELSIF jm_isFeature_1__hO__cFeatures(l_features, jgetf_IMAGE_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+            IF ((l_graphicsFeature = jgetf_IMAGE_TO_ARRAY_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) OR (l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY__cGraphicsFeatureFactory(l_graphicsFeatureFactory))) THEN
+            ELSIF (l_graphicsFeature = jgetf_SPRITE_FULL_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_SPRITE);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF (l_graphicsFeature = jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS__cGraphicsFeatureFactory(l_graphicsFeatureFactory)) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_QUARTER);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_SPRITE);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(Exception__new_1__hT(jr_str("None/Unknown Sub Image Resource Type Specified")));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSIF jm_isAnyThreed_0__h__cOpenGLFeatureUtil(OpenGLFeatureUtil__s_getInstance_0__h()) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_OBJ_MODEL__cCanvasStrings(CanvasStrings__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            jr_throw(Exception__new_1__hT(jr_str("None/Unknown Main Image Resource Type Specified")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_getStringForFeature_1__pO_rT;
+PROCEDURE (VAR this: GameGraphicsResourceUtilDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+

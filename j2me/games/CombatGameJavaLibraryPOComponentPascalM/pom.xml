@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMComponentPascal</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMComponentPascal</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryComponentPascalM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryComponentPascalM</module>
+
+        <module>../../../physics/MovementJavaLibraryComponentPascalM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryComponentPascalM</module>
+        <module>../../games/PickupGameJavaLibraryComponentPascalM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryComponentPascalM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryComponentPascalM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryComponentPascalM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryComponentPascalM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryComponentPascalM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryComponentPascalM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryComponentPascalM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryComponentPascalM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryComponentPascalM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryComponentPascalM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryComponentPascalM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryComponentPascalM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryComponentPascalM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryComponentPascalM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryComponentPascalM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryComponentPascalM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryComponentPascalM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryComponentPascalM</module>
+        <module>../../games/CollisionLibraryComponentPascalM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryComponentPascalM</module>
+
+        <module>../../games/PickupLayerJavaLibraryComponentPascalM</module>
+
+        <module>../../games/DamageGameJavaLibraryComponentPascalM</module>
+        <module>../../games/DropJavaLibraryComponentPascalM</module>
+        <module>../../games/WeaponLayerJavaLibraryComponentPascalM</module>
+
+        <module>../../games/CombatGameJavaLibraryComponentPascalM</module>
+        <module>../../games/LifeJavaLibraryComponentPascalM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryComponentPascalM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryComponentPascalM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryComponentPascalM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryComponentPascalM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryComponentPascalM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryComponentPascalM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryComponentPascalM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackComponentPascalP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workcomponentpascal/j2me/games/strategy/rts/RTSGameJavaLibraryComponentPascalP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryComponentPascalP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryComponentPascalM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryComponentPascalM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryComponentPascalM</module>
+
+        <module>../../input/TrackingEventJavaLibraryComponentPascalM</module>
+        <module>../../../game/behavior/BehaviorLibraryComponentPascalP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryComponentPascalP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryComponentPascalM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryComponentPascalM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryComponentPascalM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryComponentPascalM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

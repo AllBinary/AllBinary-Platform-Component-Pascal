@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.audio*)
+
+(*jinterface SoundsFactoryInterface*)
+(*jabstract SoundsFactoryInterface m_init_0__p_rV*)
+(*jabstract SoundsFactoryInterface m_getSoundInterfaceArray_0__p_rAO*)
+(*jabstract SoundsFactoryInterface m_setInitialized_1__pZ_rV*)
+(*jabstract SoundsFactoryInterface m_isInitialized_0__p_rZ*)
+VAR
+  SoundsFactoryInterface__sinit: BOOLEAN;
+PROCEDURE SoundsFactoryInterface__clinit*();
+BEGIN
+    IF SoundsFactoryInterface__sinit THEN RETURN END;
+    SoundsFactoryInterface__sinit := TRUE;
+END SoundsFactoryInterface__clinit;
+

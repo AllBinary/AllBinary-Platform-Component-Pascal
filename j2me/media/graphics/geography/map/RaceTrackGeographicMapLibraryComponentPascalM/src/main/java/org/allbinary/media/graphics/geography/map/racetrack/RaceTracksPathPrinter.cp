@@ -1,0 +1,75 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jclass RaceTracksPathPrinter extends Object*)
+TYPE
+  RaceTracksPathPrinter* = POINTER TO RaceTracksPathPrinterDesc;
+  RaceTracksPathPrinterDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  RaceTracksPathPrinter__sinit: BOOLEAN;
+PROCEDURE RaceTracksPathPrinter__clinit*();
+BEGIN
+    IF RaceTracksPathPrinter__sinit THEN RETURN END;
+    RaceTracksPathPrinter__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END RaceTracksPathPrinter__clinit;
+PROCEDURE RaceTracksPathPrinter__initFields*(this: RaceTracksPathPrinter);
+BEGIN
+END RaceTracksPathPrinter__initFields;
+PROCEDURE RaceTracksPathPrinter__init_0__p*(this: RaceTracksPathPrinter);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    RaceTracksPathPrinter__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END RaceTracksPathPrinter__init_0__p;
+PROCEDURE RaceTracksPathPrinter__new_0__p*(): Object;
+  VAR this: RaceTracksPathPrinter;
+BEGIN
+    RaceTracksPathPrinter__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RaceTracksPathPrinter__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RaceTracksPathPrinter__new_0__p;
+PROCEDURE (VAR this: RaceTracksPathPrinterDesc) m_printPath_1__pO_rV*(l_list: Object), EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_anyType: Object;
+    l_index: INTEGER;
+BEGIN
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_anyType := jm_get_1__hI__cBasicArrayList(l_list, l_index);
+            IF jr_exc # NIL THEN RETURN END;
+            PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("pathList.add(cellPositionFactory.getInstance")), jm_toString_0__h__cObject(l_anyType)), jr_str(");"))), this.jself, jr_str("printPath"));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_printPath_1__pO_rV;
+PROCEDURE (VAR this: RaceTracksPathPrinterDesc) m_printPaths_1__pO_rV*(l_list: Object), EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            jm_println_1__hT__cPrintStream(System__sget_out(), jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str(" Path ")), l_index), jgetf_COLON_SEP__cCommonLabels(CommonLabels__s_getInstance_0__h()))));
+            IF jr_exc # NIL THEN RETURN END;
+            RaceTracksPathPrinter__u_printPath_1__hO(this.jself, jcast_BasicArrayList(jm_get_1__hI__cBasicArrayList(l_list, l_index)));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_printPaths_1__pO_rV;
+

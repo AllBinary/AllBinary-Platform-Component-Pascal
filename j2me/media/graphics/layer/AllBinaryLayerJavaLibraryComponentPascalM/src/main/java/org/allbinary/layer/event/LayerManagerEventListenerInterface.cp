@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer.event*)
+
+(*jinterface LayerManagerEventListenerInterface extends EventListenerInterface*)
+(*jabstract LayerManagerEventListenerInterface m_onCreateLayerManagerEvent_1__pO_rV*)
+(*jabstract LayerManagerEventListenerInterface m_onDeleteLayerManagerEvent_1__pO_rV*)
+VAR
+  LayerManagerEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE LayerManagerEventListenerInterface__clinit*();
+BEGIN
+    IF LayerManagerEventListenerInterface__sinit THEN RETURN END;
+    LayerManagerEventListenerInterface__sinit := TRUE;
+END LayerManagerEventListenerInterface__clinit;
+

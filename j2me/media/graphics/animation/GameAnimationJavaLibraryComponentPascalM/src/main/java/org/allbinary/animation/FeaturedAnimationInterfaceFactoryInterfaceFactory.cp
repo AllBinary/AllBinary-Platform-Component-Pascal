@@ -1,0 +1,235 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jclass FeaturedAnimationInterfaceFactoryInterfaceFactory extends FeaturedResourceFactory*)
+TYPE
+  FeaturedAnimationInterfaceFactoryInterfaceFactory* = POINTER TO FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc;
+  FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc* = EXTENSIBLE RECORD (FeaturedResourceFactoryDesc)
+  END;
+VAR
+  FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit: BOOLEAN;
+  FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE*: Object;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE*(): Object; BEGIN FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); RETURN FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE END FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE*(v: Object): Object; BEGIN FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE := v; RETURN v END FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit*();
+BEGIN
+    IF FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit THEN RETURN END;
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit := TRUE;
+    FeaturedResourceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE := FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields*(this: FeaturedAnimationInterfaceFactoryInterfaceFactory);
+BEGIN
+END FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__init_0__p*(this: FeaturedAnimationInterfaceFactoryInterfaceFactory);
+BEGIN
+    FeaturedResourceFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END FeaturedAnimationInterfaceFactoryInterfaceFactory__init_0__p;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0__p*(): Object;
+  VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactory;
+BEGIN
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0__p;
+PROCEDURE FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE();
+    RETURN NIL;
+END FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m_getRectangle_1__pT_rO*(l_resource: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getRectangleXY_3__hTII(this.jself, l_resource, 0, 0);
+    RETURN NIL;
+END m_getRectangle_1__pT_rO;
+PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m_getRectangleXY_3__pTII_rO*(l_resource: Object; l_x: INTEGER; l_y: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_pointFactory: Object;
+    l_list: Object;
+    l_scale: INTEGER;
+    l_size: INTEGER;
+    l_featureInterface: Object;
+    l_rectangle: Object;
+    l_index: INTEGER;
+BEGIN
+        l_pointFactory := PointFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_list := FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getList_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_scale := jm_intValue_0__h__cInteger(jm_getValue_0__h__cGameConfiguration(jgetf_SCALE__cGameConfigurationCentral(GameConfigurationCentral__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getList_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_featureInterface := jcast_FeatureResourceAnimationInterfaceFactoryInterface(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_isFeature_0__h__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface) THEN
+                l_rectangle := jm_getRectangle_1__hT__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface, l_resource);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (l_rectangle # RectangleFactory__sget_SINGLETON()) THEN
+                    RETURN Rectangle__new_3__hOII(jm_createXY_2__hII__cPointFactory(l_pointFactory, l_x, l_y), (jr_ishr(((jm_getWidth_0__h__cRectangle(l_rectangle) * l_scale)), 1)), (jr_ishr(((jm_getHeight_0__h__cRectangle(l_rectangle) * l_scale)), 1)));
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("No rectangle available for current feature selection or Resource: ")), l_resource))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getRectangleXY_3__pTII_rO;
+PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m_getProcedural_1__pT_rO*(l_resource: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_ProceduralAnimationInterfaceFactoryInterface(FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getBasicAnimationInterfaceFactoryInstance_1__hT(this.jself, l_resource));
+    RETURN NIL;
+END m_getProcedural_1__pT_rO;
+PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m_get_1__pT_rO*(l_resource: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_AnimationInterfaceFactoryInterface(FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getBasicAnimationInterfaceFactoryInstance_1__hT(this.jself, l_resource));
+    RETURN NIL;
+END m_get_1__pT_rO;
+PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m_getBasicAnimationInterfaceFactoryInstance_1__pT_rO*(l_resource: Object): Object, EXTENSIBLE;
+  VAR
+    l_list: Object;
+    l_resourceTypeAvailableList: Object;
+    l_size: INTEGER;
+    l_featureInterface: Object;
+    l_animationInterfaceFactoryInterface: Object;
+    l_index: INTEGER;
+    l_stringBuffer: Object;
+    l_result: Object;
+    l_NO_ANIMATION_AVAILABLE_FROM: Object;
+    l_FOR_FACTORIES: Object;
+    l_FOR_RESOURCE: Object;
+    l_HAS_KEY: Object;
+    l_RESOURCES_LABEL: Object;
+    l_size2: INTEGER;
+BEGIN
+        l_list := FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getList_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_resourceTypeAvailableList := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(FeaturedAnimationInterfaceFactoryInterfaceFactory__u_getList_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        
+        
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_featureInterface := jcast_FeatureResourceAnimationInterfaceFactoryInterface(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_isFeature_0__h__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface) THEN
+                jm_add_1__hO__cBasicArrayList(l_resourceTypeAvailableList, l_featureInterface);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_animationInterfaceFactoryInterface := jm_getBasicAnimationInterfaceFactoryInstance_1__hT__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface, l_resource);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (l_animationInterfaceFactoryInterface # NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()) THEN
+                    RETURN l_animationInterfaceFactoryInterface;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (jm_size_0__h__cBasicArrayList(l_resourceTypeAvailableList) > 0) THEN
+            l_NO_ANIMATION_AVAILABLE_FROM := jr_str("No animation available from: ");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_FOR_FACTORIES := jr_str(" factories: ");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_FOR_RESOURCE := jr_str(" for Resource: ");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_HAS_KEY := jr_str(" has: ");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_RESOURCES_LABEL := jr_str(" resources ");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_NO_ANIMATION_AVAILABLE_FROM);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, jm_size_0__h__cBasicArrayList(l_resourceTypeAvailableList));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_FORWARD_SLASH__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendint_1__hI__cStringMaker(l_stringBuffer, l_size);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_FOR_FACTORIES);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_size2 := jm_size_0__h__cBasicArrayList(l_resourceTypeAvailableList);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := 0;
+            WHILE (l_index < l_size2) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cObject(jm_get_1__hI__cBasicArrayList(l_resourceTypeAvailableList, l_index)));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_FOR_RESOURCE);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_resource);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_NEW_LINE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_featureInterface := jcast_FeatureResourceAnimationInterfaceFactoryInterface(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jm_isFeature_0__h__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface) THEN
+                    jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_featureInterface));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_append_1__hT__cStringMaker(l_stringBuffer, l_HAS_KEY);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_appendint_1__hI__cStringMaker(l_stringBuffer, jm_size_0__h__cABHashtable(jm_getHashtable_0__h__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface)));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                    jm_append_1__hT__cStringMaker(l_stringBuffer, l_RESOURCES_LABEL);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_featureInterface := jcast_FeatureResourceAnimationInterfaceFactoryInterface(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cFeatureResourceAnimationInterfaceFactoryInterface(l_featureInterface));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_result := jm_toString_0__h__cStringMaker(l_stringBuffer);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("No feature resource type available for Resource: ")), l_resource), jr_str(" Resource Factories Available: ")), l_result))));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getBasicAnimationInterfaceFactoryInstance_1__pT_rO;
+

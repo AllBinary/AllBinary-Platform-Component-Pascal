@@ -1,0 +1,127 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass GameKeyFactory extends Object*)
+TYPE
+  GameKeyFactory* = POINTER TO GameKeyFactoryDesc;
+  GameKeyFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NONE*: Object;
+    f_UP*: Object;
+    f_DOWN*: Object;
+    f_LEFT*: Object;
+    f_RIGHT*: Object;
+    f_KEY_POUND*: Object;
+    f_KEY_STAR*: Object;
+    f_KEY_NUM0*: Object;
+    f_KEY_NUM1*: Object;
+    f_KEY_NUM2*: Object;
+    f_KEY_NUM3*: Object;
+    f_KEY_NUM4*: Object;
+    f_KEY_NUM5*: Object;
+    f_KEY_NUM6*: Object;
+    f_KEY_NUM7*: Object;
+    f_KEY_NUM8*: Object;
+    f_KEY_NUM9*: Object;
+    f_GAME_A*: Object;
+    f_GAME_B*: Object;
+    f_GAME_C*: Object;
+    f_GAME_D*: Object;
+    f_FIRE*: Object;
+    f_LEVEL_DOWN*: Object;
+    f_LEVEL_UP*: Object;
+  END;
+VAR
+  GameKeyFactory__sinit: BOOLEAN;
+  GameKeyFactory__sv_instance*: Object;
+PROCEDURE GameKeyFactory__sget_instance*(): Object; BEGIN GameKeyFactory__clinit(); RETURN GameKeyFactory__sv_instance END GameKeyFactory__sget_instance;
+PROCEDURE GameKeyFactory__sset_instance*(v: Object): Object; BEGIN GameKeyFactory__clinit(); GameKeyFactory__sv_instance := v; RETURN v END GameKeyFactory__sset_instance;
+PROCEDURE GameKeyFactory__clinit*();
+BEGIN
+    IF GameKeyFactory__sinit THEN RETURN END;
+    GameKeyFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameKeyFactory__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameKeyFactory__clinit;
+PROCEDURE GameKeyFactory__initFields*(this: GameKeyFactory);
+BEGIN
+    this.f_NONE := GameKey__new_2__hIT((jgetf_MAX__cInputFactory(InputFactory__s_getInstance_0__h()) - 1), jr_str("None"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UP := GameKey__new_2__hIT(Canvas__sget_UP(), jgetf_UP__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DOWN := GameKey__new_2__hIT(Canvas__sget_DOWN(), jgetf_DOWN__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LEFT := GameKey__new_2__hIT(Canvas__sget_LEFT(), jgetf_LEFT__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_RIGHT := GameKey__new_2__hIT(Canvas__sget_RIGHT(), jgetf_RIGHT__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_POUND := GameKey__new_2__hIT(Canvas__sget_KEY_POUND(), jr_str("POUND"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_STAR := GameKey__new_2__hIT(Canvas__sget_KEY_STAR(), jr_str("STAR"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM0 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM0(), jgetf_ZERO__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM1 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM1(), jgetf_ONE__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM2 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM2(), jgetf_TWO__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM3 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM3(), jgetf_THREE__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM4 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM4(), jgetf_FOUR__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM5 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM5(), jgetf_FIVE__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM6 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM6(), jgetf_SIX__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM7 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM7(), jgetf_SEVEN__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM8 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM8(), jgetf_EIGHT__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_KEY_NUM9 := GameKey__new_2__hIT(Canvas__sget_KEY_NUM9(), jgetf_NINE__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_A := GameKey__new_2__hIT(Canvas__sget_GAME_A(), jr_str("Game A"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_B := GameKey__new_2__hIT(Canvas__sget_GAME_B(), jr_str("Game B"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_C := GameKey__new_2__hIT(Canvas__sget_GAME_C(), jr_str("Game C"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_GAME_D := GameKey__new_2__hIT(Canvas__sget_GAME_D(), jr_str("Game D"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FIRE := GameKey__new_2__hIT(Canvas__sget_FIRE(), jgetf_FIRE__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LEVEL_DOWN := GameKey__new_2__hUT((Canvas__sget_KEY_NUM9() + 1), jr_str("Cheat Level Up"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LEVEL_UP := GameKey__new_2__hUT((Canvas__sget_KEY_NUM9() + 2), jr_str("Cheat Level Down"));
+    IF jr_exc # NIL THEN RETURN END;
+END GameKeyFactory__initFields;
+PROCEDURE GameKeyFactory__init_0__p*(this: GameKeyFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameKeyFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameKeyFactory__init_0__p;
+PROCEDURE GameKeyFactory__new_0__p*(): Object;
+  VAR this: GameKeyFactory;
+BEGIN
+    GameKeyFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameKeyFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameKeyFactory__new_0__p;
+PROCEDURE GameKeyFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    GameKeyFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (GameKeyFactory__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(GameKeyFactory__sget_instance(), GameKeyFactory__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameKeyFactory(GameKeyFactory__sget_instance());
+    RETURN NIL;
+END GameKeyFactory__s_getInstance_0__p;
+

@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.event*)
+
+(*jclass GameFeatureEventHandler extends BasicEventHandler*)
+TYPE
+  GameFeatureEventHandler* = POINTER TO GameFeatureEventHandlerDesc;
+  GameFeatureEventHandlerDesc* = EXTENSIBLE RECORD (BasicEventHandlerDesc)
+  END;
+VAR
+  GameFeatureEventHandler__sinit: BOOLEAN;
+  GameFeatureEventHandler__sv_gameKeyEventHandler*: Object;
+PROCEDURE GameFeatureEventHandler__sget_gameKeyEventHandler*(): Object; BEGIN GameFeatureEventHandler__clinit(); RETURN GameFeatureEventHandler__sv_gameKeyEventHandler END GameFeatureEventHandler__sget_gameKeyEventHandler;
+PROCEDURE GameFeatureEventHandler__sset_gameKeyEventHandler*(v: Object): Object; BEGIN GameFeatureEventHandler__clinit(); GameFeatureEventHandler__sv_gameKeyEventHandler := v; RETURN v END GameFeatureEventHandler__sset_gameKeyEventHandler;
+PROCEDURE GameFeatureEventHandler__clinit*();
+BEGIN
+    IF GameFeatureEventHandler__sinit THEN RETURN END;
+    GameFeatureEventHandler__sinit := TRUE;
+    BasicEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameFeatureEventHandler__sv_gameKeyEventHandler := GameFeatureEventHandler__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureEventHandler__clinit;
+PROCEDURE GameFeatureEventHandler__initFields*(this: GameFeatureEventHandler);
+BEGIN
+END GameFeatureEventHandler__initFields;
+PROCEDURE GameFeatureEventHandler__init_0__p*(this: GameFeatureEventHandler);
+BEGIN
+    BasicEventHandler__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameFeatureEventHandler__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureEventHandler__init_0__p;
+PROCEDURE GameFeatureEventHandler__new_0__p*(): Object;
+  VAR this: GameFeatureEventHandler;
+BEGIN
+    GameFeatureEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameFeatureEventHandler__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameFeatureEventHandler__new_0__p;
+PROCEDURE GameFeatureEventHandler__s_getInstance_0__p*(): Object;
+BEGIN
+    GameFeatureEventHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameFeatureEventHandler__sget_gameKeyEventHandler();
+    RETURN NIL;
+END GameFeatureEventHandler__s_getInstance_0__p;
+PROCEDURE (VAR this: GameFeatureEventHandlerDesc) m_process_2__pOO_rV*(l_eventObject: Object; l_eventListenerInterface: Object), EXTENSIBLE;
+  VAR
+    l_gameFeatureListenerInterface: Object;
+BEGIN
+        l_gameFeatureListenerInterface := (jcast_GameFeatureListenerInterface(l_eventListenerInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_onGameFeatureChange_1__hO__cGameFeatureListenerInterface(l_gameFeatureListenerInterface, jcast_GameFeatureEvent(l_eventObject));
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_2__pOO_rV;
+

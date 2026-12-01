@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass CategoryHelperFactory extends Object implements TagHelperFactoryInterface*)
+TYPE
+  CategoryHelperFactory* = POINTER TO CategoryHelperFactoryDesc;
+  CategoryHelperFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  CategoryHelperFactory__sinit: BOOLEAN;
+  CategoryHelperFactory__sv_CLASSNAME*: Object;
+  CategoryHelperFactory__sv_FACTORYNAME*: Object;
+PROCEDURE CategoryHelperFactory__sget_CLASSNAME*(): Object; BEGIN CategoryHelperFactory__clinit(); RETURN CategoryHelperFactory__sv_CLASSNAME END CategoryHelperFactory__sget_CLASSNAME;
+PROCEDURE CategoryHelperFactory__sset_CLASSNAME*(v: Object): Object; BEGIN CategoryHelperFactory__clinit(); CategoryHelperFactory__sv_CLASSNAME := v; RETURN v END CategoryHelperFactory__sset_CLASSNAME;
+PROCEDURE CategoryHelperFactory__sget_FACTORYNAME*(): Object; BEGIN CategoryHelperFactory__clinit(); RETURN CategoryHelperFactory__sv_FACTORYNAME END CategoryHelperFactory__sget_FACTORYNAME;
+PROCEDURE CategoryHelperFactory__sset_FACTORYNAME*(v: Object): Object; BEGIN CategoryHelperFactory__clinit(); CategoryHelperFactory__sv_FACTORYNAME := v; RETURN v END CategoryHelperFactory__sset_FACTORYNAME;
+PROCEDURE CategoryHelperFactory__clinit*();
+BEGIN
+    IF CategoryHelperFactory__sinit THEN RETURN END;
+    CategoryHelperFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryHelperFactory__sv_CLASSNAME := jr_str("admin.taghelpers.CategoryHelper");
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryHelperFactory__sv_FACTORYNAME := jr_str("CategoryHelperFactory");
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryHelperFactory__clinit;
+PROCEDURE CategoryHelperFactory__initFields*(this: CategoryHelperFactory);
+BEGIN
+END CategoryHelperFactory__initFields;
+PROCEDURE CategoryHelperFactory__init_0__p*(this: CategoryHelperFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryHelperFactory__init_0__p;
+PROCEDURE CategoryHelperFactory__new_0__p*(): Object;
+  VAR this: CategoryHelperFactory;
+BEGIN
+    CategoryHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CategoryHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CategoryHelperFactory__new_0__p;
+PROCEDURE (VAR this: CategoryHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN HelperFactory__s_getInstance_4__hTTOO(CategoryHelperFactory__uget_FACTORYNAME(this.jself), CategoryHelperFactory__uget_CLASSNAME(this.jself), l_hashMap, l_pageContext);
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

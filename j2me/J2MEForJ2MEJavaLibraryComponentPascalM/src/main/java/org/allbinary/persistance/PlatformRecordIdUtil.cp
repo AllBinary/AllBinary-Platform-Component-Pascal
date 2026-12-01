@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.persistance*)
+
+(*jclass PlatformRecordIdUtil extends Object*)
+TYPE
+  PlatformRecordIdUtil* = POINTER TO PlatformRecordIdUtilDesc;
+  PlatformRecordIdUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_PLATFORM_SHORT_NAME*: Object;
+  END;
+VAR
+  PlatformRecordIdUtil__sinit: BOOLEAN;
+  PlatformRecordIdUtil__sv_instance*: Object;
+PROCEDURE PlatformRecordIdUtil__sget_instance*(): Object; BEGIN PlatformRecordIdUtil__clinit(); RETURN PlatformRecordIdUtil__sv_instance END PlatformRecordIdUtil__sget_instance;
+PROCEDURE PlatformRecordIdUtil__sset_instance*(v: Object): Object; BEGIN PlatformRecordIdUtil__clinit(); PlatformRecordIdUtil__sv_instance := v; RETURN v END PlatformRecordIdUtil__sset_instance;
+PROCEDURE PlatformRecordIdUtil__clinit*();
+BEGIN
+    IF PlatformRecordIdUtil__sinit THEN RETURN END;
+    PlatformRecordIdUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    PlatformRecordIdUtil__sv_instance := PlatformRecordIdUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PlatformRecordIdUtil__clinit;
+PROCEDURE PlatformRecordIdUtil__initFields*(this: PlatformRecordIdUtil);
+BEGIN
+    this.f_PLATFORM_SHORT_NAME := jr_str("JME");
+    IF jr_exc # NIL THEN RETURN END;
+END PlatformRecordIdUtil__initFields;
+PROCEDURE PlatformRecordIdUtil__init_0__p*(this: PlatformRecordIdUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PlatformRecordIdUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PlatformRecordIdUtil__init_0__p;
+PROCEDURE PlatformRecordIdUtil__new_0__p*(): Object;
+  VAR this: PlatformRecordIdUtil;
+BEGIN
+    PlatformRecordIdUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PlatformRecordIdUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PlatformRecordIdUtil__new_0__p;
+PROCEDURE PlatformRecordIdUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    PlatformRecordIdUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN PlatformRecordIdUtil__sget_instance();
+    RETURN NIL;
+END PlatformRecordIdUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: PlatformRecordIdUtilDesc) m_getRecordId_2__pOT_rT*(l_abeClientInformation: Object; l_baseRecordId: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jm_toShortString_0__h__cAbeClientInformationInterface(l_abeClientInformation)), jgetf_UNDERSCORE__cCommonSeps(CommonSeps__s_getInstance_0__h())), this.f_PLATFORM_SHORT_NAME), l_baseRecordId));
+    RETURN NIL;
+END m_getRecordId_2__pOT_rT;
+

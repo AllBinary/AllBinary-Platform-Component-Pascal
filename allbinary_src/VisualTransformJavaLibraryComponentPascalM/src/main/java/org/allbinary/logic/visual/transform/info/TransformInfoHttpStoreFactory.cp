@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoHttpStoreFactory extends Object implements TransformInfoFactoryInterface*)
+TYPE
+  TransformInfoHttpStoreFactory* = POINTER TO TransformInfoHttpStoreFactoryDesc;
+  TransformInfoHttpStoreFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TransformInfoHttpStoreFactory__sinit: BOOLEAN;
+  TransformInfoHttpStoreFactory__sv_instance*: Object;
+PROCEDURE TransformInfoHttpStoreFactory__sget_instance*(): Object; BEGIN TransformInfoHttpStoreFactory__clinit(); RETURN TransformInfoHttpStoreFactory__sv_instance END TransformInfoHttpStoreFactory__sget_instance;
+PROCEDURE TransformInfoHttpStoreFactory__sset_instance*(v: Object): Object; BEGIN TransformInfoHttpStoreFactory__clinit(); TransformInfoHttpStoreFactory__sv_instance := v; RETURN v END TransformInfoHttpStoreFactory__sset_instance;
+PROCEDURE TransformInfoHttpStoreFactory__clinit*();
+BEGIN
+    IF TransformInfoHttpStoreFactory__sinit THEN RETURN END;
+    TransformInfoHttpStoreFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoHttpStoreFactory__sv_instance := TransformInfoHttpStoreFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttpStoreFactory__clinit;
+PROCEDURE TransformInfoHttpStoreFactory__initFields*(this: TransformInfoHttpStoreFactory);
+BEGIN
+END TransformInfoHttpStoreFactory__initFields;
+PROCEDURE TransformInfoHttpStoreFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformInfoHttpStoreFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformInfoHttpStoreFactory__sget_instance();
+    RETURN NIL;
+END TransformInfoHttpStoreFactory__s_getInstance_0__p;
+PROCEDURE TransformInfoHttpStoreFactory__init_0__p*(this: TransformInfoHttpStoreFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoHttpStoreFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttpStoreFactory__init_0__p;
+PROCEDURE TransformInfoHttpStoreFactory__new_0__p*(): Object;
+  VAR this: TransformInfoHttpStoreFactory;
+BEGIN
+    TransformInfoHttpStoreFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttpStoreFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttpStoreFactory__new_0__p;
+PROCEDURE (VAR this: TransformInfoHttpStoreFactoryDesc) m_getInstance_3__pOOO_rO*(l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN TransformInfoHttpStore__new_3__hOOO(l_databaseHashMap, l_propertiesHashMap, l_pageContext);
+    RETURN NIL;
+END m_getInstance_3__pOOO_rO;
+

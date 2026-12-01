@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.contraints*)
+
+(*jinterface MinMaxDoubleConstraintInterface*)
+(*jabstract MinMaxDoubleConstraintInterface m_getMax_0__p_rD*)
+(*jabstract MinMaxDoubleConstraintInterface m_getMin_0__p_rD*)
+(*jabstract MinMaxDoubleConstraintInterface m_setMax_1__pD_rV*)
+(*jabstract MinMaxDoubleConstraintInterface m_setMin_1__pD_rV*)
+VAR
+  MinMaxDoubleConstraintInterface__sinit: BOOLEAN;
+PROCEDURE MinMaxDoubleConstraintInterface__clinit*();
+BEGIN
+    IF MinMaxDoubleConstraintInterface__sinit THEN RETURN END;
+    MinMaxDoubleConstraintInterface__sinit := TRUE;
+END MinMaxDoubleConstraintInterface__clinit;
+

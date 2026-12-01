@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score*)
+
+(*jinterface HighScoresHelperBaseInterface extends HighScoresResultsListener*)
+(*jabstract HighScoresHelperBaseInterface m_setSelectedHighScores_1__pO_rV*)
+(*jabstract HighScoresHelperBaseInterface m_getHighScoresArray_0__p_rAO*)
+(*jabstract HighScoresHelperBaseInterface m_getSelectedHighScores_0__p_rO*)
+VAR
+  HighScoresHelperBaseInterface__sinit: BOOLEAN;
+PROCEDURE HighScoresHelperBaseInterface__clinit*();
+BEGIN
+    IF HighScoresHelperBaseInterface__sinit THEN RETURN END;
+    HighScoresHelperBaseInterface__sinit := TRUE;
+END HighScoresHelperBaseInterface__clinit;
+

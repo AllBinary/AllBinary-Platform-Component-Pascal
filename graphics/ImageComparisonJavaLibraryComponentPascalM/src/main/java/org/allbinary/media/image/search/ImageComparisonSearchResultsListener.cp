@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.search*)
+
+(*jinterface ImageComparisonSearchResultsListener extends BasicEventListenerInterface*)
+(*jabstract ImageComparisonSearchResultsListener m_onImageComparisonResultsEvent_1__pO_rV*)
+VAR
+  ImageComparisonSearchResultsListener__sinit: BOOLEAN;
+PROCEDURE ImageComparisonSearchResultsListener__clinit*();
+BEGIN
+    IF ImageComparisonSearchResultsListener__sinit THEN RETURN END;
+    ImageComparisonSearchResultsListener__sinit := TRUE;
+END ImageComparisonSearchResultsListener__clinit;
+

@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface SequentialAnimationInterface extends AnimationInterface SequenceInterface*)
+(*jabstract SequentialAnimationInterface m_getSize_0__p_rI*)
+(*jabstract SequentialAnimationInterface m_previousFrame_0__p_rV*)
+VAR
+  SequentialAnimationInterface__sinit: BOOLEAN;
+PROCEDURE SequentialAnimationInterface__clinit*();
+BEGIN
+    IF SequentialAnimationInterface__sinit THEN RETURN END;
+    SequentialAnimationInterface__sinit := TRUE;
+END SequentialAnimationInterface__clinit;
+

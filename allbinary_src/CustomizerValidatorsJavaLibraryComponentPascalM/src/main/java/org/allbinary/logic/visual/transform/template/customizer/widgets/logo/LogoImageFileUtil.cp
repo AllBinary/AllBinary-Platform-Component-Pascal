@@ -1,0 +1,66 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.logo*)
+
+(*jclass LogoImageFileUtil extends Object*)
+TYPE
+  LogoImageFileUtil* = POINTER TO LogoImageFileUtilDesc;
+  LogoImageFileUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_directory*: Object;
+    f_fileName*: Object;
+    f_imageFileAbPath*: Object;
+  END;
+VAR
+  LogoImageFileUtil__sinit: BOOLEAN;
+PROCEDURE LogoImageFileUtil__clinit*();
+BEGIN
+    IF LogoImageFileUtil__sinit THEN RETURN END;
+    LogoImageFileUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LogoImageFileUtil__clinit;
+PROCEDURE LogoImageFileUtil__initFields*(this: LogoImageFileUtil);
+BEGIN
+    this.f_directory := Directory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LogoImageFileUtil__initFields;
+PROCEDURE LogoImageFileUtil__init_2__pOT*(this: LogoImageFileUtil; l_imageAbPath: Object; l_imageFile: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LogoImageFileUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_fileName := l_imageFile;
+        this.f_imageFileAbPath := l_imageAbPath;
+END LogoImageFileUtil__init_2__pOT;
+PROCEDURE LogoImageFileUtil__new_2__pOT*(l_imageAbPath: Object; l_imageFile: Object): Object;
+  VAR this: LogoImageFileUtil;
+BEGIN
+    LogoImageFileUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogoImageFileUtil__init_2__pOT(this, l_imageAbPath, l_imageFile);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogoImageFileUtil__new_2__pOT;
+PROCEDURE (VAR this: LogoImageFileUtilDesc) m_saveFiles_1__pO_rV*(l_fileItem: Object), EXTENSIBLE;
+  VAR
+    l_originalImageFile: Object;
+BEGIN
+        IF (this.f_fileName = NIL) THEN
+            jr_throw(Exception__new_1__hT(jr_str("Image File Name Was Null")));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (~jm_create_1__hO__cDirectory(this.f_directory, this.f_imageFileAbPath)) THEN
+            jr_throw(Exception__new_1__hT(jr_str("Unable to save file to non creatable directory")));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_originalImageFile := AbFile__s_createAbFile_1__hT(jr_concat(jm_toString_0__h__cAbPath(this.f_imageFileAbPath), this.f_fileName));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_createNewFile_0__h__cAbFile(l_originalImageFile);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_write_2__hOO__cFileUtil(FileUtil__s_getInstance_0__h(), ByteArrayInputStream__new_1__hU(jm_get_0__h__cFileItem(l_fileItem)), l_originalImageFile);
+        IF jr_exc # NIL THEN RETURN END;
+END m_saveFiles_1__pO_rV;
+

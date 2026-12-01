@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jinterface RequestMapInterface*)
+(*jabstract RequestMapInterface m_getRequestHashMap_0__p_rO*)
+VAR
+  RequestMapInterface__sinit: BOOLEAN;
+PROCEDURE RequestMapInterface__clinit*();
+BEGIN
+    IF RequestMapInterface__sinit THEN RETURN END;
+    RequestMapInterface__sinit := TRUE;
+END RequestMapInterface__clinit;
+

@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score*)
+
+(*jclass HighScoreCommands extends Object*)
+TYPE
+  HighScoreCommands* = POINTER TO HighScoreCommandsDesc;
+  HighScoreCommandsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_DISPLAY*: Object;
+    f_PERSONAL*: Object;
+    f_WORLD*: Object;
+  END;
+VAR
+  HighScoreCommands__sinit: BOOLEAN;
+  HighScoreCommands__sv_instance*: Object;
+PROCEDURE HighScoreCommands__sget_instance*(): Object; BEGIN HighScoreCommands__clinit(); RETURN HighScoreCommands__sv_instance END HighScoreCommands__sget_instance;
+PROCEDURE HighScoreCommands__sset_instance*(v: Object): Object; BEGIN HighScoreCommands__clinit(); HighScoreCommands__sv_instance := v; RETURN v END HighScoreCommands__sset_instance;
+PROCEDURE HighScoreCommands__clinit*();
+BEGIN
+    IF HighScoreCommands__sinit THEN RETURN END;
+    HighScoreCommands__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HighScoreCommands__sv_instance := HighScoreCommands__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HighScoreCommands__clinit;
+PROCEDURE HighScoreCommands__initFields*(this: HighScoreCommands);
+BEGIN
+    this.f_DISPLAY := Command__new_4__hTTII(jr_str("Scores"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_PERSONAL := Command__new_4__hTTII(jr_str("Personal"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WORLD := Command__new_4__hTTII(jr_str("World"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Command__sget_SCREEN(), 1);
+    IF jr_exc # NIL THEN RETURN END;
+END HighScoreCommands__initFields;
+PROCEDURE HighScoreCommands__init_0__p*(this: HighScoreCommands);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HighScoreCommands__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HighScoreCommands__init_0__p;
+PROCEDURE HighScoreCommands__new_0__p*(): Object;
+  VAR this: HighScoreCommands;
+BEGIN
+    HighScoreCommands__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HighScoreCommands__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HighScoreCommands__new_0__p;
+PROCEDURE HighScoreCommands__s_getInstance_0__p*(): Object;
+BEGIN
+    HighScoreCommands__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HighScoreCommands__sget_instance();
+    RETURN NIL;
+END HighScoreCommands__s_getInstance_0__p;
+

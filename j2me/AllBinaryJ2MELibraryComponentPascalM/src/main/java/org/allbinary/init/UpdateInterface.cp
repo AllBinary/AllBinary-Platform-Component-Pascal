@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.init*)
+
+(*jinterface UpdateInterface*)
+(*jabstract UpdateInterface m_update_0__p_rV*)
+VAR
+  UpdateInterface__sinit: BOOLEAN;
+PROCEDURE UpdateInterface__clinit*();
+BEGIN
+    IF UpdateInterface__sinit THEN RETURN END;
+    UpdateInterface__sinit := TRUE;
+END UpdateInterface__clinit;
+

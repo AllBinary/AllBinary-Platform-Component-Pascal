@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.comparison.motion*)
+
+(*jinterface MotionRectanglesResultsListener extends BasicEventListenerInterface*)
+(*jabstract MotionRectanglesResultsListener m_onMotionRectanglesImageComparisonResultsEvent_1__pO_rV*)
+VAR
+  MotionRectanglesResultsListener__sinit: BOOLEAN;
+PROCEDURE MotionRectanglesResultsListener__clinit*();
+BEGIN
+    IF MotionRectanglesResultsListener__sinit THEN RETURN END;
+    MotionRectanglesResultsListener__sinit := TRUE;
+END MotionRectanglesResultsListener__clinit;
+

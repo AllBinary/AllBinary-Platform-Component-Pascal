@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score.remote*)
+
+(*jclass RemoteHighScoresProcessor extends Object implements RemoteHighScoresProcessorInterface*)
+TYPE
+  RemoteHighScoresProcessor* = POINTER TO RemoteHighScoresProcessorDesc;
+  RemoteHighScoresProcessorDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_noCrypt*: Object;
+  END;
+VAR
+  RemoteHighScoresProcessor__sinit: BOOLEAN;
+PROCEDURE RemoteHighScoresProcessor__clinit*();
+BEGIN
+    IF RemoteHighScoresProcessor__sinit THEN RETURN END;
+    RemoteHighScoresProcessor__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END RemoteHighScoresProcessor__clinit;
+PROCEDURE RemoteHighScoresProcessor__initFields*(this: RemoteHighScoresProcessor);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_noCrypt := NoCrypt__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END RemoteHighScoresProcessor__initFields;
+PROCEDURE RemoteHighScoresProcessor__init_0__p*(this: RemoteHighScoresProcessor);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    RemoteHighScoresProcessor__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END RemoteHighScoresProcessor__init_0__p;
+PROCEDURE RemoteHighScoresProcessor__new_0__p*(): Object;
+  VAR this: RemoteHighScoresProcessor;
+BEGIN
+    RemoteHighScoresProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RemoteHighScoresProcessor__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RemoteHighScoresProcessor__new_0__p;
+PROCEDURE (VAR this: RemoteHighScoresProcessorDesc) m_process_3__pOOO_rV*(l_remoteHighScores: Object; l_abeClientInformation: Object; l_gameInfo: Object), EXTENSIBLE;
+  VAR
+    l_gameInfoData: Object;
+    l_hashtable: Object;
+    l_displayInfoSingleton: Object;
+    l_resultHashtable: Object;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Begin Remote HighScores Retrieval"), this.jself, jgetf_PROCESS__cCommonStrings(this.f_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        l_gameInfoData := GameInfoData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_hashtable := jm_toHashtable_0__h__cAbeClientInformationInterface(l_abeClientInformation);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putAll_2__hOO__cHashtableUtil(HashtableUtil__s_getInstance_0__h(), jm_toHashtable_0__h__cGameInfo(l_gameInfo), l_hashtable);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cABHashtable(l_hashtable, jgetf_SOFTWARE_INFORMATION__cGameInfoData(l_gameInfoData), jm_toString_0__h__cSoftwareInformation(jm_getSoftwareInformation_0__h__cRemoteHighScores(l_remoteHighScores)));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cABHashtable(l_hashtable, jgetf_ASCENDING__cRemoteHighScores(l_remoteHighScores), jm_toString_0__h__cBoolean(jm_getAscending_0__h__cRemoteHighScores(l_remoteHighScores)));
+        IF jr_exc # NIL THEN RETURN END;
+        l_displayInfoSingleton := DisplayInfoSingleton__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cABHashtable(l_hashtable, jgetf_ORIENTATION__cDisplayInfoSingleton(l_displayInfoSingleton), jm_toStringb_1__hZ__cBooleanFactory(BooleanFactory__s_getInstance_0__h(), jm_isPortrait_0__h__cDisplayInfoSingleton(l_displayInfoSingleton)));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_2__hTT__cABHashtable(l_hashtable, jgetf_GAME_CONFIGURATION__cRemoteHighScoresData(RemoteHighScoresData__s_getInstance_0__h()), jm_toString_0__h__cGameConfigurationCentral(GameConfigurationCentral__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        IF XmlRpcAbeClient__sget_isOnline() THEN
+            l_resultHashtable := jcast_ABHashtable(jm_get_2__hOO__cXmlRpcRemoteHighScoresClient(XmlRpcRemoteHighScoresClient__new_3__hOTT(l_abeClientInformation, jr_str("highscoresservicessl.php"), jr_str("HighScoresService.process")), l_hashtable, this.f_noCrypt));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_update_1__hO__cRemoteHighScores(l_remoteHighScores, l_resultHashtable);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_3__pOOO_rV;
+

@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jinterface PopupMenuInterface*)
+(*jabstract PopupMenuInterface m_popupMenu_0__p_rV*)
+(*jabstract PopupMenuInterface m_closeMenu_0__p_rV*)
+(*jabstract PopupMenuInterface m_toggleMenu_0__p_rV*)
+VAR
+  PopupMenuInterface__sinit: BOOLEAN;
+PROCEDURE PopupMenuInterface__clinit*();
+BEGIN
+    IF PopupMenuInterface__sinit THEN RETURN END;
+    PopupMenuInterface__sinit := TRUE;
+END PopupMenuInterface__clinit;
+

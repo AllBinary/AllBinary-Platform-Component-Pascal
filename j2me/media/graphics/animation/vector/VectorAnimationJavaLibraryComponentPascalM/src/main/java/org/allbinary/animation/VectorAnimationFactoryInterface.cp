@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface VectorAnimationFactoryInterface*)
+(*jabstract VectorAnimationFactoryInterface m_getInstance_2__pAI3O_rO*)
+VAR
+  VectorAnimationFactoryInterface__sinit: BOOLEAN;
+PROCEDURE VectorAnimationFactoryInterface__clinit*();
+BEGIN
+    IF VectorAnimationFactoryInterface__sinit THEN RETURN END;
+    VectorAnimationFactoryInterface__sinit := TRUE;
+END VectorAnimationFactoryInterface__clinit;
+

@@ -1,0 +1,160 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition*)
+
+(*jclass AlwaysActionScriptCondition extends BasicProfileActionScriptCondition implements AlwaysActionScriptConditionInterface*)
+TYPE
+  AlwaysActionScriptCondition* = POINTER TO AlwaysActionScriptConditionDesc;
+  AlwaysActionScriptConditionDesc* = EXTENSIBLE RECORD (BasicProfileActionScriptConditionDesc)
+    f_logUtil*: Object;
+    f_alwaysActionScriptConditionJPanel*: Object;
+    f_isOn*: BOOLEAN;
+  END;
+VAR
+  AlwaysActionScriptCondition__sinit: BOOLEAN;
+  AlwaysActionScriptCondition__sv_NAME*: Object;
+PROCEDURE AlwaysActionScriptCondition__sget_NAME*(): Object; BEGIN AlwaysActionScriptCondition__clinit(); RETURN AlwaysActionScriptCondition__sv_NAME END AlwaysActionScriptCondition__sget_NAME;
+PROCEDURE AlwaysActionScriptCondition__sset_NAME*(v: Object): Object; BEGIN AlwaysActionScriptCondition__clinit(); AlwaysActionScriptCondition__sv_NAME := v; RETURN v END AlwaysActionScriptCondition__sset_NAME;
+PROCEDURE AlwaysActionScriptCondition__clinit*();
+BEGIN
+    IF AlwaysActionScriptCondition__sinit THEN RETURN END;
+    AlwaysActionScriptCondition__sinit := TRUE;
+    BasicProfileActionScriptCondition__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AlwaysActionScriptCondition__sv_NAME := jr_str("Always On/Off");
+    IF jr_exc # NIL THEN RETURN END;
+END AlwaysActionScriptCondition__clinit;
+PROCEDURE AlwaysActionScriptCondition__initFields*(this: AlwaysActionScriptCondition);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AlwaysActionScriptCondition__initFields;
+PROCEDURE AlwaysActionScriptCondition__init_1__pO*(this: AlwaysActionScriptCondition; l_node: Object);
+  VAR
+    l_actionNode: Object;
+    l_nodeList: Object;
+    l_childNode: Object;
+    l_booleanString: Object;
+    l_index: INTEGER;
+BEGIN
+        BasicProfileActionScriptCondition__init_2__hTO(this, AlwaysActionScriptCondition__sget_NAME(), l_node);
+        IF jr_exc # NIL THEN RETURN END;
+        AlwaysActionScriptCondition__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        l_actionNode := DomSearchHelper__s_getNode_2__hTU(AlwaysActionScriptConditionData__sget_NAME(), jm_getChildNodes_0__h__cNode(l_node));
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_actionNode # NIL) THEN
+            l_nodeList := jm_getChildNodes_0__h__cNode(l_actionNode);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < jm_getLength_0__h__cNodeList(l_nodeList)) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_childNode := jm_item_1__hI__cNodeList(l_nodeList, l_index);
+                IF jr_exc # NIL THEN RETURN END;
+                IF (jm_compareTo_1__hT(jm_getNodeName_0__h__cNode(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) = 0) THEN
+                    l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    IF jr_exc # NIL THEN RETURN END;
+                    AlwaysActionScriptCondition__u_setIsOn_1__hZ(this, jm_booleanValue_0__h__cBoolean(Boolean__new_1__hT(l_booleanString)));
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    jr_throw(Exception__new_1__hT(jr_str("Action Script Condition Unknown Node")));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            jr_throw(Exception__new_1__hT(jr_str("Action Script Condition Node Null")));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        AlwaysActionScriptCondition__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END AlwaysActionScriptCondition__init_1__pO;
+PROCEDURE AlwaysActionScriptCondition__new_1__pO*(l_node: Object): Object;
+  VAR this: AlwaysActionScriptCondition;
+BEGIN
+    AlwaysActionScriptCondition__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AlwaysActionScriptCondition__init_1__pO(this, l_node);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AlwaysActionScriptCondition__new_1__pO;
+PROCEDURE AlwaysActionScriptCondition__init_0__p*(this: AlwaysActionScriptCondition);
+BEGIN
+        BasicProfileActionScriptCondition__init_1__hT(this, AlwaysActionScriptCondition__sget_NAME());
+        IF jr_exc # NIL THEN RETURN END;
+        AlwaysActionScriptCondition__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        AlwaysActionScriptCondition__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END AlwaysActionScriptCondition__init_0__p;
+PROCEDURE AlwaysActionScriptCondition__new_0__p*(): Object;
+  VAR this: AlwaysActionScriptCondition;
+BEGIN
+    AlwaysActionScriptCondition__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AlwaysActionScriptCondition__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AlwaysActionScriptCondition__new_0__p;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_init_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_alwaysActionScriptConditionJPanel := AlwaysActionScriptConditionJPanel__new_1__hO(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_isIsOn_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN this.f_isOn;
+    RETURN FALSE;
+END m_isIsOn_0__p_rZ;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_setIsOn_1__pZ_rV*(l_isOn: BOOLEAN), EXTENSIBLE;
+BEGIN
+        this.f_isOn := l_isOn;
+END m_setIsOn_1__pZ_rV;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_showDialog_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_setVisible_1__hZ__cJDialog(jm_getAlwaysActionJDialog_0__h__cAlwaysActionScriptConditionJPanel(this.f_alwaysActionScriptConditionJPanel), TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+END m_showDialog_0__p_rV;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, AlwaysActionScriptConditionData__sget_IS_ON(), Boolean__s_toString_1__hZ(AlwaysActionScriptCondition__u_isIsOn_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("HashMap: "), jm_toString_0__h__cHashMap(l_hashMap)), this.jself, jr_str("toHashMap()"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+BEGIN
+        l_node := AlwaysActionScriptCondition__super_toXmlNode_1__hO(this.jself, l_document);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendChild_1__hO__cNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOTO(l_document, AlwaysActionScriptConditionData__sget_NAME(), AlwaysActionScriptCondition__u_toHashMap_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_shouldProcess_1__pO_rZ*(l_frame: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        IF AlwaysActionScriptCondition__u_isIsOn_0__h(this.jself) THEN
+            RETURN AlwaysActionScriptCondition__super_shouldProcess_1__hO(this.jself, l_frame);
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_shouldProcess_1__pO_rZ;
+PROCEDURE (VAR this: AlwaysActionScriptConditionDesc) m_log_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Is On: "), jr_strZ(AlwaysActionScriptCondition__u_isIsOn_0__h(this.jself))), this.jself, jr_str("log"));
+        IF jr_exc # NIL THEN RETURN END;
+END m_log_0__p_rV;
+

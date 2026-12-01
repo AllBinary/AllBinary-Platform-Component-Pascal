@@ -1,0 +1,143 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.sql*)
+
+(*jclass SqlTypeStrings extends Object*)
+TYPE
+  SqlTypeStrings* = POINTER TO SqlTypeStringsDesc;
+  SqlTypeStringsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_CHAR_COLUMN*: Object;
+    f_INT_COLUMN*: Object;
+    f_MAX_SIZE*: Object;
+    f_SIXTY_SIZE*: Object;
+    f_NOT_NULL*: Object;
+    f_ONE_SIZE*: Object;
+    f_TWO_SIZE*: Object;
+    f_THREE_SIZE*: Object;
+    f_SIX_SIZE*: Object;
+    f_ELEVEN_SIZE*: Object;
+    f_TWELVE_SIZE*: Object;
+    f_ONE_KB_CHAR_COLUMN*: Object;
+    f_MAX_CHAR_COLUMN*: Object;
+    f_MAX_CHAR_COLUMN_NOT_NULL*: Object;
+    f_SIXTY_CHAR_COLUMN_NOT_NULL*: Object;
+    f_ONE_CHAR_COLUMN_NOT_NULL*: Object;
+    f_SIX_CHAR_COLUMN_NOT_NULL*: Object;
+    f_TWELVE_CHAR_COLUMN_NOT_NULL*: Object;
+    f_TWO_INT_NOT_NULL*: Object;
+    f_THREE_INT_NOT_NULL*: Object;
+    f_FOUR_INT_NOT_NULL*: Object;
+    f_MAX_INT_NOT_NULL*: Object;
+    f_MAX_INT_UNSIGNED*: Object;
+    f_MAX_INT_UNSIGNED_NOT_NULL*: Object;
+    f_MAX_BIG_INT_NOT_NULL*: Object;
+    f_MAX_BIG_INT_UNSIGNED*: Object;
+    f_MAX_BIG_INT_UNSIGNED_NOT_NULL*: Object;
+    f_MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL*: Object;
+    f_LONG_BLOB*: Object;
+    f_BLOB*: Object;
+    f_BLOB_NOT_NULL*: Object;
+  END;
+VAR
+  SqlTypeStrings__sinit: BOOLEAN;
+  SqlTypeStrings__sv_instance*: Object;
+PROCEDURE SqlTypeStrings__sget_instance*(): Object; BEGIN SqlTypeStrings__clinit(); RETURN SqlTypeStrings__sv_instance END SqlTypeStrings__sget_instance;
+PROCEDURE SqlTypeStrings__sset_instance*(v: Object): Object; BEGIN SqlTypeStrings__clinit(); SqlTypeStrings__sv_instance := v; RETURN v END SqlTypeStrings__sset_instance;
+PROCEDURE SqlTypeStrings__clinit*();
+BEGIN
+    IF SqlTypeStrings__sinit THEN RETURN END;
+    SqlTypeStrings__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SqlTypeStrings__sv_instance := SqlTypeStrings__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SqlTypeStrings__clinit;
+PROCEDURE SqlTypeStrings__initFields*(this: SqlTypeStrings);
+BEGIN
+    this.f_CHAR_COLUMN := jr_str("VARCHAR");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_INT_COLUMN := jr_str("VARCHAR");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_SIZE := jr_str("(255)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SIXTY_SIZE := jr_str("(60)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NOT_NULL := jr_str("NOT NULL");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ONE_SIZE := jr_str("(1)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TWO_SIZE := jr_str("(2)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_THREE_SIZE := jr_str("(3)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SIX_SIZE := jr_str("(6)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ELEVEN_SIZE := jr_str("(11)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TWELVE_SIZE := jr_str("(12)");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ONE_KB_CHAR_COLUMN := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), jr_str("(1024)")), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_CHAR_COLUMN := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), SqlTypeStrings__uget_MAX_SIZE(this)), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_CHAR_COLUMN_NOT_NULL := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), SqlTypeStrings__uget_MAX_SIZE(this)), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_NOT_NULL(this)), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SIXTY_CHAR_COLUMN_NOT_NULL := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), SqlTypeStrings__uget_SIXTY_SIZE(this)), SqlTypeStrings__uget_NOT_NULL(this)), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ONE_CHAR_COLUMN_NOT_NULL := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), SqlTypeStrings__uget_ONE_SIZE(this)), SqlTypeStrings__uget_NOT_NULL(this)), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SIX_CHAR_COLUMN_NOT_NULL := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), SqlTypeStrings__uget_SIX_SIZE(this)), SqlTypeStrings__uget_NOT_NULL(this)), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TWELVE_CHAR_COLUMN_NOT_NULL := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), SqlTypeStrings__uget_CHAR_COLUMN(this)), this.f_TWELVE_SIZE), SqlTypeStrings__uget_NOT_NULL(this)), jgetf_COMMA_SEP__cCommonSeps(CommonSeps__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TWO_INT_NOT_NULL := jr_str(" INT(2) NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_THREE_INT_NOT_NULL := jr_str(" INT(3) NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FOUR_INT_NOT_NULL := jr_str(" INT(4) NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_INT_NOT_NULL := jr_str(" INT(11) NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_INT_UNSIGNED := jr_str(" INT(11) UNSIGNED, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_INT_UNSIGNED_NOT_NULL := jr_str(" INT(11) UNSIGNED NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_BIG_INT_NOT_NULL := jr_str(" BIGINT(19) NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_BIG_INT_UNSIGNED := jr_str(" BIGINT(19) UNSIGNED, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_BIG_INT_UNSIGNED_NOT_NULL := jr_str(" BIGINT(19) UNSIGNED NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL := jr_str(" BIGINT(19) UNSIGNED AUTO_INCREMENT NOT NULL,");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LONG_BLOB := jr_str(" LONGBLOB, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_BLOB := jr_str(" BLOB, ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_BLOB_NOT_NULL := jr_str(" BLOB NOT NULL, ");
+    IF jr_exc # NIL THEN RETURN END;
+END SqlTypeStrings__initFields;
+PROCEDURE SqlTypeStrings__init_0__p*(this: SqlTypeStrings);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SqlTypeStrings__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SqlTypeStrings__init_0__p;
+PROCEDURE SqlTypeStrings__new_0__p*(): Object;
+  VAR this: SqlTypeStrings;
+BEGIN
+    SqlTypeStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SqlTypeStrings__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SqlTypeStrings__new_0__p;
+PROCEDURE SqlTypeStrings__s_getInstance_0__p*(): Object;
+BEGIN
+    SqlTypeStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SqlTypeStrings__sget_instance();
+    RETURN NIL;
+END SqlTypeStrings__s_getInstance_0__p;
+

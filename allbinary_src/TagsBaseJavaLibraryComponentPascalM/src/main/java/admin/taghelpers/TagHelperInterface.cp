@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jinterface TagHelperInterface*)
+VAR
+  TagHelperInterface__sinit: BOOLEAN;
+PROCEDURE TagHelperInterface__clinit*();
+BEGIN
+    IF TagHelperInterface__sinit THEN RETURN END;
+    TagHelperInterface__sinit := TRUE;
+END TagHelperInterface__clinit;
+

@@ -1,0 +1,161 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration*)
+
+(*jclass LoadGameForm extends CommandForm*)
+TYPE
+  LoadGameForm* = POINTER TO LoadGameFormDesc;
+  LoadGameFormDesc* = EXTENSIBLE RECORD (CommandFormDesc)
+    f_meUtil*: Object;
+    f_areChoices*: BOOLEAN;
+  END;
+VAR
+  LoadGameForm__sinit: BOOLEAN;
+PROCEDURE LoadGameForm__clinit*();
+BEGIN
+    IF LoadGameForm__sinit THEN RETURN END;
+    LoadGameForm__sinit := TRUE;
+    CommandForm__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LoadGameForm__clinit;
+PROCEDURE LoadGameForm__initFields*(this: LoadGameForm);
+BEGIN
+    this.f_meUtil := MIDPUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LoadGameForm__initFields;
+PROCEDURE LoadGameForm__init_4__pOTOO*(this: LoadGameForm; l_commandListener: Object; l_title: Object; l_backgrounBasicColor: Object; l_foregroundBasicColor: Object);
+BEGIN
+        CommandForm__init_4__hOTOO(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_update_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_initCommands_1__hO(this, l_commandListener);
+        IF jr_exc # NIL THEN RETURN END;
+END LoadGameForm__init_4__pOTOO;
+PROCEDURE LoadGameForm__new_4__pOTOO*(l_commandListener: Object; l_title: Object; l_backgrounBasicColor: Object; l_foregroundBasicColor: Object): Object;
+  VAR this: LoadGameForm;
+BEGIN
+    LoadGameForm__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LoadGameForm__init_4__pOTOO(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LoadGameForm__new_4__pOTOO;
+PROCEDURE (VAR this: LoadGameFormDesc) m_initCommands_1__pO_rV*(l_cmdListener: Object), EXTENSIBLE;
+  VAR
+    l_gameCommandsFactory: Object;
+BEGIN
+        l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_removeAllCommands_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_addCommand_1__hO(this.jself, jgetf_LOAD_FILE__cGameCommandsFactory(l_gameCommandsFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_addCommand_1__hO(this.jself, jgetf_DELETE_FILE__cGameCommandsFactory(l_gameCommandsFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_addCommand_1__hO(this.jself, jgetf_CLOSE_AND_SHOW_GAME_CANVAS__cGameCommandsFactory(l_gameCommandsFactory));
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_setCommandListener_1__hO(this.jself, l_cmdListener);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initCommands_1__pO_rV;
+PROCEDURE (VAR this: LoadGameFormDesc) m_update_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_list: Object;
+BEGIN
+        l_list := jm_getIds_0__h__cGamePersistanceSingleton(GamePersistanceSingleton__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__u_deleteAll_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_size_0__h__cBasicArrayList(l_list) > 0) THEN
+            LoadGameForm__u_add_3__hOTI(this.jself, l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE());
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_areChoices := TRUE;
+        ELSE
+            jm_appendItem_2__hOO__cMIDPUtil(this.f_meUtil, this.jself, StringItem__new_3__hTTI(jr_str("No Saved Games"), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), LcduiItem__sget_PLAIN()));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_areChoices := FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        LoadGameForm__super_update_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_0__p_rV;
+PROCEDURE (VAR this: LoadGameFormDesc) m_add_3__pOTI_rV*(l_list: Object; l_name: Object; l_option: INTEGER), EXTENSIBLE;
+  VAR
+    l_choiceGroup: Object;
+BEGIN
+        l_choiceGroup := LoadGameForm__u_getChoiceGroup_3__hOTI(this.jself, l_list, l_name, l_option);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_size_0__h__cBasicArrayList(l_list) > 0) THEN
+            jm_setSelectedIndex_2__hIZ__cChoiceGroup(l_choiceGroup, 0, TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_appendItem_2__hOO__cMIDPUtil(this.f_meUtil, this.jself, l_choiceGroup);
+        IF jr_exc # NIL THEN RETURN END;
+END m_add_3__pOTI_rV;
+PROCEDURE (VAR this: LoadGameFormDesc) m_getChoiceGroup_3__pOTI_rO*(l_list: Object; l_name: Object; l_option: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_METHOD_NAME: Object;
+    l_ADDING_CHOICE: Object;
+    l_choiceGroup: Object;
+    l_size: INTEGER;
+    l_anyType: Object;
+    l_index: INTEGER;
+BEGIN
+        l_METHOD_NAME := jr_str("getChoiceGroup");
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_ADDING_CHOICE := jr_str("Adding Choice: ");
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_choiceGroup := ChoiceGroup__new_4__hTIATAO(l_name, l_option, jm_getArrayInstance_0__h__cStringUtil(StringUtil__s_getInstance_0__h()), NullImage__sget_NULL_IMAGE_ARRAY());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_anyType := jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), l_ADDING_CHOICE), jm_toString_0__h__cObject(l_anyType))), this.jself, l_METHOD_NAME);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_2__hTO__cChoiceGroup(l_choiceGroup, jm_toString_0__h__cObject(l_anyType), NullImage__sget_NULL_IMAGE());
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_choiceGroup;
+    RETURN NIL;
+END m_getChoiceGroup_3__pOTI_rO;
+PROCEDURE (VAR this: LoadGameFormDesc) m_getSelectedId_0__p_rI*(): INTEGER, EXTENSIBLE;
+  VAR
+    l_choiceGroup: Object;
+BEGIN
+        IF this.f_areChoices THEN
+            l_choiceGroup := jcast_ChoiceGroup(LoadGameForm__u_get_1__hI(this.jself, 0));
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN jm_getSelectedIndex_0__h__cChoiceGroup(l_choiceGroup);
+        ELSE
+            RETURN (-1);
+        END;
+    RETURN 0;
+END m_getSelectedId_0__p_rI;
+PROCEDURE (VAR this: LoadGameFormDesc) m_getSelectedText_0__p_rI*(): INTEGER, EXTENSIBLE;
+  VAR
+    l_choiceGroup: Object;
+    l_value: INTEGER;
+BEGIN
+        IF this.f_areChoices THEN
+            l_choiceGroup := jcast_ChoiceGroup(LoadGameForm__u_get_1__hI(this.jself, 0));
+            IF jr_exc # NIL THEN RETURN 0 END;
+            l_value := jm_intValue_0__h__cInteger(Integer__s_valueOf_1__hT(jm_getString_1__hI__cChoiceGroup(l_choiceGroup, jm_getSelectedIndex_0__h__cChoiceGroup(l_choiceGroup))));
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN l_value;
+        ELSE
+            RETURN (-1);
+        END;
+    RETURN 0;
+END m_getSelectedText_0__p_rI;
+

@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.special*)
+
+(*jclass CollidableCharacterNoDamageBehavior extends CollidableDestroyableDamageableBehavior*)
+TYPE
+  CollidableCharacterNoDamageBehavior* = POINTER TO CollidableCharacterNoDamageBehaviorDesc;
+  CollidableCharacterNoDamageBehaviorDesc* = EXTENSIBLE RECORD (CollidableDestroyableDamageableBehaviorDesc)
+  END;
+VAR
+  CollidableCharacterNoDamageBehavior__sinit: BOOLEAN;
+PROCEDURE CollidableCharacterNoDamageBehavior__clinit*();
+BEGIN
+    IF CollidableCharacterNoDamageBehavior__sinit THEN RETURN END;
+    CollidableCharacterNoDamageBehavior__sinit := TRUE;
+    CollidableDestroyableDamageableBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CollidableCharacterNoDamageBehavior__clinit;
+PROCEDURE CollidableCharacterNoDamageBehavior__initFields*(this: CollidableCharacterNoDamageBehavior);
+BEGIN
+END CollidableCharacterNoDamageBehavior__initFields;
+PROCEDURE CollidableCharacterNoDamageBehavior__init_1__pZ*(this: CollidableCharacterNoDamageBehavior; l_collidable: BOOLEAN);
+BEGIN
+        CollidableDestroyableDamageableBehavior__init_1__hZ(this, l_collidable);
+        IF jr_exc # NIL THEN RETURN END;
+        CollidableCharacterNoDamageBehavior__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END CollidableCharacterNoDamageBehavior__init_1__pZ;
+PROCEDURE CollidableCharacterNoDamageBehavior__new_1__pZ*(l_collidable: BOOLEAN): Object;
+  VAR this: CollidableCharacterNoDamageBehavior;
+BEGIN
+    CollidableCharacterNoDamageBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CollidableCharacterNoDamageBehavior__init_1__pZ(this, l_collidable);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CollidableCharacterNoDamageBehavior__new_1__pZ;
+PROCEDURE (VAR this: CollidableCharacterNoDamageBehaviorDesc) m_collide_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface: Object), EXTENSIBLE;
+  VAR
+    l_collisionTypeFactory: Object;
+    l_collisionType: Object;
+    l_collidableDestroyableDamageableLayer: Object;
+BEGIN
+        l_collisionTypeFactory := CollisionTypeFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_collisionType := jm_getCollisionTypeWith_1__hO__cCollidableBaseBehavior(jm_getCollidableInferface_0__h__cCollidableCompositeLayer(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_collisionType = jgetf_PICKUP__cCollisionTypeFactory(l_collisionTypeFactory)) THEN
+            l_collidableDestroyableDamageableLayer := jcast_CollidableDestroyableDamageableLayer(l_ownerLayer);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_doPickupLayer_1__hO__cPickupBehavior(jm_getPickupBehavior_0__h__cCollidableDestroyableDamageableLayer(l_collidableDestroyableDamageableLayer), jcast_PickedUpLayerInterface(l_collidableInterfaceCompositeInterface));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_collide_2__pOO_rV;
+PROCEDURE (VAR this: CollidableCharacterNoDamageBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface: Object), EXTENSIBLE;
+BEGIN
+        ForcedLogUtil__s_log_2__hTO(jgetf_NOT_IMPLEMENTED__cCommonStrings(this.f_commonStrings), this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_collideInterface_2__pOO_rV;
+

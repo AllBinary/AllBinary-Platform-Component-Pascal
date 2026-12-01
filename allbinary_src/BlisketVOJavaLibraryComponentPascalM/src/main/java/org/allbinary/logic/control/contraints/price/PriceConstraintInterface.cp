@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.contraints.price*)
+
+(*jinterface PriceConstraintInterface extends MinMaxDoubleConstraintInterface*)
+VAR
+  PriceConstraintInterface__sinit: BOOLEAN;
+PROCEDURE PriceConstraintInterface__clinit*();
+BEGIN
+    IF PriceConstraintInterface__sinit THEN RETURN END;
+    PriceConstraintInterface__sinit := TRUE;
+END PriceConstraintInterface__clinit;
+

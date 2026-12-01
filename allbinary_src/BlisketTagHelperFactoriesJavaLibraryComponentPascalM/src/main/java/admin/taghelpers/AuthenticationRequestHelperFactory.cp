@@ -1,0 +1,113 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass AuthenticationRequestHelperFactory extends TagHelperFactory*)
+TYPE
+  AuthenticationRequestHelperFactory* = POINTER TO AuthenticationRequestHelperFactoryDesc;
+  AuthenticationRequestHelperFactoryDesc* = EXTENSIBLE RECORD (TagHelperFactoryDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  AuthenticationRequestHelperFactory__sinit: BOOLEAN;
+PROCEDURE AuthenticationRequestHelperFactory__clinit*();
+BEGIN
+    IF AuthenticationRequestHelperFactory__sinit THEN RETURN END;
+    AuthenticationRequestHelperFactory__sinit := TRUE;
+    TagHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END AuthenticationRequestHelperFactory__clinit;
+PROCEDURE AuthenticationRequestHelperFactory__initFields*(this: AuthenticationRequestHelperFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AuthenticationRequestHelperFactory__initFields;
+PROCEDURE AuthenticationRequestHelperFactory__init_0__p*(this: AuthenticationRequestHelperFactory);
+BEGIN
+    TagHelperFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AuthenticationRequestHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AuthenticationRequestHelperFactory__init_0__p;
+PROCEDURE AuthenticationRequestHelperFactory__new_0__p*(): Object;
+  VAR this: AuthenticationRequestHelperFactory;
+BEGIN
+    AuthenticationRequestHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AuthenticationRequestHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AuthenticationRequestHelperFactory__new_0__p;
+PROCEDURE (VAR this: AuthenticationRequestHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69465: Object;
+    jexc_N69465: Object;
+    jtbrk_N69465: BOOLEAN;
+    jtcont_N69465: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N69465();
+  BEGIN
+            jretv := AuthenticationRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
+  END jtry_N69465;
+BEGIN
+        jtbrk_N69465 := FALSE; jtcont_N69465 := FALSE;
+        jtry_N69465(); jres_N69465 := jr_takeExc();
+        IF jres_N69465 # NIL THEN
+            jexc_N69465 := jr_excObj(jres_N69465);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N69465) THEN
+                l_e := jexc_N69465;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N69465);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+PROCEDURE (VAR this: AuthenticationRequestHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_httpServletRequest: Object): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69764: Object;
+    jexc_N69764: Object;
+    jtbrk_N69764: BOOLEAN;
+    jtcont_N69764: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N69764();
+  BEGIN
+            jretv := AuthenticationRequestHelper__new_2__hOO(l_hashMap, l_httpServletRequest); jret := TRUE; RETURN;
+  END jtry_N69764;
+BEGIN
+        jtbrk_N69764 := FALSE; jtcont_N69764 := FALSE;
+        jtry_N69764(); jres_N69764 := jr_takeExc();
+        IF jres_N69764 # NIL THEN
+            jexc_N69764 := jr_excObj(jres_N69764);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N69764) THEN
+                l_e := jexc_N69764;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N69764);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

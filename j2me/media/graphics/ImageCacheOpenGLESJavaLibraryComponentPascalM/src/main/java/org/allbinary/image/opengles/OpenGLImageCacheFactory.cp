@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image.opengles*)
+
+(*jclass OpenGLImageCacheFactory extends Object*)
+TYPE
+  OpenGLImageCacheFactory* = POINTER TO OpenGLImageCacheFactoryDesc;
+  OpenGLImageCacheFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  OpenGLImageCacheFactory__sinit: BOOLEAN;
+  OpenGLImageCacheFactory__sv_IMAGE_CACHE*: Object;
+PROCEDURE OpenGLImageCacheFactory__sget_IMAGE_CACHE*(): Object; BEGIN OpenGLImageCacheFactory__clinit(); RETURN OpenGLImageCacheFactory__sv_IMAGE_CACHE END OpenGLImageCacheFactory__sget_IMAGE_CACHE;
+PROCEDURE OpenGLImageCacheFactory__sset_IMAGE_CACHE*(v: Object): Object; BEGIN OpenGLImageCacheFactory__clinit(); OpenGLImageCacheFactory__sv_IMAGE_CACHE := v; RETURN v END OpenGLImageCacheFactory__sset_IMAGE_CACHE;
+PROCEDURE OpenGLImageCacheFactory__clinit*();
+BEGIN
+    IF OpenGLImageCacheFactory__sinit THEN RETURN END;
+    OpenGLImageCacheFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLImageCacheFactory__sv_IMAGE_CACHE := OpenGLImageCache__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLImageCacheFactory__clinit;
+PROCEDURE OpenGLImageCacheFactory__initFields*(this: OpenGLImageCacheFactory);
+BEGIN
+END OpenGLImageCacheFactory__initFields;
+PROCEDURE OpenGLImageCacheFactory__init_0__p*(this: OpenGLImageCacheFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLImageCacheFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLImageCacheFactory__init_0__p;
+PROCEDURE OpenGLImageCacheFactory__new_0__p*(): Object;
+  VAR this: OpenGLImageCacheFactory;
+BEGIN
+    OpenGLImageCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLImageCacheFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLImageCacheFactory__new_0__p;
+PROCEDURE OpenGLImageCacheFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    OpenGLImageCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN OpenGLImageCacheFactory__sget_IMAGE_CACHE();
+    RETURN NIL;
+END OpenGLImageCacheFactory__s_getInstance_0__p;
+PROCEDURE OpenGLImageCacheFactory__s_init_0__p*();
+BEGIN
+    OpenGLImageCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLImageCacheFactory__s_init_0__p;
+

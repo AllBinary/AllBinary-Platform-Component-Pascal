@@ -1,0 +1,168 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jclass MultipartRequestParams extends RequestParams*)
+TYPE
+  MultipartRequestParams* = POINTER TO MultipartRequestParamsDesc;
+  MultipartRequestParamsDesc* = EXTENSIBLE RECORD (RequestParamsDesc)
+    f_logUtil*: Object;
+    f_special*: BOOLEAN;
+  END;
+VAR
+  MultipartRequestParams__sinit: BOOLEAN;
+PROCEDURE MultipartRequestParams__clinit*();
+BEGIN
+    IF MultipartRequestParams__sinit THEN RETURN END;
+    MultipartRequestParams__sinit := TRUE;
+    RequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END MultipartRequestParams__clinit;
+PROCEDURE MultipartRequestParams__initFields*(this: MultipartRequestParams);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_special := FALSE;
+END MultipartRequestParams__initFields;
+PROCEDURE MultipartRequestParams__init_1__pO*(this: MultipartRequestParams; l_request: Object);
+BEGIN
+        RequestParams__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        MultipartRequestParams__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        MultipartRequestParams__u_processMultipartRequest_1__hO(this, l_request);
+        IF jr_exc # NIL THEN RETURN END;
+END MultipartRequestParams__init_1__pO;
+PROCEDURE MultipartRequestParams__new_1__pO*(l_request: Object): Object;
+  VAR this: MultipartRequestParams;
+BEGIN
+    MultipartRequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MultipartRequestParams__init_1__pO(this, l_request);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MultipartRequestParams__new_1__pO;
+PROCEDURE MultipartRequestParams__init_1__pO*(this: MultipartRequestParams; l_pageContext: Object);
+BEGIN
+        RequestParams__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        MultipartRequestParams__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        MultipartRequestParams__u_processMultipartRequest_1__hO(this, jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(l_pageContext)));
+        IF jr_exc # NIL THEN RETURN END;
+END MultipartRequestParams__init_1__pO;
+PROCEDURE MultipartRequestParams__new_1__pO*(l_pageContext: Object): Object;
+  VAR this: MultipartRequestParams;
+BEGIN
+    MultipartRequestParams__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MultipartRequestParams__init_1__pO(this, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MultipartRequestParams__new_1__pO;
+PROCEDURE (VAR this: MultipartRequestParamsDesc) m_setSpecial_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_special := TRUE;
+END m_setSpecial_0__p_rV;
+PROCEDURE (VAR this: MultipartRequestParamsDesc) m_processMultipartRequest_1__pO_rV*(l_request: Object), EXTENSIBLE;
+  VAR
+    l_specialRequest: Object;
+    l_multipartRequestList: Object;
+    l_fileItemArray: JObjArray;
+    l_size: INTEGER;
+    l_fileItem: Object;
+    l_name: Object;
+    l_index: INTEGER;
+    l_e: Object;
+    jres_N78852: Object;
+    jexc_N78852: Object;
+    jtbrk_N78852: BOOLEAN;
+    jtcont_N78852: BOOLEAN;
+  PROCEDURE jtry_N78852();
+  BEGIN
+            l_specialRequest := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            l_multipartRequestList := jm_getFileItemStreamList_1__hO__cAbFileUploadFactory(AbFileUploadFactory__s_getInstance_0__h(), l_request);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_multipartRequestList # NIL) THEN
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("FileItem List Size: "), jr_strI(jm_size_0__h__cList(l_multipartRequestList))), this.jself, jr_str("processMultipartRequest()"));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_fileItemArray := jm_toArray_0__h__cList(l_multipartRequestList);
+                IF jr_exc # NIL THEN RETURN END;
+                l_size := jr_alen(l_fileItemArray);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := 0;
+                WHILE (l_index < l_size) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_fileItem := jcast_FileItem(l_fileItemArray.a[l_index]);
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_name := jm_getName_0__h__cFileItem(l_fileItem);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF jm_isEmpty_1__hT__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), l_name) THEN
+                        jm_put_2__hUT__cHashMap(l_specialRequest, jm_getFieldName_0__h__cFileItem(l_fileItem), jm_getString_0__h__cFileItem(l_fileItem));
+                        IF jr_exc # NIL THEN RETURN END;
+                    ELSE
+                        jm_put_2__hUO__cHashMap(l_specialRequest, jm_getFieldName_0__h__cFileItem(l_fileItem), l_fileItem);
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index := l_index + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Special Request Data: "), jm_toString_0__h__cHashMap(l_specialRequest)), this.jself, jr_str("processMultipartRequest()"));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                MultipartRequestParams__u_setSpecial_0__h(this.jself);
+                IF jr_exc # NIL THEN RETURN END;
+                MultipartRequestParams__u_setMap_1__hO(this.jself, l_specialRequest);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N78852;
+BEGIN
+        jtbrk_N78852 := FALSE; jtcont_N78852 := FALSE;
+        jtry_N78852(); jres_N78852 := jr_takeExc();
+        IF jres_N78852 # NIL THEN
+            jexc_N78852 := jr_excObj(jres_N78852);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_InvalidContentTypeException(jexc_N78852) THEN
+                l_e := jexc_N78852;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Using Normal RequestParams"), this.jself, jr_str("processMultipartRequest()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            MultipartRequestParams__super_setMap_1__hU(this.jself, jm_getParameterMap_0__h__cHttpServletRequest(l_request));
+            IF jr_exc # NIL THEN RETURN END;
+            ELSIF jisa_Exception(jexc_N78852) THEN
+                l_e := jexc_N78852;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Should Not Occur"), this.jself, jr_str("processMultipartRequest()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            MultipartRequestParams__super_setMap_1__hU(this.jself, jm_getParameterMap_0__h__cHttpServletRequest(l_request));
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N78852);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_processMultipartRequest_1__pO_rV;
+PROCEDURE (VAR this: MultipartRequestParamsDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        IF this.f_special THEN
+            RETURN jcast_HashMap(MultipartRequestParams__u_getMap_0__h(this.jself));
+        ELSE
+            RETURN MultipartRequestParams__super_toHashMap_0__h(this.jself);
+        END;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+

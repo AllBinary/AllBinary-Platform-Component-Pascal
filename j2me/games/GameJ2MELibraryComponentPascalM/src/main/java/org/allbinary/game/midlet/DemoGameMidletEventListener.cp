@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.midlet*)
+
+(*jinterface DemoGameMidletEventListener extends EventListenerInterface*)
+(*jabstract DemoGameMidletEventListener m_onDemoStart_0__p_rV*)
+(*jabstract DemoGameMidletEventListener m_onGameStart_0__p_rV*)
+(*jabstract DemoGameMidletEventListener m_onDemoGameMidletEvent_1__pO_rV*)
+VAR
+  DemoGameMidletEventListener__sinit: BOOLEAN;
+PROCEDURE DemoGameMidletEventListener__clinit*();
+BEGIN
+    IF DemoGameMidletEventListener__sinit THEN RETURN END;
+    DemoGameMidletEventListener__sinit := TRUE;
+END DemoGameMidletEventListener__clinit;
+

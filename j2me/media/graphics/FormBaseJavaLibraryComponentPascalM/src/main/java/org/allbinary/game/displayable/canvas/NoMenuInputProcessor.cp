@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jclass NoMenuInputProcessor extends BasicMenuInputProcessor*)
+TYPE
+  NoMenuInputProcessor* = POINTER TO NoMenuInputProcessorDesc;
+  NoMenuInputProcessorDesc* = EXTENSIBLE RECORD (BasicMenuInputProcessorDesc)
+  END;
+VAR
+  NoMenuInputProcessor__sinit: BOOLEAN;
+  NoMenuInputProcessor__sv_SINGLETON*: Object;
+PROCEDURE NoMenuInputProcessor__sget_SINGLETON*(): Object; BEGIN NoMenuInputProcessor__clinit(); RETURN NoMenuInputProcessor__sv_SINGLETON END NoMenuInputProcessor__sget_SINGLETON;
+PROCEDURE NoMenuInputProcessor__sset_SINGLETON*(v: Object): Object; BEGIN NoMenuInputProcessor__clinit(); NoMenuInputProcessor__sv_SINGLETON := v; RETURN v END NoMenuInputProcessor__sset_SINGLETON;
+PROCEDURE NoMenuInputProcessor__clinit*();
+BEGIN
+    IF NoMenuInputProcessor__sinit THEN RETURN END;
+    NoMenuInputProcessor__sinit := TRUE;
+    BasicMenuInputProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NoMenuInputProcessor__sv_SINGLETON := NoMenuInputProcessor__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NoMenuInputProcessor__clinit;
+PROCEDURE NoMenuInputProcessor__initFields*(this: NoMenuInputProcessor);
+BEGIN
+END NoMenuInputProcessor__initFields;
+PROCEDURE NoMenuInputProcessor__s_getInstance_0__p*(): Object;
+BEGIN
+    NoMenuInputProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN NoMenuInputProcessor__sget_SINGLETON();
+    RETURN NIL;
+END NoMenuInputProcessor__s_getInstance_0__p;
+PROCEDURE NoMenuInputProcessor__init_0__p*(this: NoMenuInputProcessor);
+BEGIN
+        BasicMenuInputProcessor__init_3__hOIO(this, jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h()), (-1), NullCanvas__sget_NULL_CANVAS());
+        IF jr_exc # NIL THEN RETURN END;
+        NoMenuInputProcessor__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END NoMenuInputProcessor__init_0__p;
+PROCEDURE NoMenuInputProcessor__new_0__p*(): Object;
+  VAR this: NoMenuInputProcessor;
+BEGIN
+    NoMenuInputProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NoMenuInputProcessor__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NoMenuInputProcessor__new_0__p;
+PROCEDURE (VAR this: NoMenuInputProcessorDesc) m_onDownGameKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
+BEGIN
+END m_onDownGameKeyEvent_1__pO_rV;
+PROCEDURE (VAR this: NoMenuInputProcessorDesc) m_onUpGameKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
+BEGIN
+END m_onUpGameKeyEvent_1__pO_rV;
+PROCEDURE (VAR this: NoMenuInputProcessorDesc) m_onMotionGestureEvent_1__pO_rV*(l_motionGestureEvent: Object), EXTENSIBLE;
+BEGIN
+END m_onMotionGestureEvent_1__pO_rV;
+

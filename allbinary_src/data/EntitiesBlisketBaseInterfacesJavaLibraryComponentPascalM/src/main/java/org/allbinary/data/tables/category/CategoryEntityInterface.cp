@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.category*)
+
+(*jinterface CategoryEntityInterface extends BasicDataTableInterface*)
+(*jabstract CategoryEntityInterface m_delete_1__pT_rV*)
+(*jabstract CategoryEntityInterface m_insert_1__pO_rV*)
+(*jabstract CategoryEntityInterface m_update_1__pO_rV*)
+VAR
+  CategoryEntityInterface__sinit: BOOLEAN;
+PROCEDURE CategoryEntityInterface__clinit*();
+BEGIN
+    IF CategoryEntityInterface__sinit THEN RETURN END;
+    CategoryEntityInterface__sinit := TRUE;
+END CategoryEntityInterface__clinit;
+

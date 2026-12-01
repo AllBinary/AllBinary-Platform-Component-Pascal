@@ -1,0 +1,30 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.init.db*)
+
+(*jinterface DatabaseConnectionInfoInterface*)
+(*jabstract DatabaseConnectionInfoInterface m_getUrl_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getJdbcDriver_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getName_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getUserName_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getPassword_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getHost_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getSchema_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getServer_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getPort_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_setJdbcDriver_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_setName_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_setUserName_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_setPassword_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_setSchema_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_setServer_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_setPort_1__pT_rV*)
+(*jabstract DatabaseConnectionInfoInterface m_getUserNameKey_0__p_rT*)
+(*jabstract DatabaseConnectionInfoInterface m_getPasswordKey_0__p_rT*)
+VAR
+  DatabaseConnectionInfoInterface__sinit: BOOLEAN;
+PROCEDURE DatabaseConnectionInfoInterface__clinit*();
+BEGIN
+    IF DatabaseConnectionInfoInterface__sinit THEN RETURN END;
+    DatabaseConnectionInfoInterface__sinit := TRUE;
+END DatabaseConnectionInfoInterface__clinit;
+

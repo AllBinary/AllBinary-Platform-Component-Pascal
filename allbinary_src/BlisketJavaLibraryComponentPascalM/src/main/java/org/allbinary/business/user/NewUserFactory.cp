@@ -1,0 +1,89 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user*)
+
+(*jclass NewUserFactory extends Object*)
+TYPE
+  NewUserFactory* = POINTER TO NewUserFactoryDesc;
+  NewUserFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  NewUserFactory__sinit: BOOLEAN;
+PROCEDURE NewUserFactory__clinit*();
+BEGIN
+    IF NewUserFactory__sinit THEN RETURN END;
+    NewUserFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END NewUserFactory__clinit;
+PROCEDURE NewUserFactory__initFields*(this: NewUserFactory);
+BEGIN
+END NewUserFactory__initFields;
+PROCEDURE NewUserFactory__init_0__p*(this: NewUserFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NewUserFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NewUserFactory__init_0__p;
+PROCEDURE NewUserFactory__new_0__p*(): Object;
+  VAR this: NewUserFactory;
+BEGIN
+    NewUserFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NewUserFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NewUserFactory__new_0__p;
+PROCEDURE NewUserFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    NewUserFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN User__new_0__h();
+    RETURN NIL;
+END NewUserFactory__s_getInstance_0__p;
+PROCEDURE NewUserFactory__s_getInstance_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR
+    l_httpTransformInfoInterface: Object;
+    l_httpServletRequest: Object;
+    l_hashMap: Object;
+    l_role: Object;
+BEGIN
+    NewUserFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_httpTransformInfoInterface := jcast_TransformInfoHttpInterface(l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_httpServletRequest := jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(jm_getPageContext_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashMap := jm_toHashMap_0__h__cRequestParams(RequestParams__new_1__hO(l_httpServletRequest));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_role := jcast_String(jm_get_1__hT__cHashMap(jm_getPropertiesHashMap_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface), jm_toString_0__h__cString(UserRoleData__sget_NAME())));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cString(UserRoleData__sget_NAME()), l_role);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CreateUserFactory__s_getInstance_1__hO(l_hashMap);
+    RETURN NIL;
+END NewUserFactory__s_getInstance_1__pO;
+PROCEDURE NewUserFactory__s_getInstance_2__pOO*(l_httpServletRequest: Object; l_propertiesHashMap: Object): Object;
+  VAR
+    l_requestHashMap: Object;
+    l_roleString: Object;
+BEGIN
+    NewUserFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_propertiesHashMap # NIL) THEN
+            l_requestHashMap := jm_toHashMap_0__h__cRequestParams(RequestParams__new_1__hO(l_httpServletRequest));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_roleString := jcast_String(jm_get_1__hT__cHashMap(l_propertiesHashMap, jm_toString_0__h__cString(UserRoleData__sget_NAME())));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_put_2__hTT__cHashMap(l_requestHashMap, jm_toString_0__h__cString(UserRoleData__sget_NAME()), l_roleString);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN CreateUserFactory__s_getInstance_1__hO(l_requestHashMap);
+        ELSE
+            jr_throw(Exception__new_1__hT(jr_str("Null HashMap")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END NewUserFactory__s_getInstance_2__pOO;
+

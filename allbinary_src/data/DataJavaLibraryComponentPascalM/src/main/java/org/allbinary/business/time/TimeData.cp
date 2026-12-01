@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.time*)
+
+(*jclass TimeData extends Object*)
+TYPE
+  TimeData* = POINTER TO TimeDataDesc;
+  TimeDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_START*: Object;
+    f_END*: Object;
+  END;
+VAR
+  TimeData__sinit: BOOLEAN;
+  TimeData__sv_instance*: Object;
+PROCEDURE TimeData__sget_instance*(): Object; BEGIN TimeData__clinit(); RETURN TimeData__sv_instance END TimeData__sget_instance;
+PROCEDURE TimeData__sset_instance*(v: Object): Object; BEGIN TimeData__clinit(); TimeData__sv_instance := v; RETURN v END TimeData__sset_instance;
+PROCEDURE TimeData__clinit*();
+BEGIN
+    IF TimeData__sinit THEN RETURN END;
+    TimeData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TimeData__sv_instance := TimeData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TimeData__clinit;
+PROCEDURE TimeData__initFields*(this: TimeData);
+BEGIN
+    this.f_NAME := jr_str("TIME_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_START := jr_str("TIME_START");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_END := jr_str("TIME_END");
+    IF jr_exc # NIL THEN RETURN END;
+END TimeData__initFields;
+PROCEDURE TimeData__s_getInstance_0__p*(): Object;
+BEGIN
+    TimeData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TimeData__sget_instance();
+    RETURN NIL;
+END TimeData__s_getInstance_0__p;
+PROCEDURE TimeData__init_0__p*(this: TimeData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TimeData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TimeData__init_0__p;
+PROCEDURE TimeData__new_0__p*(): Object;
+  VAR this: TimeData;
+BEGIN
+    TimeData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TimeData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TimeData__new_0__p;
+

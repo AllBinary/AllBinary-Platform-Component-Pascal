@@ -1,0 +1,86 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.dhtml.html.table*)
+
+(*jclass HtmlTableData extends Object*)
+TYPE
+  HtmlTableData* = POINTER TO HtmlTableDataDesc;
+  HtmlTableDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_LEFT*: Object;
+    f_RIGHT*: Object;
+    f_NONE*: Object;
+    f_TOP*: Object;
+    f_BOTTOM*: Object;
+    f_TOPBOT*: Object;
+    f_SIDES*: Object;
+    f_ALL*: Object;
+    f_BORDERED*: Object;
+    f_BASIC*: Object;
+    f_ROWS*: Object;
+    f_FRAMES*: JObjArray;
+  END;
+VAR
+  HtmlTableData__sinit: BOOLEAN;
+  HtmlTableData__sv_instance*: Object;
+PROCEDURE HtmlTableData__sget_instance*(): Object; BEGIN HtmlTableData__clinit(); RETURN HtmlTableData__sv_instance END HtmlTableData__sget_instance;
+PROCEDURE HtmlTableData__sset_instance*(v: Object): Object; BEGIN HtmlTableData__clinit(); HtmlTableData__sv_instance := v; RETURN v END HtmlTableData__sset_instance;
+PROCEDURE HtmlTableData__clinit*();
+BEGIN
+    IF HtmlTableData__sinit THEN RETURN END;
+    HtmlTableData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HtmlTableData__sv_instance := HtmlTableData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlTableData__clinit;
+PROCEDURE HtmlTableData__initFields*(this: HtmlTableData);
+BEGIN
+    this.f_LEFT := jgetf_LEFT__cCommonStrings(CommonStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_RIGHT := jgetf_RIGHT__cCommonStrings(CommonStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NONE := jr_str("none");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TOP := jr_str("top");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_BOTTOM := jr_str("bottom");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TOPBOT := jr_str("topbot");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SIDES := jr_str("sides");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ALL := jr_str("all");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_BORDERED := jr_str("border");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_BASIC := jr_str("basic");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ROWS := jr_str("rows");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FRAMES := jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(7), 0, this.f_NONE), 1, this.f_TOP), 2, this.f_BOTTOM), 3, this.f_TOPBOT), 4, this.f_SIDES), 5, this.f_ALL), 6, this.f_BORDERED);
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlTableData__initFields;
+PROCEDURE HtmlTableData__init_0__p*(this: HtmlTableData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HtmlTableData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlTableData__init_0__p;
+PROCEDURE HtmlTableData__new_0__p*(): Object;
+  VAR this: HtmlTableData;
+BEGIN
+    HtmlTableData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HtmlTableData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HtmlTableData__new_0__p;
+PROCEDURE HtmlTableData__s_getInstance_0__p*(): Object;
+BEGIN
+    HtmlTableData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HtmlTableData__sget_instance();
+    RETURN NIL;
+END HtmlTableData__s_getInstance_0__p;
+

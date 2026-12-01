@@ -1,0 +1,107 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefront.statistics.inventory*)
+
+(*jclass StoreFrontInventoryStatistics extends Object implements StoreFrontInventoryStatisticsInterface*)
+TYPE
+  StoreFrontInventoryStatistics* = POINTER TO StoreFrontInventoryStatisticsDesc;
+  StoreFrontInventoryStatisticsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_totalNumberOfItems*: LONGINT;
+    f_totalInventorySaleValueMoney*: Object;
+  END;
+VAR
+  StoreFrontInventoryStatistics__sinit: BOOLEAN;
+PROCEDURE StoreFrontInventoryStatistics__clinit*();
+BEGIN
+    IF StoreFrontInventoryStatistics__sinit THEN RETURN END;
+    StoreFrontInventoryStatistics__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontInventoryStatistics__clinit;
+PROCEDURE StoreFrontInventoryStatistics__initFields*(this: StoreFrontInventoryStatistics);
+BEGIN
+END StoreFrontInventoryStatistics__initFields;
+PROCEDURE StoreFrontInventoryStatistics__init_1__pO*(this: StoreFrontInventoryStatistics; l_storeFrontInterface: Object);
+  VAR
+    l_inventoryEntityInterface: Object;
+    l_itemVector: Object;
+    l_size: INTEGER;
+    l_itemInterface: Object;
+    l_numberInStock: INTEGER;
+    l_itemPriceMoney: Object;
+    l_index: INTEGER;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StoreFrontInventoryStatistics__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_totalInventorySaleValueMoney := Money__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_inventoryEntityInterface := jm_getInventoryEntityInstance_0__h__cInventoryEntityFactory(InventoryEntityFactory__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        l_itemVector := jm_getItems_1__hO__cInventoryEntityInterface(l_inventoryEntityInterface, l_storeFrontInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        l_size := jm_size_0__h__cBasicArrayList(l_itemVector);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_itemInterface := jcast_ItemInterface(jm_get_1__hI__cBasicArrayList(l_itemVector, l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_numberInStock := jm_intValue_0__h__cInteger(Integer__s_valueOf_1__hT(jm_getNumber_0__h__cItemInterface(l_itemInterface)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_totalNumberOfItems := (this.f_totalNumberOfItems + l_numberInStock);
+            IF jr_exc # NIL THEN RETURN END;
+            l_itemPriceMoney := jm_getPrice_0__h__cItemInterface(l_itemInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_multiply_1__hI__cMoney(l_itemPriceMoney, l_numberInStock);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_add_1__hT__cMoney(this.f_totalInventorySaleValueMoney, jm_toString_0__h__cMoney(l_itemPriceMoney));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END StoreFrontInventoryStatistics__init_1__pO;
+PROCEDURE StoreFrontInventoryStatistics__new_1__pO*(l_storeFrontInterface: Object): Object;
+  VAR this: StoreFrontInventoryStatistics;
+BEGIN
+    StoreFrontInventoryStatistics__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreFrontInventoryStatistics__init_1__pO(this, l_storeFrontInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreFrontInventoryStatistics__new_1__pO;
+PROCEDURE (VAR this: StoreFrontInventoryStatisticsDesc) m_getNumber_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Long__new_1__hJ(this.f_totalNumberOfItems);
+    RETURN NIL;
+END m_getNumber_0__p_rO;
+PROCEDURE (VAR this: StoreFrontInventoryStatisticsDesc) m_getTotal_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_totalInventorySaleValueMoney;
+    RETURN NIL;
+END m_getTotal_0__p_rO;
+PROCEDURE (VAR this: StoreFrontInventoryStatisticsDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_NUMBEROFITEMS__cStoreFrontInventoryStatisticsData(StoreFrontInventoryStatisticsData__s_getInstance_0__h()), jm_toString_0__h__cLong(StoreFrontInventoryStatistics__u_getNumber_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_TOTALVALUE__cStoreFrontInventoryStatisticsData(StoreFrontInventoryStatisticsData__s_getInstance_0__h()), jm_toString_0__h__cMoney(StoreFrontInventoryStatistics__u_getTotal_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: StoreFrontInventoryStatisticsDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: StoreFrontInventoryStatisticsDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_getKey_0__p_rO;
+

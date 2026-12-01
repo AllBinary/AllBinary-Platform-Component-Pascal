@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.form*)
+
+(*jclass PrimaryWaypointHelper extends Object*)
+TYPE
+  PrimaryWaypointHelper* = POINTER TO PrimaryWaypointHelperDesc;
+  PrimaryWaypointHelperDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_waypointLayer*: Object;
+  END;
+VAR
+  PrimaryWaypointHelper__sinit: BOOLEAN;
+  PrimaryWaypointHelper__sv_instance*: Object;
+PROCEDURE PrimaryWaypointHelper__sget_instance*(): Object; BEGIN PrimaryWaypointHelper__clinit(); RETURN PrimaryWaypointHelper__sv_instance END PrimaryWaypointHelper__sget_instance;
+PROCEDURE PrimaryWaypointHelper__sset_instance*(v: Object): Object; BEGIN PrimaryWaypointHelper__clinit(); PrimaryWaypointHelper__sv_instance := v; RETURN v END PrimaryWaypointHelper__sset_instance;
+PROCEDURE PrimaryWaypointHelper__clinit*();
+BEGIN
+    IF PrimaryWaypointHelper__sinit THEN RETURN END;
+    PrimaryWaypointHelper__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    PrimaryWaypointHelper__sv_instance := PrimaryWaypointHelper__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PrimaryWaypointHelper__clinit;
+PROCEDURE PrimaryWaypointHelper__initFields*(this: PrimaryWaypointHelper);
+BEGIN
+    this.f_waypointLayer := NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER();
+    IF jr_exc # NIL THEN RETURN END;
+END PrimaryWaypointHelper__initFields;
+PROCEDURE PrimaryWaypointHelper__s_getInstance_0__p*(): Object;
+BEGIN
+    PrimaryWaypointHelper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN PrimaryWaypointHelper__sget_instance();
+    RETURN NIL;
+END PrimaryWaypointHelper__s_getInstance_0__p;
+PROCEDURE PrimaryWaypointHelper__init_0__p*(this: PrimaryWaypointHelper);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PrimaryWaypointHelper__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PrimaryWaypointHelper__init_0__p;
+PROCEDURE PrimaryWaypointHelper__new_0__p*(): Object;
+  VAR this: PrimaryWaypointHelper;
+BEGIN
+    PrimaryWaypointHelper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PrimaryWaypointHelper__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PrimaryWaypointHelper__new_0__p;
+PROCEDURE (VAR this: PrimaryWaypointHelperDesc) m_getWaypointLayer_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_waypointLayer;
+    RETURN NIL;
+END m_getWaypointLayer_0__p_rO;
+PROCEDURE (VAR this: PrimaryWaypointHelperDesc) m_setWaypointLayer_1__pO_rV*(l_waypointLayer: Object), EXTENSIBLE;
+BEGIN
+        this.f_waypointLayer := l_waypointLayer;
+END m_setWaypointLayer_1__pO_rV;
+

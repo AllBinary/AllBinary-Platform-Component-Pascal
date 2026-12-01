@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.java*)
+
+(*jclass PrimitiveArrayToString extends Object*)
+TYPE
+  PrimitiveArrayToString* = POINTER TO PrimitiveArrayToStringDesc;
+  PrimitiveArrayToStringDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  PrimitiveArrayToString__sinit: BOOLEAN;
+PROCEDURE PrimitiveArrayToString__clinit*();
+BEGIN
+    IF PrimitiveArrayToString__sinit THEN RETURN END;
+    PrimitiveArrayToString__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PrimitiveArrayToString__clinit;
+PROCEDURE PrimitiveArrayToString__initFields*(this: PrimitiveArrayToString);
+BEGIN
+END PrimitiveArrayToString__initFields;
+PROCEDURE PrimitiveArrayToString__init_0__p*(this: PrimitiveArrayToString);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PrimitiveArrayToString__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PrimitiveArrayToString__init_0__p;
+PROCEDURE PrimitiveArrayToString__new_0__p*(): Object;
+  VAR this: PrimitiveArrayToString;
+BEGIN
+    PrimitiveArrayToString__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PrimitiveArrayToString__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PrimitiveArrayToString__new_0__p;
+PROCEDURE PrimitiveArrayToString__s_toString_1__pAF*(l_floats: JFloatArray): Object;
+  VAR
+    l_stringBuffer: Object;
+    l_index: INTEGER;
+BEGIN
+    PrimitiveArrayToString__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_floats)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_appendfloat_1__hF__cStringMaker(l_stringBuffer, l_floats.a[l_index]);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END PrimitiveArrayToString__s_toString_1__pAF;
+

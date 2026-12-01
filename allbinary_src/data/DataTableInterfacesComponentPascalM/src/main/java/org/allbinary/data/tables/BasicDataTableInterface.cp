@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables*)
+
+(*jinterface BasicDataTableInterface*)
+(*jabstract BasicDataTableInterface m_createTable_0__p_rT*)
+(*jabstract BasicDataTableInterface m_dropTable_0__p_rT*)
+VAR
+  BasicDataTableInterface__sinit: BOOLEAN;
+PROCEDURE BasicDataTableInterface__clinit*();
+BEGIN
+    IF BasicDataTableInterface__sinit THEN RETURN END;
+    BasicDataTableInterface__sinit := TRUE;
+END BasicDataTableInterface__clinit;
+

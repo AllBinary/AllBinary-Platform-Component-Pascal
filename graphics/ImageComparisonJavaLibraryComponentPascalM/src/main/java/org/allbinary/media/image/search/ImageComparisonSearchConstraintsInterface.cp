@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.search*)
+
+(*jinterface ImageComparisonSearchConstraintsInterface*)
+(*jabstract ImageComparisonSearchConstraintsInterface m_getStatisticalMatchConstraintsVector_0__p_rO*)
+VAR
+  ImageComparisonSearchConstraintsInterface__sinit: BOOLEAN;
+PROCEDURE ImageComparisonSearchConstraintsInterface__clinit*();
+BEGIN
+    IF ImageComparisonSearchConstraintsInterface__sinit THEN RETURN END;
+    ImageComparisonSearchConstraintsInterface__sinit := TRUE;
+END ImageComparisonSearchConstraintsInterface__clinit;
+

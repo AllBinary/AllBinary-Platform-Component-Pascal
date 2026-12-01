@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.view*)
+
+(*jinterface ViewPositionFactoryInterface*)
+(*jabstract ViewPositionFactoryInterface m_getInstance_0__p_rO*)
+VAR
+  ViewPositionFactoryInterface__sinit: BOOLEAN;
+PROCEDURE ViewPositionFactoryInterface__clinit*();
+BEGIN
+    IF ViewPositionFactoryInterface__sinit THEN RETURN END;
+    ViewPositionFactoryInterface__sinit := TRUE;
+END ViewPositionFactoryInterface__clinit;
+

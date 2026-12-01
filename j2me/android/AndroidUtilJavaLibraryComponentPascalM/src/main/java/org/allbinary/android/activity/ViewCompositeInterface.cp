@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.activity*)
+
+(*jinterface ViewCompositeInterface*)
+(*jabstract ViewCompositeInterface m_getRootView_0__p_rO*)
+(*jabstract ViewCompositeInterface m_getView_0__p_rO*)
+(*jabstract ViewCompositeInterface m_runOnUiThread_1__pO_rV*)
+VAR
+  ViewCompositeInterface__sinit: BOOLEAN;
+PROCEDURE ViewCompositeInterface__clinit*();
+BEGIN
+    IF ViewCompositeInterface__sinit THEN RETURN END;
+    ViewCompositeInterface__sinit := TRUE;
+END ViewCompositeInterface__clinit;
+

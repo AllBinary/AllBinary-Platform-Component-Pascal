@@ -1,0 +1,375 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map*)
+
+(*jclass BasicGeographicMap extends SimpleGeographicMap implements GeographicMapInterface*)
+TYPE
+  BasicGeographicMap* = POINTER TO BasicGeographicMapDesc;
+  BasicGeographicMapDesc* = EXTENSIBLE RECORD (SimpleGeographicMapDesc)
+    f_mathUtil*: Object;
+    f_geographicMapCellPositionFactory*: Object;
+    f_geographicMapCellPositionFactoryInterface*: Object;
+    f_geographicMapCellTypeFactory*: Object;
+  END;
+VAR
+  BasicGeographicMap__sinit: BOOLEAN;
+  BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY*: JObjArray;
+PROCEDURE BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY*(): JObjArray; BEGIN BasicGeographicMap__clinit(); RETURN BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY END BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY;
+PROCEDURE BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY*(v: JObjArray): JObjArray; BEGIN BasicGeographicMap__clinit(); BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY := v; RETURN v END BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY;
+PROCEDURE BasicGeographicMap__clinit*();
+BEGIN
+    IF BasicGeographicMap__sinit THEN RETURN END;
+    BasicGeographicMap__sinit := TRUE;
+    SimpleGeographicMap__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY := jr_newObjArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicGeographicMap__clinit;
+PROCEDURE BasicGeographicMap__initFields*(this: BasicGeographicMap);
+BEGIN
+    this.f_mathUtil := MathUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicGeographicMap__initFields;
+PROCEDURE BasicGeographicMap__init_9__pOTAIOOOOOO*(this: BasicGeographicMap; l_id: Object; l_name: Object; l_cellTypeIdToGeographicMapCellType: JIntArray; l_tiledLayer: Object; l_foregroundBasicColor: Object; l_backgroundBasicColor: Object; l_geographicMapCellPositionFactoryInterface: Object; l_geographicMapCellPositionBaseFactory: Object; l_geographicMapCellTypeFactory: Object);
+BEGIN
+        SimpleGeographicMap__init_6__hOTAIOOO(this, l_id, l_name, l_cellTypeIdToGeographicMapCellType, l_tiledLayer, l_foregroundBasicColor, l_backgroundBasicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        BasicGeographicMap__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_geographicMapCellPositionFactoryInterface := l_geographicMapCellPositionFactoryInterface;
+        this.f_geographicMapCellPositionFactory := jm_getInstance_1__hO__cGeographicMapCellPositionBaseFactory(l_geographicMapCellPositionBaseFactory, this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_geographicMapCellTypeFactory := l_geographicMapCellTypeFactory;
+END BasicGeographicMap__init_9__pOTAIOOOOOO;
+PROCEDURE BasicGeographicMap__new_9__pOTAIOOOOOO*(l_id: Object; l_name: Object; l_cellTypeIdToGeographicMapCellType: JIntArray; l_tiledLayer: Object; l_foregroundBasicColor: Object; l_backgroundBasicColor: Object; l_geographicMapCellPositionFactoryInterface: Object; l_geographicMapCellPositionBaseFactory: Object; l_geographicMapCellTypeFactory: Object): Object;
+  VAR this: BasicGeographicMap;
+BEGIN
+    BasicGeographicMap__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicGeographicMap__init_9__pOTAIOOOOOO(this, l_id, l_name, l_cellTypeIdToGeographicMapCellType, l_tiledLayer, l_foregroundBasicColor, l_backgroundBasicColor, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicGeographicMap__new_9__pOTAIOOOOOO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellPosition_2__pIO_rO*(l_direction: INTEGER; l_oldGeographicMapCellPosition: Object): Object, EXTENSIBLE;
+  VAR
+    jsw_N69816: INTEGER;
+    jswcont_N69816: BOOLEAN;
+BEGIN
+        jswcont_N69816 := FALSE;
+        jsw_N69816 := l_direction;
+        LOOP
+            IF FALSE THEN
+            ELSIF (jsw_N69816 = 0) THEN
+                RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) - 1), jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition));
+            ELSIF (jsw_N69816 = 1) THEN
+                RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) + 1), jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition));
+            ELSIF (jsw_N69816 = 2) THEN
+                RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) - 1));
+            ELSIF (jsw_N69816 = 3) THEN
+                RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) + 1));
+            ELSE
+                jr_throw(Exception__new_1__hT(jr_str("Only Four Directions")));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            EXIT;
+        END;
+        IF jswcont_N69816 THEN (* continue outside a loop *) END;
+    RETURN NIL;
+END m_getCellPosition_2__pIO_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellPositionNoThrow_2__pIO_rO*(l_direction: INTEGER; l_oldGeographicMapCellPosition: Object): Object, EXTENSIBLE;
+  VAR
+    jsw_N70287: INTEGER;
+    jswcont_N70287: BOOLEAN;
+BEGIN
+        jswcont_N70287 := FALSE;
+        jsw_N70287 := l_direction;
+        LOOP
+            IF FALSE THEN
+            ELSIF (jsw_N70287 = 0) THEN
+                IF ((jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) - 1) >= 0) THEN
+                    RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) - 1), jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition));
+                ELSE
+                    RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF (jsw_N70287 = 1) THEN
+                IF ((jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) + 1) < jm_getColumns_0__h__cAllBinaryTiledLayer(BasicGeographicMap__u_getAllBinaryTiledLayer_0__h(this.jself))) THEN
+                    RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) + 1), jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition));
+                ELSE
+                    RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF (jsw_N70287 = 2) THEN
+                IF ((jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) - 1) >= 0) THEN
+                    RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) - 1));
+                ELSE
+                    RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF (jsw_N70287 = 3) THEN
+                IF ((jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) + 1) < jm_getRows_0__h__cAllBinaryTiledLayer(BasicGeographicMap__u_getAllBinaryTiledLayer_0__h(this.jself))) THEN
+                    RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, jm_getColumn_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_oldGeographicMapCellPosition) + 1));
+                ELSE
+                    RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            EXIT;
+        END;
+        IF jswcont_N70287 THEN (* continue outside a loop *) END;
+    RETURN NIL;
+END m_getCellPositionNoThrow_2__pIO_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_isOfFourDirections_2__pOO_rZ*(l_oldGeographicMapCellPosition: Object; l_newGeographicMapCellPosition: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_index: INTEGER;
+BEGIN
+        l_index := 0;
+        WHILE (l_index < 4) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF (l_newGeographicMapCellPosition = BasicGeographicMap__u_getCellPositionNoThrow_2__hIO(this.jself, l_index, l_oldGeographicMapCellPosition)) THEN
+                RETURN TRUE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isOfFourDirections_2__pOO_rZ;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellPositionAtXY_2__pII_rO*(l_x: INTEGER; l_y: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_allBinaryTiledLayer: Object;
+    l_i_column: INTEGER;
+    l_i_row: INTEGER;
+BEGIN
+        l_allBinaryTiledLayer := BasicGeographicMap__u_getAllBinaryTiledLayer_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_column := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_x, jm_getCellHeight_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_row := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_y, jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, l_i_column, l_i_row);
+    RETURN NIL;
+END m_getCellPositionAtXY_2__pII_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellPositionAtXYNoThrow_2__pII_rO*(l_x: INTEGER; l_y: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_allBinaryTiledLayer: Object;
+    l_i_column: INTEGER;
+    l_i_row: INTEGER;
+    l_e: Object;
+    jres_N71946: Object;
+    jexc_N71946: Object;
+    jtbrk_N71946: BOOLEAN;
+    jtcont_N71946: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71946();
+  BEGIN
+                jretv := jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, l_i_column, l_i_row); jret := TRUE; RETURN;
+  END jtry_N71946;
+BEGIN
+        l_allBinaryTiledLayer := BasicGeographicMap__u_getAllBinaryTiledLayer_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_column := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_x, jm_getCellHeight_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_row := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_y, jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF ((jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_i_column) & (jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_i_row)) THEN
+            jtbrk_N71946 := FALSE; jtcont_N71946 := FALSE;
+            jtry_N71946(); jres_N71946 := jr_takeExc();
+            IF jres_N71946 # NIL THEN
+                jexc_N71946 := jr_excObj(jres_N71946);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF jisa_Exception(jexc_N71946) THEN
+                    l_e := jexc_N71946;
+                RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+                ELSE
+                    jr_throw(jres_N71946);
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jret THEN RETURN jretv END;
+        ELSE
+            RETURN SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getCellPositionAtXYNoThrow_2__pII_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_isOnMap_1__pO_rZ*(l_geographicMapCellPosition: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_allBinaryTiledLayer: Object;
+    l_i_column: INTEGER;
+    l_i_row: INTEGER;
+BEGIN
+        l_allBinaryTiledLayer := BasicGeographicMap__u_getAllBinaryTiledLayer_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_i_column := jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_i_row := jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF ((jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_i_column) & (jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_i_row)) THEN
+            RETURN TRUE;
+        ELSE
+            RETURN FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+    RETURN FALSE;
+END m_isOnMap_1__pO_rZ;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellPositionAtNoThrow_5__pIIIIO_rO*(l_x: INTEGER; l_y: INTEGER; l_x2: INTEGER; l_y2: INTEGER; l_geographicMapCellPositionList: Object): Object, EXTENSIBLE;
+  VAR
+    l_allBinaryTiledLayer: Object;
+    l_i_columnMin: INTEGER;
+    l_i_rowMin: INTEGER;
+    l_i_columnMax: INTEGER;
+    l_i_rowMax: INTEGER;
+    l_rowIndex: INTEGER;
+    l_columnIndex: INTEGER;
+BEGIN
+        jm_clear_0__h__cBasicArrayList(l_geographicMapCellPositionList);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_allBinaryTiledLayer := BasicGeographicMap__u_getAllBinaryTiledLayer_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_columnMin := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_x, jm_getCellHeight_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_rowMin := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_y, jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_columnMax := (jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_x2, jm_getCellHeight_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) + 1);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i_rowMax := (jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_y2, jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) + 1);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_columnIndex := l_i_columnMin;
+        WHILE (l_columnIndex < l_i_columnMax) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_rowIndex := l_i_rowMin;
+        WHILE (l_rowIndex < l_i_rowMax) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+                IF ((jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_columnIndex) & (jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_rowIndex)) THEN
+                    jm_add_1__hO__cBasicArrayList(l_geographicMapCellPositionList, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(this.f_geographicMapCellPositionFactory, l_columnIndex, l_rowIndex));
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            l_rowIndex := l_rowIndex + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_columnIndex := l_columnIndex + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_geographicMapCellPositionList;
+    RETURN NIL;
+END m_getCellPositionAtNoThrow_5__pIIIIO_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellPositionsAt_3__pOAO2AO2_rZ*(l_layer: Object; l_currentCellPositionArray: JObjArray; l_cellPositionArray: JObjArray): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_hasChanged: BOOLEAN;
+    l_size: INTEGER;
+    l_size2: INTEGER;
+    l_xPortion: INTEGER;
+    l_yPortion: INTEGER;
+    l_x: INTEGER;
+    l_y: INTEGER;
+    l_index2: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_hasChanged := FALSE;
+        l_size := jr_alen(l_cellPositionArray);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_size2 := jr_alen(jr_toObjArray(l_cellPositionArray.a[0]));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_xPortion := jr_idiv(jm_getXP_0__h__cLayer(l_layer), ((l_size - 1)));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_yPortion := jr_idiv(jm_getYP_0__h__cLayer(l_layer), ((l_size - 1)));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index2 := 0;
+        WHILE (l_index2 < l_size2) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+                l_x := (l_xPortion * l_index);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                l_y := (l_yPortion * l_index);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                l_cellPositionArray.a[l_index](JObjArray).a[l_index2] := BasicGeographicMap__u_getCellPositionAtXY_2__hII(this.jself, l_x, l_y);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+                IF (l_currentCellPositionArray.a[l_index](JObjArray).a[l_index2] # l_cellPositionArray.a[l_index](JObjArray).a[l_index2]) THEN
+                    l_hasChanged := TRUE;
+                END;
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index2 := l_index2 + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN l_hasChanged;
+    RETURN FALSE;
+END m_getCellPositionsAt_3__pOAO2AO2_rZ;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellTypeAtXY_2__pII_rO*(l_x: INTEGER; l_y: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_cellPosition: Object;
+BEGIN
+        l_cellPosition := BasicGeographicMap__u_getCellPositionAtXY_2__hII(this.jself, l_x, l_y);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN BasicGeographicMap__u_getCellTypeAt_1__hO(this.jself, l_cellPosition);
+    RETURN NIL;
+END m_getCellTypeAtXY_2__pII_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getGeographicMapCellPositionFactory_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_geographicMapCellPositionFactory;
+    RETURN NIL;
+END m_getGeographicMapCellPositionFactory_0__p_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getGeographicMapCellPositionFactoryInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_geographicMapCellPositionFactoryInterface;
+    RETURN NIL;
+END m_getGeographicMapCellPositionFactoryInterface_0__p_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getGeographicMapCellTypeFactory_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_geographicMapCellTypeFactory;
+    RETURN NIL;
+END m_getGeographicMapCellTypeFactory_0__p_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getId_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getId_0__h(this.jself);
+    RETURN NIL;
+END m_getId_0__p_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getName_0__h(this.jself);
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_reset_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        BasicGeographicMap__super_reset_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_reset_0__p_rV;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getAllBinaryTiledLayer_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getAllBinaryTiledLayer_0__h(this.jself);
+    RETURN NIL;
+END m_getAllBinaryTiledLayer_0__p_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellTypeFromMapCellTypeInt_1__pI_rI*(l_cellTypeId: INTEGER): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getCellTypeFromMapCellTypeInt_1__hI(this.jself, l_cellTypeId);
+    RETURN 0;
+END m_getCellTypeFromMapCellTypeInt_1__pI_rI;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getCellTypeAt_1__pO_rO*(l_cellPosition: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getCellTypeAt_1__hO(this.jself, l_cellPosition);
+    RETURN NIL;
+END m_getCellTypeAt_1__pO_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getForegroundBasicColor_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getForegroundBasicColor_0__h(this.jself);
+    RETURN NIL;
+END m_getForegroundBasicColor_0__p_rO;
+PROCEDURE (VAR this: BasicGeographicMapDesc) m_getBackgroundBasicColor_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__super_getBackgroundBasicColor_0__h(this.jself);
+    RETURN NIL;
+END m_getBackgroundBasicColor_0__p_rO;
+

@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.compound*)
+
+(*jinterface CompoundAnimationInterface extends AnimationInterface*)
+(*jabstract CompoundAnimationInterface m_nextAnimation_0__p_rV*)
+(*jabstract CompoundAnimationInterface m_previousAnimation_0__p_rV*)
+(*jabstract CompoundAnimationInterface m_setAnimation_1__pI_rV*)
+(*jabstract CompoundAnimationInterface m_getCurrentAnimation_0__p_rO*)
+VAR
+  CompoundAnimationInterface__sinit: BOOLEAN;
+PROCEDURE CompoundAnimationInterface__clinit*();
+BEGIN
+    IF CompoundAnimationInterface__sinit THEN RETURN END;
+    CompoundAnimationInterface__sinit := TRUE;
+END CompoundAnimationInterface__clinit;
+

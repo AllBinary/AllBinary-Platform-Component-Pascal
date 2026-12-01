@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage javax.microedition.khronos.opengles*)
+
+(*jinterface GL10 extends GL*)
+VAR
+  GL10__sinit: BOOLEAN;
+PROCEDURE GL10__clinit*();
+BEGIN
+    IF GL10__sinit THEN RETURN END;
+    GL10__sinit := TRUE;
+END GL10__clinit;
+

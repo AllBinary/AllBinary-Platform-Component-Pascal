@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output*)
+
+(*jclass ImageActionScriptOutputData extends Object*)
+TYPE
+  ImageActionScriptOutputData* = POINTER TO ImageActionScriptOutputDataDesc;
+  ImageActionScriptOutputDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ImageActionScriptOutputData__sinit: BOOLEAN;
+  ImageActionScriptOutputData__sv_NAME*: Object;
+  ImageActionScriptOutputData__sv_SAVE*: Object;
+  ImageActionScriptOutputData__sv_DISPLAY*: Object;
+  ImageActionScriptOutputData__sv_TYPE*: Object;
+  ImageActionScriptOutputData__sv_TYPES*: Object;
+PROCEDURE ImageActionScriptOutputData__sget_NAME*(): Object; BEGIN ImageActionScriptOutputData__clinit(); RETURN ImageActionScriptOutputData__sv_NAME END ImageActionScriptOutputData__sget_NAME;
+PROCEDURE ImageActionScriptOutputData__sset_NAME*(v: Object): Object; BEGIN ImageActionScriptOutputData__clinit(); ImageActionScriptOutputData__sv_NAME := v; RETURN v END ImageActionScriptOutputData__sset_NAME;
+PROCEDURE ImageActionScriptOutputData__sget_SAVE*(): Object; BEGIN ImageActionScriptOutputData__clinit(); RETURN ImageActionScriptOutputData__sv_SAVE END ImageActionScriptOutputData__sget_SAVE;
+PROCEDURE ImageActionScriptOutputData__sset_SAVE*(v: Object): Object; BEGIN ImageActionScriptOutputData__clinit(); ImageActionScriptOutputData__sv_SAVE := v; RETURN v END ImageActionScriptOutputData__sset_SAVE;
+PROCEDURE ImageActionScriptOutputData__sget_DISPLAY*(): Object; BEGIN ImageActionScriptOutputData__clinit(); RETURN ImageActionScriptOutputData__sv_DISPLAY END ImageActionScriptOutputData__sget_DISPLAY;
+PROCEDURE ImageActionScriptOutputData__sset_DISPLAY*(v: Object): Object; BEGIN ImageActionScriptOutputData__clinit(); ImageActionScriptOutputData__sv_DISPLAY := v; RETURN v END ImageActionScriptOutputData__sset_DISPLAY;
+PROCEDURE ImageActionScriptOutputData__sget_TYPE*(): Object; BEGIN ImageActionScriptOutputData__clinit(); RETURN ImageActionScriptOutputData__sv_TYPE END ImageActionScriptOutputData__sget_TYPE;
+PROCEDURE ImageActionScriptOutputData__sset_TYPE*(v: Object): Object; BEGIN ImageActionScriptOutputData__clinit(); ImageActionScriptOutputData__sv_TYPE := v; RETURN v END ImageActionScriptOutputData__sset_TYPE;
+PROCEDURE ImageActionScriptOutputData__sget_TYPES*(): Object; BEGIN ImageActionScriptOutputData__clinit(); RETURN ImageActionScriptOutputData__sv_TYPES END ImageActionScriptOutputData__sget_TYPES;
+PROCEDURE ImageActionScriptOutputData__sset_TYPES*(v: Object): Object; BEGIN ImageActionScriptOutputData__clinit(); ImageActionScriptOutputData__sv_TYPES := v; RETURN v END ImageActionScriptOutputData__sset_TYPES;
+PROCEDURE ImageActionScriptOutputData__clinit*();
+BEGIN
+    IF ImageActionScriptOutputData__sinit THEN RETURN END;
+    ImageActionScriptOutputData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageActionScriptOutputData__sv_NAME := jr_str("IMAGE_ACTION_OUTPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    ImageActionScriptOutputData__sv_SAVE := jr_str("SAVE_IMAGE_ACTION_OUTPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    ImageActionScriptOutputData__sv_DISPLAY := jr_str("DISPLAY_IMAGE_ACTION_OUTPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    ImageActionScriptOutputData__sv_TYPE := jr_str("TYPE_IMAGE_ACTION_OUTPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    ImageActionScriptOutputData__sv_TYPES := jr_str("TYPES_IMAGE_ACTION_OUTPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+END ImageActionScriptOutputData__clinit;
+PROCEDURE ImageActionScriptOutputData__initFields*(this: ImageActionScriptOutputData);
+BEGIN
+END ImageActionScriptOutputData__initFields;
+PROCEDURE ImageActionScriptOutputData__init_0__p*(this: ImageActionScriptOutputData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageActionScriptOutputData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageActionScriptOutputData__init_0__p;
+PROCEDURE ImageActionScriptOutputData__new_0__p*(): Object;
+  VAR this: ImageActionScriptOutputData;
+BEGIN
+    ImageActionScriptOutputData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageActionScriptOutputData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageActionScriptOutputData__new_0__p;
+

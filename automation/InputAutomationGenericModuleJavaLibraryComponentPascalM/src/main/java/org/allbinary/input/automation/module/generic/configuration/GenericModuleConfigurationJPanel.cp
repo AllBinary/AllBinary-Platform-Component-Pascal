@@ -1,0 +1,905 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.generic.configuration*)
+
+(*jclass GenericModuleConfigurationJPanel extends JPanel implements GenericModuleConfigurationInterface*)
+TYPE
+  GenericModuleConfigurationJPanel* = POINTER TO GenericModuleConfigurationJPanelDesc;
+  GenericModuleConfigurationJPanelDesc* = EXTENSIBLE RECORD (JPanelDesc)
+    f_logUtil*: Object;
+    f_stringUtil*: Object;
+    f_commonStrings*: Object;
+    f_genericProfiles*: Object;
+    f_selectedGenericProfile*: Object;
+    f_blankGenericProfileActionsJPanel*: Object;
+    f_buttonGroup2*: Object;
+    f_captureComparisonJCheckBox*: Object;
+    f_captureMotionAnalysisJCheckBox*: Object;
+    f_deleteProfileJButton*: Object;
+    f_genericJTabbedPane*: Object;
+    f_genericProfilesJList*: Object;
+    f_genericProfilesJPanel*: Object;
+    f_genericProfilesJScrollPane*: Object;
+    f_jLabel1*: Object;
+    f_jLabel2*: Object;
+    f_jLabel3*: Object;
+    f_jPanel1*: Object;
+    f_newProfileJButton*: Object;
+    f_newProfileJDialog*: Object;
+    f_newProfileNameJLabel*: Object;
+    f_newProfileNameJTextField*: Object;
+    f_okNewProfileJButton*: Object;
+    f_savedCaptureJRadioButton*: Object;
+    f_screenCaptureJRadioButton*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel__clinit*();
+BEGIN
+    IF GenericModuleConfigurationJPanel__sinit THEN RETURN END;
+    GenericModuleConfigurationJPanel__sinit := TRUE;
+    JPanel__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END GenericModuleConfigurationJPanel__clinit;
+PROCEDURE GenericModuleConfigurationJPanel__initFields*(this: GenericModuleConfigurationJPanel);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_stringUtil := StringUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GenericModuleConfigurationJPanel__initFields;
+PROCEDURE GenericModuleConfigurationJPanel__init_0__p*(this: GenericModuleConfigurationJPanel);
+BEGIN
+    JPanel__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GenericModuleConfigurationJPanel__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_initComponents_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_setGenericProfiles_1__hO(this, GenericProfiles__new_1__hT(GenericProfiles__sget_DEFAULT_FILE()));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_selectFirstElement_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GenericModuleConfigurationJPanel__init_0__p;
+PROCEDURE GenericModuleConfigurationJPanel__new_0__p*(): Object;
+  VAR this: GenericModuleConfigurationJPanel;
+BEGIN
+    GenericModuleConfigurationJPanel__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GenericModuleConfigurationJPanel__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel__new_0__p;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_initComponents_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_newProfileJDialogLayout: Object;
+    l_jPanel1Layout: Object;
+    l_genericProfilesJPanelLayout: Object;
+    l_blankGenericProfileActionsJPanelLayout: Object;
+BEGIN
+        this.f_newProfileJDialog := JDialog__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_okNewProfileJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_newProfileNameJLabel := JLabel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_newProfileNameJTextField := JTextField__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_buttonGroup2 := ButtonGroup__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_genericJTabbedPane := JTabbedPane__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_genericProfilesJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_genericProfilesJScrollPane := JScrollPane__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_genericProfilesJList := JList__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_newProfileJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_deleteProfileJButton := JButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_jPanel1 := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_screenCaptureJRadioButton := JRadioButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_jLabel1 := JLabel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_jLabel2 := JLabel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_savedCaptureJRadioButton := JRadioButton__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_captureMotionAnalysisJCheckBox := JCheckBox__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_captureComparisonJCheckBox := JCheckBox__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_jLabel3 := JLabel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_blankGenericProfileActionsJPanel := JPanel__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMinimumSize_1__hO__cJDialog(this.f_newProfileJDialog, Dimension__new_2__hII(250, 150));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setResizable_1__hZ__cJDialog(this.f_newProfileJDialog, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_okNewProfileJButton, jr_str("Ok"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJButton(this.f_okNewProfileJButton, GenericModuleConfigurationJPanel_1__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJLabel(this.f_newProfileNameJLabel, jr_str("New Profile Name"));
+        IF jr_exc # NIL THEN RETURN END;
+        l_newProfileJDialogLayout := GroupLayout__new_1__hU(jm_getContentPane_0__h__cJDialog(this.f_newProfileJDialog));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO(jm_getContentPane_0__h__cJDialog(this.f_newProfileJDialog), l_newProfileJDialogLayout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_newProfileJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0__h__cGroupLayout(l_newProfileJDialogLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0__h__cGroupLayout(l_newProfileJDialogLayout), 80, 80, 80), GenericModuleConfigurationJPanel__uget_newProfileNameJLabel(this.jself))), jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0__h__cGroupLayout(l_newProfileJDialogLayout), 30, 30, 30), GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this.jself), GroupLayout__sget_PREFERRED_SIZE(), 180, GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0__h__cGroupLayout(l_newProfileJDialogLayout), 100, 100, 100), GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this.jself)))), 35, Short__sget_MAX_VALUE())));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_newProfileJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0__h__cGroupLayout(l_newProfileJDialogLayout), 10, 10, 10), GenericModuleConfigurationJPanel__uget_newProfileNameJLabel(this.jself)), 16, 16, 16), GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this.jself), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 20, 20, 20), GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this.jself))));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_setLayout_1__hO(this.jself, GridLayout__new_2__hII(1, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_setMinimumSize_1__hO(this.jself, Dimension__new_2__hII(400, 300));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_setPreferredSize_1__hO(this.jself, Dimension__new_2__hII(700, 700));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJTabbedPane(this.f_genericJTabbedPane, jgetf_EMPTY_STRING__cStringUtil(this.f_stringUtil));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMinimumSize_1__hO__cJTabbedPane(this.f_genericJTabbedPane, Dimension__new_2__hII(800, 600));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMinimumSize_1__hO__cJPanel(this.f_genericProfilesJPanel, Dimension__new_2__hII(400, 300));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPreferredSize_1__hO__cJPanel(this.f_genericProfilesJPanel, Dimension__new_2__hII(0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addListSelectionListener_1__hO__cJList(this.f_genericProfilesJList, GenericModuleConfigurationJPanel_2__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setViewportView_1__hO__cJScrollPane(this.f_genericProfilesJScrollPane, this.f_genericProfilesJList);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_newProfileJButton, jr_str("New"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJButton(this.f_newProfileJButton, jr_str("Creates a new profile"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJButton(this.f_newProfileJButton, GenericModuleConfigurationJPanel_3__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJButton(this.f_deleteProfileJButton, jr_str("Delete"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJButton(this.f_deleteProfileJButton, jr_str("Deletes the selected profile"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJButton(this.f_deleteProfileJButton, GenericModuleConfigurationJPanel_4__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setPreferredSize_1__hO__cJPanel(this.f_jPanel1, Dimension__new_2__hII(1000, 100));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJRadioButton(this.f_screenCaptureJRadioButton, jr_str("Screen Captures"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJRadioButton(this.f_screenCaptureJRadioButton, jr_str("Records the screen into memory for logical processing"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setBorder_1__hU__cJRadioButton(this.f_screenCaptureJRadioButton, BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMargin_1__hO__cJRadioButton(this.f_screenCaptureJRadioButton, Insets__new_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJRadioButton(this.f_screenCaptureJRadioButton, GenericModuleConfigurationJPanel_5__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJLabel(this.f_jLabel1, jr_str("Profile Options"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJLabel(this.f_jLabel2, jr_str("Process From:"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJRadioButton(this.f_savedCaptureJRadioButton, jr_str("Saved Images"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJRadioButton(this.f_savedCaptureJRadioButton, jr_str("Loads images from files for logical processing.  Usually for debugging your profile actions"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setBorder_1__hU__cJRadioButton(this.f_savedCaptureJRadioButton, BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMargin_1__hO__cJRadioButton(this.f_savedCaptureJRadioButton, Insets__new_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJRadioButton(this.f_savedCaptureJRadioButton, GenericModuleConfigurationJPanel_6__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, jr_str("Motion Analysis"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, jr_str("Uses image comparison and contraints to locate moving objects"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setBorder_1__hU__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMargin_1__hO__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, Insets__new_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, GenericModuleConfigurationJPanel_7__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJCheckBox(this.f_captureComparisonJCheckBox, jr_str("Comparison"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJCheckBox(this.f_captureComparisonJCheckBox, jr_str("Compares the last two input images for multi image logic"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setBorder_1__hU__cJCheckBox(this.f_captureComparisonJCheckBox, BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setMargin_1__hO__cJCheckBox(this.f_captureComparisonJCheckBox, Insets__new_4__hIIII(0, 0, 0, 0));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addActionListener_1__hO__cJCheckBox(this.f_captureComparisonJCheckBox, GenericModuleConfigurationJPanel_8__anew(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setText_1__hT__cJLabel(this.f_jLabel3, jr_str("Image Processing:"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setToolTipText_1__hT__cJLabel(this.f_jLabel3, jr_str("Turns on/off various extended image processing"));
+        IF jr_exc # NIL THEN RETURN END;
+        l_jPanel1Layout := GroupLayout__new_1__hO(this.f_jPanel1);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_jPanel1, l_jPanel1Layout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0__h__cGroupLayout(l_jPanel1Layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU__cGroupLayout(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this.jself)), GenericModuleConfigurationJPanel__uget_jLabel1(this.jself)), GenericModuleConfigurationJPanel__uget_jLabel2(this.jself)), GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this.jself)), GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this.jself)), GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this.jself)), GenericModuleConfigurationJPanel__uget_jLabel3(this.jself))), 22, Short__sget_MAX_VALUE())));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0__h__cGroupLayout(l_jPanel1Layout), GenericModuleConfigurationJPanel__uget_jLabel1(this.jself)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jLabel2(this.jself)), 7, 7, 7), GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this.jself)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this.jself)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jLabel3(this.jself)), 7, 7, 7), GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this.jself)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this.jself)), 106, Short__sget_MAX_VALUE())));
+        IF jr_exc # NIL THEN RETURN END;
+        l_genericProfilesJPanelLayout := GroupLayout__new_1__hO(this.f_genericProfilesJPanel);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_genericProfilesJPanel, l_genericProfilesJPanelLayout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0__h(jm_addGroup_1__hU(jm_createSequentialGroup_0__h__cGroupLayout(l_genericProfilesJPanelLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0__h__cGroupLayout(l_genericProfilesJPanelLayout), GenericModuleConfigurationJPanel__uget_newProfileJButton(this.jself)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this.jself))), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0__h__cGroupLayout(l_genericProfilesJPanelLayout), GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane(this.jself), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jPanel1(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 119, Short__sget_MAX_VALUE()))))));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0__h__cGroupLayout(l_genericProfilesJPanelLayout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_newProfileJButton(this.jself)), GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this.jself))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU__cGroupLayout(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_jPanel1(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE()), GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane(this.jself), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE()))));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addTab_2__hTO__cJTabbedPane(this.f_genericJTabbedPane, jr_str("Profiles"), GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        l_blankGenericProfileActionsJPanelLayout := GroupLayout__new_1__hO(this.f_blankGenericProfileActionsJPanel);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setLayout_1__hO__cJPanel(this.f_blankGenericProfileActionsJPanel, l_blankGenericProfileActionsJPanelLayout);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setHorizontalGroup_1__hU__cGroupLayout(l_blankGenericProfileActionsJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU__cGroupLayout(l_blankGenericProfileActionsJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 395, Short__sget_MAX_VALUE()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVerticalGroup_1__hU__cGroupLayout(l_blankGenericProfileActionsJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU__cGroupLayout(l_blankGenericProfileActionsJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 275, Short__sget_MAX_VALUE()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addTab_2__hTO__cJTabbedPane(this.f_genericJTabbedPane, jr_str("Actions"), GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleConfigurationJPanel__u_add_1__hO(this.jself, this.f_genericJTabbedPane);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initComponents_0__p_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_savedCaptureJRadioButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N78352: Object;
+    jexc_N78352: Object;
+    jtbrk_N78352: BOOLEAN;
+    jtcont_N78352: BOOLEAN;
+  PROCEDURE jtry_N78352();
+  BEGIN
+            IF jm_isSelected_0__h__cJRadioButton(this.f_savedCaptureJRadioButton) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Selected"), this.jself, jr_str("savedCaptureJRadioButtonActionPerformed"));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_SAVED_CAPTURE());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_remove_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_SCREEN_CAPTURE());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setSelected_1__hZ__cJRadioButton(this.f_screenCaptureJRadioButton, FALSE);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_save_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N78352;
+BEGIN
+        jtbrk_N78352 := FALSE; jtcont_N78352 := FALSE;
+        jtry_N78352(); jres_N78352 := jr_takeExc();
+        IF jres_N78352 # NIL THEN
+            jexc_N78352 := jr_excObj(jres_N78352);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N78352) THEN
+                l_e := jexc_N78352;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("savedCaptureJRadioButtonActionPerformed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N78352);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_savedCaptureJRadioButtonActionPerformed_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_screenCaptureJRadioButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N78725: Object;
+    jexc_N78725: Object;
+    jtbrk_N78725: BOOLEAN;
+    jtcont_N78725: BOOLEAN;
+  PROCEDURE jtry_N78725();
+  BEGIN
+            IF jm_isSelected_0__h__cJRadioButton(this.f_screenCaptureJRadioButton) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Selected"), this.jself, jr_str("screenCaptureJRadioButtonActionPerformed"));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_SCREEN_CAPTURE());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_remove_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_SAVED_CAPTURE());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setSelected_1__hZ__cJRadioButton(this.f_savedCaptureJRadioButton, FALSE);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_save_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N78725;
+BEGIN
+        jtbrk_N78725 := FALSE; jtcont_N78725 := FALSE;
+        jtry_N78725(); jres_N78725 := jr_takeExc();
+        IF jres_N78725 # NIL THEN
+            jexc_N78725 := jr_excObj(jres_N78725);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N78725) THEN
+                l_e := jexc_N78725;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("screenCaptureJRadioButtonActionPerformed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N78725);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_screenCaptureJRadioButtonActionPerformed_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N79098: Object;
+    jexc_N79098: Object;
+    jtbrk_N79098: BOOLEAN;
+    jtcont_N79098: BOOLEAN;
+  PROCEDURE jtry_N79098();
+  BEGIN
+            IF jm_isSelected_0__h__cJCheckBox(this.f_captureMotionAnalysisJCheckBox) THEN
+                jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_MOTION());
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jm_remove_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_MOTION());
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_save_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N79098;
+BEGIN
+        jtbrk_N79098 := FALSE; jtcont_N79098 := FALSE;
+        jtry_N79098(); jres_N79098 := jr_takeExc();
+        IF jres_N79098 # NIL THEN
+            jexc_N79098 := jr_excObj(jres_N79098);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N79098) THEN
+                l_e := jexc_N79098;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("captureComparisonJCheckBoxActionPerformed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N79098);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_captureComparisonJCheckBoxActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N79411: Object;
+    jexc_N79411: Object;
+    jtbrk_N79411: BOOLEAN;
+    jtcont_N79411: BOOLEAN;
+  PROCEDURE jtry_N79411();
+  BEGIN
+            IF jm_isSelected_0__h__cJCheckBox(this.f_captureComparisonJCheckBox) THEN
+                jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_COMPARISON());
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jm_remove_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_COMPARISON());
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_save_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N79411;
+BEGIN
+        jtbrk_N79411 := FALSE; jtcont_N79411 := FALSE;
+        jtry_N79411(); jres_N79411 := jr_takeExc();
+        IF jres_N79411 # NIL THEN
+            jexc_N79411 := jr_excObj(jres_N79411);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N79411) THEN
+                l_e := jexc_N79411;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("captureComparisonJCheckBoxActionPerformed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N79411);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_captureComparisonJCheckBoxActionPerformed_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_updateProfileUI_1__pT_rV*(l_profileNameString: Object), EXTENSIBLE;
+  VAR
+    l_genericProfileActionsJPanel: Object;
+    l_layout: Object;
+BEGIN
+        jm_removeAll_0__h__cJPanel(GenericModuleConfigurationJPanel__u_getBlankGenericProfileActionsJPanel_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_profileNameString # NIL) THEN
+            l_genericProfileActionsJPanel := GenericProfileActionsJPanel__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            GenericModuleConfigurationJPanel__u_setSelectedGenericProfile_1__hO(this.jself, jm_get_1__hT__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself), l_profileNameString));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setGenericProfileActions_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileActions__new_2__hOT(l_genericProfileActionsJPanel, l_profileNameString));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setGenericProfileActions_1__hO__cGenericProfileActionsJPanel(l_genericProfileActionsJPanel, jm_getGenericProfileActions_0__h__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_selectFirstElement_0__h__cGenericProfileActionsJPanel(l_genericProfileActionsJPanel);
+            IF jr_exc # NIL THEN RETURN END;
+            l_layout := jcast_GroupLayout(jm_getLayout_0__h__cJPanel(GenericModuleConfigurationJPanel__u_getBlankGenericProfileActionsJPanel_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setHorizontalGroup_1__hU__cGroupLayout(l_layout, jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 395, Short__sget_MAX_VALUE()), l_genericProfileActionsJPanel, GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setVerticalGroup_1__hU__cGroupLayout(l_layout, jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU__cGroupLayout(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 256, Short__sget_MAX_VALUE()), l_genericProfileActionsJPanel, GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+            IF jr_exc # NIL THEN RETURN END;
+            GenericModuleConfigurationJPanel__u_updateProfileOptions_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Setting Configuration Profile JPanel"), this.jself, jr_str("updateProfileUI"));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Null Configuration Profile"), this.jself, jr_str("updateProfileUI"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_updateProfileUI_1__pT_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_selectFirstElement_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_setModel_1__hU__cJList(this.f_genericProfilesJList, jm_getListModel_0__h__cDefaultListModelHelper(jm_getDefaultListModelHelper_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself))));
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getSize_0__h(jm_getModel_0__h__cJList(this.f_genericProfilesJList)) > 0) THEN
+            jm_setSelectedValue_2__hUZ__cJList(this.f_genericProfilesJList, jm_getElementAt_1__hI(jm_getModel_0__h__cJList(this.f_genericProfilesJList), 0), TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+            GenericModuleConfigurationJPanel__u_updateProfileUI_1__hT(this.jself, jcast_String(jm_getElementAt_1__hI(jm_getModel_0__h__cJList(this.f_genericProfilesJList), 0)));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_selectFirstElement_0__p_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_updateProfileOptions_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_genericProfile: Object;
+    l_vector: Object;
+    l_size: INTEGER;
+    l_genericProfileDataWorkerType: Object;
+    l_index: INTEGER;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateProfileOptions"));
+        IF jr_exc # NIL THEN RETURN END;
+        l_genericProfile := GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        l_vector := jm_getGenericProfileDataWorkerTypeVector_0__h__cGenericProfile(l_genericProfile);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSelected_1__hZ__cJRadioButton(this.f_screenCaptureJRadioButton, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSelected_1__hZ__cJRadioButton(this.f_savedCaptureJRadioButton, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSelected_1__hZ__cJCheckBox(this.f_captureComparisonJCheckBox, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setSelected_1__hZ__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        l_size := jm_size_0__h__cBasicArrayList(l_vector);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_genericProfileDataWorkerType := jcast_GenericProfileDataWorkerType(jm_get_1__hI__cBasicArrayList(l_vector, l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jm_getName_0__h__cGenericProfile(l_genericProfile), jr_str(" has GenericProfileDataWorkerType: ")), jm_toString_0__h__cGenericProfileDataWorkerType(l_genericProfileDataWorkerType)), this.jself, jr_str("updateProfileOptions"));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_genericProfileDataWorkerType = GenericProfileDataWorkerType__sget_SCREEN_CAPTURE()) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Screen Capture Selected"), this.jself, jr_str("updateProfileOptions"));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setSelected_1__hZ__cJRadioButton(this.f_screenCaptureJRadioButton, TRUE);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_genericProfileDataWorkerType = GenericProfileDataWorkerType__sget_SAVED_CAPTURE()) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Saved Capture Selected"), this.jself, jr_str("updateProfileOptions"));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setSelected_1__hZ__cJRadioButton(this.f_savedCaptureJRadioButton, TRUE);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_genericProfileDataWorkerType = GenericProfileDataWorkerType__sget_COMPARISON()) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Checking Comparison Box"), this.jself, jr_str("updateProfileOptions"));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setSelected_1__hZ__cJCheckBox(this.f_captureComparisonJCheckBox, TRUE);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_genericProfileDataWorkerType = GenericProfileDataWorkerType__sget_MOTION()) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Checking Motion Box"), this.jself, jr_str("updateProfileOptions"));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setSelected_1__hZ__cJCheckBox(this.f_captureMotionAnalysisJCheckBox, TRUE);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF ((~jm_isSelected_0__h__cJRadioButton(this.f_screenCaptureJRadioButton)) & (~jm_isSelected_0__h__cJRadioButton(this.f_savedCaptureJRadioButton))) THEN
+            jm_setSelected_1__hZ__cJRadioButton(this.f_screenCaptureJRadioButton, TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_SCREEN_CAPTURE());
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_END__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateProfileOptions"));
+        IF jr_exc # NIL THEN RETURN END;
+END m_updateProfileOptions_0__p_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_getBlankGenericProfileActionsJPanel_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_blankGenericProfileActionsJPanel;
+    RETURN NIL;
+END m_getBlankGenericProfileActionsJPanel_0__p_rO;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_setBlankGenericProfileActionsJPanel_1__pO_rV*(l_blankGenericProfileActionsJPanel: Object), EXTENSIBLE;
+BEGIN
+        this.f_blankGenericProfileActionsJPanel := l_blankGenericProfileActionsJPanel;
+END m_setBlankGenericProfileActionsJPanel_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_getGenericProfiles_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_genericProfiles;
+    RETURN NIL;
+END m_getGenericProfiles_0__p_rO;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_setGenericProfiles_1__pO_rV*(l_genericProfiles: Object), EXTENSIBLE;
+BEGIN
+        this.f_genericProfiles := l_genericProfiles;
+END m_setGenericProfiles_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_getSelectedGenericProfile_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_selectedGenericProfile;
+    RETURN NIL;
+END m_getSelectedGenericProfile_0__p_rO;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_setSelectedGenericProfile_1__pO_rV*(l_selectedGenericProfile: Object), EXTENSIBLE;
+BEGIN
+        this.f_selectedGenericProfile := l_selectedGenericProfile;
+END m_setSelectedGenericProfile_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_genericProfilesJListValueChanged_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_profileNameString: Object;
+    l_e: Object;
+    jres_N82330: Object;
+    jexc_N82330: Object;
+    jtbrk_N82330: BOOLEAN;
+    jtcont_N82330: BOOLEAN;
+  PROCEDURE jtry_N82330();
+  BEGIN
+            l_profileNameString := jcast_String(jm_getSelectedValue_0__h__cJList(this.f_genericProfilesJList));
+            IF jr_exc # NIL THEN RETURN END;
+            GenericModuleConfigurationJPanel__u_updateProfileUI_1__hT(this.jself, l_profileNameString);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N82330;
+BEGIN
+        jtbrk_N82330 := FALSE; jtcont_N82330 := FALSE;
+        jtry_N82330(); jres_N82330 := jr_takeExc();
+        IF jres_N82330 # NIL THEN
+            jexc_N82330 := jr_excObj(jres_N82330);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N82330) THEN
+                l_e := jexc_N82330;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("genericProfilesJListValueChanged"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N82330);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_genericProfilesJListValueChanged_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_deleteProfileJButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_anyType: JObjArray;
+    l_nextSelectedValueString: Object;
+    l_index: INTEGER;
+    l_e: Object;
+    jres_N82579: Object;
+    jexc_N82579: Object;
+    jtbrk_N82579: BOOLEAN;
+    jtcont_N82579: BOOLEAN;
+  PROCEDURE jtry_N82579();
+  BEGIN
+            l_anyType := jm_getSelectedValues_0__h__cJList(this.f_genericProfilesJList);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < jr_alen(l_anyType)) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_nextSelectedValueString := jcast_String(l_anyType.a[l_index]);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_remove_1__hT__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself), l_nextSelectedValueString);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            GenericModuleConfigurationJPanel__u_selectFirstElement_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N82579;
+BEGIN
+        jtbrk_N82579 := FALSE; jtcont_N82579 := FALSE;
+        jtry_N82579(); jres_N82579 := jr_takeExc();
+        IF jres_N82579 # NIL THEN
+            jexc_N82579 := jr_excObj(jres_N82579);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N82579) THEN
+                l_e := jexc_N82579;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("deleteProfileJButtonActionPerformed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N82579);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_deleteProfileJButtonActionPerformed_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_okNewProfileJButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+  VAR
+    l_newProfileName: Object;
+    l_e: Object;
+    jres_N82989: Object;
+    jexc_N82989: Object;
+    jtbrk_N82989: BOOLEAN;
+    jtcont_N82989: BOOLEAN;
+  PROCEDURE jtry_N82989();
+  BEGIN
+            l_newProfileName := jm_getText_0__h__cJTextField(this.f_newProfileNameJTextField);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_add_1__hT__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself), l_newProfileName);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setModel_1__hU__cJList(this.f_genericProfilesJList, jm_getListModel_0__h__cDefaultListModelHelper(jm_getDefaultListModelHelper_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself))));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setSelectedValue_2__hTZ__cJList(this.f_genericProfilesJList, l_newProfileName, TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setVisible_1__hZ__cJDialog(this.f_newProfileJDialog, FALSE);
+            IF jr_exc # NIL THEN RETURN END;
+            GenericModuleConfigurationJPanel__u_updateProfileUI_1__hT(this.jself, l_newProfileName);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N82989;
+BEGIN
+        jtbrk_N82989 := FALSE; jtcont_N82989 := FALSE;
+        jtry_N82989(); jres_N82989 := jr_takeExc();
+        IF jres_N82989 # NIL THEN
+            jexc_N82989 := jr_excObj(jres_N82989);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N82989) THEN
+                l_e := jexc_N82989;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("okNewProfileJButtonActionPerformed"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N82989);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_okNewProfileJButtonActionPerformed_1__pO_rV;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_newProfileJButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+        jm_setVisible_1__hZ__cJDialog(this.f_newProfileJDialog, TRUE);
+        IF jr_exc # NIL THEN RETURN END;
+END m_newProfileJButtonActionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_1 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_1 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_1* = POINTER TO GenericModuleConfigurationJPanel_1Desc;
+  GenericModuleConfigurationJPanel_1Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_1*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_1__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_1__clinit*(); BEGIN END GenericModuleConfigurationJPanel_1__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_1__initFields*(this: GenericModuleConfigurationJPanel_1);
+BEGIN
+END GenericModuleConfigurationJPanel_1__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_1__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_1;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_1 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_1__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_1__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_1Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_2 extends ListSelectionListener*)
+(*jouter GenericModuleConfigurationJPanel_2 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_2* = POINTER TO GenericModuleConfigurationJPanel_2Desc;
+  GenericModuleConfigurationJPanel_2Desc* = EXTENSIBLE RECORD (ListSelectionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_2*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_2__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_2__clinit*(); BEGIN END GenericModuleConfigurationJPanel_2__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_2__initFields*(this: GenericModuleConfigurationJPanel_2);
+BEGIN
+END GenericModuleConfigurationJPanel_2__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_2__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_2;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_2 := l_jouter;
+    ListSelectionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_2__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_2__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_2Desc) m_valueChanged_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_valueChanged_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_3 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_3 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_3* = POINTER TO GenericModuleConfigurationJPanel_3Desc;
+  GenericModuleConfigurationJPanel_3Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_3*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_3__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_3__clinit*(); BEGIN END GenericModuleConfigurationJPanel_3__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_3__initFields*(this: GenericModuleConfigurationJPanel_3);
+BEGIN
+END GenericModuleConfigurationJPanel_3__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_3__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_3;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_3 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_3__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_3__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_3Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_4 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_4 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_4* = POINTER TO GenericModuleConfigurationJPanel_4Desc;
+  GenericModuleConfigurationJPanel_4Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_4*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_4__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_4__clinit*(); BEGIN END GenericModuleConfigurationJPanel_4__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_4__initFields*(this: GenericModuleConfigurationJPanel_4);
+BEGIN
+END GenericModuleConfigurationJPanel_4__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_4__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_4;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_4 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_4__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_4__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_4Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_5 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_5 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_5* = POINTER TO GenericModuleConfigurationJPanel_5Desc;
+  GenericModuleConfigurationJPanel_5Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_5*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_5__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_5__clinit*(); BEGIN END GenericModuleConfigurationJPanel_5__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_5__initFields*(this: GenericModuleConfigurationJPanel_5);
+BEGIN
+END GenericModuleConfigurationJPanel_5__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_5__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_5;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_5 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_5__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_5__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_5Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_6 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_6 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_6* = POINTER TO GenericModuleConfigurationJPanel_6Desc;
+  GenericModuleConfigurationJPanel_6Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_6*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_6__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_6__clinit*(); BEGIN END GenericModuleConfigurationJPanel_6__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_6__initFields*(this: GenericModuleConfigurationJPanel_6);
+BEGIN
+END GenericModuleConfigurationJPanel_6__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_6__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_6;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_6 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_6__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_6__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_6Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_7 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_7 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_7* = POINTER TO GenericModuleConfigurationJPanel_7Desc;
+  GenericModuleConfigurationJPanel_7Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_7*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_7__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_7__clinit*(); BEGIN END GenericModuleConfigurationJPanel_7__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_7__initFields*(this: GenericModuleConfigurationJPanel_7);
+BEGIN
+END GenericModuleConfigurationJPanel_7__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_7__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_7;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_7 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_7__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_7__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_7Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+
+(*jclass GenericModuleConfigurationJPanel_8 extends ActionListener*)
+(*jouter GenericModuleConfigurationJPanel_8 GenericModuleConfigurationJPanel inner*)
+TYPE
+  GenericModuleConfigurationJPanel_8* = POINTER TO GenericModuleConfigurationJPanel_8Desc;
+  GenericModuleConfigurationJPanel_8Desc* = EXTENSIBLE RECORD (ActionListenerDesc)
+    f_jouter_GenericModuleConfigurationJPanel_8*: Object;
+  END;
+VAR
+  GenericModuleConfigurationJPanel_8__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationJPanel_8__clinit*(); BEGIN END GenericModuleConfigurationJPanel_8__clinit;
+PROCEDURE GenericModuleConfigurationJPanel_8__initFields*(this: GenericModuleConfigurationJPanel_8);
+BEGIN
+END GenericModuleConfigurationJPanel_8__initFields;
+PROCEDURE GenericModuleConfigurationJPanel_8__anew*(l_jouter: Object): Object;
+  VAR this: GenericModuleConfigurationJPanel_8;
+BEGIN
+    NEW(this); this.jself := this;
+    this.f_jouter_GenericModuleConfigurationJPanel_8 := l_jouter;
+    ActionListener__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    GenericModuleConfigurationJPanel_8__initFields(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleConfigurationJPanel_8__anew;
+PROCEDURE (VAR this: GenericModuleConfigurationJPanel_8Desc) m_actionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
+BEGIN
+                GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU(this.jself, l_evt);
+                IF jr_exc # NIL THEN RETURN END;
+END m_actionPerformed_1__pO_rV;
+

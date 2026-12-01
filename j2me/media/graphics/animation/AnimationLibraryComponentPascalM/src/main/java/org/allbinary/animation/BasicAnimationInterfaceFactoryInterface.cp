@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface BasicAnimationInterfaceFactoryInterface*)
+VAR
+  BasicAnimationInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE BasicAnimationInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF BasicAnimationInterfaceFactoryInterface__sinit THEN RETURN END;
+    BasicAnimationInterfaceFactoryInterface__sinit := TRUE;
+END BasicAnimationInterfaceFactoryInterface__clinit;
+

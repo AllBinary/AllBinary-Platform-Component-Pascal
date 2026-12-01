@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.audio*)
+
+(*jclass UpgradeSound extends CompositeSound*)
+TYPE
+  UpgradeSound* = POINTER TO UpgradeSoundDesc;
+  UpgradeSoundDesc* = EXTENSIBLE RECORD (CompositeSoundDesc)
+  END;
+VAR
+  UpgradeSound__sinit: BOOLEAN;
+  UpgradeSound__sv_soundInterface*: Object;
+PROCEDURE UpgradeSound__sget_soundInterface*(): Object; BEGIN UpgradeSound__clinit(); RETURN UpgradeSound__sv_soundInterface END UpgradeSound__sget_soundInterface;
+PROCEDURE UpgradeSound__sset_soundInterface*(v: Object): Object; BEGIN UpgradeSound__clinit(); UpgradeSound__sv_soundInterface := v; RETURN v END UpgradeSound__sset_soundInterface;
+PROCEDURE UpgradeSound__clinit*();
+BEGIN
+    IF UpgradeSound__sinit THEN RETURN END;
+    UpgradeSound__sinit := TRUE;
+    CompositeSound__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    UpgradeSound__sv_soundInterface := UpgradeSound__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END UpgradeSound__clinit;
+PROCEDURE UpgradeSound__initFields*(this: UpgradeSound);
+BEGIN
+END UpgradeSound__initFields;
+PROCEDURE UpgradeSound__init_0__p*(this: UpgradeSound);
+BEGIN
+        CompositeSound__init_1__hT(this, jr_str("resource:/wav/upgrade.wav"));
+        IF jr_exc # NIL THEN RETURN END;
+        UpgradeSound__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END UpgradeSound__init_0__p;
+PROCEDURE UpgradeSound__new_0__p*(): Object;
+  VAR this: UpgradeSound;
+BEGIN
+    UpgradeSound__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UpgradeSound__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UpgradeSound__new_0__p;
+PROCEDURE UpgradeSound__s_getInstance_0__p*(): Object;
+BEGIN
+    UpgradeSound__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN UpgradeSound__sget_soundInterface();
+    RETURN NIL;
+END UpgradeSound__s_getInstance_0__p;
+

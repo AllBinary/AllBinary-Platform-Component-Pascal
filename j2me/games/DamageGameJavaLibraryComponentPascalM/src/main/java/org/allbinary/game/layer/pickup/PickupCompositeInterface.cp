@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.pickup*)
+
+(*jinterface PickupCompositeInterface*)
+(*jabstract PickupCompositeInterface m_getPickupBehavior_0__p_rO*)
+(*jabstract PickupCompositeInterface m_setPickupBehavior_1__pO_rV*)
+VAR
+  PickupCompositeInterface__sinit: BOOLEAN;
+PROCEDURE PickupCompositeInterface__clinit*();
+BEGIN
+    IF PickupCompositeInterface__sinit THEN RETURN END;
+    PickupCompositeInterface__sinit := TRUE;
+END PickupCompositeInterface__clinit;
+

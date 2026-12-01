@@ -1,0 +1,20 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.licensing*)
+
+(*jinterface AbeLicenseInterface*)
+(*jabstract AbeLicenseInterface m_hasKey_0__p_rZ*)
+(*jabstract AbeLicenseInterface m_getKey_1__pT_rT*)
+(*jabstract AbeLicenseInterface m_getLicenseId_0__p_rT*)
+(*jabstract AbeLicenseInterface m_getServers_0__p_rO*)
+(*jabstract AbeLicenseInterface m_getSpecial_0__p_rT*)
+(*jabstract AbeLicenseInterface m_getLicenseType_0__p_rO*)
+(*jabstract AbeLicenseInterface m_isValid_0__p_rZ*)
+(*jabstract AbeLicenseInterface m_toString_0__p_rT*)
+VAR
+  AbeLicenseInterface__sinit: BOOLEAN;
+PROCEDURE AbeLicenseInterface__clinit*();
+BEGIN
+    IF AbeLicenseInterface__sinit THEN RETURN END;
+    AbeLicenseInterface__sinit := TRUE;
+END AbeLicenseInterface__clinit;
+

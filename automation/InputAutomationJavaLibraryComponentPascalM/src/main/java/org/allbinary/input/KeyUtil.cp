@@ -1,0 +1,60 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input*)
+
+(*jclass KeyUtil extends Object*)
+TYPE
+  KeyUtil* = POINTER TO KeyUtilDesc;
+  KeyUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  KeyUtil__sinit: BOOLEAN;
+PROCEDURE KeyUtil__clinit*();
+BEGIN
+    IF KeyUtil__sinit THEN RETURN END;
+    KeyUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END KeyUtil__clinit;
+PROCEDURE KeyUtil__initFields*(this: KeyUtil);
+BEGIN
+END KeyUtil__initFields;
+PROCEDURE KeyUtil__init_0__p*(this: KeyUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    KeyUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END KeyUtil__init_0__p;
+PROCEDURE KeyUtil__new_0__p*(): Object;
+  VAR this: KeyUtil;
+BEGIN
+    KeyUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    KeyUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END KeyUtil__new_0__p;
+PROCEDURE KeyUtil__s_isNormallyDisplayed_1__pI*(l_keyCode: INTEGER): BOOLEAN;
+  VAR
+    jsw_N65655: INTEGER;
+    jswcont_N65655: BOOLEAN;
+BEGIN
+    KeyUtil__clinit();
+    IF jr_exc # NIL THEN RETURN FALSE END;
+        jswcont_N65655 := FALSE;
+        jsw_N65655 := l_keyCode;
+        LOOP
+            IF FALSE THEN
+            ELSIF (jsw_N65655 = AwtKeyEvent__sget_VK_SPACE()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_COMMA()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_MINUS()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_PERIOD()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_SLASH()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_0()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_1()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_2()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_3()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_4()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_5()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_6()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_7()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_8()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_9()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_SEMICOLON()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_EQUALS()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_A()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_B()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_C()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_D()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_E()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_F()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_G()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_H()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_I()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_J()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_K()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_L()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_M()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_N()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_O()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_P()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_Q()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_R()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_S()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_T()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_U()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_V()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_W()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_X()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_Y()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_Z()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_OPEN_BRACKET()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_BACK_SLASH()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_CLOSE_BRACKET()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD0()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD1()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD2()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD3()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD4()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD5()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD6()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD7()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD8()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_NUMPAD9()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_MULTIPLY()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_ADD()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_SEPARATER()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_SUBTRACT()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_DECIMAL()) OR (jsw_N65655 = AwtKeyEvent__sget_VK_DIVIDE()) THEN
+                RETURN TRUE;
+            ELSE
+                RETURN FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            EXIT;
+        END;
+        IF jswcont_N65655 THEN (* continue outside a loop *) END;
+    RETURN FALSE;
+END KeyUtil__s_isNormallyDisplayed_1__pI;
+

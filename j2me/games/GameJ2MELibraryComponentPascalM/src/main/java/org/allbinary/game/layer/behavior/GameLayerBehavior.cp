@@ -1,0 +1,38 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.behavior*)
+
+(*jclass GameLayerBehavior extends Object*)
+TYPE
+  GameLayerBehavior* = POINTER TO GameLayerBehaviorDesc;
+  GameLayerBehaviorDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  GameLayerBehavior__sinit: BOOLEAN;
+PROCEDURE GameLayerBehavior__clinit*();
+BEGIN
+    IF GameLayerBehavior__sinit THEN RETURN END;
+    GameLayerBehavior__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END GameLayerBehavior__clinit;
+PROCEDURE GameLayerBehavior__initFields*(this: GameLayerBehavior);
+BEGIN
+END GameLayerBehavior__initFields;
+PROCEDURE GameLayerBehavior__init_0__p*(this: GameLayerBehavior);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameLayerBehavior__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameLayerBehavior__init_0__p;
+PROCEDURE GameLayerBehavior__new_0__p*(): Object;
+  VAR this: GameLayerBehavior;
+BEGIN
+    GameLayerBehavior__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameLayerBehavior__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameLayerBehavior__new_0__p;
+

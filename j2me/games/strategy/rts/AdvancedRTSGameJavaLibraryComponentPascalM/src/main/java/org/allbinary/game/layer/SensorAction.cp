@@ -1,0 +1,40 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jclass SensorAction extends Object*)
+TYPE
+  SensorAction* = POINTER TO SensorActionDesc;
+  SensorActionDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_name*: Object;
+  END;
+VAR
+  SensorAction__sinit: BOOLEAN;
+PROCEDURE SensorAction__clinit*();
+BEGIN
+    IF SensorAction__sinit THEN RETURN END;
+    SensorAction__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SensorAction__clinit;
+PROCEDURE SensorAction__initFields*(this: SensorAction);
+BEGIN
+END SensorAction__initFields;
+PROCEDURE SensorAction__init_1__pT*(this: SensorAction; l_name: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SensorAction__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_name := l_name;
+END SensorAction__init_1__pT;
+PROCEDURE SensorAction__new_1__pT*(l_name: Object): Object;
+  VAR this: SensorAction;
+BEGIN
+    SensorAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SensorAction__init_1__pT(this, l_name);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SensorAction__new_1__pT;
+

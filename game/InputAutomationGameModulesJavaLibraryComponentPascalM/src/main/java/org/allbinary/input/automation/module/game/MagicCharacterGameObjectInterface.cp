@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game*)
+
+(*jinterface MagicCharacterGameObjectInterface*)
+(*jabstract MagicCharacterGameObjectInterface m_getHitPointGameObjectInterface_0__p_rO*)
+(*jabstract MagicCharacterGameObjectInterface m_getMagicGameObjectInterface_0__p_rO*)
+VAR
+  MagicCharacterGameObjectInterface__sinit: BOOLEAN;
+PROCEDURE MagicCharacterGameObjectInterface__clinit*();
+BEGIN
+    IF MagicCharacterGameObjectInterface__sinit THEN RETURN END;
+    MagicCharacterGameObjectInterface__sinit := TRUE;
+END MagicCharacterGameObjectInterface__clinit;
+

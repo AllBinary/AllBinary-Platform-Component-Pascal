@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.hud.basic.notification*)
+
+(*jinterface GameNotificationHudCompositeInterface*)
+(*jabstract GameNotificationHudCompositeInterface m_getGameNotificationHud_0__p_rO*)
+VAR
+  GameNotificationHudCompositeInterface__sinit: BOOLEAN;
+PROCEDURE GameNotificationHudCompositeInterface__clinit*();
+BEGIN
+    IF GameNotificationHudCompositeInterface__sinit THEN RETURN END;
+    GameNotificationHudCompositeInterface__sinit := TRUE;
+END GameNotificationHudCompositeInterface__clinit;
+

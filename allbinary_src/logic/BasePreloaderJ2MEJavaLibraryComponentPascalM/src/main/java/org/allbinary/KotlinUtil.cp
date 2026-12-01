@@ -1,0 +1,52 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary*)
+
+(*jclass KotlinUtil extends Object*)
+TYPE
+  KotlinUtil* = POINTER TO KotlinUtilDesc;
+  KotlinUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  KotlinUtil__sinit: BOOLEAN;
+PROCEDURE KotlinUtil__clinit*();
+BEGIN
+    IF KotlinUtil__sinit THEN RETURN END;
+    KotlinUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END KotlinUtil__clinit;
+PROCEDURE KotlinUtil__initFields*(this: KotlinUtil);
+BEGIN
+END KotlinUtil__initFields;
+PROCEDURE KotlinUtil__init_0__p*(this: KotlinUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    KotlinUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END KotlinUtil__init_0__p;
+PROCEDURE KotlinUtil__new_0__p*(): Object;
+  VAR this: KotlinUtil;
+BEGIN
+    KotlinUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    KotlinUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END KotlinUtil__new_0__p;
+PROCEDURE KotlinUtil__s_isKotlin_0__p*(): BOOLEAN;
+BEGIN
+    KotlinUtil__clinit();
+    IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END KotlinUtil__s_isKotlin_0__p;
+PROCEDURE KotlinUtil__s_getShortName_0__p*(): Object;
+BEGIN
+    KotlinUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    RETURN NIL;
+END KotlinUtil__s_getShortName_0__p;
+

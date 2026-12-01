@@ -1,0 +1,155 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.crypt*)
+
+(*jclass WeakCrypt extends Object*)
+TYPE
+  WeakCrypt* = POINTER TO WeakCryptDesc;
+  WeakCryptDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_tsUtil*: Object;
+    f_abCrypt*: Object;
+  END;
+VAR
+  WeakCrypt__sinit: BOOLEAN;
+  WeakCrypt__sv_keys*: JObjArray;
+  WeakCrypt__sv_KEYMAX*: INTEGER;
+PROCEDURE WeakCrypt__sget_keys*(): JObjArray; BEGIN WeakCrypt__clinit(); RETURN WeakCrypt__sv_keys END WeakCrypt__sget_keys;
+PROCEDURE WeakCrypt__sset_keys*(v: JObjArray): JObjArray; BEGIN WeakCrypt__clinit(); WeakCrypt__sv_keys := v; RETURN v END WeakCrypt__sset_keys;
+PROCEDURE WeakCrypt__sget_KEYMAX*(): INTEGER; BEGIN WeakCrypt__clinit(); RETURN WeakCrypt__sv_KEYMAX END WeakCrypt__sget_KEYMAX;
+PROCEDURE WeakCrypt__sset_KEYMAX*(v: INTEGER): INTEGER; BEGIN WeakCrypt__clinit(); WeakCrypt__sv_KEYMAX := v; RETURN v END WeakCrypt__sset_KEYMAX;
+PROCEDURE WeakCrypt__clinit*();
+BEGIN
+    IF WeakCrypt__sinit THEN RETURN END;
+    WeakCrypt__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    WeakCrypt__sv_keys := jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(23), 0, jr_str("qwres6qewrupoi1132790jfahleavi89398")), 1, jr_str("143uk32lngf8675gt1tv9214uvt924ut9u9")), 2, jr_str("12kvjlvlkv11445v12951v512v9m51295v1")), 3, jr_str("gampipoiupg4g43y5u238tu2485u20u0932")), 4, jr_str("a93u5uu02s2d2g3259u4395u409u093u9vu")), 5, jr_str("nlkxzj90je3mln9l8l89qjf0j3v50j23r9j")), 6, jr_str("2lk5fn5j23nr8f0233vq35n23jn58vhy843")), 7, jr_str("9q24334m598t092tkn2iv0982456n425j9g")), 8, jr_str("5m9uvmt9436243m5v34g09d43i52ki35g99")), 9, jr_str("n123lr1iubiu2br32lv32rbu23b32ub2rlb")), 10, jr_str("va0u0iovji2ojpvj2oij22poiu4ov2uv28v")), 11, jr_str("bkk80gn2v9uc902340ut209pcup0u09utc9")), 12, jr_str("mn32m32neee23c42fn32nf3mf2n3fn2m3fm")), 13, jr_str("zcxpozo3423voizupovsijevnv3n33o33n3")), 14, jr_str("v0345324thv93h03893893vh893v8h3vhzz")), 15, jr_str("v8na898v8wyef9ty39yv98yaw39yeeyf8ye")), 16, jr_str("45zd36d34jg09434hfshp8uj9sy8s7cyr78")), 17, jr_str("b098yy0908vdvh983b2lb327980a76s5e5e")), 18, jr_str("v90y9v9p8y3r98pagsdgsagyr6y3985yhfh")), 19, jr_str("vblkzhhzp8yvzi8u4t9856456zy3rv8a388")), 20, jr_str("da7696023rgf28dssfa98asd879hg32hewe")), 21, jr_str("afo7d6ffkjb3jr3i34gb24ytuvu3jr3uryf")), 22, jr_str("4gijvqo8vq984hv984hj5j3511h832hf833"));
+    IF jr_exc # NIL THEN RETURN END;
+    WeakCrypt__sv_KEYMAX := jr_alen(WeakCrypt__sget_keys());
+    IF jr_exc # NIL THEN RETURN END;
+END WeakCrypt__clinit;
+PROCEDURE WeakCrypt__initFields*(this: WeakCrypt);
+BEGIN
+    this.f_tsUtil := TsUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_abCrypt := AbCrypt__new_1__hT(jgetf_DES__cKeySpecFactory(KeySpecFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END WeakCrypt__initFields;
+PROCEDURE WeakCrypt__init_1__pI*(this: WeakCrypt; l_key: INTEGER);
+  VAR
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N67451: Object;
+    jexc_N67451: Object;
+    jtbrk_N67451: BOOLEAN;
+    jtcont_N67451: BOOLEAN;
+  PROCEDURE jtry_N67451();
+  BEGIN
+            jm_init_1__hU__cAbCrypt(this.f_abCrypt, jr_elemObjArray(WeakCrypt__sget_keys(), l_key));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N67451;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    WeakCrypt__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N67451 := FALSE; jtcont_N67451 := FALSE;
+        jtry_N67451(); jres_N67451 := jr_takeExc();
+        IF jres_N67451 # NIL THEN
+            jexc_N67451 := jr_excObj(jres_N67451);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N67451) THEN
+                l_e := jexc_N67451;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jr_str("SuperCrypt(key)"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N67451);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END WeakCrypt__init_1__pI;
+PROCEDURE WeakCrypt__new_1__pI*(l_key: INTEGER): Object;
+  VAR this: WeakCrypt;
+BEGIN
+    WeakCrypt__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WeakCrypt__init_1__pI(this, l_key);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WeakCrypt__new_1__pI;
+PROCEDURE (VAR this: WeakCryptDesc) m_encrypt_1__pT_rT*(l_value: Object): Object, EXTENSIBLE;
+  VAR
+    l_crypted: JIntArray;
+    l_e: Object;
+    jres_N67697: Object;
+    jexc_N67697: Object;
+    jtbrk_N67697: BOOLEAN;
+    jtcont_N67697: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N67697();
+  BEGIN
+            l_crypted := jm_encrypt_1__hAB__cAbCrypt(this.f_abCrypt, jm_getByteArray_1__hT__cTsUtil(this.f_tsUtil, l_value));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := DatabaseEncoder__s_encode_1__hAB(l_crypted); jret := TRUE; RETURN;
+  END jtry_N67697;
+BEGIN
+        jtbrk_N67697 := FALSE; jtcont_N67697 := FALSE;
+        jtry_N67697(); jres_N67697 := jr_takeExc();
+        IF jres_N67697 # NIL THEN
+            jexc_N67697 := jr_excObj(jres_N67697);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N67697) THEN
+                l_e := jexc_N67697;
+            PreLogUtil__s_putOE_4__hTOTU(jr_str("Encrypt Failed"), this.jself, jr_str("encrypt"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N67697);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_encrypt_1__pT_rT;
+PROCEDURE (VAR this: WeakCryptDesc) m_decrypt_1__pT_rT*(l_value: Object): Object, EXTENSIBLE;
+  VAR
+    l_decrypted: JIntArray;
+    l_e: Object;
+    jres_N67989: Object;
+    jexc_N67989: Object;
+    jtbrk_N67989: BOOLEAN;
+    jtcont_N67989: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N67989();
+  BEGIN
+            l_decrypted := jm_decrypt_1__hAB__cAbCrypt(this.f_abCrypt, DatabaseEncoder__s_decode_1__hT(l_value));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := String__new_1__hAB(l_decrypted); jret := TRUE; RETURN;
+  END jtry_N67989;
+BEGIN
+        jtbrk_N67989 := FALSE; jtcont_N67989 := FALSE;
+        jtry_N67989(); jres_N67989 := jr_takeExc();
+        IF jres_N67989 # NIL THEN
+            jexc_N67989 := jr_excObj(jres_N67989);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N67989) THEN
+                l_e := jexc_N67989;
+            PreLogUtil__s_putOE_4__hTOTU(jr_str("decrypt Failed"), this.jself, jr_str("decrypt"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N67989);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_decrypt_1__pT_rT;
+

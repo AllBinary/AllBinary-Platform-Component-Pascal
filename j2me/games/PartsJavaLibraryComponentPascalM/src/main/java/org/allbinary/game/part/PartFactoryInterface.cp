@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.part*)
+
+(*jinterface PartFactoryInterface*)
+(*jabstract PartFactoryInterface m_getInstance_2__pOO_rO*)
+VAR
+  PartFactoryInterface__sinit: BOOLEAN;
+PROCEDURE PartFactoryInterface__clinit*();
+BEGIN
+    IF PartFactoryInterface__sinit THEN RETURN END;
+    PartFactoryInterface__sinit := TRUE;
+END PartFactoryInterface__clinit;
+

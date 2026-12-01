@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer*)
+
+(*jinterface BasicLayerProcessorInterface*)
+(*jabstract BasicLayerProcessorInterface m_process_1__pO_rV*)
+VAR
+  BasicLayerProcessorInterface__sinit: BOOLEAN;
+PROCEDURE BasicLayerProcessorInterface__clinit*();
+BEGIN
+    IF BasicLayerProcessorInterface__sinit THEN RETURN END;
+    BasicLayerProcessorInterface__sinit := TRUE;
+END BasicLayerProcessorInterface__clinit;
+

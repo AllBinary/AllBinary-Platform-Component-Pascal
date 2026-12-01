@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image.opengles*)
+
+(*jclass OpenGLESImageExclusionUtil extends Object*)
+TYPE
+  OpenGLESImageExclusionUtil* = POINTER TO OpenGLESImageExclusionUtilDesc;
+  OpenGLESImageExclusionUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_list*: Object;
+  END;
+VAR
+  OpenGLESImageExclusionUtil__sinit: BOOLEAN;
+  OpenGLESImageExclusionUtil__sv_instance*: Object;
+PROCEDURE OpenGLESImageExclusionUtil__sget_instance*(): Object; BEGIN OpenGLESImageExclusionUtil__clinit(); RETURN OpenGLESImageExclusionUtil__sv_instance END OpenGLESImageExclusionUtil__sget_instance;
+PROCEDURE OpenGLESImageExclusionUtil__sset_instance*(v: Object): Object; BEGIN OpenGLESImageExclusionUtil__clinit(); OpenGLESImageExclusionUtil__sv_instance := v; RETURN v END OpenGLESImageExclusionUtil__sset_instance;
+PROCEDURE OpenGLESImageExclusionUtil__clinit*();
+BEGIN
+    IF OpenGLESImageExclusionUtil__sinit THEN RETURN END;
+    OpenGLESImageExclusionUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLESImageExclusionUtil__sv_instance := OpenGLESImageExclusionUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESImageExclusionUtil__clinit;
+PROCEDURE OpenGLESImageExclusionUtil__initFields*(this: OpenGLESImageExclusionUtil);
+BEGIN
+    this.f_list := BasicArrayListD__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESImageExclusionUtil__initFields;
+PROCEDURE OpenGLESImageExclusionUtil__init_0__p*(this: OpenGLESImageExclusionUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLESImageExclusionUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESImageExclusionUtil__init_0__p;
+PROCEDURE OpenGLESImageExclusionUtil__new_0__p*(): Object;
+  VAR this: OpenGLESImageExclusionUtil;
+BEGIN
+    OpenGLESImageExclusionUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLESImageExclusionUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLESImageExclusionUtil__new_0__p;
+PROCEDURE OpenGLESImageExclusionUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    OpenGLESImageExclusionUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN OpenGLESImageExclusionUtil__sget_instance();
+    RETURN NIL;
+END OpenGLESImageExclusionUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: OpenGLESImageExclusionUtilDesc) m_isCustomScaling_1__pO_rZ*(l_image: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isCustomScaling_1__pO_rZ;
+

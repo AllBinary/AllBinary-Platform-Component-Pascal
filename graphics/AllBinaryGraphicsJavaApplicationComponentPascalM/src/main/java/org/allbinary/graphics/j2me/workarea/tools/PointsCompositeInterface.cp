@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jinterface PointsCompositeInterface*)
+(*jabstract PointsCompositeInterface m_getPointsInterface_0__p_rO*)
+VAR
+  PointsCompositeInterface__sinit: BOOLEAN;
+PROCEDURE PointsCompositeInterface__clinit*();
+BEGIN
+    IF PointsCompositeInterface__sinit THEN RETURN END;
+    PointsCompositeInterface__sinit := TRUE;
+END PointsCompositeInterface__clinit;
+

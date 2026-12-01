@@ -1,0 +1,121 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoDomNodeView extends TransformInfoDomNode implements DomNodeInterface*)
+TYPE
+  TransformInfoDomNodeView* = POINTER TO TransformInfoDomNodeViewDesc;
+  TransformInfoDomNodeViewDesc* = EXTENSIBLE RECORD (TransformInfoDomNodeDesc)
+  END;
+VAR
+  TransformInfoDomNodeView__sinit: BOOLEAN;
+PROCEDURE TransformInfoDomNodeView__clinit*();
+BEGIN
+    IF TransformInfoDomNodeView__sinit THEN RETURN END;
+    TransformInfoDomNodeView__sinit := TRUE;
+    TransformInfoDomNode__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDomNodeView__clinit;
+PROCEDURE TransformInfoDomNodeView__initFields*(this: TransformInfoDomNodeView);
+BEGIN
+END TransformInfoDomNodeView__initFields;
+PROCEDURE TransformInfoDomNodeView__init_2__pOT*(this: TransformInfoDomNodeView; l_transformInfoInterface: Object; l_mapping: Object);
+BEGIN
+        TransformInfoDomNode__init_2__hOT(this, l_transformInfoInterface, l_mapping);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoDomNodeView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDomNodeView__init_2__pOT;
+PROCEDURE TransformInfoDomNodeView__new_2__pOT*(l_transformInfoInterface: Object; l_mapping: Object): Object;
+  VAR this: TransformInfoDomNodeView;
+BEGIN
+    TransformInfoDomNodeView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoDomNodeView__init_2__pOT(this, l_transformInfoInterface, l_mapping);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoDomNodeView__new_2__pOT;
+PROCEDURE TransformInfoDomNodeView__init_1__pO*(this: TransformInfoDomNodeView; l_transformInfoInterface: Object);
+BEGIN
+        TransformInfoDomNode__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoDomNodeView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDomNodeView__init_1__pO;
+PROCEDURE TransformInfoDomNodeView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: TransformInfoDomNodeView;
+BEGIN
+    TransformInfoDomNodeView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoDomNodeView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoDomNodeView__new_1__pO;
+PROCEDURE TransformInfoDomNodeView__init_2__pTT*(this: TransformInfoDomNodeView; l_name: Object; l_mappedName: Object);
+BEGIN
+        TransformInfoDomNode__init_2__hTT(this, l_name, l_mappedName);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoDomNodeView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDomNodeView__init_2__pTT;
+PROCEDURE TransformInfoDomNodeView__new_2__pTT*(l_name: Object; l_mappedName: Object): Object;
+  VAR this: TransformInfoDomNodeView;
+BEGIN
+    TransformInfoDomNodeView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoDomNodeView__init_2__pTT(this, l_name, l_mappedName);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoDomNodeView__new_2__pTT;
+PROCEDURE TransformInfoDomNodeView__init_1__pT*(this: TransformInfoDomNodeView; l_name: Object);
+BEGIN
+        TransformInfoDomNode__init_2__hTN(this, l_name, NIL);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoDomNodeView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoDomNodeView__init_1__pT;
+PROCEDURE TransformInfoDomNodeView__new_1__pT*(l_name: Object): Object;
+  VAR this: TransformInfoDomNodeView;
+BEGIN
+    TransformInfoDomNodeView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoDomNodeView__init_1__pT(this, l_name);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoDomNodeView__new_1__pT;
+PROCEDURE (VAR this: TransformInfoDomNodeViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_transformInfoData: Object;
+    l_subViewNode: Object;
+    l_viewNameAttr: Object;
+    l_componentNodeAttributes: Object;
+    l_mappedNameAttr: Object;
+BEGIN
+        l_transformInfoData := TransformInfoData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_subViewNode := jm_createElement_1__hT__cDocument(l_document, jgetf_NAME__cTransformInfoData(l_transformInfoData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_viewNameAttr := jm_createAttribute_1__hT__cDocument(l_document, jgetf_NAME__cTransformInfoData(l_transformInfoData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setValue_1__hT__cAttr(l_viewNameAttr, jm_getName_0__h__cTransformInfoInterface(TransformInfoDomNodeView__u_getTransformInfoInterface_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_componentNodeAttributes := jm_getAttributes_0__h__cNode(l_subViewNode);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setNamedItem_1__hO__cNamedNodeMap(l_componentNodeAttributes, l_viewNameAttr);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (TransformInfoDomNodeView__u_getMappedName_0__h(this.jself) # NIL) THEN
+            l_mappedNameAttr := jm_createAttribute_1__hT__cDocument(l_document, jgetf_MAPPED__cTransformInfoData(l_transformInfoData));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_setValue_1__hT__cAttr(l_mappedNameAttr, TransformInfoDomNodeView__u_getMappedName_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_setNamedItem_1__hO__cNamedNodeMap(l_componentNodeAttributes, l_mappedNameAttr);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_subViewNode;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

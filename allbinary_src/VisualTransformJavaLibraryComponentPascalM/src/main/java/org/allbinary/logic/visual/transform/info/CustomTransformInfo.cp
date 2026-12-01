@@ -1,0 +1,38 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass CustomTransformInfo extends TransformInfo implements TransformInfoInterface*)
+TYPE
+  CustomTransformInfo* = POINTER TO CustomTransformInfoDesc;
+  CustomTransformInfoDesc* = EXTENSIBLE RECORD (TransformInfoDesc)
+  END;
+VAR
+  CustomTransformInfo__sinit: BOOLEAN;
+PROCEDURE CustomTransformInfo__clinit*();
+BEGIN
+    IF CustomTransformInfo__sinit THEN RETURN END;
+    CustomTransformInfo__sinit := TRUE;
+    TransformInfo__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CustomTransformInfo__clinit;
+PROCEDURE CustomTransformInfo__initFields*(this: CustomTransformInfo);
+BEGIN
+END CustomTransformInfo__initFields;
+PROCEDURE CustomTransformInfo__init_8__pTTTTTTTT*(this: CustomTransformInfo; l_outputTypeName: Object; l_inputOutputTypeName: Object; l_inputOutputTypeFile: Object; l_name: Object; l_objectFileName: Object; l_objectConfigFileName: Object; l_templateFileName: Object; l_dataFileName: Object);
+BEGIN
+    TransformInfo__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CustomTransformInfo__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CustomTransformInfo__init_8__pTTTTTTTT;
+PROCEDURE CustomTransformInfo__new_8__pTTTTTTTT*(l_outputTypeName: Object; l_inputOutputTypeName: Object; l_inputOutputTypeFile: Object; l_name: Object; l_objectFileName: Object; l_objectConfigFileName: Object; l_templateFileName: Object; l_dataFileName: Object): Object;
+  VAR this: CustomTransformInfo;
+BEGIN
+    CustomTransformInfo__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CustomTransformInfo__init_8__pTTTTTTTT(this, l_outputTypeName, l_inputOutputTypeName, l_inputOutputTypeFile, l_name, l_objectFileName, l_objectConfigFileName, l_templateFileName, l_dataFileName);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CustomTransformInfo__new_8__pTTTTTTTT;
+

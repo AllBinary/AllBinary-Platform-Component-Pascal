@@ -1,0 +1,61 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jclass CanvasUtil extends Object*)
+TYPE
+  CanvasUtil* = POINTER TO CanvasUtilDesc;
+  CanvasUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  CanvasUtil__sinit: BOOLEAN;
+PROCEDURE CanvasUtil__clinit*();
+BEGIN
+    IF CanvasUtil__sinit THEN RETURN END;
+    CanvasUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CanvasUtil__clinit;
+PROCEDURE CanvasUtil__initFields*(this: CanvasUtil);
+BEGIN
+END CanvasUtil__initFields;
+PROCEDURE CanvasUtil__init_0__p*(this: CanvasUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CanvasUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CanvasUtil__init_0__p;
+PROCEDURE CanvasUtil__new_0__p*(): Object;
+  VAR this: CanvasUtil;
+BEGIN
+    CanvasUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CanvasUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CanvasUtil__new_0__p;
+PROCEDURE CanvasUtil__s_getKeyName_1__pI*(l_key: INTEGER): Object;
+  VAR
+    l_commonPhoneStrings: Object;
+BEGIN
+    CanvasUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_commonPhoneStrings := CommonPhoneStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_key = Canvas__sget_UP()) THEN
+            RETURN jgetf_UP__cCommonPhoneStrings(l_commonPhoneStrings);
+        ELSIF (l_key = Canvas__sget_DOWN()) THEN
+            RETURN jgetf_DOWN__cCommonPhoneStrings(l_commonPhoneStrings);
+        ELSIF (l_key = Canvas__sget_RIGHT()) THEN
+            RETURN jgetf_RIGHT__cCommonPhoneStrings(l_commonPhoneStrings);
+        ELSIF (l_key = Canvas__sget_LEFT()) THEN
+            RETURN jgetf_LEFT__cCommonPhoneStrings(l_commonPhoneStrings);
+        ELSIF (l_key = Canvas__sget_FIRE()) THEN
+            RETURN jgetf_FIRE__cCommonPhoneStrings(l_commonPhoneStrings);
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jr_str("UNKNOWN KEY");
+    RETURN NIL;
+END CanvasUtil__s_getKeyName_1__pI;
+

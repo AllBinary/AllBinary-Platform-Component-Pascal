@@ -1,0 +1,83 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.crypt.jcehelper*)
+
+(*jclass SecretComposite extends BaseSecretComposite*)
+TYPE
+  SecretComposite* = POINTER TO SecretCompositeDesc;
+  SecretCompositeDesc* = EXTENSIBLE RECORD (BaseSecretCompositeDesc)
+    f_byteUtil*: Object;
+    f_cipher*: Object;
+    f_secretKey*: Object;
+    f_key*: JIntArray;
+  END;
+VAR
+  SecretComposite__sinit: BOOLEAN;
+PROCEDURE SecretComposite__clinit*();
+BEGIN
+    IF SecretComposite__sinit THEN RETURN END;
+    SecretComposite__sinit := TRUE;
+    BaseSecretComposite__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SecretComposite__clinit;
+PROCEDURE SecretComposite__initFields*(this: SecretComposite);
+BEGIN
+    this.f_byteUtil := ByteUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SecretComposite__initFields;
+PROCEDURE SecretComposite__init_3__pOOAB*(this: SecretComposite; l_secretKey: Object; l_cipher: Object; l_key: JIntArray);
+BEGIN
+    BaseSecretComposite__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SecretComposite__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_secretKey := l_secretKey;
+        this.f_cipher := l_cipher;
+        this.f_key := l_key;
+END SecretComposite__init_3__pOOAB;
+PROCEDURE SecretComposite__new_3__pOOAB*(l_secretKey: Object; l_cipher: Object; l_key: JIntArray): Object;
+  VAR this: SecretComposite;
+BEGIN
+    SecretComposite__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SecretComposite__init_3__pOOAB(this, l_secretKey, l_cipher, l_key);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SecretComposite__new_3__pOOAB;
+PROCEDURE (VAR this: SecretCompositeDesc) m_encrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
+BEGIN
+        l_array := SecretComposite__u_mutilate_1__hAB(this.jself, l_array);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_init_2__hUO__cCipher(this.f_cipher, Cipher__sget_ENCRYPT_MODE(), this.f_secretKey);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_doFinal_1__hAB__cCipher(this.f_cipher, l_array);
+    RETURN NIL;
+END m_encrypt_1__pAB_rAB;
+PROCEDURE (VAR this: SecretCompositeDesc) m_decrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
+BEGIN
+        jm_init_2__hUO__cCipher(this.f_cipher, Cipher__sget_DECRYPT_MODE(), this.f_secretKey);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SecretComposite__u_mutilate_1__hU(this.jself, jm_doFinal_1__hAB__cCipher(this.f_cipher, l_array));
+    RETURN NIL;
+END m_decrypt_1__pAB_rAB;
+PROCEDURE (VAR this: SecretCompositeDesc) m_mutilate_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
+  VAR
+    l_value: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_index := 0;
+        WHILE (l_index < jr_alen(this.f_key)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_value := this.f_key.a[l_index];
+            IF ((l_value < 8) & (l_value > 0)) THEN
+                l_array := jm_xorByte_2__hABI__cByteUtil(this.f_byteUtil, l_array, l_value);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_array;
+    RETURN NIL;
+END m_mutilate_1__pAB_rAB;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.osgi*)
+
+(*jinterface OSGIServiceVisitorInterface extends VisitorInterface*)
+(*jabstract OSGIServiceVisitorInterface m_visit_1__pO_rO*)
+VAR
+  OSGIServiceVisitorInterface__sinit: BOOLEAN;
+PROCEDURE OSGIServiceVisitorInterface__clinit*();
+BEGIN
+    IF OSGIServiceVisitorInterface__sinit THEN RETURN END;
+    OSGIServiceVisitorInterface__sinit := TRUE;
+END OSGIServiceVisitorInterface__clinit;
+

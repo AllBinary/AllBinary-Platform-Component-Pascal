@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jclass GraphicItemBuilder extends Object*)
+TYPE
+  GraphicItemBuilder* = POINTER TO GraphicItemBuilderDesc;
+  GraphicItemBuilderDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  GraphicItemBuilder__sinit: BOOLEAN;
+PROCEDURE GraphicItemBuilder__clinit*();
+BEGIN
+    IF GraphicItemBuilder__sinit THEN RETURN END;
+    GraphicItemBuilder__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END GraphicItemBuilder__clinit;
+PROCEDURE GraphicItemBuilder__initFields*(this: GraphicItemBuilder);
+BEGIN
+END GraphicItemBuilder__initFields;
+PROCEDURE GraphicItemBuilder__init_0__p*(this: GraphicItemBuilder);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GraphicItemBuilder__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GraphicItemBuilder__init_0__p;
+PROCEDURE GraphicItemBuilder__new_0__p*(): Object;
+  VAR this: GraphicItemBuilder;
+BEGIN
+    GraphicItemBuilder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GraphicItemBuilder__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GraphicItemBuilder__new_0__p;
+PROCEDURE GraphicItemBuilder__s_getInstance_1__pO*(l_node: Object): Object;
+  VAR
+    l_graphicItemName: Object;
+BEGIN
+    GraphicItemBuilder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_graphicItemName := jm_getNodeName_0__h__cNode(l_node);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (jm_compareTo_1__hT__cString(l_graphicItemName, jgetf_LINES__cPointsDomUtil(PointsDomUtil__s_getInstance_0__h())) = 0) THEN
+            RETURN LinesGraphicItem__new_1__hO(l_node);
+        ELSE
+            jr_throw(Exception__new_1__hT(jr_concat(jr_str("Graphic Item Does Not Exist: "), l_graphicItemName)));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END GraphicItemBuilder__s_getInstance_1__pO;
+

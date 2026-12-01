@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.device*)
+
+(*jclass OpenGLESNullGraphicsFactory extends Object*)
+TYPE
+  OpenGLESNullGraphicsFactory* = POINTER TO OpenGLESNullGraphicsFactoryDesc;
+  OpenGLESNullGraphicsFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  OpenGLESNullGraphicsFactory__sinit: BOOLEAN;
+  OpenGLESNullGraphicsFactory__sv_instance*: Object;
+PROCEDURE OpenGLESNullGraphicsFactory__sget_instance*(): Object; BEGIN OpenGLESNullGraphicsFactory__clinit(); RETURN OpenGLESNullGraphicsFactory__sv_instance END OpenGLESNullGraphicsFactory__sget_instance;
+PROCEDURE OpenGLESNullGraphicsFactory__sset_instance*(v: Object): Object; BEGIN OpenGLESNullGraphicsFactory__clinit(); OpenGLESNullGraphicsFactory__sv_instance := v; RETURN v END OpenGLESNullGraphicsFactory__sset_instance;
+PROCEDURE OpenGLESNullGraphicsFactory__clinit*();
+BEGIN
+    IF OpenGLESNullGraphicsFactory__sinit THEN RETURN END;
+    OpenGLESNullGraphicsFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLESNullGraphicsFactory__sv_instance := OpenGLESGraphics__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESNullGraphicsFactory__clinit;
+PROCEDURE OpenGLESNullGraphicsFactory__initFields*(this: OpenGLESNullGraphicsFactory);
+BEGIN
+END OpenGLESNullGraphicsFactory__initFields;
+PROCEDURE OpenGLESNullGraphicsFactory__init_0__p*(this: OpenGLESNullGraphicsFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLESNullGraphicsFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESNullGraphicsFactory__init_0__p;
+PROCEDURE OpenGLESNullGraphicsFactory__new_0__p*(): Object;
+  VAR this: OpenGLESNullGraphicsFactory;
+BEGIN
+    OpenGLESNullGraphicsFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLESNullGraphicsFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLESNullGraphicsFactory__new_0__p;
+PROCEDURE OpenGLESNullGraphicsFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    OpenGLESNullGraphicsFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN OpenGLESNullGraphicsFactory__sget_instance();
+    RETURN NIL;
+END OpenGLESNullGraphicsFactory__s_getInstance_0__p;
+

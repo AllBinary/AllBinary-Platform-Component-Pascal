@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.event*)
+
+(*jinterface UpGameKeyEventListenerInterface extends EventListenerInterface*)
+(*jabstract UpGameKeyEventListenerInterface m_onUpGameKeyEvent_1__pO_rV*)
+VAR
+  UpGameKeyEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE UpGameKeyEventListenerInterface__clinit*();
+BEGIN
+    IF UpGameKeyEventListenerInterface__sinit THEN RETURN END;
+    UpGameKeyEventListenerInterface__sinit := TRUE;
+END UpGameKeyEventListenerInterface__clinit;
+

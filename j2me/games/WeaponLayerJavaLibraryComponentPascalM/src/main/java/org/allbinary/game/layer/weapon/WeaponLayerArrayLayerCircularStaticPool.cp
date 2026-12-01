@@ -1,0 +1,112 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.weapon*)
+
+(*jclass WeaponLayerArrayLayerCircularStaticPool extends Object*)
+TYPE
+  WeaponLayerArrayLayerCircularStaticPool* = POINTER TO WeaponLayerArrayLayerCircularStaticPoolDesc;
+  WeaponLayerArrayLayerCircularStaticPoolDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_MAX*: INTEGER;
+    f_circularIndexUtil*: Object;
+    f_WEAPONLAYER_ARRAY*: JObjArray;
+    f_TWO_WEAPONLAYER_ARRAY*: JObjArray;
+    f_THREE_WEAPONLAYER_ARRAY*: JObjArray;
+  END;
+VAR
+  WeaponLayerArrayLayerCircularStaticPool__sinit: BOOLEAN;
+  WeaponLayerArrayLayerCircularStaticPool__sv_instance*: Object;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__sget_instance*(): Object; BEGIN WeaponLayerArrayLayerCircularStaticPool__clinit(); RETURN WeaponLayerArrayLayerCircularStaticPool__sv_instance END WeaponLayerArrayLayerCircularStaticPool__sget_instance;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__sset_instance*(v: Object): Object; BEGIN WeaponLayerArrayLayerCircularStaticPool__clinit(); WeaponLayerArrayLayerCircularStaticPool__sv_instance := v; RETURN v END WeaponLayerArrayLayerCircularStaticPool__sset_instance;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__clinit*();
+BEGIN
+    IF WeaponLayerArrayLayerCircularStaticPool__sinit THEN RETURN END;
+    WeaponLayerArrayLayerCircularStaticPool__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponLayerArrayLayerCircularStaticPool__sv_instance := WeaponLayerArrayLayerCircularStaticPool__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END WeaponLayerArrayLayerCircularStaticPool__clinit;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__initFields*(this: WeaponLayerArrayLayerCircularStaticPool);
+BEGIN
+    this.f_MAX := 5;
+    this.f_circularIndexUtil := CircularIndexUtil__s_createInstance_1__hI(this.f_MAX);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_WEAPONLAYER_ARRAY := jr_newObjArray((this.f_MAX * 2));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TWO_WEAPONLAYER_ARRAY := jr_newObjArray(this.f_MAX);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_THREE_WEAPONLAYER_ARRAY := jr_newObjArray(this.f_MAX);
+    IF jr_exc # NIL THEN RETURN END;
+END WeaponLayerArrayLayerCircularStaticPool__initFields;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__init_0__p*(this: WeaponLayerArrayLayerCircularStaticPool);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    WeaponLayerArrayLayerCircularStaticPool__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END WeaponLayerArrayLayerCircularStaticPool__init_0__p;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__new_0__p*(): Object;
+  VAR this: WeaponLayerArrayLayerCircularStaticPool;
+BEGIN
+    WeaponLayerArrayLayerCircularStaticPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WeaponLayerArrayLayerCircularStaticPool__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WeaponLayerArrayLayerCircularStaticPool__new_0__p;
+PROCEDURE WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0__p*(): Object;
+BEGIN
+    WeaponLayerArrayLayerCircularStaticPool__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN WeaponLayerArrayLayerCircularStaticPool__sget_instance();
+    RETURN NIL;
+END WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0__p;
+PROCEDURE (VAR this: WeaponLayerArrayLayerCircularStaticPoolDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_index: INTEGER;
+BEGIN
+        l_index := 0;
+        WHILE (l_index < this.f_MAX) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_WEAPONLAYER_ARRAY.a[l_index] := jr_newObjArray(1);
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_TWO_WEAPONLAYER_ARRAY.a[l_index] := jr_newObjArray(2);
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_THREE_WEAPONLAYER_ARRAY.a[l_index] := jr_newObjArray(3);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_WEAPONLAYER_ARRAY := WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_TWO_WEAPONLAYER_ARRAY := WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_THREE_WEAPONLAYER_ARRAY := WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: WeaponLayerArrayLayerCircularStaticPoolDesc) m_getWeaponLayerArrays_1__pI_rAO2*(l_size: INTEGER): JObjArray, EXTENSIBLE;
+BEGIN
+        IF (l_size = 1) THEN
+            RETURN this.f_WEAPONLAYER_ARRAY;
+        ELSIF (l_size = 2) THEN
+            RETURN this.f_TWO_WEAPONLAYER_ARRAY;
+        ELSIF (l_size = 3) THEN
+            RETURN this.f_THREE_WEAPONLAYER_ARRAY;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getWeaponLayerArrays_1__pI_rAO2;
+PROCEDURE (VAR this: WeaponLayerArrayLayerCircularStaticPoolDesc) m_getInstanceArray_1__pI_rAO*(l_size: INTEGER): JObjArray, EXTENSIBLE;
+  VAR
+    l_weaponLayerArray: JObjArray;
+BEGIN
+        l_weaponLayerArray := jr_toObjArray(jr_elemObjArray(WeaponLayerArrayLayerCircularStaticPool__u_getWeaponLayerArrays_1__hI(this.jself, l_size), jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_next_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_weaponLayerArray;
+    RETURN NIL;
+END m_getInstanceArray_1__pI_rAO;
+

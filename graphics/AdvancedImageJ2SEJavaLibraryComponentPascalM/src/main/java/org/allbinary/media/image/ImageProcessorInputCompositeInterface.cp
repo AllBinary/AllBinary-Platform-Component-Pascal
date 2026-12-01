@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jinterface ImageProcessorInputCompositeInterface*)
+(*jabstract ImageProcessorInputCompositeInterface m_getImageProcessorInput_0__p_rO*)
+(*jabstract ImageProcessorInputCompositeInterface m_setImageProcessorInput_1__pO_rV*)
+VAR
+  ImageProcessorInputCompositeInterface__sinit: BOOLEAN;
+PROCEDURE ImageProcessorInputCompositeInterface__clinit*();
+BEGIN
+    IF ImageProcessorInputCompositeInterface__sinit THEN RETURN END;
+    ImageProcessorInputCompositeInterface__sinit := TRUE;
+END ImageProcessorInputCompositeInterface__clinit;
+

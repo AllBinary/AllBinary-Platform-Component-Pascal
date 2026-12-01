@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools.event*)
+
+(*jinterface MyGraphicItemEventListener*)
+(*jabstract MyGraphicItemEventListener m_delete_1__pO_rV*)
+(*jabstract MyGraphicItemEventListener m_duplicate_1__pO_rV*)
+(*jabstract MyGraphicItemEventListener m_rotate_1__pO_rV*)
+(*jabstract MyGraphicItemEventListener m_highlight_1__pO_rV*)
+(*jabstract MyGraphicItemEventListener m_deselect_1__pO_rV*)
+VAR
+  MyGraphicItemEventListener__sinit: BOOLEAN;
+PROCEDURE MyGraphicItemEventListener__clinit*();
+BEGIN
+    IF MyGraphicItemEventListener__sinit THEN RETURN END;
+    MyGraphicItemEventListener__sinit := TRUE;
+END MyGraphicItemEventListener__clinit;
+

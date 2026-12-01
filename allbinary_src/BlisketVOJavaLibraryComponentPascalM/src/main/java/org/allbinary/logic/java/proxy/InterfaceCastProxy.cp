@@ -1,0 +1,64 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.java.proxy*)
+
+(*jclass InterfaceCastProxy extends Object implements InvocationHandler*)
+TYPE
+  InterfaceCastProxy* = POINTER TO InterfaceCastProxyDesc;
+  InterfaceCastProxyDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_anyType*: Object;
+  END;
+VAR
+  InterfaceCastProxy__sinit: BOOLEAN;
+PROCEDURE InterfaceCastProxy__clinit*();
+BEGIN
+    IF InterfaceCastProxy__sinit THEN RETURN END;
+    InterfaceCastProxy__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END InterfaceCastProxy__clinit;
+PROCEDURE InterfaceCastProxy__initFields*(this: InterfaceCastProxy);
+BEGIN
+END InterfaceCastProxy__initFields;
+PROCEDURE InterfaceCastProxy__init_1__pO*(this: InterfaceCastProxy; l_anyType: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    InterfaceCastProxy__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_anyType := l_anyType;
+END InterfaceCastProxy__init_1__pO;
+PROCEDURE InterfaceCastProxy__new_1__pO*(l_anyType: Object): Object;
+  VAR this: InterfaceCastProxy;
+BEGIN
+    InterfaceCastProxy__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InterfaceCastProxy__init_1__pO(this, l_anyType);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InterfaceCastProxy__new_1__pO;
+PROCEDURE InterfaceCastProxy__s_newInstance_1__pO*(l_anyType: Object): Object;
+BEGIN
+    InterfaceCastProxy__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0__h__cClass(jr_classOf(l_anyType)), jm_getInterfaces_0__h__cClass(jr_classOf(l_anyType)), InterfaceCastProxy__new_1__hO(l_anyType));
+    RETURN NIL;
+END InterfaceCastProxy__s_newInstance_1__pO;
+PROCEDURE (VAR this: InterfaceCastProxyDesc) m_invoke_3__pOOAO_rO*(l_proxyObject: Object; l_proxyMethod: Object; l_proxyArgs: JObjArray): Object, EXTENSIBLE;
+  VAR
+    l_methodName: Object;
+    l_realMethod: Object;
+BEGIN
+        l_methodName := jm_getName_0__h__cMethod(l_proxyMethod);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_realMethod := jm_getMethod_2__hTU__cClass(jr_classOf(this.f_anyType), l_methodName, jm_getParameterTypes_0__h__cMethod(l_proxyMethod));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_isAccessible_0__h__cMethod(l_realMethod)) THEN
+            jm_setAccessible_1__hZ__cMethod(l_realMethod, TRUE);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_invoke_2__hOAO__cMethod(l_proxyMethod, this.f_anyType, l_proxyArgs);
+    RETURN NIL;
+END m_invoke_3__pOOAO_rO;
+

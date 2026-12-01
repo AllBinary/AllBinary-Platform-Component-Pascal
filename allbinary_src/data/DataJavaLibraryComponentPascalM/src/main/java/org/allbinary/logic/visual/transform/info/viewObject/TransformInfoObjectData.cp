@@ -1,0 +1,56 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info.viewObject*)
+
+(*jclass TransformInfoObjectData extends Object*)
+TYPE
+  TransformInfoObjectData* = POINTER TO TransformInfoObjectDataDesc;
+  TransformInfoObjectDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_UNCRYPTED_EXTENSION*: Object;
+    f_ENCRYPTED_EXTENSION*: Object;
+  END;
+VAR
+  TransformInfoObjectData__sinit: BOOLEAN;
+  TransformInfoObjectData__sv_instance*: Object;
+PROCEDURE TransformInfoObjectData__sget_instance*(): Object; BEGIN TransformInfoObjectData__clinit(); RETURN TransformInfoObjectData__sv_instance END TransformInfoObjectData__sget_instance;
+PROCEDURE TransformInfoObjectData__sset_instance*(v: Object): Object; BEGIN TransformInfoObjectData__clinit(); TransformInfoObjectData__sv_instance := v; RETURN v END TransformInfoObjectData__sset_instance;
+PROCEDURE TransformInfoObjectData__clinit*();
+BEGIN
+    IF TransformInfoObjectData__sinit THEN RETURN END;
+    TransformInfoObjectData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoObjectData__sv_instance := TransformInfoObjectData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoObjectData__clinit;
+PROCEDURE TransformInfoObjectData__initFields*(this: TransformInfoObjectData);
+BEGIN
+    this.f_UNCRYPTED_EXTENSION := jr_str("class");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ENCRYPTED_EXTENSION := jr_str("abw");
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoObjectData__initFields;
+PROCEDURE TransformInfoObjectData__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformInfoObjectData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformInfoObjectData__sget_instance();
+    RETURN NIL;
+END TransformInfoObjectData__s_getInstance_0__p;
+PROCEDURE TransformInfoObjectData__init_0__p*(this: TransformInfoObjectData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformInfoObjectData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoObjectData__init_0__p;
+PROCEDURE TransformInfoObjectData__new_0__p*(): Object;
+  VAR this: TransformInfoObjectData;
+BEGIN
+    TransformInfoObjectData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoObjectData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoObjectData__new_0__p;
+

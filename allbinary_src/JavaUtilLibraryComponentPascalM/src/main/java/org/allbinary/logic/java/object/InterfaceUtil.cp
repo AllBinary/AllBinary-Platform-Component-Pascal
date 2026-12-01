@@ -1,0 +1,170 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.java.anyType*)
+
+(*jclass InterfaceUtil extends Object*)
+TYPE
+  InterfaceUtil* = POINTER TO InterfaceUtilDesc;
+  InterfaceUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  InterfaceUtil__sinit: BOOLEAN;
+PROCEDURE InterfaceUtil__clinit*();
+BEGIN
+    IF InterfaceUtil__sinit THEN RETURN END;
+    InterfaceUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END InterfaceUtil__clinit;
+PROCEDURE InterfaceUtil__initFields*(this: InterfaceUtil);
+BEGIN
+END InterfaceUtil__initFields;
+PROCEDURE InterfaceUtil__init_0__p*(this: InterfaceUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    InterfaceUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END InterfaceUtil__init_0__p;
+PROCEDURE InterfaceUtil__new_0__p*(): Object;
+  VAR this: InterfaceUtil;
+BEGIN
+    InterfaceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InterfaceUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InterfaceUtil__new_0__p;
+PROCEDURE InterfaceUtil__s_viewAll_2__pOT*(l_myClass: Object; l_lineBreak: Object): Object;
+  VAR
+    l_stringBuffer: Object;
+    l_interfaces: JObjArray;
+    l_index: INTEGER;
+BEGIN
+    InterfaceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_interfaces := jm_getInterfaces_0__h__cClass(l_myClass);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, l_lineBreak);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Interfaces: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, l_lineBreak);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_interfaces)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Interface: "));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h(l_interfaces.a[l_index]));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_lineBreak);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END InterfaceUtil__s_viewAll_2__pOT;
+PROCEDURE InterfaceUtil__s_getClass_2__pTAO*(l_interfaceName: Object; l_interfaces: JObjArray): Object;
+  VAR
+    l_index: INTEGER;
+BEGIN
+    InterfaceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (((l_interfaceName # NIL) & (l_interfaces # NIL)) & (jr_alen(l_interfaces) > 0)) THEN
+            l_index := 0;
+            WHILE (l_index < jr_alen(l_interfaces)) DO
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (jm_indexOf_1__hT(jm_getName_0__h(l_interfaces.a[l_index]), l_interfaceName) >= 0) THEN
+                    RETURN l_interfaces.a[l_index];
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN NIL;
+    RETURN NIL;
+END InterfaceUtil__s_getClass_2__pTAO;
+PROCEDURE InterfaceUtil__s_isImplemented_2__pOO*(l_clazz: Object; l_anyType: Object): BOOLEAN;
+  VAR
+    l_classes: JObjArray;
+    l_index: INTEGER;
+BEGIN
+    InterfaceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN FALSE END;
+        l_classes := jm_getInterfaces_0__h__cClass(jr_classOf(l_anyType));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_classes)) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF (jm_compareTo_1__hT__cString(jm_getName_0__h__cClass(l_clazz), jm_getName_0__h(l_classes.a[l_index])) = 0) THEN
+                RETURN TRUE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END InterfaceUtil__s_isImplemented_2__pOO;
+PROCEDURE InterfaceUtil__s_isImplemented_2__pTO*(l_className: Object; l_anyType: Object): BOOLEAN;
+  VAR
+    l_classes: JObjArray;
+    l_index: INTEGER;
+BEGIN
+    InterfaceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN FALSE END;
+        l_classes := jm_getInterfaces_0__h__cClass(jr_classOf(l_anyType));
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_classes)) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF (jm_indexOf_1__hT(jm_getName_0__h(l_classes.a[l_index]), l_className) = 0) THEN
+                RETURN TRUE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END InterfaceUtil__s_isImplemented_2__pTO;
+PROCEDURE InterfaceUtil__s_isImplementedView_2__pOO*(l_clazz: Object; l_anyType: Object): Object;
+  VAR
+    l_stringBuffer: Object;
+    l_classes: JObjArray;
+    l_index: INTEGER;
+BEGIN
+    InterfaceUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_classes := jm_getInterfaces_0__h__cClass(jr_classOf(l_anyType));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_strx("isImplementedView: \n"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_classes)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cClass(l_clazz));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" should be = "));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h(l_classes.a[l_index]));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h(l_classes.a[l_index]));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_NEW_LINE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END InterfaceUtil__s_isImplementedView_2__pOO;
+

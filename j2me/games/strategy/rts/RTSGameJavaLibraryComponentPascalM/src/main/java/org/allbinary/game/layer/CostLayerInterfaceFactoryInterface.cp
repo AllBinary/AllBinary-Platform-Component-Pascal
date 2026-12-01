@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface CostLayerInterfaceFactoryInterface extends LayerInterfaceFactoryInterface*)
+(*jabstract CostLayerInterfaceFactoryInterface m_getCost_0__p_rI*)
+VAR
+  CostLayerInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE CostLayerInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF CostLayerInterfaceFactoryInterface__sinit THEN RETURN END;
+    CostLayerInterfaceFactoryInterface__sinit := TRUE;
+END CostLayerInterfaceFactoryInterface__clinit;
+

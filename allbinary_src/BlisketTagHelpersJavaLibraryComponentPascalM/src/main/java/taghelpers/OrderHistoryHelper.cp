@@ -1,0 +1,150 @@
+(* Generated Code Do Not Modify *)
+(*jpackage taghelpers*)
+
+(*jclass OrderHistoryHelper extends TagHelper*)
+TYPE
+  OrderHistoryHelper* = POINTER TO OrderHistoryHelperDesc;
+  OrderHistoryHelperDesc* = EXTENSIBLE RECORD (TagHelperDesc)
+    f_logUtil*: Object;
+    f_weblisketSession*: Object;
+    f_storeFrontInterface*: Object;
+    f_propertiesHashMap*: Object;
+    f_pageContext*: Object;
+    f_request*: Object;
+    f_streetAddress*: Object;
+    f_id*: Object;
+    f_groupId*: Object;
+    f_status*: Object;
+    f_newStatus*: Object;
+  END;
+VAR
+  OrderHistoryHelper__sinit: BOOLEAN;
+PROCEDURE OrderHistoryHelper__clinit*();
+BEGIN
+    IF OrderHistoryHelper__sinit THEN RETURN END;
+    OrderHistoryHelper__sinit := TRUE;
+    TagHelper__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END OrderHistoryHelper__clinit;
+PROCEDURE OrderHistoryHelper__initFields*(this: OrderHistoryHelper);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OrderHistoryHelper__initFields;
+PROCEDURE OrderHistoryHelper__init_2__pOO*(this: OrderHistoryHelper; l_propertiesHashMap: Object; l_pageContext: Object);
+  VAR
+    l_storeName: Object;
+BEGIN
+    TagHelper__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OrderHistoryHelper__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_propertiesHashMap := l_propertiesHashMap;
+        this.f_pageContext := l_pageContext;
+        this.f_request := jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(l_pageContext));
+        IF jr_exc # NIL THEN RETURN END;
+        l_storeName := jcast_String(jm_get_1__hT__cHashMap(l_propertiesHashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_newStatus := jcast_String(jm_get_1__hT__cHashMap(l_propertiesHashMap, OrderHistoryData__sget_STATUS()));
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_storeName # NIL) THEN
+            this.f_storeFrontInterface := StoreFrontFactory__s_getInstance_1__hT(l_storeName);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        OrderHistoryHelper__u_getFormData_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END OrderHistoryHelper__init_2__pOO;
+PROCEDURE OrderHistoryHelper__new_2__pOO*(l_propertiesHashMap: Object; l_pageContext: Object): Object;
+  VAR this: OrderHistoryHelper;
+BEGIN
+    OrderHistoryHelper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OrderHistoryHelper__init_2__pOO(this, l_propertiesHashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OrderHistoryHelper__new_2__pOO;
+PROCEDURE (VAR this: OrderHistoryHelperDesc) m_getFormData_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_id := jm_getParameter_1__hT__cHttpServletRequest(this.f_request, OrderData__sget_ID());
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_groupId := jm_getParameter_1__hT__cHttpServletRequest(this.f_request, ShippingMethodData__sget_GROUP());
+        IF jr_exc # NIL THEN RETURN END;
+        IF (this.f_newStatus = NIL) THEN
+            this.f_newStatus := jm_getParameter_1__hT__cHttpServletRequest(this.f_request, OrderHistoryData__sget_STATUS());
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_getFormData_0__p_rV;
+PROCEDURE (VAR this: OrderHistoryHelperDesc) m_setOrderStatus_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_success: Object;
+    l_orderReviewInterface: Object;
+    l_status: Object;
+    l_orderHistoryEntityInterface: Object;
+    l_error: Object;
+    l_e: Object;
+    jres_N75180: Object;
+    jexc_N75180: Object;
+    jtbrk_N75180: BOOLEAN;
+    jtcont_N75180: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N75180();
+  BEGIN
+            l_success := jr_concat(jr_str("Status successfully set to: "), this.f_status);
+            IF jr_exc # NIL THEN RETURN END;
+            l_orderReviewInterface := OrderHistoryFactory__s_getInstance_1__hT(this.f_id);
+            IF jr_exc # NIL THEN RETURN END;
+            l_status := jm_getStatus_0__h__cOrderHistoryInterface(l_orderReviewInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_compareTo_1__hT__cString(l_status, OrderHistoryData__sget_CANCELLED()) = 0) THEN
+                jretv := jr_concat(jr_concat(jr_str("Order "), this.f_id), jr_str(" Already Cancelled<br/>")); jret := TRUE; RETURN;
+            ELSIF (jm_compareTo_1__hT__cString(l_status, OrderHistoryData__sget_SHIPPED()) = 0) THEN
+                jretv := jr_concat(jr_concat(jr_str("Order "), this.f_id), jr_str(" Already Shipped. You can't cancel a shipped order.<br/>")); jret := TRUE; RETURN;
+            ELSIF (jm_compareTo_1__hT__cString(l_status, OrderHistoryData__sget_PREPROCESSING()) = 0) THEN
+                jretv := jr_concat(jr_concat(jr_str("Order "), this.f_id), jr_str(" has been cancelled.<br/>")); jret := TRUE; RETURN;
+            ELSIF (jm_compareTo_1__hT__cString(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) = 0) THEN
+                jretv := jr_concat(jr_concat(jr_str("Order "), this.f_id), jr_str(" Partially Shipped. You can cancel unshipped items, but not the whole order.<br/>")); jret := TRUE; RETURN;
+            ELSIF (jm_compareTo_1__hT__cString(l_status, OrderHistoryData__sget_PROCESSING()) = 0) THEN
+                l_orderHistoryEntityInterface := OrderHistoryEntityFactory__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setStatus_2__hTT__cOrderHistoryEntityInterface(l_orderHistoryEntityInterface, this.f_id, this.f_newStatus);
+                IF jr_exc # NIL THEN RETURN END;
+                jretv := jr_concat(jr_concat(jr_str("Order "), this.f_id), jr_str(" has been cancelled.<br/>")); jret := TRUE; RETURN;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_success, this.jself, jr_str("setOrderStatus()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jr_str("Error Setting Order Status"); jret := TRUE; RETURN;
+  END jtry_N75180;
+BEGIN
+        jtbrk_N75180 := FALSE; jtcont_N75180 := FALSE;
+        jtry_N75180(); jres_N75180 := jr_takeExc();
+        IF jres_N75180 # NIL THEN
+            jexc_N75180 := jr_excObj(jres_N75180);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N75180) THEN
+                l_e := jexc_N75180;
+            l_error := jr_str("Failed to set order status");
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("setOrderStatus()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_str("<br/>")), jr_str("Exception: ")), jr_strO(l_e)), jr_str("<br/>"));
+            ELSE
+                jr_throw(jres_N75180);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_setOrderStatus_0__p_rT;
+

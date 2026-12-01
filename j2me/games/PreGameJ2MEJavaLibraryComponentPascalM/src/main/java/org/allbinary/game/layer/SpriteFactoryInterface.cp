@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface SpriteFactoryInterface*)
+(*jabstract SpriteFactoryInterface m_createSprite_3__pOII_rO*)
+VAR
+  SpriteFactoryInterface__sinit: BOOLEAN;
+PROCEDURE SpriteFactoryInterface__clinit*();
+BEGIN
+    IF SpriteFactoryInterface__sinit THEN RETURN END;
+    SpriteFactoryInterface__sinit := TRUE;
+END SpriteFactoryInterface__clinit;
+

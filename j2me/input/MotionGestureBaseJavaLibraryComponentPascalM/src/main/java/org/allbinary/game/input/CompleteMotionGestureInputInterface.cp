@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface CompleteMotionGestureInputInterface extends NamedInterface*)
+VAR
+  CompleteMotionGestureInputInterface__sinit: BOOLEAN;
+PROCEDURE CompleteMotionGestureInputInterface__clinit*();
+BEGIN
+    IF CompleteMotionGestureInputInterface__sinit THEN RETURN END;
+    CompleteMotionGestureInputInterface__sinit := TRUE;
+END CompleteMotionGestureInputInterface__clinit;
+

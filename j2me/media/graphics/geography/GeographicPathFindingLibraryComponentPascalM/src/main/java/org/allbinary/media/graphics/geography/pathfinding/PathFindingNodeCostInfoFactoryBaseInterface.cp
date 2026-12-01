@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.pathfinding*)
+
+(*jinterface PathFindingNodeCostInfoFactoryBaseInterface*)
+(*jabstract PathFindingNodeCostInfoFactoryBaseInterface m_create_5__pOOOJJ_rV*)
+(*jabstract PathFindingNodeCostInfoFactoryBaseInterface m_getTotalCost_3__pOOO_rJ*)
+VAR
+  PathFindingNodeCostInfoFactoryBaseInterface__sinit: BOOLEAN;
+PROCEDURE PathFindingNodeCostInfoFactoryBaseInterface__clinit*();
+BEGIN
+    IF PathFindingNodeCostInfoFactoryBaseInterface__sinit THEN RETURN END;
+    PathFindingNodeCostInfoFactoryBaseInterface__sinit := TRUE;
+END PathFindingNodeCostInfoFactoryBaseInterface__clinit;
+

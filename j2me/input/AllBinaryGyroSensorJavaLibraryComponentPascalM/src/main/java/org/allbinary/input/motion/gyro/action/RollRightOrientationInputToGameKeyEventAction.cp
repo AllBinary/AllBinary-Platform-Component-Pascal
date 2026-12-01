@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.gyro.action*)
+
+(*jclass RollRightOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent*)
+TYPE
+  RollRightOrientationInputToGameKeyEventAction* = POINTER TO RollRightOrientationInputToGameKeyEventActionDesc;
+  RollRightOrientationInputToGameKeyEventActionDesc* = EXTENSIBLE RECORD (GameKeyCompleteMotionGestureInputEventDesc)
+  END;
+VAR
+  RollRightOrientationInputToGameKeyEventAction__sinit: BOOLEAN;
+  RollRightOrientationInputToGameKeyEventAction__sv_instance*: Object;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__sget_instance*(): Object; BEGIN RollRightOrientationInputToGameKeyEventAction__clinit(); RETURN RollRightOrientationInputToGameKeyEventAction__sv_instance END RollRightOrientationInputToGameKeyEventAction__sget_instance;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__sset_instance*(v: Object): Object; BEGIN RollRightOrientationInputToGameKeyEventAction__clinit(); RollRightOrientationInputToGameKeyEventAction__sv_instance := v; RETURN v END RollRightOrientationInputToGameKeyEventAction__sset_instance;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__clinit*();
+BEGIN
+    IF RollRightOrientationInputToGameKeyEventAction__sinit THEN RETURN END;
+    RollRightOrientationInputToGameKeyEventAction__sinit := TRUE;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    RollRightOrientationInputToGameKeyEventAction__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END RollRightOrientationInputToGameKeyEventAction__clinit;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__initFields*(this: RollRightOrientationInputToGameKeyEventAction);
+BEGIN
+END RollRightOrientationInputToGameKeyEventAction__initFields;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__s_getInstance_0__p*(): Object;
+BEGIN
+    RollRightOrientationInputToGameKeyEventAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (RollRightOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(RollRightOrientationInputToGameKeyEventAction__sget_instance(), RollRightOrientationInputToGameKeyEventAction__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameKeyCompleteMotionGestureInputEvent(RollRightOrientationInputToGameKeyEventAction__sget_instance());
+    RETURN NIL;
+END RollRightOrientationInputToGameKeyEventAction__s_getInstance_0__p;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__init_0__p*(this: RollRightOrientationInputToGameKeyEventAction);
+BEGIN
+        GameKeyCompleteMotionGestureInputEvent__init_3__hTOU(this, jr_str("Roll Right Action"), jgetf_ROLL_RIGHT__cOrientationMotionGestureFactory(OrientationMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        RollRightOrientationInputToGameKeyEventAction__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END RollRightOrientationInputToGameKeyEventAction__init_0__p;
+PROCEDURE RollRightOrientationInputToGameKeyEventAction__new_0__p*(): Object;
+  VAR this: RollRightOrientationInputToGameKeyEventAction;
+BEGIN
+    RollRightOrientationInputToGameKeyEventAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RollRightOrientationInputToGameKeyEventAction__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RollRightOrientationInputToGameKeyEventAction__new_0__p;
+

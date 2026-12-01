@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.pickup*)
+
+(*jinterface PickupProcessorInterface*)
+(*jabstract PickupProcessorInterface m_process_1__pO_rV*)
+VAR
+  PickupProcessorInterface__sinit: BOOLEAN;
+PROCEDURE PickupProcessorInterface__clinit*();
+BEGIN
+    IF PickupProcessorInterface__sinit THEN RETURN END;
+    PickupProcessorInterface__sinit := TRUE;
+END PickupProcessorInterface__clinit;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.hud.event*)
+
+(*jinterface GameNotificationListenerInterface extends EventListenerInterface*)
+(*jabstract GameNotificationListenerInterface m_onGameNotificationEvent_1__pO_rV*)
+VAR
+  GameNotificationListenerInterface__sinit: BOOLEAN;
+PROCEDURE GameNotificationListenerInterface__clinit*();
+BEGIN
+    IF GameNotificationListenerInterface__sinit THEN RETURN END;
+    GameNotificationListenerInterface__sinit := TRUE;
+END GameNotificationListenerInterface__clinit;
+

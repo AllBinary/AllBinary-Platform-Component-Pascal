@@ -1,0 +1,100 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.physics.movement*)
+
+(*jclass ConstantVelocityNotifyViewChangeMovement extends Movement*)
+TYPE
+  ConstantVelocityNotifyViewChangeMovement* = POINTER TO ConstantVelocityNotifyViewChangeMovementDesc;
+  ConstantVelocityNotifyViewChangeMovementDesc* = EXTENSIBLE RECORD (MovementDesc)
+    f_basicVelocityProperties*: Object;
+    f_speedBasicDecimal*: Object;
+    f_axisMathVectorUtil*: Object;
+  END;
+VAR
+  ConstantVelocityNotifyViewChangeMovement__sinit: BOOLEAN;
+PROCEDURE ConstantVelocityNotifyViewChangeMovement__clinit*();
+BEGIN
+    IF ConstantVelocityNotifyViewChangeMovement__sinit THEN RETURN END;
+    ConstantVelocityNotifyViewChangeMovement__sinit := TRUE;
+    Movement__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ConstantVelocityNotifyViewChangeMovement__clinit;
+PROCEDURE ConstantVelocityNotifyViewChangeMovement__initFields*(this: ConstantVelocityNotifyViewChangeMovement);
+BEGIN
+    this.f_axisMathVectorUtil := AxisMathVectorUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ConstantVelocityNotifyViewChangeMovement__initFields;
+PROCEDURE ConstantVelocityNotifyViewChangeMovement__init_0__p*(this: ConstantVelocityNotifyViewChangeMovement);
+BEGIN
+    Movement__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ConstantVelocityNotifyViewChangeMovement__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_speedBasicDecimal := BasicDecimal__sget_ZERO_BIGDECIMAL();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_basicVelocityProperties := BasicVelocityProperties__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+END ConstantVelocityNotifyViewChangeMovement__init_0__p;
+PROCEDURE ConstantVelocityNotifyViewChangeMovement__new_0__p*(): Object;
+  VAR this: ConstantVelocityNotifyViewChangeMovement;
+BEGIN
+    ConstantVelocityNotifyViewChangeMovement__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ConstantVelocityNotifyViewChangeMovement__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ConstantVelocityNotifyViewChangeMovement__new_0__p;
+PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m_init_3__pOII_rV*(l_speedBasicDecimal: Object; l_angle: INTEGER; l_otherAngle: INTEGER), EXTENSIBLE;
+  VAR
+    l_angleFactory: Object;
+BEGIN
+        this.f_speedBasicDecimal := l_speedBasicDecimal;
+        l_angleFactory := AngleFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setVelocityWithBigDecimal_3__hOOO__cBasicVelocityProperties(this.f_basicVelocityProperties, l_speedBasicDecimal, jm_getAt_1__hI__cAngleFactory(l_angleFactory, l_angle), jm_getAt_1__hI__cAngleFactory(l_angleFactory, l_otherAngle));
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_3__pOII_rV;
+PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m_moveOutsideRadius_4__pOJII_rV*(l_layer: Object; l_radius: LONGINT; l_angle: INTEGER; l_otherAngle: INTEGER), EXTENSIBLE;
+  VAR
+    l_scaleFactorValue: INTEGER;
+    l_xVector: INTEGER;
+    l_yVector: INTEGER;
+    l_zVector: INTEGER;
+BEGIN
+        l_scaleFactorValue := jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_speedBasicDecimal);
+        IF jr_exc # NIL THEN RETURN END;
+        l_xVector := jr_l2i((jr_ldiv(jm_calculateX_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_radius, l_angle), l_scaleFactorValue)));
+        IF jr_exc # NIL THEN RETURN END;
+        l_yVector := jr_l2i((jr_ldiv(jm_calculateY_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_radius, l_angle), l_scaleFactorValue)));
+        IF jr_exc # NIL THEN RETURN END;
+        l_zVector := jr_l2i((jr_ldiv(jm_calculateZ_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_radius, l_otherAngle), l_scaleFactorValue)));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_moveDXYZ_3__hIII__cAllBinaryLayer(l_layer, l_xVector, l_yVector, l_zVector);
+        IF jr_exc # NIL THEN RETURN END;
+END m_moveOutsideRadius_4__pOJII_rV;
+PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m_process_1__pO_rV*(l_layer: Object), EXTENSIBLE;
+  VAR
+    l_x: INTEGER;
+    l_y: INTEGER;
+    l_z: INTEGER;
+BEGIN
+        l_x := jm_getScaled_0__h__cBasicDecimal(jm_getVelocityXBasicDecimalP_0__h__cBasicVelocityProperties(this.f_basicVelocityProperties));
+        IF jr_exc # NIL THEN RETURN END;
+        l_y := jm_getScaled_0__h__cBasicDecimal(jm_getVelocityYBasicDecimalP_0__h__cBasicVelocityProperties(this.f_basicVelocityProperties));
+        IF jr_exc # NIL THEN RETURN END;
+        l_z := jm_getScaled_0__h__cBasicDecimal(jm_getVelocityZBasicDecimalP_0__h__cBasicVelocityProperties(this.f_basicVelocityProperties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_moveDXYZ_3__hIII__cAllBinaryGameLayer(l_layer, l_x, l_y, l_z);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (((l_x # 0) OR (l_y # 0)) OR (l_z # 0)) THEN
+            jm_onViewPositionChangeEvent_0__h__cAllBinaryGameLayer(l_layer);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_1__pO_rV;
+PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m_stop_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_zero_0__h__cBasicVelocityProperties(this.f_basicVelocityProperties);
+        IF jr_exc # NIL THEN RETURN END;
+END m_stop_0__p_rV;
+

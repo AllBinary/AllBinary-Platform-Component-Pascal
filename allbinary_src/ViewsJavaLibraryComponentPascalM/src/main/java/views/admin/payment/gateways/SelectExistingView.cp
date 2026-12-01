@@ -1,0 +1,84 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.admin.payment.gateways*)
+
+(*jclass SelectExistingView extends PaymentGatewayViewAbstract*)
+TYPE
+  SelectExistingView* = POINTER TO SelectExistingViewDesc;
+  SelectExistingViewDesc* = EXTENSIBLE RECORD (PaymentGatewayViewAbstractDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  SelectExistingView__sinit: BOOLEAN;
+PROCEDURE SelectExistingView__clinit*();
+BEGIN
+    IF SelectExistingView__sinit THEN RETURN END;
+    SelectExistingView__sinit := TRUE;
+    PaymentGatewayViewAbstract__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SelectExistingView__clinit;
+PROCEDURE SelectExistingView__initFields*(this: SelectExistingView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SelectExistingView__initFields;
+PROCEDURE SelectExistingView__init_1__pO*(this: SelectExistingView; l_transformInfoInterface: Object);
+BEGIN
+        PaymentGatewayViewAbstract__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        SelectExistingView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END SelectExistingView__init_1__pO;
+PROCEDURE SelectExistingView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: SelectExistingView;
+BEGIN
+    SelectExistingView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SelectExistingView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SelectExistingView__new_1__pO;
+PROCEDURE (VAR this: SelectExistingViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_paymentGatewayEntityInterface: Object;
+    l_existingGateways: Object;
+    l_e: Object;
+    jres_N71312: Object;
+    jexc_N71312: Object;
+    jtbrk_N71312: BOOLEAN;
+    jtcont_N71312: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71312();
+  BEGIN
+            l_paymentGatewayEntityInterface := PaymentGatewayEntityFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_existingGateways := jm_findPaymentTypeVectorByStore_1__hT__cPaymentGatewayEntityInterface(l_paymentGatewayEntityInterface, jm_getStoreName_0__h__cPaymentGatewayPrimaryKey(SelectExistingView__u_getPaymentGatewayPrimaryKey_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_view_0__h__cPaymentGatewaysView(PaymentGatewaysView__new_2__hOO(SelectExistingView__u_getTransformInfoInterface_0__h(this.jself), l_existingGateways)); jret := TRUE; RETURN;
+  END jtry_N71312;
+BEGIN
+        jtbrk_N71312 := FALSE; jtcont_N71312 := FALSE;
+        jtry_N71312(); jres_N71312 := jr_takeExc();
+        IF jres_N71312 # NIL THEN
+            jexc_N71312 := jr_excObj(jres_N71312);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71312) THEN
+                l_e := jexc_N71312;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N71312);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_view_0__p_rT;
+

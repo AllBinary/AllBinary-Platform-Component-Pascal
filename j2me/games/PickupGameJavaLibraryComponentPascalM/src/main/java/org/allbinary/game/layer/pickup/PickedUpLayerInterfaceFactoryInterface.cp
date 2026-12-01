@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.pickup*)
+
+(*jinterface PickedUpLayerInterfaceFactoryInterface*)
+(*jabstract PickedUpLayerInterfaceFactoryInterface m_getPickedUpLayerType_0__p_rO*)
+(*jabstract PickedUpLayerInterfaceFactoryInterface m_getIconLayer_0__p_rO*)
+(*jabstract PickedUpLayerInterfaceFactoryInterface m_getAnimationInterface_0__p_rO*)
+VAR
+  PickedUpLayerInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE PickedUpLayerInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF PickedUpLayerInterfaceFactoryInterface__sinit THEN RETURN END;
+    PickedUpLayerInterfaceFactoryInterface__sinit := TRUE;
+END PickedUpLayerInterfaceFactoryInterface__clinit;
+

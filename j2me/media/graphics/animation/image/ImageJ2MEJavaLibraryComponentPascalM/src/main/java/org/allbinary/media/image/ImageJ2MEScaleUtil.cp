@@ -1,0 +1,122 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass ImageJ2MEScaleUtil extends Object*)
+TYPE
+  ImageJ2MEScaleUtil* = POINTER TO ImageJ2MEScaleUtilDesc;
+  ImageJ2MEScaleUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ImageJ2MEScaleUtil__sinit: BOOLEAN;
+  ImageJ2MEScaleUtil__sv_instance*: Object;
+PROCEDURE ImageJ2MEScaleUtil__sget_instance*(): Object; BEGIN ImageJ2MEScaleUtil__clinit(); RETURN ImageJ2MEScaleUtil__sv_instance END ImageJ2MEScaleUtil__sget_instance;
+PROCEDURE ImageJ2MEScaleUtil__sset_instance*(v: Object): Object; BEGIN ImageJ2MEScaleUtil__clinit(); ImageJ2MEScaleUtil__sv_instance := v; RETURN v END ImageJ2MEScaleUtil__sset_instance;
+PROCEDURE ImageJ2MEScaleUtil__clinit*();
+BEGIN
+    IF ImageJ2MEScaleUtil__sinit THEN RETURN END;
+    ImageJ2MEScaleUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageJ2MEScaleUtil__sv_instance := ImageJ2MEScaleUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageJ2MEScaleUtil__clinit;
+PROCEDURE ImageJ2MEScaleUtil__initFields*(this: ImageJ2MEScaleUtil);
+BEGIN
+END ImageJ2MEScaleUtil__initFields;
+PROCEDURE ImageJ2MEScaleUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ImageJ2MEScaleUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageJ2MEScaleUtil__sget_instance();
+    RETURN NIL;
+END ImageJ2MEScaleUtil__s_getInstance_0__p;
+PROCEDURE ImageJ2MEScaleUtil__init_0__p*(this: ImageJ2MEScaleUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageJ2MEScaleUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageJ2MEScaleUtil__init_0__p;
+PROCEDURE ImageJ2MEScaleUtil__new_0__p*(): Object;
+  VAR this: ImageJ2MEScaleUtil;
+BEGIN
+    ImageJ2MEScaleUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageJ2MEScaleUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageJ2MEScaleUtil__new_0__p;
+PROCEDURE (VAR this: ImageJ2MEScaleUtilDesc) m_scaleArray_3__pAOII_rAO*(l_images: JObjArray; l_width: INTEGER; l_height: INTEGER): JObjArray, EXTENSIBLE;
+  VAR
+    l_scaledImages: JObjArray;
+    l_index: INTEGER;
+BEGIN
+        l_scaledImages := jr_newObjArray(jr_alen(l_images));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := jr_alen(l_images);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        WHILE (jr_predecI(l_index) >= 0) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_scaledImages.a[l_index] := ImageJ2MEScaleUtil__u_scale_3__hOII(this.jself, l_images.a[l_index], l_width, l_height);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_scaledImages;
+    RETURN NIL;
+END m_scaleArray_3__pAOII_rAO;
+PROCEDURE (VAR this: ImageJ2MEScaleUtilDesc) m_scale_3__pOII_rO*(l_image: Object; l_width: INTEGER; l_height: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_sourceWidth: INTEGER;
+    l_sourceHeight: INTEGER;
+    l_originalData: JIntArray;
+    l_scaledData: JIntArray;
+    l_heightRatioFactor: INTEGER;
+    l_widthRatioFactor: INTEGER;
+    l_scaledIndex: INTEGER;
+    l_dx: INTEGER;
+    l_dy: INTEGER;
+    l_index2: INTEGER;
+    l_index: INTEGER;
+    l_scaledImage: Object;
+BEGIN
+        l_sourceWidth := jm_getWidth_0__h__cImage(l_image);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_sourceHeight := jm_getHeight_0__h__cImage(l_image);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_originalData := jr_newIntArray((jm_getWidth_0__h__cImage(l_image) * jm_getHeight_0__h__cImage(l_image)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_getRGB_7__hAIIIIIII__cImage(l_image, l_originalData, 0, jm_getWidth_0__h__cImage(l_image), 0, 0, jm_getWidth_0__h__cImage(l_image), jm_getHeight_0__h__cImage(l_image));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_scaledData := jr_newIntArray((l_width * l_height));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_heightRatioFactor := jr_idiv(((8 * l_sourceHeight)), l_height);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_widthRatioFactor := jr_idiv(((8 * l_sourceWidth)), l_width);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_scaledIndex := (jr_alen(l_scaledData) - 1);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        
+        
+        l_index := l_height;
+        WHILE (jr_predecI(l_index) >= 0) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_dy := jr_ishr(((l_index * l_heightRatioFactor)), 3);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index2 := l_width;
+        WHILE (jr_predecI(l_index2) >= 0) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+                l_dx := jr_ishr(((l_index2 * l_widthRatioFactor)), 3);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_scaledData.a[jr_postdecI(l_scaledIndex)] := l_originalData.a[(((l_sourceWidth * l_dy)) + l_dx)];
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_scaledImage := Image__s_createRGBImage_4__hAIIIZ(l_scaledData, l_width, l_height, TRUE);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_scaledImage;
+    RETURN NIL;
+END m_scale_3__pOII_rO;
+

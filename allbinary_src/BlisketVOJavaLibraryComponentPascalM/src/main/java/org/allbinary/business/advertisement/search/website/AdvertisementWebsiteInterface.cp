@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.search.website*)
+
+(*jinterface AdvertisementWebsiteInterface*)
+(*jabstract AdvertisementWebsiteInterface m_toString_0__p_rT*)
+VAR
+  AdvertisementWebsiteInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementWebsiteInterface__clinit*();
+BEGIN
+    IF AdvertisementWebsiteInterface__sinit THEN RETURN END;
+    AdvertisementWebsiteInterface__sinit := TRUE;
+END AdvertisementWebsiteInterface__clinit;
+

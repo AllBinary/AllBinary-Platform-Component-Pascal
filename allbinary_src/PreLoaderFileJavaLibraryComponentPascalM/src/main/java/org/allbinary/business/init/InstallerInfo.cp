@@ -1,0 +1,246 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.init*)
+
+(*jclass InstallerInfo extends Object*)
+TYPE
+  InstallerInfo* = POINTER TO InstallerInfoDesc;
+  InstallerInfoDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  InstallerInfo__sinit: BOOLEAN;
+  InstallerInfo__sv_instance*: Object;
+  InstallerInfo__sv_INITFILENAME*: Object;
+  InstallerInfo__sv_PACKAGE*: Object;
+  InstallerInfo__sv_userName*: Object;
+  InstallerInfo__sv_password*: Object;
+  InstallerInfo__sv_hasRead*: BOOLEAN;
+PROCEDURE InstallerInfo__sget_instance*(): Object; BEGIN InstallerInfo__clinit(); RETURN InstallerInfo__sv_instance END InstallerInfo__sget_instance;
+PROCEDURE InstallerInfo__sset_instance*(v: Object): Object; BEGIN InstallerInfo__clinit(); InstallerInfo__sv_instance := v; RETURN v END InstallerInfo__sset_instance;
+PROCEDURE InstallerInfo__sget_INITFILENAME*(): Object; BEGIN InstallerInfo__clinit(); RETURN InstallerInfo__sv_INITFILENAME END InstallerInfo__sget_INITFILENAME;
+PROCEDURE InstallerInfo__sset_INITFILENAME*(v: Object): Object; BEGIN InstallerInfo__clinit(); InstallerInfo__sv_INITFILENAME := v; RETURN v END InstallerInfo__sset_INITFILENAME;
+PROCEDURE InstallerInfo__sget_PACKAGE*(): Object; BEGIN InstallerInfo__clinit(); RETURN InstallerInfo__sv_PACKAGE END InstallerInfo__sget_PACKAGE;
+PROCEDURE InstallerInfo__sset_PACKAGE*(v: Object): Object; BEGIN InstallerInfo__clinit(); InstallerInfo__sv_PACKAGE := v; RETURN v END InstallerInfo__sset_PACKAGE;
+PROCEDURE InstallerInfo__sget_userName*(): Object; BEGIN InstallerInfo__clinit(); RETURN InstallerInfo__sv_userName END InstallerInfo__sget_userName;
+PROCEDURE InstallerInfo__sset_userName*(v: Object): Object; BEGIN InstallerInfo__clinit(); InstallerInfo__sv_userName := v; RETURN v END InstallerInfo__sset_userName;
+PROCEDURE InstallerInfo__sget_password*(): Object; BEGIN InstallerInfo__clinit(); RETURN InstallerInfo__sv_password END InstallerInfo__sget_password;
+PROCEDURE InstallerInfo__sset_password*(v: Object): Object; BEGIN InstallerInfo__clinit(); InstallerInfo__sv_password := v; RETURN v END InstallerInfo__sset_password;
+PROCEDURE InstallerInfo__sget_hasRead*(): BOOLEAN; BEGIN InstallerInfo__clinit(); RETURN InstallerInfo__sv_hasRead END InstallerInfo__sget_hasRead;
+PROCEDURE InstallerInfo__sset_hasRead*(v: BOOLEAN): BOOLEAN; BEGIN InstallerInfo__clinit(); InstallerInfo__sv_hasRead := v; RETURN v END InstallerInfo__sset_hasRead;
+PROCEDURE InstallerInfo__clinit*();
+BEGIN
+    IF InstallerInfo__sinit THEN RETURN END;
+    InstallerInfo__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__sv_instance := InstallerInfo__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__sv_INITFILENAME := jr_str("installerdata.dat");
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__sv_PACKAGE := jgetf_INIT_PATH__cPATH_GLOBALS(PATH_GLOBALS__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__sv_userName := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__sv_password := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__sv_hasRead := FALSE;
+END InstallerInfo__clinit;
+PROCEDURE InstallerInfo__initFields*(this: InstallerInfo);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END InstallerInfo__initFields;
+PROCEDURE InstallerInfo__init_0__p*(this: InstallerInfo);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    InstallerInfo__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END InstallerInfo__init_0__p;
+PROCEDURE InstallerInfo__new_0__p*(): Object;
+  VAR this: InstallerInfo;
+BEGIN
+    InstallerInfo__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InstallerInfo__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InstallerInfo__new_0__p;
+PROCEDURE (VAR this: InstallerInfoDesc) m_write_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_FILEABPATH: Object;
+    l_newFile: Object;
+    l_dataOutputStream: Object;
+    l_cryptedUserName: JIntArray;
+    l_cryptedPassword: JIntArray;
+    l_e: Object;
+    jres_N74622: Object;
+    jexc_N74622: Object;
+    jtbrk_N74622: BOOLEAN;
+    jtcont_N74622: BOOLEAN;
+  PROCEDURE jtry_N74622();
+  BEGIN
+            l_newFile := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_createNewFile_0__h__cAbFile(l_newFile);
+            IF jr_exc # NIL THEN RETURN END;
+            l_dataOutputStream := jm_getInstanceForAbFile_1__hO__cDataOutputStreamFactory(DataOutputStreamFactory__s_getInstance_0__h(), l_newFile);
+            IF jr_exc # NIL THEN RETURN END;
+            l_cryptedUserName := jm_getBytes_0__h__cString(jm_encrypt_1__hO__cWeakCrypt(WeakCrypt__new_1__hI(1), InstallerInfo__u_getUserName_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            l_cryptedPassword := jm_getBytes_0__h__cString(jm_encrypt_1__hO__cWeakCrypt(WeakCrypt__new_1__hI(2), InstallerInfo__u_getPassword_0__h(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_writeUTF_1__hT__cAbDataOutputStream(l_dataOutputStream, DatabaseEncoder__s_encode_1__hAB(l_cryptedUserName));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_writeUTF_1__hT__cAbDataOutputStream(l_dataOutputStream, DatabaseEncoder__s_encode_1__hAB(l_cryptedPassword));
+            IF jr_exc # NIL THEN RETURN END;
+            jr_setget(InstallerInfo__sget_hasRead(), FALSE);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N74622;
+BEGIN
+        l_FILEABPATH := AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), InstallerInfo__sget_PACKAGE()), InstallerInfo__sget_INITFILENAME());
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N74622 := FALSE; jtcont_N74622 := FALSE;
+        jtry_N74622(); jres_N74622 := jr_takeExc();
+        IF jres_N74622 # NIL THEN
+            jexc_N74622 := jr_excObj(jres_N74622);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N74622) THEN
+                l_e := jexc_N74622;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Failed"), this.jself, jr_str("write"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N74622);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_write_0__p_rV;
+PROCEDURE (VAR this: InstallerInfoDesc) m_read_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_FILEABPATH: Object;
+    l_file: Object;
+    l_iFile: Object;
+    l_iData: Object;
+    l_decryptedUserName: Object;
+    l_decryptedPassword: Object;
+    l_e: Object;
+    jres_N75329: Object;
+    jexc_N75329: Object;
+    jtbrk_N75329: BOOLEAN;
+    jtcont_N75329: BOOLEAN;
+  PROCEDURE jtry_N75329();
+  BEGIN
+            l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_isFile_0__h__cAbFile(l_file) THEN
+                l_iFile := AbFileLocalInputStream__new_1__hO(l_file);
+                IF jr_exc # NIL THEN RETURN END;
+                l_iData := AbDataInputStream__new_1__hO(l_iFile);
+                IF jr_exc # NIL THEN RETURN END;
+                l_decryptedUserName := String__new_1__hAB(DatabaseEncoder__s_decode_1__hT(jm_readUTF_0__h__cAbDataInputStream(l_iData)));
+                IF jr_exc # NIL THEN RETURN END;
+                l_decryptedPassword := String__new_1__hAB(DatabaseEncoder__s_decode_1__hT(jm_readUTF_0__h__cAbDataInputStream(l_iData)));
+                IF jr_exc # NIL THEN RETURN END;
+                InstallerInfo__u_setUserName_1__hT(this.jself, jm_decrypt_1__hT__cWeakCrypt(WeakCrypt__new_1__hI(1), l_decryptedUserName));
+                IF jr_exc # NIL THEN RETURN END;
+                InstallerInfo__u_setPassword_1__hT(this.jself, jm_decrypt_1__hT__cWeakCrypt(WeakCrypt__new_1__hI(2), l_decryptedPassword));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Not a File - Failed Loading: "), jm_toString_0__h__cAbPath(l_FILEABPATH)), this.jself, jr_str("read"));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N75329;
+BEGIN
+        l_FILEABPATH := AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), InstallerInfo__sget_PACKAGE()), InstallerInfo__sget_INITFILENAME());
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N75329 := FALSE; jtcont_N75329 := FALSE;
+        jtry_N75329(); jres_N75329 := jr_takeExc();
+        IF jres_N75329 # NIL THEN
+            jexc_N75329 := jr_excObj(jres_N75329);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N75329) THEN
+                l_e := jexc_N75329;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Failed"), this.jself, jr_str("read"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N75329);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_read_0__p_rV;
+PROCEDURE InstallerInfo__s_setHasRead_1__pZ*(l_value: BOOLEAN);
+BEGIN
+    InstallerInfo__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jr_setget(InstallerInfo__sget_hasRead(), l_value);
+        IF jr_exc # NIL THEN RETURN END;
+END InstallerInfo__s_setHasRead_1__pZ;
+PROCEDURE (VAR this: InstallerInfoDesc) m_setUserName_1__pT_rV*(l_userName: Object), EXTENSIBLE;
+BEGIN
+        jr_setget(InstallerInfo__sget_userName(), l_userName);
+        IF jr_exc # NIL THEN RETURN END;
+END m_setUserName_1__pT_rV;
+PROCEDURE (VAR this: InstallerInfoDesc) m_setPassword_1__pT_rV*(l_password: Object), EXTENSIBLE;
+BEGIN
+        jr_setget(InstallerInfo__sget_password(), l_password);
+        IF jr_exc # NIL THEN RETURN END;
+END m_setPassword_1__pT_rV;
+PROCEDURE (VAR this: InstallerInfoDesc) m_updateIfNeeded_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        IF (~InstallerInfo__sget_hasRead()) THEN
+            jr_setget(InstallerInfo__sget_hasRead(), TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+            InstallerInfo__u_read_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((InstallerInfo__sget_userName() = NIL) OR (InstallerInfo__sget_password() = NIL)) THEN
+                IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                    jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Failed"), this.jself, jr_str("updateIfNeeded"));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_updateIfNeeded_0__p_rV;
+PROCEDURE (VAR this: InstallerInfoDesc) m_getUserName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        InstallerInfo__u_updateIfNeeded_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN InstallerInfo__sget_userName();
+    RETURN NIL;
+END m_getUserName_0__p_rT;
+PROCEDURE (VAR this: InstallerInfoDesc) m_getPassword_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        InstallerInfo__u_updateIfNeeded_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN InstallerInfo__sget_password();
+    RETURN NIL;
+END m_getPassword_0__p_rT;
+PROCEDURE (VAR this: InstallerInfoDesc) m_isValid_2__pTT_rZ*(l_userName: Object; l_password: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        InstallerInfo__u_updateIfNeeded_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        IF ((((this.f_userName # NIL) & (jm_compareTo_1__hT__cString(this.f_userName, l_userName) = 0)) & (this.f_password # NIL)) & (jm_compareTo_1__hT__cString(this.f_password, l_password) = 0)) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isValid_2__pTT_rZ;
+

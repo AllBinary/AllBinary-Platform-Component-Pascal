@@ -1,0 +1,24 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info.objectConfig*)
+
+(*jinterface TransformInfoObjectConfigInterface extends DomDocumentMappingInterface*)
+(*jabstract TransformInfoObjectConfigInterface m_containsView_1__pO_rZ*)
+(*jabstract TransformInfoObjectConfigInterface m_getName_0__p_rT*)
+(*jabstract TransformInfoObjectConfigInterface m_getTransformsGroup_1__pT_rO*)
+(*jabstract TransformInfoObjectConfigInterface m_getTransforms_0__p_rO*)
+(*jabstract TransformInfoObjectConfigInterface m_getParentTransforms_0__p_rO*)
+(*jabstract TransformInfoObjectConfigInterface m_getGroupTransforms_0__p_rO*)
+(*jabstract TransformInfoObjectConfigInterface m_getOutputTypeName_0__p_rT*)
+(*jabstract TransformInfoObjectConfigInterface m_setOutputTypeName_1__pT_rV*)
+(*jabstract TransformInfoObjectConfigInterface m_getInputOutputTypeName_0__p_rT*)
+(*jabstract TransformInfoObjectConfigInterface m_getInputOutputTypeFile_0__p_rT*)
+(*jabstract TransformInfoObjectConfigInterface m_getImportUriPath_0__p_rT*)
+(*jabstract TransformInfoObjectConfigInterface m_toString_0__p_rT*)
+VAR
+  TransformInfoObjectConfigInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoObjectConfigInterface__clinit*();
+BEGIN
+    IF TransformInfoObjectConfigInterface__sinit THEN RETURN END;
+    TransformInfoObjectConfigInterface__sinit := TRUE;
+END TransformInfoObjectConfigInterface__clinit;
+

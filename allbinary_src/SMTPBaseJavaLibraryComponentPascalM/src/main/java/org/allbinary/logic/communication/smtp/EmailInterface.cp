@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp*)
+
+(*jinterface EmailInterface extends DomNodeInterface DomDocumentMappingInterface*)
+(*jabstract EmailInterface m_getDebugInfo_0__p_rT*)
+(*jabstract EmailInterface m_getMimeMessage_0__p_rO*)
+(*jabstract EmailInterface m_log_0__p_rT*)
+VAR
+  EmailInterface__sinit: BOOLEAN;
+PROCEDURE EmailInterface__clinit*();
+BEGIN
+    IF EmailInterface__sinit THEN RETURN END;
+    EmailInterface__sinit := TRUE;
+END EmailInterface__clinit;
+

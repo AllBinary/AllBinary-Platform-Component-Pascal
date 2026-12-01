@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.osgi.framework*)
+
+(*jinterface ServiceFactory*)
+VAR
+  ServiceFactory__sinit: BOOLEAN;
+PROCEDURE ServiceFactory__clinit*();
+BEGIN
+    IF ServiceFactory__sinit THEN RETURN END;
+    ServiceFactory__sinit := TRUE;
+END ServiceFactory__clinit;
+

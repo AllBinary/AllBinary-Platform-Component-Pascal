@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.tax.modules*)
+
+(*jinterface TaxModuleInterface*)
+(*jabstract TaxModuleInterface m_getTaxRate_2__pOO_rO*)
+(*jabstract TaxModuleInterface m_isValid_2__pOO_rO*)
+VAR
+  TaxModuleInterface__sinit: BOOLEAN;
+PROCEDURE TaxModuleInterface__clinit*();
+BEGIN
+    IF TaxModuleInterface__sinit THEN RETURN END;
+    TaxModuleInterface__sinit := TRUE;
+END TaxModuleInterface__clinit;
+

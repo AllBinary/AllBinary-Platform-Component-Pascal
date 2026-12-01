@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface IndexedAnimationInterfaceCompositeInterface*)
+VAR
+  IndexedAnimationInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE IndexedAnimationInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF IndexedAnimationInterfaceCompositeInterface__sinit THEN RETURN END;
+    IndexedAnimationInterfaceCompositeInterface__sinit := TRUE;
+END IndexedAnimationInterfaceCompositeInterface__clinit;
+

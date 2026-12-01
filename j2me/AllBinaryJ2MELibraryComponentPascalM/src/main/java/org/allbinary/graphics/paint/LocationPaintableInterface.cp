@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.paint*)
+
+(*jinterface LocationPaintableInterface*)
+(*jabstract LocationPaintableInterface m_paintXY_3__pOII_rV*)
+VAR
+  LocationPaintableInterface__sinit: BOOLEAN;
+PROCEDURE LocationPaintableInterface__clinit*();
+BEGIN
+    IF LocationPaintableInterface__sinit THEN RETURN END;
+    LocationPaintableInterface__sinit := TRUE;
+END LocationPaintableInterface__clinit;
+

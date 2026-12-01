@@ -1,0 +1,186 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.analysis*)
+
+(*jclass ImageAnalysis extends Object*)
+TYPE
+  ImageAnalysis* = POINTER TO ImageAnalysisDesc;
+  ImageAnalysisDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  ImageAnalysis__sinit: BOOLEAN;
+  ImageAnalysis__sv_instance*: Object;
+PROCEDURE ImageAnalysis__sget_instance*(): Object; BEGIN ImageAnalysis__clinit(); RETURN ImageAnalysis__sv_instance END ImageAnalysis__sget_instance;
+PROCEDURE ImageAnalysis__sset_instance*(v: Object): Object; BEGIN ImageAnalysis__clinit(); ImageAnalysis__sv_instance := v; RETURN v END ImageAnalysis__sset_instance;
+PROCEDURE ImageAnalysis__clinit*();
+BEGIN
+    IF ImageAnalysis__sinit THEN RETURN END;
+    ImageAnalysis__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageAnalysis__sv_instance := ImageAnalysis__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageAnalysis__clinit;
+PROCEDURE ImageAnalysis__initFields*(this: ImageAnalysis);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageAnalysis__initFields;
+PROCEDURE ImageAnalysis__s_getInstance_0__p*(): Object;
+BEGIN
+    ImageAnalysis__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageAnalysis__sget_instance();
+    RETURN NIL;
+END ImageAnalysis__s_getInstance_0__p;
+PROCEDURE ImageAnalysis__init_0__p*(this: ImageAnalysis);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageAnalysis__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageAnalysis__init_0__p;
+PROCEDURE ImageAnalysis__new_0__p*(): Object;
+  VAR this: ImageAnalysis;
+BEGIN
+    ImageAnalysis__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageAnalysis__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageAnalysis__new_0__p;
+PROCEDURE (VAR this: ImageAnalysisDesc) m_process_2__pAOO_rAO*(l_bufferedImageArray: JObjArray; l_colorRangeInterface: Object): JObjArray, EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_imageAnalysisResultsArray: JObjArray;
+    l_index: INTEGER;
+BEGIN
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jgetf_START__cCommonLabels(CommonLabels__s_getInstance_0__h()), jm_toString_0__h__cColorRangeInterface(l_colorRangeInterface)), this.jself, jgetf_PROCESS__cCommonStrings(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_imageAnalysisResultsArray := jr_newObjArray(jr_alen(l_bufferedImageArray));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_bufferedImageArray)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_imageAnalysisResultsArray.a[l_index] := ImageAnalysis__s_process_2__hOO(l_bufferedImageArray.a[l_index], l_colorRangeInterface);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_imageAnalysisResultsArray;
+    RETURN NIL;
+END m_process_2__pAOO_rAO;
+PROCEDURE ImageAnalysis__s_process_2__pOO*(l_bufferedImage: Object; l_colorRangeInterface: Object): Object;
+  VAR
+    l_imageAnalysisResults: Object;
+    l_redTotal: LONGINT;
+    l_greenTotal: LONGINT;
+    l_blueTotal: LONGINT;
+    l_keyInteger: Object;
+    l_colorCacheable: Object;
+    l_color: Object;
+    l_indexX: INTEGER;
+    l_indexY: INTEGER;
+    l_totalPixels: LONGINT;
+    l_colorAverage: Object;
+BEGIN
+    ImageAnalysis__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_imageAnalysisResults := ImageAnalysisResults__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_redTotal := 0;
+        l_greenTotal := 0;
+        l_blueTotal := 0;
+        l_indexY := 0;
+        WHILE (l_indexY < jm_getHeight_0__h__cBufferedImage(l_bufferedImage)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_indexX := 0;
+        WHILE (l_indexX < jm_getWidth_0__h__cBufferedImage(l_bufferedImage)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+                l_keyInteger := Integer__s_valueOf_1__hU(jm_getRGB_2__hII__cBufferedImage(l_bufferedImage, l_indexX, l_indexY));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_colorCacheable := jcast_ColorCacheable(jm_get_1__hO__cAutomaticCacheInterface(ColorCacheFactory__s_getInstance_0__h(), l_keyInteger));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_color := jm_getColor_0__h__cColorCacheable(l_colorCacheable);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults, l_colorRangeInterface, l_color);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                ImageAnalysis__s_processImageColorResults_3__hOOO(jm_getImageColorResults_0__h__cImageAnalysisResults(l_imageAnalysisResults), l_colorRangeInterface, l_color);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_redTotal := (l_redTotal + jm_getRed_0__h__cColor(l_color));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_greenTotal := (l_greenTotal + jm_getGreen_0__h__cColor(l_color));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_blueTotal := (l_blueTotal + jm_getBlue_0__h__cColor(l_color));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            l_indexX := l_indexX + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_indexY := l_indexY + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_totalPixels := jm_getTotalPixelsChecked_0__h__cImageColorRangeResults(jm_getImageColorRangeResults_0__h__cImageAnalysisResults(l_imageAnalysisResults));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_colorAverage := jm_getColorAverage_0__h__cImageColorResults(jm_getImageColorResults_0__h__cImageAnalysisResults(l_imageAnalysisResults));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setAvgRed_1__hF__cColorAverage(l_colorAverage, (jr_d2f(l_redTotal) / jr_d2f(l_totalPixels)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setAvgGreen_1__hF__cColorAverage(l_colorAverage, (jr_d2f(l_greenTotal) / jr_d2f(l_totalPixels)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_setAvgBlue_1__hF__cColorAverage(l_colorAverage, (jr_d2f(l_blueTotal) / jr_d2f(l_totalPixels)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_imageAnalysisResults;
+    RETURN NIL;
+END ImageAnalysis__s_process_2__pOO;
+PROCEDURE ImageAnalysis__s_processColorRangeResults_3__pOOO*(l_imageAnalysisResults: Object; l_colorRangeInterface: Object; l_color: Object);
+BEGIN
+    ImageAnalysis__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        IF jm_isInRange_1__hO__cColorRangeInterface(l_colorRangeInterface, l_color) THEN
+            jm_addMatchingPixelsChecked_0__h__cImageColorRangeResults(jm_getImageColorRangeResults_0__h__cImageAnalysisResults(l_imageAnalysisResults));
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addTotalPixelsChecked_0__h__cImageColorRangeResults(jm_getImageColorRangeResults_0__h__cImageAnalysisResults(l_imageAnalysisResults));
+        IF jr_exc # NIL THEN RETURN END;
+END ImageAnalysis__s_processColorRangeResults_3__pOOO;
+PROCEDURE ImageAnalysis__s_processImageColorResults_3__pOOO*(l_imageColorResults: Object; l_colorRangeInterface: Object; l_color: Object);
+BEGIN
+    ImageAnalysis__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getRed_0__h__cColor(l_color) < jm_getMinRed_0__h__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults))) THEN
+            jm_setMinRed_1__hI__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults), jm_getRed_0__h__cColor(l_color));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getGreen_0__h__cColor(l_color) < jm_getMinGreen_0__h__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults))) THEN
+            jm_setMinGreen_1__hI__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults), jm_getGreen_0__h__cColor(l_color));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getBlue_0__h__cColor(l_color) < jm_getMinBlue_0__h__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults))) THEN
+            jm_setMinBlue_1__hI__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults), jm_getBlue_0__h__cColor(l_color));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getRed_0__h__cColor(l_color) > jm_getMaxRed_0__h__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults))) THEN
+            jm_setMaxRed_1__hI__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults), jm_getRed_0__h__cColor(l_color));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getGreen_0__h__cColor(l_color) > jm_getMaxGreen_0__h__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults))) THEN
+            jm_setMaxGreen_1__hI__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults), jm_getGreen_0__h__cColor(l_color));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getBlue_0__h__cColor(l_color) > jm_getMaxBlue_0__h__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults))) THEN
+            jm_setMaxBlue_1__hI__cColorRange(jm_getColorRange_0__h__cImageColorResults(l_imageColorResults), jm_getBlue_0__h__cColor(l_color));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END ImageAnalysis__s_processImageColorResults_3__pOOO;
+

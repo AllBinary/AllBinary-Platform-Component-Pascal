@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.event*)
+
+(*jinterface RawKeyEventListener*)
+(*jabstract RawKeyEventListener m_onEventRaw_3__pIIZ_rV*)
+VAR
+  RawKeyEventListener__sinit: BOOLEAN;
+PROCEDURE RawKeyEventListener__clinit*();
+BEGIN
+    IF RawKeyEventListener__sinit THEN RETURN END;
+    RawKeyEventListener__sinit := TRUE;
+END RawKeyEventListener__clinit;
+

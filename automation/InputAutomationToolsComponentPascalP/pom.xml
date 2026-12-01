@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsComponentPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsComponentPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryComponentPascalM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryComponentPascalM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryComponentPascalM</module>
+
+        <module>../../graphics/ColorJavaLibraryComponentPascalM</module>
+        <module>../../graphics/ImageJavaLibraryComponentPascalM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryComponentPascalM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryComponentPascalM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryComponentPascalM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryComponentPascalM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryComponentPascalM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryComponentPascalM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryComponentPascalM</module>
+        <module>../InputAutomationJavaLibraryComponentPascalM</module>
+
+        <module>../InputAutomationJavaApplicationComponentPascalM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryComponentPascalM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryComponentPascalM</module>
+    </modules>
+
+</project>
+

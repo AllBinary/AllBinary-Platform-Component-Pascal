@@ -1,0 +1,58 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.canvas*)
+
+(*jclass GameGlobalsFactory extends Object*)
+TYPE
+  GameGlobalsFactory* = POINTER TO GameGlobalsFactoryDesc;
+  GameGlobalsFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_newCanvas*: BOOLEAN;
+    f_newDisplaybleTime*: LONGINT;
+    f_point*: Object;
+  END;
+VAR
+  GameGlobalsFactory__sinit: BOOLEAN;
+  GameGlobalsFactory__sv_instance*: Object;
+PROCEDURE GameGlobalsFactory__sget_instance*(): Object; BEGIN GameGlobalsFactory__clinit(); RETURN GameGlobalsFactory__sv_instance END GameGlobalsFactory__sget_instance;
+PROCEDURE GameGlobalsFactory__sset_instance*(v: Object): Object; BEGIN GameGlobalsFactory__clinit(); GameGlobalsFactory__sv_instance := v; RETURN v END GameGlobalsFactory__sset_instance;
+PROCEDURE GameGlobalsFactory__clinit*();
+BEGIN
+    IF GameGlobalsFactory__sinit THEN RETURN END;
+    GameGlobalsFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameGlobalsFactory__sv_instance := GameGlobalsFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameGlobalsFactory__clinit;
+PROCEDURE GameGlobalsFactory__initFields*(this: GameGlobalsFactory);
+BEGIN
+    this.f_newCanvas := TRUE;
+    this.f_newDisplaybleTime := Integer__sget_MIN_VALUE();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_point := jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameGlobalsFactory__initFields;
+PROCEDURE GameGlobalsFactory__init_0__p*(this: GameGlobalsFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameGlobalsFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameGlobalsFactory__init_0__p;
+PROCEDURE GameGlobalsFactory__new_0__p*(): Object;
+  VAR this: GameGlobalsFactory;
+BEGIN
+    GameGlobalsFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameGlobalsFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameGlobalsFactory__new_0__p;
+PROCEDURE GameGlobalsFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    GameGlobalsFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameGlobalsFactory__sget_instance();
+    RETURN NIL;
+END GameGlobalsFactory__s_getInstance_0__p;
+

@@ -1,0 +1,117 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.generator*)
+
+(*jclass TransformGeneratorUtil extends Object*)
+TYPE
+  TransformGeneratorUtil* = POINTER TO TransformGeneratorUtilDesc;
+  TransformGeneratorUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  TransformGeneratorUtil__sinit: BOOLEAN;
+  TransformGeneratorUtil__sv_instance*: Object;
+PROCEDURE TransformGeneratorUtil__sget_instance*(): Object; BEGIN TransformGeneratorUtil__clinit(); RETURN TransformGeneratorUtil__sv_instance END TransformGeneratorUtil__sget_instance;
+PROCEDURE TransformGeneratorUtil__sset_instance*(v: Object): Object; BEGIN TransformGeneratorUtil__clinit(); TransformGeneratorUtil__sv_instance := v; RETURN v END TransformGeneratorUtil__sset_instance;
+PROCEDURE TransformGeneratorUtil__clinit*();
+BEGIN
+    IF TransformGeneratorUtil__sinit THEN RETURN END;
+    TransformGeneratorUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformGeneratorUtil__sv_instance := TransformGeneratorUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformGeneratorUtil__clinit;
+PROCEDURE TransformGeneratorUtil__initFields*(this: TransformGeneratorUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformGeneratorUtil__initFields;
+PROCEDURE TransformGeneratorUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    TransformGeneratorUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TransformGeneratorUtil__sget_instance();
+    RETURN NIL;
+END TransformGeneratorUtil__s_getInstance_0__p;
+PROCEDURE TransformGeneratorUtil__init_0__p*(this: TransformGeneratorUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformGeneratorUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformGeneratorUtil__init_0__p;
+PROCEDURE TransformGeneratorUtil__new_0__p*(): Object;
+  VAR this: TransformGeneratorUtil;
+BEGIN
+    TransformGeneratorUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformGeneratorUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformGeneratorUtil__new_0__p;
+PROCEDURE (VAR this: TransformGeneratorUtilDesc) m_generate_3__pOOO_rV*(l_abeClientInformation: Object; l_transformInfoInterface: Object; l_ownerTransformInfoInterface: Object), EXTENSIBLE;
+  VAR
+    l_componentInterface: Object;
+    l_result: Object;
+    l_httpTransformInfoInterface: Object;
+    l_inputOutputTypeData: Object;
+    l_e: Object;
+    jres_N71389: Object;
+    jexc_N71389: Object;
+    jtbrk_N71389: BOOLEAN;
+    jtcont_N71389: BOOLEAN;
+  PROCEDURE jtry_N71389();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Generating View: "), jm_getName_0__h__cTransformInfoInterface(l_transformInfoInterface)), this.jself, jr_str("generate()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_componentInterface := jm_getInstance_3__hOTO__cTransformFactory(TransformFactory__s_getInstance_0__h(), l_abeClientInformation, jm_getName_0__h__cTransformInfoInterface(l_transformInfoInterface), l_ownerTransformInfoInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_result := jm_view_0__h__cTransformInterface(l_componentInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_httpTransformInfoInterface := jcast_TransformInfoHttpInterface(jm_getTransformInfoInterface_0__h__cTransformInterface(l_componentInterface));
+            IF jr_exc # NIL THEN RETURN END;
+            l_inputOutputTypeData := InputOutputTypeData__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_indexOf_1__hT__cString(l_result, jr_str("<HTML>")) >= 0) THEN
+                jm_put_2__hTT__cHashMap(jm_getPropertiesHashMap_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface), jgetf_NAME__cInputOutputTypeData(l_inputOutputTypeData), jgetf_DEFAULT__cInputOutputTypeData(l_inputOutputTypeData));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jm_put_2__hTT__cHashMap(jm_getPropertiesHashMap_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface), jgetf_NAME__cInputOutputTypeData(l_inputOutputTypeData), jgetf_DEFAULT_FRAGMENT__cInputOutputTypeData(l_inputOutputTypeData));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_process_1__hT__cStoreFileGenerator(StoreFileGenerator__new_1__hU(jm_getTransformInfoInterface_0__h__cTransformInterface(l_componentInterface)), l_result);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N71389;
+BEGIN
+        jtbrk_N71389 := FALSE; jtcont_N71389 := FALSE;
+        jtry_N71389(); jres_N71389 := jr_takeExc();
+        IF jres_N71389 # NIL THEN
+            jexc_N71389 := jr_excObj(jres_N71389);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N71389) THEN
+                l_e := jexc_N71389;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate a view"), this.jself, jr_str("generate()"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N71389);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_generate_3__pOOO_rV;
+PROCEDURE (VAR this: TransformGeneratorUtilDesc) m_generate_3__pOOO_rV*(l_abeClientInformation: Object; l_transformInfoDomNode: Object; l_ownerTransformInfoInterface: Object), EXTENSIBLE;
+BEGIN
+        TransformGeneratorUtil__u_generate_3__hOOO(this.jself, l_abeClientInformation, jm_getTransformInfoInterface_0__h__cTransformInfoDomNode(l_transformInfoDomNode), l_ownerTransformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+END m_generate_3__pOOO_rV;
+

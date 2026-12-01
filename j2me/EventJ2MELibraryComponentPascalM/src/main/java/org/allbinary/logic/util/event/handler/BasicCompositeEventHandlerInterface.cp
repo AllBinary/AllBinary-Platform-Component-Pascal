@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.event.handler*)
+
+(*jinterface BasicCompositeEventHandlerInterface*)
+(*jabstract BasicCompositeEventHandlerInterface m_getEventHandler_0__p_rO*)
+(*jabstract BasicCompositeEventHandlerInterface m_setEventHandler_1__pO_rV*)
+VAR
+  BasicCompositeEventHandlerInterface__sinit: BOOLEAN;
+PROCEDURE BasicCompositeEventHandlerInterface__clinit*();
+BEGIN
+    IF BasicCompositeEventHandlerInterface__sinit THEN RETURN END;
+    BasicCompositeEventHandlerInterface__sinit := TRUE;
+END BasicCompositeEventHandlerInterface__clinit;
+

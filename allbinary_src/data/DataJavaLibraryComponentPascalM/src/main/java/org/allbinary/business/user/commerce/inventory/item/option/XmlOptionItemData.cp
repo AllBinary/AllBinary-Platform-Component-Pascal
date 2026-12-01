@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item.option*)
+
+(*jclass XmlOptionItemData extends Object*)
+TYPE
+  XmlOptionItemData* = POINTER TO XmlOptionItemDataDesc;
+  XmlOptionItemDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  XmlOptionItemData__sinit: BOOLEAN;
+  XmlOptionItemData__sv_XML_FILE_STATUS*: Object;
+  XmlOptionItemData__sv_OPTION_XML_FILE*: Object;
+PROCEDURE XmlOptionItemData__sget_XML_FILE_STATUS*(): Object; BEGIN XmlOptionItemData__clinit(); RETURN XmlOptionItemData__sv_XML_FILE_STATUS END XmlOptionItemData__sget_XML_FILE_STATUS;
+PROCEDURE XmlOptionItemData__sset_XML_FILE_STATUS*(v: Object): Object; BEGIN XmlOptionItemData__clinit(); XmlOptionItemData__sv_XML_FILE_STATUS := v; RETURN v END XmlOptionItemData__sset_XML_FILE_STATUS;
+PROCEDURE XmlOptionItemData__sget_OPTION_XML_FILE*(): Object; BEGIN XmlOptionItemData__clinit(); RETURN XmlOptionItemData__sv_OPTION_XML_FILE END XmlOptionItemData__sget_OPTION_XML_FILE;
+PROCEDURE XmlOptionItemData__sset_OPTION_XML_FILE*(v: Object): Object; BEGIN XmlOptionItemData__clinit(); XmlOptionItemData__sv_OPTION_XML_FILE := v; RETURN v END XmlOptionItemData__sset_OPTION_XML_FILE;
+PROCEDURE XmlOptionItemData__clinit*();
+BEGIN
+    IF XmlOptionItemData__sinit THEN RETURN END;
+    XmlOptionItemData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    XmlOptionItemData__sv_XML_FILE_STATUS := jr_str("XMLOPTIONITEM_XML_FILE_STATUS");
+    IF jr_exc # NIL THEN RETURN END;
+    XmlOptionItemData__sv_OPTION_XML_FILE := jr_str("XMLOPTIONITEM_OPTION_XML_FILE");
+    IF jr_exc # NIL THEN RETURN END;
+END XmlOptionItemData__clinit;
+PROCEDURE XmlOptionItemData__initFields*(this: XmlOptionItemData);
+BEGIN
+END XmlOptionItemData__initFields;
+PROCEDURE XmlOptionItemData__init_0__p*(this: XmlOptionItemData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    XmlOptionItemData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END XmlOptionItemData__init_0__p;
+PROCEDURE XmlOptionItemData__new_0__p*(): Object;
+  VAR this: XmlOptionItemData;
+BEGIN
+    XmlOptionItemData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    XmlOptionItemData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END XmlOptionItemData__new_0__p;
+

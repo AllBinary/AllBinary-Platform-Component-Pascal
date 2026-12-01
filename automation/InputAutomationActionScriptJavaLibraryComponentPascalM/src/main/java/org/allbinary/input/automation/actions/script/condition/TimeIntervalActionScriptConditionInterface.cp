@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition*)
+
+(*jinterface TimeIntervalActionScriptConditionInterface*)
+(*jabstract TimeIntervalActionScriptConditionInterface m_getTimeDelayHelper_0__p_rO*)
+(*jabstract TimeIntervalActionScriptConditionInterface m_log_0__p_rV*)
+VAR
+  TimeIntervalActionScriptConditionInterface__sinit: BOOLEAN;
+PROCEDURE TimeIntervalActionScriptConditionInterface__clinit*();
+BEGIN
+    IF TimeIntervalActionScriptConditionInterface__sinit THEN RETURN END;
+    TimeIntervalActionScriptConditionInterface__sinit := TRUE;
+END TimeIntervalActionScriptConditionInterface__clinit;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface CompleteMotionGestureInputEventListenerInterface extends EventListenerInterface*)
+(*jabstract CompleteMotionGestureInputEventListenerInterface m_onCompleteMotionGestureInputEvent_1__pO_rV*)
+VAR
+  CompleteMotionGestureInputEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE CompleteMotionGestureInputEventListenerInterface__clinit*();
+BEGIN
+    IF CompleteMotionGestureInputEventListenerInterface__sinit THEN RETURN END;
+    CompleteMotionGestureInputEventListenerInterface__sinit := TRUE;
+END CompleteMotionGestureInputEventListenerInterface__clinit;
+

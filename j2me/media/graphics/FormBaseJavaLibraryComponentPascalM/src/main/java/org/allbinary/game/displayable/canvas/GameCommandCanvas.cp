@@ -1,0 +1,408 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jclass GameCommandCanvas extends MyCanvas implements MenuListener DisplayChangeEventListener UpdateMyFontInterface*)
+TYPE
+  GameCommandCanvas* = POINTER TO GameCommandCanvasDesc;
+  GameCommandCanvasDesc* = EXTENSIBLE RECORD (MyCanvasDesc)
+    f_repaintProcessor*: Object;
+    f_gameInputStrings*: Object;
+    f_foregroundBasicColor*: Object;
+    f_backgroundBasicColor*: Object;
+    f_inputToGameKeyMapping*: Object;
+    f_gameKeyFactory*: Object;
+    f_gameKeyEventFactory*: Object;
+    f_downGameKeyEventHandler*: Object;
+    f_upGameKeyEventHandler*: Object;
+    f_repaintBehavior*: Object;
+    f_updateMyFontProcessor*: Object;
+    f_myFontProcessor*: Object;
+    f_foregroundColor*: INTEGER;
+    f_backgroundColor*: INTEGER;
+    f_menuInputProcessor*: Object;
+    f_menuPaintable*: Object;
+    f_menuForm*: Object;
+    f_isSingleKeyRepeatableProcessing*: BOOLEAN;
+    f_fontHeight*: INTEGER;
+  END;
+VAR
+  GameCommandCanvas__sinit: BOOLEAN;
+  GameCommandCanvas__sv_id*: INTEGER;
+PROCEDURE GameCommandCanvas__sget_id*(): INTEGER; BEGIN GameCommandCanvas__clinit(); RETURN GameCommandCanvas__sv_id END GameCommandCanvas__sget_id;
+PROCEDURE GameCommandCanvas__sset_id*(v: INTEGER): INTEGER; BEGIN GameCommandCanvas__clinit(); GameCommandCanvas__sv_id := v; RETURN v END GameCommandCanvas__sset_id;
+PROCEDURE GameCommandCanvas__clinit*();
+BEGIN
+    IF GameCommandCanvas__sinit THEN RETURN END;
+    GameCommandCanvas__sinit := TRUE;
+    MyCanvas__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameCommandCanvas__sv_id := 0;
+END GameCommandCanvas__clinit;
+PROCEDURE GameCommandCanvas__initFields*(this: GameCommandCanvas);
+BEGIN
+    this.f_repaintProcessor := jm_create_1__hO__cScreenRepaintProcessorFactory(ScreenRepaintProcessorFactory__s_getInstance_0__h(), this);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gameInputStrings := GameInputStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_inputToGameKeyMapping := jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gameKeyFactory := GameKeyFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gameKeyEventFactory := GameKeyEventFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_downGameKeyEventHandler := DownGameKeyEventHandler__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_upGameKeyEventHandler := UpGameKeyEventHandler__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_updateMyFontProcessor := UpdateMyFontProcessor__new_1__hO(this);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_myFontProcessor := this.f_updateMyFontProcessor;
+    this.f_menuInputProcessor := NoMenuInputProcessor__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_menuPaintable := NullPaintable__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_menuForm := PaintableForm__s_getNullPaintableForm_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_isSingleKeyRepeatableProcessing := jm_isFeature_1__hO__cFeatures(Features__s_getInstance_0__h(), jgetf_SINGLE_KEY_REPEAT_PRESS__cInputFeatureFactory(InputFeatureFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_fontHeight := 0;
+END GameCommandCanvas__initFields;
+PROCEDURE GameCommandCanvas__init_4__pOTOO*(this: GameCommandCanvas; l_cmdListener: Object; l_name: Object; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object);
+  VAR
+    l_e: Object;
+    jres_N88085: Object;
+    jexc_N88085: Object;
+    jtbrk_N88085: BOOLEAN;
+    jtcont_N88085: BOOLEAN;
+  PROCEDURE jtry_N88085();
+  BEGIN
+                GameCommandCanvas__u_initMenu_0__h(this);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_process_0__h__cProcessor(this.f_repaintProcessor);
+                IF jr_exc # NIL THEN RETURN END;
+  END jtry_N88085;
+BEGIN
+        MyCanvas__init_2__hTO(this, l_name, jgetf_EMPTY_CHILD_NAME_LIST__cCanvasStrings(CanvasStrings__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        GameCommandCanvas__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_repaintBehavior := RepaintBehavior__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_foregroundBasicColor := l_foregroundBasicColor;
+        this.f_backgroundBasicColor := l_backgroundBasicColor;
+        this.f_foregroundColor := jm_intValue_0__h__cBasicColor(this.f_foregroundBasicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_backgroundColor := jm_intValue_0__h__cBasicColor(this.f_backgroundBasicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        GameCommandCanvas__u_initCommands_1__hO(this, l_cmdListener);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_cmdListener # NullCommandListener__sget_NULL_COMMAND_LISTENER()) THEN
+            jtbrk_N88085 := FALSE; jtcont_N88085 := FALSE;
+            jtry_N88085(); jres_N88085 := jr_takeExc();
+            IF jres_N88085 # NIL THEN
+                jexc_N88085 := jr_excObj(jres_N88085);
+                IF jr_exc # NIL THEN RETURN END;
+                IF jisa_Exception(jexc_N88085) THEN
+                    l_e := jexc_N88085;
+                jr_throw(RuntimeException__new_0__h());
+                IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    jr_throw(jres_N88085);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END GameCommandCanvas__init_4__pOTOO;
+PROCEDURE GameCommandCanvas__new_4__pOTOO*(l_cmdListener: Object; l_name: Object; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object): Object;
+  VAR this: GameCommandCanvas;
+BEGIN
+    GameCommandCanvas__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameCommandCanvas__init_4__pOTOO(this, l_cmdListener, l_name, l_backgroundBasicColor, l_foregroundBasicColor);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameCommandCanvas__new_4__pOTOO;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_updateMeasurement_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+  VAR
+    l_font: Object;
+    l_rectangle: Object;
+    l_e: Object;
+    jres_N88305: Object;
+    jexc_N88305: Object;
+    jtbrk_N88305: BOOLEAN;
+    jtcont_N88305: BOOLEAN;
+  PROCEDURE jtry_N88305();
+  BEGIN
+            l_font := jm_getFont_0__h__cGraphics(l_graphics);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START__cCommonStrings(this.f_commonStrings)), jgetf_FD_WIDTH__cCanvasStrings(this.f_canvasStrings)), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT__cCanvasStrings(this.f_canvasStrings)), jm_getHeight_0__h__cFont(l_font))), this.jself, jgetf_UPDATE_MEASUREMENT__cCanvasStrings(this.f_canvasStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_fontHeight := jm_getHeight_0__h__cFont(l_font);
+            IF jr_exc # NIL THEN RETURN END;
+            l_rectangle := GameCommandCanvas__u_createRectangle_1__hI(this.jself, jm_size_0__h__cPaintableForm(this.f_menuForm));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_init_2__hOO__cPaintableForm(this.f_menuForm, l_rectangle, jgetf_VERTICAL_CENTER_FORM__cFormTypeFactory(FormTypeFactory__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            GameCommandCanvas__u_update_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N88305;
+BEGIN
+        jtbrk_N88305 := FALSE; jtcont_N88305 := FALSE;
+        jtry_N88305(); jres_N88305 := jr_takeExc();
+        IF jres_N88305 # NIL THEN
+            jexc_N88305 := jr_excObj(jres_N88305);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N88305) THEN
+                l_e := jexc_N88305;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_DISPLAY_CHANGE_EVENT__cCanvasStrings(this.f_canvasStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N88305);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        this.f_myFontProcessor := MyFontProcessor__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+END m_updateMeasurement_1__pO_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_onEvent_1__pO_rV*(l_eventObject: Object), EXTENSIBLE;
+BEGIN
+        ForcedLogUtil__s_log_2__hTO(jgetf_PERFORMANCE_MESSAGE__cEventStrings(EventStrings__s_getInstance_0__h()), this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_onEvent_1__pO_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_onDisplayChangeEvent_1__pO_rV*(l_displayChangeEvent: Object), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START__cCommonStrings(this.f_commonStrings)), jm_toString_0__h__cDisplayInfoSingleton(DisplayInfoSingleton__s_getInstance_0__h()))), this.jself, jgetf_ON_DISPLAY_CHANGE_EVENT__cCanvasStrings(this.f_canvasStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_myFontProcessor := this.f_updateMyFontProcessor;
+END m_onDisplayChangeEvent_1__pO_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_initCommands_1__pO_rV*(l_cmdListener: Object), EXTENSIBLE;
+BEGIN
+        GameCommandCanvas__u_removeAllCommands_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        GameCommandCanvas__u_addCommand_1__hO(this.jself, jgetf_CLOSE_AND_SHOW_GAME_CANVAS__cGameCommandsFactory(GameCommandsFactory__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        GameCommandCanvas__u_setCommandListener_1__hO(this.jself, l_cmdListener);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initCommands_1__pO_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_initMenu_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_form: Object;
+BEGIN
+        l_form := GameCommandCanvas__u_createForm_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_menuForm := l_form;
+        IF (l_form # ScrollSelectionFormNoneFactory__s_getInstance_0__h()) THEN
+            GameCommandCanvas__u_setMenuInputProcessor_1__hO(this.jself, ImmediateCommandFormInputProcessor__new_4__hOIOO(BasicArrayListD__new_0__h(), (-1), this.jself, l_form));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_menuPaintable := FormPaintable__new_1__hO(l_form);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_onChangeRepaint_1__hO__cRepaintBehavior(this.f_repaintBehavior, this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initMenu_0__p_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_createForm_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_items: JObjArray;
+    l_rectangle: Object;
+BEGIN
+        l_items := jm_getInstance_3__hOOO__cCommandTextItemArrayFactory(CommandTextItemArrayFactory__new_1__hO(AllCommandsVisitor__new_0__h()), GameCommandCanvas__u_getCommandStack_0__h(this.jself), this.f_backgroundBasicColor, this.f_foregroundBasicColor);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_rectangle := GameCommandCanvas__u_createRectangle_1__hI(this.jself, jr_alen(l_items));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CommandCurrentSelectionFormFactory__s_getInstance_8__hTAOOOIZOO(jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), l_items, l_rectangle, jgetf_VERTICAL_CENTER_FORM__cFormTypeFactory(FormTypeFactory__s_getInstance_0__h()), 15, FALSE, this.f_backgroundBasicColor, this.f_foregroundBasicColor);
+    RETURN NIL;
+END m_createForm_0__p_rO;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_createRectangle_1__pI_rO*(l_size: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_height: INTEGER;
+    l_startY: INTEGER;
+    l_pointFactory: Object;
+    l_rectangle: Object;
+BEGIN
+        l_height := (l_size * this.f_fontHeight);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_startY := ((jr_idiv((jm_getLastHeight_0__h__cDisplayInfoSingleton(this.f_displayInfo) * 2), 3)) - l_height);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_pointFactory := PointFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_rectangle := Rectangle__new_3__hOII(jm_createXY_2__hII__cPointFactory(l_pointFactory, 30, l_startY), (jm_getLastWidth_0__h__cDisplayInfoSingleton(this.f_displayInfo) - 30), l_startY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_rectangle;
+    RETURN NIL;
+END m_createRectangle_1__pI_rO;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_open_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("open"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addListenerInterface_1__hO__cBasicMotionGesturesHandler(BasicMotionGesturesHandler__s_getInstance_0__h(), GameCommandCanvas__u_getMenuInputProcessor_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addListener_1__hO__cGameKeyEventHandler(GameKeyEventHandler__s_getInstance_0__h(), GameCommandCanvas__u_getMenuInputProcessor_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addListenerInterface_1__hO__cDisplayChangeEventHandler(DisplayChangeEventHandler__s_getInstance_0__h(), this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_open_0__p_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_close_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_CLOSE__cCommonStrings(this.f_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_removeListener_1__hO__cBasicMotionGesturesHandler(BasicMotionGesturesHandler__s_getInstance_0__h(), GameCommandCanvas__u_getMenuInputProcessor_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_removeListener_1__hO__cGameKeyEventHandler(GameKeyEventHandler__s_getInstance_0__h(), GameCommandCanvas__u_getMenuInputProcessor_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_removeListener_1__hO__cDisplayChangeEventHandler(DisplayChangeEventHandler__s_getInstance_0__h(), this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_close_0__p_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_update_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_process_0__h__cProcessor(this.f_repaintProcessor);
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_0__p_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_getSourceId_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN GameCommandCanvas__sget_id();
+    RETURN 0;
+END m_getSourceId_0__p_rI;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_keyPressed_1__pI_rV*(l_keyCode: INTEGER), EXTENSIBLE;
+BEGIN
+        GameCommandCanvas__u_keyPressedByDevice_2__hII(this.jself, l_keyCode, 0);
+        IF jr_exc # NIL THEN RETURN END;
+END m_keyPressed_1__pI_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_keyReleased_1__pI_rV*(l_keyCode: INTEGER), EXTENSIBLE;
+BEGIN
+        GameCommandCanvas__u_keyReleasedByDevice_2__hII(this.jself, l_keyCode, 0);
+        IF jr_exc # NIL THEN RETURN END;
+END m_keyReleased_1__pI_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_keyRepeated_1__pI_rV*(l_keyCode: INTEGER), EXTENSIBLE;
+BEGIN
+        GameCommandCanvas__u_keyRepeatedByDevice_2__hII(this.jself, l_keyCode, 0);
+        IF jr_exc # NIL THEN RETURN END;
+END m_keyRepeated_1__pI_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_keyPressedByDevice_2__pII_rV*(l_keyCode: INTEGER; l_deviceId: INTEGER), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), l_keyCode)), this.jself, jgetf_KEY_PRESSED__cGameInputStrings(this.f_gameInputStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        GameCommandCanvas__u_addGameKeyEvent_3__hIIZ(this.jself, l_keyCode, 0, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+END m_keyPressedByDevice_2__pII_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_keyReleasedByDevice_2__pII_rV*(l_keyCode: INTEGER; l_deviceId: INTEGER), EXTENSIBLE;
+BEGIN
+        GameCommandCanvas__u_removeGameKeyEvent_3__hIIZ(this.jself, l_keyCode, l_deviceId, FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+END m_keyReleasedByDevice_2__pII_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_keyRepeatedByDevice_2__pII_rV*(l_keyCode: INTEGER; l_deviceId: INTEGER), EXTENSIBLE;
+BEGIN
+        IF this.f_isSingleKeyRepeatableProcessing THEN
+            GameCommandCanvas__u_addGameKeyEvent_3__hIIZ(this.jself, l_keyCode, l_deviceId, TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_keyRepeatedByDevice_2__pII_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_addGameKeyEvent_3__pIIZ_rV*(l_keyCode: INTEGER; l_deviceId: INTEGER; l_repeated: BOOLEAN), EXTENSIBLE;
+  VAR
+    l_gameKey: Object;
+    l_gameKeyEvent: Object;
+    l_e: Object;
+    jres_N91772: Object;
+    jexc_N91772: Object;
+    jtbrk_N91772: BOOLEAN;
+    jtcont_N91772: BOOLEAN;
+  PROCEDURE jtry_N91772();
+  BEGIN
+            l_gameKey := jm_getInstanceForCanvas_2__hOI__cInputToGameKeyMapping(this.f_inputToGameKeyMapping, this.jself, l_keyCode);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_gameKey # jgetf_NONE__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+                l_gameKeyEvent := jm_getInstanceForInput_2__hOO__cGameKeyEventFactory(this.f_gameKeyEventFactory, this.jself, l_gameKey);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cDownGameKeyEventHandler(this.f_downGameKeyEventHandler, l_gameKeyEvent);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cDownGameKeyEventHandlerBase(jm_getInstanceForDevice_1__hI__cDownGameKeyEventHandler(this.f_downGameKeyEventHandler, l_deviceId), l_gameKeyEvent);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_NO_KEY__cGameInputStrings(this.f_gameInputStrings)), l_keyCode)), this.jself, jgetf_ADD_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N91772;
+BEGIN
+        jtbrk_N91772 := FALSE; jtcont_N91772 := FALSE;
+        jtry_N91772(); jres_N91772 := jr_takeExc();
+        IF jres_N91772 # NIL THEN
+            jexc_N91772 := jr_excObj(jres_N91772);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N91772) THEN
+                l_e := jexc_N91772;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_ADD_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N91772);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_addGameKeyEvent_3__pIIZ_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_removeGameKeyEvent_3__pIIZ_rV*(l_keyCode: INTEGER; l_deviceId: INTEGER; l_repeated: BOOLEAN), EXTENSIBLE;
+  VAR
+    l_gameKey: Object;
+    l_gameKeyEvent: Object;
+    l_e: Object;
+    jres_N92362: Object;
+    jexc_N92362: Object;
+    jtbrk_N92362: BOOLEAN;
+    jtcont_N92362: BOOLEAN;
+  PROCEDURE jtry_N92362();
+  BEGIN
+            l_gameKey := jm_getInstanceForCanvas_2__hOI__cInputToGameKeyMapping(this.f_inputToGameKeyMapping, this.jself, l_keyCode);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_gameKey # jgetf_NONE__cGameKeyFactory(this.f_gameKeyFactory)) THEN
+                l_gameKeyEvent := jm_getInstanceForInput_2__hOO__cGameKeyEventFactory(this.f_gameKeyEventFactory, this.jself, l_gameKey);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cUpGameKeyEventHandler(this.f_upGameKeyEventHandler, l_gameKeyEvent);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cUpGameKeyEventHandlerBase(jm_getInstanceForDevice_1__hI__cUpGameKeyEventHandler(this.f_upGameKeyEventHandler, l_deviceId), l_gameKeyEvent);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_NO_KEY__cGameInputStrings(this.f_gameInputStrings)), l_keyCode)), this.jself, jgetf_REMOVE_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N92362;
+BEGIN
+        jtbrk_N92362 := FALSE; jtcont_N92362 := FALSE;
+        jtry_N92362(); jres_N92362 := jr_takeExc();
+        IF jres_N92362 # NIL THEN
+            jexc_N92362 := jr_excObj(jres_N92362);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N92362) THEN
+                l_e := jexc_N92362;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_REMOVE_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N92362);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_removeGameKeyEvent_3__pIIZ_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+        jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_paint_1__hO__cPaintable(this.f_menuPaintable, l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_repaint_1__hO__cRepaintBehavior(this.f_repaintBehavior, this.jself);
+        IF jr_exc # NIL THEN RETURN END;
+END m_paint_1__pO_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_setMenuInputProcessor_1__pO_rV*(l_menuInputProcessor: Object), EXTENSIBLE;
+BEGIN
+        this.f_menuInputProcessor := l_menuInputProcessor;
+END m_setMenuInputProcessor_1__pO_rV;
+PROCEDURE (VAR this: GameCommandCanvasDesc) m_getMenuInputProcessor_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_menuInputProcessor;
+    RETURN NIL;
+END m_getMenuInputProcessor_0__p_rO;
+

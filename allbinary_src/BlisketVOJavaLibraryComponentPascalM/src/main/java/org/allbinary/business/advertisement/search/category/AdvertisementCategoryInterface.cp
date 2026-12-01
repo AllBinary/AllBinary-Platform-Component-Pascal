@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.search.category*)
+
+(*jinterface AdvertisementCategoryInterface*)
+(*jabstract AdvertisementCategoryInterface m_toString_0__p_rT*)
+VAR
+  AdvertisementCategoryInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementCategoryInterface__clinit*();
+BEGIN
+    IF AdvertisementCategoryInterface__sinit THEN RETURN END;
+    AdvertisementCategoryInterface__sinit := TRUE;
+END AdvertisementCategoryInterface__clinit;
+

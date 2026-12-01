@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics*)
+
+(*jinterface ScreenListenerInterface*)
+(*jabstract ScreenListenerInterface m_onFullScreen_1__pZ_rV*)
+(*jabstract ScreenListenerInterface m_onFullScreenDisplay_0__p_rV*)
+VAR
+  ScreenListenerInterface__sinit: BOOLEAN;
+PROCEDURE ScreenListenerInterface__clinit*();
+BEGIN
+    IF ScreenListenerInterface__sinit THEN RETURN END;
+    ScreenListenerInterface__sinit := TRUE;
+END ScreenListenerInterface__clinit;
+

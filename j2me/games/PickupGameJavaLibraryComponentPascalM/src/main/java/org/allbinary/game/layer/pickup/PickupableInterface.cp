@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.pickup*)
+
+(*jinterface PickupableInterface*)
+VAR
+  PickupableInterface__sinit: BOOLEAN;
+PROCEDURE PickupableInterface__clinit*();
+BEGIN
+    IF PickupableInterface__sinit THEN RETURN END;
+    PickupableInterface__sinit := TRUE;
+END PickupableInterface__clinit;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ai*)
+
+(*jinterface ArtificialIntelligenceInterfaceFactoryInterface*)
+(*jabstract ArtificialIntelligenceInterfaceFactoryInterface m_getInstance_3__pOOO_rO*)
+VAR
+  ArtificialIntelligenceInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE ArtificialIntelligenceInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF ArtificialIntelligenceInterfaceFactoryInterface__sinit THEN RETURN END;
+    ArtificialIntelligenceInterfaceFactoryInterface__sinit := TRUE;
+END ArtificialIntelligenceInterfaceFactoryInterface__clinit;
+

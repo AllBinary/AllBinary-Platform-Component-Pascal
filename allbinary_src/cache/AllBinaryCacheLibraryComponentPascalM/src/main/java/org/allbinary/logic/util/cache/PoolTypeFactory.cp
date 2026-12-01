@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jclass PoolTypeFactory extends Object*)
+TYPE
+  PoolTypeFactory* = POINTER TO PoolTypeFactoryDesc;
+  PoolTypeFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_VECTOR_POOL*: Object;
+  END;
+VAR
+  PoolTypeFactory__sinit: BOOLEAN;
+  PoolTypeFactory__sv_instance*: Object;
+PROCEDURE PoolTypeFactory__sget_instance*(): Object; BEGIN PoolTypeFactory__clinit(); RETURN PoolTypeFactory__sv_instance END PoolTypeFactory__sget_instance;
+PROCEDURE PoolTypeFactory__sset_instance*(v: Object): Object; BEGIN PoolTypeFactory__clinit(); PoolTypeFactory__sv_instance := v; RETURN v END PoolTypeFactory__sset_instance;
+PROCEDURE PoolTypeFactory__clinit*();
+BEGIN
+    IF PoolTypeFactory__sinit THEN RETURN END;
+    PoolTypeFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    PoolTypeFactory__sv_instance := PoolTypeFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PoolTypeFactory__clinit;
+PROCEDURE PoolTypeFactory__initFields*(this: PoolTypeFactory);
+BEGIN
+    this.f_VECTOR_POOL := PoolType__new_1__hO(jgetf_NO_CACHE__cCacheTypeFactory(CacheTypeFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END PoolTypeFactory__initFields;
+PROCEDURE PoolTypeFactory__init_0__p*(this: PoolTypeFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PoolTypeFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PoolTypeFactory__init_0__p;
+PROCEDURE PoolTypeFactory__new_0__p*(): Object;
+  VAR this: PoolTypeFactory;
+BEGIN
+    PoolTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PoolTypeFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PoolTypeFactory__new_0__p;
+PROCEDURE PoolTypeFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    PoolTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN PoolTypeFactory__sget_instance();
+    RETURN NIL;
+END PoolTypeFactory__s_getInstance_0__p;
+

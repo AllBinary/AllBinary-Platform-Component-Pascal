@@ -1,0 +1,46 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.pickup.life*)
+
+(*jclass LifeLayer extends AllBinaryLayer implements LifeVisitorInterface*)
+TYPE
+  LifeLayer* = POINTER TO LifeLayerDesc;
+  LifeLayerDesc* = EXTENSIBLE RECORD (AllBinaryLayerDesc)
+  END;
+VAR
+  LifeLayer__sinit: BOOLEAN;
+PROCEDURE LifeLayer__clinit*();
+BEGIN
+    IF LifeLayer__sinit THEN RETURN END;
+    LifeLayer__sinit := TRUE;
+    AllBinaryLayer__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LifeLayer__clinit;
+PROCEDURE LifeLayer__initFields*(this: LifeLayer);
+BEGIN
+END LifeLayer__initFields;
+PROCEDURE LifeLayer__init_0__p*(this: LifeLayer);
+BEGIN
+        AllBinaryLayer__init_3__hTOO(this, jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), Rectangle__new_3__hOII(jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h()), 0, 0), ViewPosition__s_getInstanceD_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        LifeLayer__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END LifeLayer__init_0__p;
+PROCEDURE LifeLayer__new_0__p*(): Object;
+  VAR this: LifeLayer;
+BEGIN
+    LifeLayer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LifeLayer__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LifeLayer__new_0__p;
+PROCEDURE (VAR this: LifeLayerDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+END m_paint_1__pO_rV;
+PROCEDURE (VAR this: LifeLayerDesc) m_visit_1__pO_rV*(l_lifeInterface: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hI__cLife(l_lifeInterface, jr_i16(1));
+        IF jr_exc # NIL THEN RETURN END;
+END m_visit_1__pO_rV;
+

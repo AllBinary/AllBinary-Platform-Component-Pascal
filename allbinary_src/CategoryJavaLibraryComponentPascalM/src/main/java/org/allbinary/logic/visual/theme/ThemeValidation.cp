@@ -1,0 +1,396 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.theme*)
+
+(*jclass ThemeValidation extends Object implements ThemeInterface ValidationInterface DomNodeInterface CompositeTransformInfoInterface*)
+TYPE
+  ThemeValidation* = POINTER TO ThemeValidationDesc;
+  ThemeValidationDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_transformInfoInterface*: Object;
+    f_styleValidationInterface*: Object;
+    f_themeName*: Object;
+    f_themePreviewImageName*: Object;
+    f_webAppAbPath*: Object;
+    f_categoryAbPath*: Object;
+    f_fileAbPath*: Object;
+  END;
+VAR
+  ThemeValidation__sinit: BOOLEAN;
+PROCEDURE ThemeValidation__clinit*();
+BEGIN
+    IF ThemeValidation__sinit THEN RETURN END;
+    ThemeValidation__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ThemeValidation__clinit;
+PROCEDURE ThemeValidation__initFields*(this: ThemeValidation);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ThemeValidation__initFields;
+PROCEDURE ThemeValidation__init_3__pOOT*(this: ThemeValidation; l_transformInfoInterface: Object; l_cssStyleValidation: Object; l_categoryThemePath: Object);
+  VAR
+    l_pathData: Object;
+    l_pathUtil: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ThemeValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_transformInfoInterface := l_transformInfoInterface;
+        l_pathData := AbPathData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_pathUtil := PathUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_categoryAbPath := jm_removeNameFromPath_1__hT__cPathUtil(l_pathUtil, l_categoryThemePath);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_themeName := jm_getNameFromPath_1__hT__cAbPathData(l_pathData, l_categoryThemePath);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_styleValidationInterface := l_cssStyleValidation;
+        ThemeValidation__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END ThemeValidation__init_3__pOOT;
+PROCEDURE ThemeValidation__new_3__pOOT*(l_transformInfoInterface: Object; l_cssStyleValidation: Object; l_categoryThemePath: Object): Object;
+  VAR this: ThemeValidation;
+BEGIN
+    ThemeValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ThemeValidation__init_3__pOOT(this, l_transformInfoInterface, l_cssStyleValidation, l_categoryThemePath);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ThemeValidation__new_3__pOOT;
+PROCEDURE ThemeValidation__init_2__pOO*(this: ThemeValidation; l_transformInfoInterface: Object; l_hashMap: Object);
+  VAR
+    l_categoryThemeAbPath: Object;
+    l_pathData: Object;
+    l_pathUtil: Object;
+    l_stringBuffer: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ThemeValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_transformInfoInterface := l_transformInfoInterface;
+        l_categoryThemeAbPath := AbPath__new_2__hTT(jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_PATH__cThemeData(ThemeData__s_getInstance_0__h()))), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        l_pathData := AbPathData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_pathUtil := PathUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_categoryAbPath := jm_removeNameFromPath_1__hT__cPathUtil(l_pathUtil, jm_toString_0__h__cAbPath(l_categoryThemeAbPath));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_themeName := jm_getNameFromPath_1__hT__cAbPathData(l_pathData, jm_toString_0__h__cAbPath(l_categoryThemeAbPath));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("CategoryThemePath: "));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cAbPath(l_categoryThemeAbPath));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" & CategoryPath: "));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cAbPath(this.f_categoryAbPath));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" & ThemeName: "));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_themeName);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Http Request Constructor"), this, jm_toString_0__h__cStringMaker(l_stringBuffer));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        ThemeValidation__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+END ThemeValidation__init_2__pOO;
+PROCEDURE ThemeValidation__new_2__pOO*(l_transformInfoInterface: Object; l_hashMap: Object): Object;
+  VAR this: ThemeValidation;
+BEGIN
+    ThemeValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ThemeValidation__init_2__pOO(this, l_transformInfoInterface, l_hashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ThemeValidation__new_2__pOO;
+PROCEDURE ThemeValidation__init_2__pOO*(this: ThemeValidation; l_storeThemeCategoryInterface: Object; l_node: Object);
+  VAR
+    l_themeNameNode: Object;
+    l_valueNode: Object;
+    l_previewImageNameNode: Object;
+    l_previewImageNameValueNode: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ThemeValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_transformInfoInterface := jm_getTransformInfoInterface_0__h__cStoreThemeCategoryInterface(l_storeThemeCategoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_categoryAbPath := jm_getPath_0__h__cStoreThemeCategoryInterface(l_storeThemeCategoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        l_themeNameNode := DomSearchHelper__s_getNode_2__hTU(jgetf_NAME__cThemeData(ThemeData__s_getInstance_0__h()), jm_getChildNodes_0__h__cNode(l_node));
+        IF jr_exc # NIL THEN RETURN END;
+        l_valueNode := DomSearchHelper__s_getNode_2__hTU(DomData__sget_VALUE(), jm_getChildNodes_0__h__cNode(l_themeNameNode));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_themeName := DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
+        IF jr_exc # NIL THEN RETURN END;
+        l_previewImageNameNode := DomSearchHelper__s_getNode_2__hTU(jgetf_PREVIEW_IMAGE_NAME__cThemeData(ThemeData__s_getInstance_0__h()), jm_getChildNodes_0__h__cNode(l_node));
+        IF jr_exc # NIL THEN RETURN END;
+        l_previewImageNameValueNode := DomSearchHelper__s_getNode_2__hTU(DomData__sget_VALUE(), jm_getChildNodes_0__h__cNode(l_previewImageNameNode));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_themePreviewImageName := DomNodeHelper__s_getTextNodeValue_1__hO(l_previewImageNameValueNode);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_webAppAbPath := jm_getWebAppPath_0__h__cStoreThemeCategoryInterface(l_storeThemeCategoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        ThemeValidation__u_init_1__hO(this, l_storeThemeCategoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+END ThemeValidation__init_2__pOO;
+PROCEDURE ThemeValidation__new_2__pOO*(l_storeThemeCategoryInterface: Object; l_node: Object): Object;
+  VAR this: ThemeValidation;
+BEGIN
+    ThemeValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ThemeValidation__init_2__pOO(this, l_storeThemeCategoryInterface, l_node);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ThemeValidation__new_2__pOO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_categoryFactoryInterface: Object;
+    l_categoryLoaderInterface: Object;
+    l_rootStoreThemeCategoryInterface: Object;
+BEGIN
+        l_categoryFactoryInterface := StoreThemeCategoryFactory__new_1__hO(ThemeValidation__u_getTransformInfoInterface_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN END;
+        l_categoryLoaderInterface := CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        l_rootStoreThemeCategoryInterface := jcast_StoreThemeCategoryInterface(jm_getRootInstance_0__h__cCategoryFactoryInterface(l_categoryFactoryInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        ThemeValidation__u_init_1__hO(this.jself, l_rootStoreThemeCategoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: ThemeValidationDesc) m_init_1__pO_rV*(l_storeThemeCategoryInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_fileAbPath := AbPath__new_2__hTT(jr_concat(jm_toString_0__h(jm_getRootFilePath_0__h__cStoreThemeCategoryInterface(l_storeThemeCategoryInterface)), jm_toString_0__h__cAbPath(this.f_categoryAbPath)), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_webAppAbPath := jm_getWebAppPath_0__h__cStoreThemeCategoryInterface(l_storeThemeCategoryInterface);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_1__pO_rV;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getTransformInfoInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_transformInfoInterface;
+    RETURN NIL;
+END m_getTransformInfoInterface_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_themeName;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getPreviewImageName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_themePreviewImageName;
+    RETURN NIL;
+END m_getPreviewImageName_0__p_rT;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getPreviewImagePath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_concat(jm_toString_0__h__cAbPath(this.f_webAppAbPath), jm_toString_0__h__cAbPath(this.f_categoryAbPath));
+    RETURN NIL;
+END m_getPreviewImagePath_0__p_rT;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cAbPath(this.f_categoryAbPath);
+    RETURN NIL;
+END m_getPath_0__p_rT;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getCssStyleValidation_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_cssStyleFileAbPath: Object;
+    l_cryptFileReader: Object;
+    l_document: Object;
+BEGIN
+        IF (this.f_styleValidationInterface = NIL) THEN
+            l_cssStyleFileAbPath := AbPath__new_2__hTT(jm_toString_0__h__cAbPath(this.f_fileAbPath), jr_concat(jr_concat(this.f_themeName, jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h())), jgetf_UNCRYPTED_EXTENSION__cCategoryData(CategoryData__s_getInstance_0__h())));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_cryptFileReader := CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cCategoryData(CategoryData__s_getInstance_0__h()), jgetf_ENCRYPTED_EXTENSION__cCategoryData(CategoryData__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_document := DomDocumentHelper__s_create_1__hT(jm_get_1__hO__cCryptFileReader(l_cryptFileReader, l_cssStyleFileAbPath));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            this.f_styleValidationInterface := CssStyleValidation__new_1__hO(l_document);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_CssStyleValidation(this.f_styleValidationInterface);
+    RETURN NIL;
+END m_getCssStyleValidation_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_isValid: Object;
+    l_e: Object;
+    jres_N78388: Object;
+    jexc_N78388: Object;
+    jtbrk_N78388: BOOLEAN;
+    jtcont_N78388: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N78388();
+  BEGIN
+            l_isValid := TRUE;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), jm_toString_0__h__cAbPath(this.f_categoryAbPath), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING())) THEN
+                l_isValid := FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~jm_isValidRequired_3__hTII__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), this.f_themeName, AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING())) THEN
+                l_isValid := FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~jm_booleanValue_0__h__cBoolean(jm_isValid_0__h__cCssStyleValidation(ThemeValidation__u_getCssStyleValidation_0__h(this.jself)))) THEN
+                l_isValid := FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("End: "), jr_strO(l_isValid)), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_isValid; jret := TRUE; RETURN;
+  END jtry_N78388;
+BEGIN
+        jtbrk_N78388 := FALSE; jtcont_N78388 := FALSE;
+        jtry_N78388(); jres_N78388 := jr_takeExc();
+        IF jres_N78388 # NIL THEN
+            jexc_N78388 := jr_excObj(jres_N78388);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N78388) THEN
+                l_e := jexc_N78388;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate form"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N78388);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N79235: Object;
+    jexc_N79235: Object;
+    jtbrk_N79235: BOOLEAN;
+    jtcont_N79235: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N79235();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Theme Validation Error"));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N79235;
+BEGIN
+        jtbrk_N79235 := FALSE; jtcont_N79235 := FALSE;
+        jtry_N79235(); jres_N79235 := jr_takeExc();
+        IF jres_N79235 # NIL THEN
+            jexc_N79235 := jr_excObj(jres_N79235);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N79235) THEN
+                l_e := jexc_N79235;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_str("Error Validating Form");
+            ELSE
+                jr_throw(jres_N79235);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+PROCEDURE (VAR this: ThemeValidationDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN ThemeValidation__u_getName_0__h(this.jself);
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_vector: Object;
+BEGIN
+        l_vector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, ThemeValidation__u_getName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hO__cBasicArrayList(l_vector, ThemeValidation__u_getPath_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hO__cBasicArrayList(l_vector, ThemeValidation__u_getPreviewImageName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hO__cBasicArrayList(l_vector, ThemeValidation__u_getPreviewImagePath_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_vector;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_themeData: Object;
+    l_hashMap: Object;
+BEGIN
+        l_themeData := ThemeData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_NAME__cThemeData(l_themeData), ThemeValidation__u_getName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTO__cHashMap(l_hashMap, jgetf_PATH__cThemeData(l_themeData), ThemeValidation__u_getPath_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTO__cHashMap(l_hashMap, jgetf_PREVIEW_IMAGE_NAME__cThemeData(l_themeData), ThemeValidation__u_getPreviewImageName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTO__cHashMap(l_hashMap, jgetf_PREVIEW_IMAGE_PATH__cThemeData(l_themeData), ThemeValidation__u_getPreviewImagePath_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: ThemeValidationDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+    l_domNodeInterface: Object;
+BEGIN
+        l_node := ModDomHelper__s_createNameValueNodes_3__hOTO(l_document, jgetf_NAME__cThemeData(ThemeData__s_getInstance_0__h()), ThemeValidation__u_toHashMap_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_domNodeInterface := jcast_DomNodeInterface(ThemeValidation__u_getCssStyleValidation_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendChild_1__hO__cNode(l_node, jm_toXmlNode_1__hO__cDomNodeInterface(l_domNodeInterface, l_document));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

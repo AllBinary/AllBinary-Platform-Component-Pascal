@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass RTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface*)
+TYPE
+  RTSGameLayerPositionFinder* = POINTER TO RTSGameLayerPositionFinderDesc;
+  RTSGameLayerPositionFinderDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  RTSGameLayerPositionFinder__sinit: BOOLEAN;
+  RTSGameLayerPositionFinder__sv_instance*: Object;
+PROCEDURE RTSGameLayerPositionFinder__sget_instance*(): Object; BEGIN RTSGameLayerPositionFinder__clinit(); RETURN RTSGameLayerPositionFinder__sv_instance END RTSGameLayerPositionFinder__sget_instance;
+PROCEDURE RTSGameLayerPositionFinder__sset_instance*(v: Object): Object; BEGIN RTSGameLayerPositionFinder__clinit(); RTSGameLayerPositionFinder__sv_instance := v; RETURN v END RTSGameLayerPositionFinder__sset_instance;
+PROCEDURE RTSGameLayerPositionFinder__clinit*();
+BEGIN
+    IF RTSGameLayerPositionFinder__sinit THEN RETURN END;
+    RTSGameLayerPositionFinder__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    RTSGameLayerPositionFinder__sv_instance := RTSGameLayerPositionFinder__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END RTSGameLayerPositionFinder__clinit;
+PROCEDURE RTSGameLayerPositionFinder__initFields*(this: RTSGameLayerPositionFinder);
+BEGIN
+END RTSGameLayerPositionFinder__initFields;
+PROCEDURE RTSGameLayerPositionFinder__s_getInstance_0__p*(): Object;
+BEGIN
+    RTSGameLayerPositionFinder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN RTSGameLayerPositionFinder__sget_instance();
+    RETURN NIL;
+END RTSGameLayerPositionFinder__s_getInstance_0__p;
+PROCEDURE RTSGameLayerPositionFinder__init_0__p*(this: RTSGameLayerPositionFinder);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    RTSGameLayerPositionFinder__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END RTSGameLayerPositionFinder__init_0__p;
+PROCEDURE RTSGameLayerPositionFinder__new_0__p*(): Object;
+  VAR this: RTSGameLayerPositionFinder;
+BEGIN
+    RTSGameLayerPositionFinder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RTSGameLayerPositionFinder__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RTSGameLayerPositionFinder__new_0__p;
+PROCEDURE (VAR this: RTSGameLayerPositionFinderDesc) m_getLayerInterface_1__pO_rO*(l_geographicMapCellPosition: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getLayerInterface_1__hO__cDropCellPositionHistory(DropCellPositionHistory__s_getInstance_0__h(), l_geographicMapCellPosition);
+    RETURN NIL;
+END m_getLayerInterface_1__pO_rO;
+

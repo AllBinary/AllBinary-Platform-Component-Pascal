@@ -1,0 +1,113 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass ImageScaleUtil extends Object*)
+TYPE
+  ImageScaleUtil* = POINTER TO ImageScaleUtilDesc;
+  ImageScaleUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ImageScaleUtil__sinit: BOOLEAN;
+  ImageScaleUtil__sv_instance*: Object;
+PROCEDURE ImageScaleUtil__sget_instance*(): Object; BEGIN ImageScaleUtil__clinit(); RETURN ImageScaleUtil__sv_instance END ImageScaleUtil__sget_instance;
+PROCEDURE ImageScaleUtil__sset_instance*(v: Object): Object; BEGIN ImageScaleUtil__clinit(); ImageScaleUtil__sv_instance := v; RETURN v END ImageScaleUtil__sset_instance;
+PROCEDURE ImageScaleUtil__clinit*();
+BEGIN
+    IF ImageScaleUtil__sinit THEN RETURN END;
+    ImageScaleUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageScaleUtil__sv_instance := ImageScaleUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageScaleUtil__clinit;
+PROCEDURE ImageScaleUtil__initFields*(this: ImageScaleUtil);
+BEGIN
+END ImageScaleUtil__initFields;
+PROCEDURE ImageScaleUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ImageScaleUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageScaleUtil__sget_instance();
+    RETURN NIL;
+END ImageScaleUtil__s_getInstance_0__p;
+PROCEDURE ImageScaleUtil__init_0__p*(this: ImageScaleUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageScaleUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageScaleUtil__init_0__p;
+PROCEDURE ImageScaleUtil__new_0__p*(): Object;
+  VAR this: ImageScaleUtil;
+BEGIN
+    ImageScaleUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageScaleUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageScaleUtil__new_0__p;
+PROCEDURE (VAR this: ImageScaleUtilDesc) m_createImage2_7__pOOFFFFZ_rO*(l_imageCache: Object; l_originalImage: Object; l_scaleNominatorX: SHORTREAL; l_scaleDenominatorX: SHORTREAL; l_scaleNominatorY: SHORTREAL; l_scaleDenominatorY: SHORTREAL; l_cached: BOOLEAN): Object, EXTENSIBLE;
+BEGIN
+        RETURN ImageScaleUtil__u_createImage3_8__hOOFFFFZZ(this.jself, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, TRUE);
+    RETURN NIL;
+END m_createImage2_7__pOOFFFFZ_rO;
+PROCEDURE (VAR this: ImageScaleUtilDesc) m_createImage3_8__pOOFFFFZZ_rO*(l_imageCache: Object; l_originalImage: Object; l_scaleNominatorX: SHORTREAL; l_scaleDenominatorX: SHORTREAL; l_scaleNominatorY: SHORTREAL; l_scaleDenominatorY: SHORTREAL; l_cached: BOOLEAN; l_mutable: BOOLEAN): Object, EXTENSIBLE;
+  VAR
+    l_scaleX: SHORTREAL;
+    l_scaleY: SHORTREAL;
+BEGIN
+        l_scaleX := (l_scaleNominatorX / l_scaleDenominatorX);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_scaleY := (l_scaleNominatorY / l_scaleDenominatorY);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageScaleUtil__u_createImage_5__hOOFFZ(this.jself, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
+    RETURN NIL;
+END m_createImage3_8__pOOFFFFZZ_rO;
+PROCEDURE (VAR this: ImageScaleUtilDesc) m_createImage_5__pOOFFZ_rO*(l_imageCache: Object; l_originalImage: Object; l_scaleX: SHORTREAL; l_scaleY: SHORTREAL; l_cached: BOOLEAN): Object, EXTENSIBLE;
+BEGIN
+        RETURN ImageScaleUtil__u_createImageInternal_3__hOFF(this.jself, l_originalImage, l_scaleX, l_scaleY);
+    RETURN NIL;
+END m_createImage_5__pOOFFZ_rO;
+PROCEDURE (VAR this: ImageScaleUtilDesc) m_createImageInternal_3__pOFF_rO*(l_originalImage: Object; l_scaleX: SHORTREAL; l_scaleY: SHORTREAL): Object, EXTENSIBLE;
+  VAR
+    l_image: Object;
+    l_originalPlayNImage: Object;
+    l_originalHTMLImage: Object;
+    l_htmlImage: Object;
+    l_canvasImage: Object;
+    l_canvasSurface: Object;
+BEGIN
+        l_image := jm_getInstance_2__hII__cImageCreationUtil(ImageCreationUtil__s_getInstance_0__h(), jr_d2i(((jr_d2f(jm_getWidth_0__h__cImage(l_originalImage)) * l_scaleX))), jr_d2i(((jr_d2f(jm_getHeight_0__h__cImage(l_originalImage)) * l_scaleY))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isMutable_0__h__cImage(l_image) THEN
+            l_originalPlayNImage := NIL;
+            IF jm_isMutable_0__h__cImage(l_originalImage) THEN
+                l_originalHTMLImage := jcast_PlaynMutableImage(l_originalImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_originalPlayNImage := jcast_Image(jm_getImage_0__h__cPlaynMutableImage(l_originalHTMLImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                l_originalHTMLImage := jcast_PlaynImmutableImage(l_originalImage);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_originalPlayNImage := jcast_Image(jm_getImage_0__h__cPlaynImmutableImage(l_originalHTMLImage));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_htmlImage := jcast_PlaynMutableImage(l_image);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_canvasImage := jcast_CanvasImage(jm_getImage_0__h__cPlaynMutableImage(l_htmlImage));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_canvasSurface := jm_getCanvasSurface_1__hO__cPlaynMutableImage(l_htmlImage, l_canvasImage);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_drawImage_9__hOIIIIIIUU__cCanvasSurface(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0__h__cImage(l_image), jm_getHeight_0__h__cImage(l_image), 0, 0, jm_width_0__h__cImage(l_originalPlayNImage), jm_height_0__h__cImage(l_originalPlayNImage));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_image;
+        ELSE
+            jr_throw(Exception__new_1__hT(jr_str("Not Mutable")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_createImageInternal_3__pOFF_rO;
+

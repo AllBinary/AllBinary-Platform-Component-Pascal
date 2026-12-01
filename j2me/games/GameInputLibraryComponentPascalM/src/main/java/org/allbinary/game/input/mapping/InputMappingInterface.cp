@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.mapping*)
+
+(*jinterface InputMappingInterface*)
+(*jabstract InputMappingInterface m_processInputMapping_2__pOO_rV*)
+VAR
+  InputMappingInterface__sinit: BOOLEAN;
+PROCEDURE InputMappingInterface__clinit*();
+BEGIN
+    IF InputMappingInterface__sinit THEN RETURN END;
+    InputMappingInterface__sinit := TRUE;
+END InputMappingInterface__clinit;
+

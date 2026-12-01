@@ -1,0 +1,52 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.crypt*)
+
+(*jclass Encoder extends Object*)
+TYPE
+  Encoder* = POINTER TO EncoderDesc;
+  EncoderDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  Encoder__sinit: BOOLEAN;
+PROCEDURE Encoder__clinit*();
+BEGIN
+    IF Encoder__sinit THEN RETURN END;
+    Encoder__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END Encoder__clinit;
+PROCEDURE Encoder__initFields*(this: Encoder);
+BEGIN
+END Encoder__initFields;
+PROCEDURE Encoder__init_0__p*(this: Encoder);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Encoder__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END Encoder__init_0__p;
+PROCEDURE Encoder__new_0__p*(): Object;
+  VAR this: Encoder;
+BEGIN
+    Encoder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Encoder__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Encoder__new_0__p;
+PROCEDURE Encoder__s_encode_1__pAB*(l_value: JIntArray): Object;
+BEGIN
+    Encoder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN NIL;
+    RETURN NIL;
+END Encoder__s_encode_1__pAB;
+PROCEDURE Encoder__s_decode_1__pT*(l_value: Object): JIntArray;
+BEGIN
+    Encoder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN NIL;
+    RETURN NIL;
+END Encoder__s_decode_1__pT;
+

@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.pickup.points*)
+
+(*jclass PointsResources extends Object*)
+TYPE
+  PointsResources* = POINTER TO PointsResourcesDesc;
+  PointsResourcesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_RESOURCE*: Object;
+    f_RESOURCE_2*: Object;
+    f_RESOURCE_3*: Object;
+    f_RESOURCE_4*: Object;
+  END;
+VAR
+  PointsResources__sinit: BOOLEAN;
+  PointsResources__sv_SINGLETON*: Object;
+PROCEDURE PointsResources__sget_SINGLETON*(): Object; BEGIN PointsResources__clinit(); RETURN PointsResources__sv_SINGLETON END PointsResources__sget_SINGLETON;
+PROCEDURE PointsResources__sset_SINGLETON*(v: Object): Object; BEGIN PointsResources__clinit(); PointsResources__sv_SINGLETON := v; RETURN v END PointsResources__sset_SINGLETON;
+PROCEDURE PointsResources__clinit*();
+BEGIN
+    IF PointsResources__sinit THEN RETURN END;
+    PointsResources__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    PointsResources__sv_SINGLETON := PointsResources__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PointsResources__clinit;
+PROCEDURE PointsResources__initFields*(this: PointsResources);
+BEGIN
+    this.f_RESOURCE := jr_str("points_drop_20_by_20.png");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_RESOURCE_2 := jr_str("points_2_drop_20_by_20.png");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_RESOURCE_3 := jr_str("points_3_drop_20_by_20.png");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_RESOURCE_4 := jr_str("points_4_drop_20_by_20.png");
+    IF jr_exc # NIL THEN RETURN END;
+END PointsResources__initFields;
+PROCEDURE PointsResources__init_0__p*(this: PointsResources);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PointsResources__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PointsResources__init_0__p;
+PROCEDURE PointsResources__new_0__p*(): Object;
+  VAR this: PointsResources;
+BEGIN
+    PointsResources__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PointsResources__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PointsResources__new_0__p;
+PROCEDURE PointsResources__s_getInstance_0__p*(): Object;
+BEGIN
+    PointsResources__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN PointsResources__sget_SINGLETON();
+    RETURN NIL;
+END PointsResources__s_getInstance_0__p;
+

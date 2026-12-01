@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.queue*)
+
+(*jinterface QueueInterface*)
+(*jabstract QueueInterface m_offer_1__pO_rZ*)
+(*jabstract QueueInterface m_remove_1__pO_rV*)
+(*jabstract QueueInterface m_remove_0__p_rO*)
+VAR
+  QueueInterface__sinit: BOOLEAN;
+PROCEDURE QueueInterface__clinit*();
+BEGIN
+    IF QueueInterface__sinit THEN RETURN END;
+    QueueInterface__sinit := TRUE;
+END QueueInterface__clinit;
+

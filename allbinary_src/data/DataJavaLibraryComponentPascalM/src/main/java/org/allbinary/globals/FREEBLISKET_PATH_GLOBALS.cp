@@ -1,0 +1,128 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.globals*)
+
+(*jclass FREEBLISKET_PATH_GLOBALS extends Object*)
+TYPE
+  FREEBLISKET_PATH_GLOBALS* = POINTER TO FREEBLISKET_PATH_GLOBALSDesc;
+  FREEBLISKET_PATH_GLOBALSDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_INSTALLPATH*: Object;
+    f_XSLPATH*: Object;
+    f_TEMPLATEPATH*: Object;
+    f_STYLEPATH*: Object;
+    f_THEMEPATH*: Object;
+    f_DBINITPATH*: Object;
+    f_LINEDATAPATH*: Object;
+    f_CONFIGURATIONPATH*: Object;
+    f_USERCONFIGURATIONPATH*: Object;
+    f_CONTEXTCONFIGURATIONPATH*: Object;
+    f_LICENSEERRORPAGE*: Object;
+    f_ERRORPAGE*: Object;
+  END;
+VAR
+  FREEBLISKET_PATH_GLOBALS__sinit: BOOLEAN;
+  FREEBLISKET_PATH_GLOBALS__sv_instance*: Object;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__sget_instance*(): Object; BEGIN FREEBLISKET_PATH_GLOBALS__clinit(); RETURN FREEBLISKET_PATH_GLOBALS__sv_instance END FREEBLISKET_PATH_GLOBALS__sget_instance;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__sset_instance*(v: Object): Object; BEGIN FREEBLISKET_PATH_GLOBALS__clinit(); FREEBLISKET_PATH_GLOBALS__sv_instance := v; RETURN v END FREEBLISKET_PATH_GLOBALS__sset_instance;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__clinit*();
+BEGIN
+    IF FREEBLISKET_PATH_GLOBALS__sinit THEN RETURN END;
+    FREEBLISKET_PATH_GLOBALS__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    FREEBLISKET_PATH_GLOBALS__sv_instance := FREEBLISKET_PATH_GLOBALS__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END FREEBLISKET_PATH_GLOBALS__clinit;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__initFields*(this: FREEBLISKET_PATH_GLOBALS);
+BEGIN
+    this.f_TEMPLATEPATH := jr_concat(jr_str("template"), jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_STYLEPATH := jr_concat(jr_concat(this.f_TEMPLATEPATH, jr_str("style")), jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_THEMEPATH := jr_concat(jr_concat(this.f_STYLEPATH, jr_str("theme")), jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DBINITPATH := jr_concat(jr_concat(jgetf_INIT_PATH__cPATH_GLOBALS(PATH_GLOBALS__s_getInstance_0__h()), jr_str("db")), jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LINEDATAPATH := jr_concat(jr_concat(jgetf_INIT_PATH__cPATH_GLOBALS(PATH_GLOBALS__s_getInstance_0__h()), jr_str("lineData")), jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LICENSEERRORPAGE := jr_str("LicensingError.jsp");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ERRORPAGE := jr_str("Error.jsp");
+    IF jr_exc # NIL THEN RETURN END;
+END FREEBLISKET_PATH_GLOBALS__initFields;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__s_getInstance_0__p*(): Object;
+BEGIN
+    FREEBLISKET_PATH_GLOBALS__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN FREEBLISKET_PATH_GLOBALS__sget_instance();
+    RETURN NIL;
+END FREEBLISKET_PATH_GLOBALS__s_getInstance_0__p;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__init_0__p*(this: FREEBLISKET_PATH_GLOBALS);
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FREEBLISKET_PATH_GLOBALS__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("install"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_INSTALLPATH := jm_toString_0__h__cStringMaker(l_stringBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_INIT_PATH__cPATH_GLOBALS(PATH_GLOBALS__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("views"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_XSLPATH := jm_toString_0__h__cStringMaker(l_stringBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_XSLPATH);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("configuration"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_CONFIGURATIONPATH := jm_toString_0__h__cStringMaker(l_stringBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_CONFIGURATIONPATH);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("user"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_USERCONFIGURATIONPATH := jm_toString_0__h__cStringMaker(l_stringBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_CONFIGURATIONPATH);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("context"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_CONTEXTCONFIGURATIONPATH := jm_toString_0__h__cStringMaker(l_stringBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN END;
+END FREEBLISKET_PATH_GLOBALS__init_0__p;
+PROCEDURE FREEBLISKET_PATH_GLOBALS__new_0__p*(): Object;
+  VAR this: FREEBLISKET_PATH_GLOBALS;
+BEGIN
+    FREEBLISKET_PATH_GLOBALS__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FREEBLISKET_PATH_GLOBALS__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FREEBLISKET_PATH_GLOBALS__new_0__p;
+

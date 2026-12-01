@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.init*)
+
+(*jinterface GameInitializationInterface*)
+(*jabstract GameInitializationInterface m_init_3__pOOI_rV*)
+VAR
+  GameInitializationInterface__sinit: BOOLEAN;
+PROCEDURE GameInitializationInterface__clinit*();
+BEGIN
+    IF GameInitializationInterface__sinit THEN RETURN END;
+    GameInitializationInterface__sinit := TRUE;
+END GameInitializationInterface__clinit;
+

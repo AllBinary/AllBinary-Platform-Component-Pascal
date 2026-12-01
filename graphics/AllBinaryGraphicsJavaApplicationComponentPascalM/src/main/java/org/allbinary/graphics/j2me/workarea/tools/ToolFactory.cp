@@ -1,0 +1,109 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jclass ToolFactory extends Object*)
+TYPE
+  ToolFactory* = POINTER TO ToolFactoryDesc;
+  ToolFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_selectedTool*: Object;
+    f_tool*: Object;
+    f_SELECTED_LABEL*: Object;
+  END;
+VAR
+  ToolFactory__sinit: BOOLEAN;
+  ToolFactory__sv_instance*: Object;
+PROCEDURE ToolFactory__sget_instance*(): Object; BEGIN ToolFactory__clinit(); RETURN ToolFactory__sv_instance END ToolFactory__sget_instance;
+PROCEDURE ToolFactory__sset_instance*(v: Object): Object; BEGIN ToolFactory__clinit(); ToolFactory__sv_instance := v; RETURN v END ToolFactory__sset_instance;
+PROCEDURE ToolFactory__clinit*();
+BEGIN
+    IF ToolFactory__sinit THEN RETURN END;
+    ToolFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ToolFactory__sv_instance := ToolFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ToolFactory__clinit;
+PROCEDURE ToolFactory__initFields*(this: ToolFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_selectedTool := NIL;
+    this.f_tool := NIL;
+    this.f_SELECTED_LABEL := jr_str("Selected: ");
+    IF jr_exc # NIL THEN RETURN END;
+END ToolFactory__initFields;
+PROCEDURE ToolFactory__init_0__p*(this: ToolFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ToolFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ToolFactory__init_0__p;
+PROCEDURE ToolFactory__new_0__p*(): Object;
+  VAR this: ToolFactory;
+BEGIN
+    ToolFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ToolFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ToolFactory__new_0__p;
+PROCEDURE ToolFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    ToolFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ToolFactory__sget_instance();
+    RETURN NIL;
+END ToolFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: ToolFactoryDesc) m_setSelectedTool_1__pT_rV*(l_tool: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N68251: Object;
+    jexc_N68251: Object;
+    jtbrk_N68251: BOOLEAN;
+    jtcont_N68251: BOOLEAN;
+  PROCEDURE jtry_N68251();
+  BEGIN
+            jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_concat(this.f_SELECTED_LABEL, l_tool));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_tool := l_tool;
+  END jtry_N68251;
+BEGIN
+        jtbrk_N68251 := FALSE; jtcont_N68251 := FALSE;
+        jtry_N68251(); jres_N68251 := jr_takeExc();
+        IF jres_N68251 # NIL THEN
+            jexc_N68251 := jr_excObj(jres_N68251);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N68251) THEN
+                l_e := jexc_N68251;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("setSelectionTool"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N68251);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_setSelectedTool_1__pT_rV;
+PROCEDURE (VAR this: ToolFactoryDesc) m_getSelectedToolFactory_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_concat(jr_str("Tool In Use: "), this.f_tool));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (this.f_tool # NIL) THEN
+            this.f_selectedTool := jm_getInstance_1__hT__cGraphicItemFactory(GraphicItemFactory__s_getInstance_0__h(), this.f_tool);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("New Tool: "), jr_strO(this.f_selectedTool)), this.jself, jr_str("getSelectedToolFactory"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN this.f_selectedTool;
+        ELSE
+            RETURN NIL;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getSelectedToolFactory_0__p_rO;
+

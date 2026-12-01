@@ -1,0 +1,154 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.os*)
+
+(*jclass OperatingSystemFactory extends Object*)
+TYPE
+  OperatingSystemFactory* = POINTER TO OperatingSystemFactoryDesc;
+  OperatingSystemFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_genericOperatingSystem*: Object;
+    f_hasDetected*: BOOLEAN;
+  END;
+VAR
+  OperatingSystemFactory__sinit: BOOLEAN;
+  OperatingSystemFactory__sv_instance*: Object;
+PROCEDURE OperatingSystemFactory__sget_instance*(): Object; BEGIN OperatingSystemFactory__clinit(); RETURN OperatingSystemFactory__sv_instance END OperatingSystemFactory__sget_instance;
+PROCEDURE OperatingSystemFactory__sset_instance*(v: Object): Object; BEGIN OperatingSystemFactory__clinit(); OperatingSystemFactory__sv_instance := v; RETURN v END OperatingSystemFactory__sset_instance;
+PROCEDURE OperatingSystemFactory__clinit*();
+BEGIN
+    IF OperatingSystemFactory__sinit THEN RETURN END;
+    OperatingSystemFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OperatingSystemFactory__sv_instance := OperatingSystemFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OperatingSystemFactory__clinit;
+PROCEDURE OperatingSystemFactory__initFields*(this: OperatingSystemFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_genericOperatingSystem := NoOperatingSystem__sget_NO_OPERATING_SYSTEM();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_hasDetected := FALSE;
+END OperatingSystemFactory__initFields;
+PROCEDURE OperatingSystemFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    OperatingSystemFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN OperatingSystemFactory__sget_instance();
+    RETURN NIL;
+END OperatingSystemFactory__s_getInstance_0__p;
+PROCEDURE OperatingSystemFactory__init_0__p*(this: OperatingSystemFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OperatingSystemFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OperatingSystemFactory__init_0__p;
+PROCEDURE OperatingSystemFactory__new_0__p*(): Object;
+  VAR this: OperatingSystemFactory;
+BEGIN
+    OperatingSystemFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OperatingSystemFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OperatingSystemFactory__new_0__p;
+PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_operatingSystems: Object;
+    l_systemProperties: Object;
+    l_osName: Object;
+    l_osArch: Object;
+    l_osVersion: Object;
+    l_log: Object;
+    l_e: Object;
+    jres_N70280: Object;
+    jexc_N70280: Object;
+    jtbrk_N70280: BOOLEAN;
+    jtcont_N70280: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N70280();
+  BEGIN
+            l_operatingSystems := OperatingSystems__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_systemProperties := SystemProperties__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_osName := jm_getName_0__h__cSystemProperties(l_systemProperties);
+            IF jr_exc # NIL THEN RETURN END;
+            l_osArch := jm_getArch_0__h__cSystemProperties(l_systemProperties);
+            IF jr_exc # NIL THEN RETURN END;
+            l_osVersion := jm_getVersion_0__h__cSystemProperties(l_systemProperties);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~this.f_hasDetected) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("osName: "), l_osName), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                this.f_hasDetected := TRUE;
+                IF (jm_indexOf_1__hT__cString(l_osName, jgetf_LINUX__cOperatingSystems(l_operatingSystems)) >= 0) THEN
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Found a Linux OS"), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    this.f_genericOperatingSystem := jm_getOperatingSystemInstance_0__h__cLinuxOperatingSystemFactory(LinuxOperatingSystemFactory__s_getInstance_0__h());
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_indexOf_1__hT__cString(l_osName, jgetf_WINDOWS__cOperatingSystems(l_operatingSystems)) >= 0) THEN
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Found a Windows OS"), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    this.f_genericOperatingSystem := jm_getOperatingSystemInstance_0__h__cWindowsOperatingSystemFactory(WindowsOperatingSystemFactory__s_getInstance_0__h());
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_indexOf_1__hT__cString(l_osName, jgetf_SOLARIS__cOperatingSystems(l_operatingSystems)) >= 0) THEN
+                    IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Found a Solaris OS"), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    this.f_genericOperatingSystem := jm_getOperatingSystemInstance_0__h__cSolarisOperatingSystemFactory(SolarisOperatingSystemFactory__s_getInstance_0__h());
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("OS Not Supported: ")), l_osName))));
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_log := LogFactory__s_getInstanceF_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("OperatingSystem Info: ")), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), this.f_genericOperatingSystem))), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_println_1__hT__cPrintStream(System__sget_out(), jm_toString_0__h__cLog(l_log));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putL_1__hO__cLogUtil(this.f_logUtil, l_log);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := this.f_genericOperatingSystem; jret := TRUE; RETURN;
+  END jtry_N70280;
+BEGIN
+        jtbrk_N70280 := FALSE; jtcont_N70280 := FALSE;
+        jtry_N70280(); jres_N70280 := jr_takeExc();
+        IF jres_N70280 # NIL THEN
+            jexc_N70280 := jr_excObj(jres_N70280);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N70280) THEN
+                l_e := jexc_N70280;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NoOperatingSystem__sget_NO_OPERATING_SYSTEM();
+            ELSE
+                jr_throw(jres_N70280);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getOperatingSystemInstance_0__p_rO;
+

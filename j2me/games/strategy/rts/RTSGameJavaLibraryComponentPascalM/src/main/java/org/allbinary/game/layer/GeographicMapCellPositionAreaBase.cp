@@ -1,0 +1,66 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jclass GeographicMapCellPositionAreaBase extends Object implements GeographicMapCellPositionAreaInterface*)
+TYPE
+  GeographicMapCellPositionAreaBase* = POINTER TO GeographicMapCellPositionAreaBaseDesc;
+  GeographicMapCellPositionAreaBaseDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  GeographicMapCellPositionAreaBase__sinit: BOOLEAN;
+  GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE*: Object;
+PROCEDURE GeographicMapCellPositionAreaBase__sget_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE*(): Object; BEGIN GeographicMapCellPositionAreaBase__clinit(); RETURN GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE END GeographicMapCellPositionAreaBase__sget_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE;
+PROCEDURE GeographicMapCellPositionAreaBase__sset_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE*(v: Object): Object; BEGIN GeographicMapCellPositionAreaBase__clinit(); GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE := v; RETURN v END GeographicMapCellPositionAreaBase__sset_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE;
+PROCEDURE GeographicMapCellPositionAreaBase__clinit*();
+BEGIN
+    IF GeographicMapCellPositionAreaBase__sinit THEN RETURN END;
+    GeographicMapCellPositionAreaBase__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE := GeographicMapCellPositionAreaBase__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GeographicMapCellPositionAreaBase__clinit;
+PROCEDURE GeographicMapCellPositionAreaBase__initFields*(this: GeographicMapCellPositionAreaBase);
+BEGIN
+END GeographicMapCellPositionAreaBase__initFields;
+PROCEDURE GeographicMapCellPositionAreaBase__init_0__p*(this: GeographicMapCellPositionAreaBase);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GeographicMapCellPositionAreaBase__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GeographicMapCellPositionAreaBase__init_0__p;
+PROCEDURE GeographicMapCellPositionAreaBase__new_0__p*(): Object;
+  VAR this: GeographicMapCellPositionAreaBase;
+BEGIN
+    GeographicMapCellPositionAreaBase__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GeographicMapCellPositionAreaBase__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GeographicMapCellPositionAreaBase__new_0__p;
+PROCEDURE (VAR this: GeographicMapCellPositionAreaBaseDesc) m_getNextSurroundingGeographicMapCellPosition_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getNextSurroundingGeographicMapCellPosition_0__p_rO;
+PROCEDURE (VAR this: GeographicMapCellPositionAreaBaseDesc) m_getOccupyingGeographicMapCellPositionList_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getOccupyingGeographicMapCellPositionList_0__p_rO;
+PROCEDURE (VAR this: GeographicMapCellPositionAreaBaseDesc) m_getSurroundingGeographicMapCellPositionList_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getSurroundingGeographicMapCellPositionList_0__p_rO;
+PROCEDURE (VAR this: GeographicMapCellPositionAreaBaseDesc) m_update_1__pO_rV*(l_geographicMapInterface: Object), EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_1__pO_rV;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.displayable.event*)
+
+(*jinterface DisplayChangeEventListener extends EventListenerInterface*)
+(*jabstract DisplayChangeEventListener m_onDisplayChangeEvent_1__pO_rV*)
+VAR
+  DisplayChangeEventListener__sinit: BOOLEAN;
+PROCEDURE DisplayChangeEventListener__clinit*();
+BEGIN
+    IF DisplayChangeEventListener__sinit THEN RETURN END;
+    DisplayChangeEventListener__sinit := TRUE;
+END DisplayChangeEventListener__clinit;
+

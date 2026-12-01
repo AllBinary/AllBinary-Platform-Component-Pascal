@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.collision*)
+
+(*jclass CollisionTypeFactory extends Object*)
+TYPE
+  CollisionTypeFactory* = POINTER TO CollisionTypeFactoryDesc;
+  CollisionTypeFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NONE*: Object;
+    f_DAMAGE*: Object;
+    f_PICKUP*: Object;
+    f_COLLISION*: Object;
+  END;
+VAR
+  CollisionTypeFactory__sinit: BOOLEAN;
+  CollisionTypeFactory__sv_SINGLETON*: Object;
+PROCEDURE CollisionTypeFactory__sget_SINGLETON*(): Object; BEGIN CollisionTypeFactory__clinit(); RETURN CollisionTypeFactory__sv_SINGLETON END CollisionTypeFactory__sget_SINGLETON;
+PROCEDURE CollisionTypeFactory__sset_SINGLETON*(v: Object): Object; BEGIN CollisionTypeFactory__clinit(); CollisionTypeFactory__sv_SINGLETON := v; RETURN v END CollisionTypeFactory__sset_SINGLETON;
+PROCEDURE CollisionTypeFactory__clinit*();
+BEGIN
+    IF CollisionTypeFactory__sinit THEN RETURN END;
+    CollisionTypeFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CollisionTypeFactory__sv_SINGLETON := CollisionTypeFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CollisionTypeFactory__clinit;
+PROCEDURE CollisionTypeFactory__initFields*(this: CollisionTypeFactory);
+BEGIN
+    this.f_NONE := CollisionType__new_1__hT(jr_str("None"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DAMAGE := CollisionType__new_1__hT(jr_str("Damage"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_PICKUP := CollisionType__new_1__hT(jr_str("Pickup"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_COLLISION := CollisionType__new_1__hT(jr_str("Collision"));
+    IF jr_exc # NIL THEN RETURN END;
+END CollisionTypeFactory__initFields;
+PROCEDURE CollisionTypeFactory__init_0__p*(this: CollisionTypeFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CollisionTypeFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CollisionTypeFactory__init_0__p;
+PROCEDURE CollisionTypeFactory__new_0__p*(): Object;
+  VAR this: CollisionTypeFactory;
+BEGIN
+    CollisionTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CollisionTypeFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CollisionTypeFactory__new_0__p;
+PROCEDURE CollisionTypeFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    CollisionTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CollisionTypeFactory__sget_SINGLETON();
+    RETURN NIL;
+END CollisionTypeFactory__s_getInstance_0__p;
+

@@ -1,0 +1,78 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp*)
+
+(*jclass EmailData extends Object*)
+TYPE
+  EmailData* = POINTER TO EmailDataDesc;
+  EmailDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  EmailData__sinit: BOOLEAN;
+  EmailData__sv_SERVER*: Object;
+  EmailData__sv_NAME*: Object;
+  EmailData__sv_FROM*: Object;
+  EmailData__sv_TO*: Object;
+  EmailData__sv_CC*: Object;
+  EmailData__sv_BCC*: Object;
+  EmailData__sv_SUBJECT*: Object;
+  EmailData__sv_CONTENT*: Object;
+PROCEDURE EmailData__sget_SERVER*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_SERVER END EmailData__sget_SERVER;
+PROCEDURE EmailData__sset_SERVER*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_SERVER := v; RETURN v END EmailData__sset_SERVER;
+PROCEDURE EmailData__sget_NAME*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_NAME END EmailData__sget_NAME;
+PROCEDURE EmailData__sset_NAME*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_NAME := v; RETURN v END EmailData__sset_NAME;
+PROCEDURE EmailData__sget_FROM*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_FROM END EmailData__sget_FROM;
+PROCEDURE EmailData__sset_FROM*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_FROM := v; RETURN v END EmailData__sset_FROM;
+PROCEDURE EmailData__sget_TO*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_TO END EmailData__sget_TO;
+PROCEDURE EmailData__sset_TO*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_TO := v; RETURN v END EmailData__sset_TO;
+PROCEDURE EmailData__sget_CC*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_CC END EmailData__sget_CC;
+PROCEDURE EmailData__sset_CC*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_CC := v; RETURN v END EmailData__sset_CC;
+PROCEDURE EmailData__sget_BCC*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_BCC END EmailData__sget_BCC;
+PROCEDURE EmailData__sset_BCC*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_BCC := v; RETURN v END EmailData__sset_BCC;
+PROCEDURE EmailData__sget_SUBJECT*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_SUBJECT END EmailData__sget_SUBJECT;
+PROCEDURE EmailData__sset_SUBJECT*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_SUBJECT := v; RETURN v END EmailData__sset_SUBJECT;
+PROCEDURE EmailData__sget_CONTENT*(): Object; BEGIN EmailData__clinit(); RETURN EmailData__sv_CONTENT END EmailData__sget_CONTENT;
+PROCEDURE EmailData__sset_CONTENT*(v: Object): Object; BEGIN EmailData__clinit(); EmailData__sv_CONTENT := v; RETURN v END EmailData__sset_CONTENT;
+PROCEDURE EmailData__clinit*();
+BEGIN
+    IF EmailData__sinit THEN RETURN END;
+    EmailData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_SERVER := jr_str("EMAIL_SERVER");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_NAME := jr_str("EMAIL_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_FROM := jr_str("EMAIL_FROM");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_TO := jr_str("EMAIL_TO");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_CC := jr_str("EMAIL_CC");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_BCC := jr_str("EMAIL_BCC");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_SUBJECT := jr_str("EMAIL_SUBJECT");
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__sv_CONTENT := jr_str("EMAIL_CONTENT");
+    IF jr_exc # NIL THEN RETURN END;
+END EmailData__clinit;
+PROCEDURE EmailData__initFields*(this: EmailData);
+BEGIN
+END EmailData__initFields;
+PROCEDURE EmailData__init_0__p*(this: EmailData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    EmailData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END EmailData__init_0__p;
+PROCEDURE EmailData__new_0__p*(): Object;
+  VAR this: EmailData;
+BEGIN
+    EmailData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    EmailData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END EmailData__new_0__p;
+

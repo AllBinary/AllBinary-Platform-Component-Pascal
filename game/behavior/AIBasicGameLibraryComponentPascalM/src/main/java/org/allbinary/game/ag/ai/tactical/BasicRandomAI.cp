@@ -1,0 +1,103 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai.tactical*)
+
+(*jclass BasicRandomAI extends BasicAI*)
+TYPE
+  BasicRandomAI* = POINTER TO BasicRandomAIDesc;
+  BasicRandomAIDesc* = EXTENSIBLE RECORD (BasicAIDesc)
+    f_i_random*: INTEGER;
+    f_inputProbability*: Object;
+    f_visitor*: Object;
+    f_keyArray*: JIntArray;
+    f_myRandomFactory*: Object;
+  END;
+VAR
+  BasicRandomAI__sinit: BOOLEAN;
+PROCEDURE BasicRandomAI__clinit*();
+BEGIN
+    IF BasicRandomAI__sinit THEN RETURN END;
+    BasicRandomAI__sinit := TRUE;
+    BasicAI__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicRandomAI__clinit;
+PROCEDURE BasicRandomAI__initFields*(this: BasicRandomAI);
+BEGIN
+    this.f_i_random := 0;
+    this.f_keyArray := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(7), 0, Canvas__sget_UP()), 1, Canvas__sget_DOWN()), 2, Canvas__sget_LEFT()), 3, Canvas__sget_RIGHT()), 4, Canvas__sget_KEY_NUM1()), 5, Canvas__sget_KEY_NUM7()), 6, Canvas__sget_KEY_NUM9());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_myRandomFactory := MyRandomFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicRandomAI__initFields;
+PROCEDURE BasicRandomAI__init_4__pOOOO*(this: BasicRandomAI; l_ownerLayerInterface: Object; l_gameInput: Object; l_inputProbability: Object; l_visitor: Object);
+BEGIN
+        BasicAI__init_2__hOO(this, l_ownerLayerInterface, l_gameInput);
+        IF jr_exc # NIL THEN RETURN END;
+        BasicRandomAI__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_inputProbability := l_inputProbability;
+        this.f_visitor := l_visitor;
+END BasicRandomAI__init_4__pOOOO;
+PROCEDURE BasicRandomAI__new_4__pOOOO*(l_ownerLayerInterface: Object; l_gameInput: Object; l_inputProbability: Object; l_visitor: Object): Object;
+  VAR this: BasicRandomAI;
+BEGIN
+    BasicRandomAI__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicRandomAI__init_4__pOOOO(this, l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicRandomAI__new_4__pOOOO;
+PROCEDURE (VAR this: BasicRandomAIDesc) m_processAI_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
+  VAR
+    l_repeat: BOOLEAN;
+    l_repeatLikelyhoodIntegerArray: JObjArray;
+    l_likelyhoodIntegerArray: JObjArray;
+    l_size: INTEGER;
+    l_likelyhoodIntegerKeyArray: JObjArray;
+    l_key: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        IF jm_isTime_1__hJ__cTimeDelayHelper(jm_getTimeDelayHelper_0__h__cInputProbability(this.f_inputProbability), jgetf_startTime__cGameTickTimeDelayHelper(GameTickTimeDelayHelperFactory__s_getInstance_0__h())) THEN
+            this.f_i_random := jm_getAbsoluteNextInt_1__hI__cMyRandomFactory(this.f_myRandomFactory, jm_getMax_0__h__cInputProbability(this.f_inputProbability));
+            IF jr_exc # NIL THEN RETURN END;
+            l_repeat := FALSE;
+            l_repeatLikelyhoodIntegerArray := jm_getRepeatLikelyhoodIntegerArray_0__h__cInputProbability(this.f_inputProbability);
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((BasicRandomAI__u_getLastKey_0__h(this.jself) # (-1)) & (jm_intValue_0__h(l_repeatLikelyhoodIntegerArray.a[BasicRandomAI__u_getLastKey_0__h(this.jself)]) >= this.f_i_random)) THEN
+                l_repeat := TRUE;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~l_repeat) THEN
+                l_likelyhoodIntegerArray := jm_getLikelyhoodIntegerArray_0__h__cInputProbability(this.f_inputProbability);
+                IF jr_exc # NIL THEN RETURN END;
+                this.f_i_random := jm_getAbsoluteNextInt_1__hI__cMyRandomFactory(this.f_myRandomFactory, jm_getMax_0__h__cInputProbability(this.f_inputProbability));
+                IF jr_exc # NIL THEN RETURN END;
+                l_size := jr_alen(this.f_keyArray);
+                IF jr_exc # NIL THEN RETURN END;
+                
+                l_index := 0;
+                LOOP
+                    IF ~((l_index < l_size)) THEN EXIT END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_key := this.f_keyArray.a[l_index];
+                    l_likelyhoodIntegerKeyArray := jr_toObjArray(l_likelyhoodIntegerArray.a[l_key]);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF ((jr_alen(l_likelyhoodIntegerArray) >= l_key) & (l_likelyhoodIntegerKeyArray.a[0] # NIL)) THEN
+                        IF ((this.f_i_random >= jm_intValue_0__h(l_likelyhoodIntegerKeyArray.a[0])) & (this.f_i_random < jm_intValue_0__h(l_likelyhoodIntegerKeyArray.a[1]))) THEN
+                            BasicRandomAI__u_setLastKey_1__hI(this.jself, l_key);
+                            IF jr_exc # NIL THEN RETURN END;
+                            EXIT;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_index := l_index + 1;
+                END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_visit_1__hO__cVisitor(this.f_visitor, this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_processAI_1__pO_rV;
+

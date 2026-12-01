@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.event*)
+
+(*jinterface VirtualKeyboardEventListenerInterface extends EventListenerInterface*)
+(*jabstract VirtualKeyboardEventListenerInterface m_onVirtualKeyboardEvent_1__pO_rV*)
+VAR
+  VirtualKeyboardEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE VirtualKeyboardEventListenerInterface__clinit*();
+BEGIN
+    IF VirtualKeyboardEventListenerInterface__sinit THEN RETURN END;
+    VirtualKeyboardEventListenerInterface__sinit := TRUE;
+END VirtualKeyboardEventListenerInterface__clinit;
+

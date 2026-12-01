@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage bundle.input.automation*)
+
+(*jinterface InputAutomationBundleActivatorListenerInterface*)
+(*jabstract InputAutomationBundleActivatorListenerInterface m_registerAsService_0__p_rV*)
+(*jabstract InputAutomationBundleActivatorListenerInterface m_useServices_0__p_rV*)
+VAR
+  InputAutomationBundleActivatorListenerInterface__sinit: BOOLEAN;
+PROCEDURE InputAutomationBundleActivatorListenerInterface__clinit*();
+BEGIN
+    IF InputAutomationBundleActivatorListenerInterface__sinit THEN RETURN END;
+    InputAutomationBundleActivatorListenerInterface__sinit := TRUE;
+END InputAutomationBundleActivatorListenerInterface__clinit;
+

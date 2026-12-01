@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game*)
+
+(*jinterface MagicGameObjectInterface extends MeteredGameObjectInterface*)
+VAR
+  MagicGameObjectInterface__sinit: BOOLEAN;
+PROCEDURE MagicGameObjectInterface__clinit*();
+BEGIN
+    IF MagicGameObjectInterface__sinit THEN RETURN END;
+    MagicGameObjectInterface__sinit := TRUE;
+END MagicGameObjectInterface__clinit;
+

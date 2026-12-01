@@ -1,0 +1,39 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.order*)
+
+(*jinterface OrderHistoryInterface*)
+(*jabstract OrderHistoryInterface m_setUserName_1__pT_rV*)
+(*jabstract OrderHistoryInterface m_setDefaultShippingAddress_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_setBillingAddress_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_setPaymentInfo_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_setShipDate_1__pT_rV*)
+(*jabstract OrderHistoryInterface m_setOrderDate_1__pT_rV*)
+(*jabstract OrderHistoryInterface m_setTransDate_1__pT_rV*)
+(*jabstract OrderHistoryInterface m_setCancelDate_1__pT_rV*)
+(*jabstract OrderHistoryInterface m_setStatus_1__pT_rV*)
+(*jabstract OrderHistoryInterface m_setSubTotal_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_setShippingCost_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_setTaxes_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_setTotal_1__pO_rV*)
+(*jabstract OrderHistoryInterface m_getUserName_0__p_rT*)
+(*jabstract OrderHistoryInterface m_getShippingAddress_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getBillingAddress_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getPaymentInfo_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getShipDate_0__p_rT*)
+(*jabstract OrderHistoryInterface m_getOrderDate_0__p_rT*)
+(*jabstract OrderHistoryInterface m_getTransDate_0__p_rT*)
+(*jabstract OrderHistoryInterface m_getCancelDate_0__p_rT*)
+(*jabstract OrderHistoryInterface m_getStatus_0__p_rT*)
+(*jabstract OrderHistoryInterface m_getSubTotal_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getShippingCost_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getTaxes_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getTotal_0__p_rO*)
+(*jabstract OrderHistoryInterface m_getPaymentMethod_0__p_rT*)
+VAR
+  OrderHistoryInterface__sinit: BOOLEAN;
+PROCEDURE OrderHistoryInterface__clinit*();
+BEGIN
+    IF OrderHistoryInterface__sinit THEN RETURN END;
+    OrderHistoryInterface__sinit := TRUE;
+END OrderHistoryInterface__clinit;
+

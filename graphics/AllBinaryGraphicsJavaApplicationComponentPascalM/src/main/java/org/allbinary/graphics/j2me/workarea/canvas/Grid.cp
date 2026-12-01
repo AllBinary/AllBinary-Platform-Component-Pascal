@@ -1,0 +1,105 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.canvas*)
+
+(*jclass Grid extends Object*)
+TYPE
+  Grid* = POINTER TO GridDesc;
+  GridDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_grid*: Object;
+    f_isGridOn*: BOOLEAN;
+    f_isGridPossible*: BOOLEAN;
+    f_zoom*: INTEGER;
+    f_isChanged*: BOOLEAN;
+  END;
+VAR
+  Grid__sinit: BOOLEAN;
+PROCEDURE Grid__clinit*();
+BEGIN
+    IF Grid__sinit THEN RETURN END;
+    Grid__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END Grid__clinit;
+PROCEDURE Grid__initFields*(this: Grid);
+BEGIN
+    this.f_isGridOn := TRUE;
+    this.f_isGridPossible := FALSE;
+    this.f_zoom := 3;
+    this.f_isChanged := TRUE;
+END Grid__initFields;
+PROCEDURE Grid__init_0__p*(this: Grid);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Grid__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END Grid__init_0__p;
+PROCEDURE Grid__new_0__p*(): Object;
+  VAR this: Grid;
+BEGIN
+    Grid__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Grid__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Grid__new_0__p;
+PROCEDURE Grid__init_1__pO*(this: Grid; l_grid: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    Grid__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_grid := jgetf_grid__cGrid(l_grid);
+        IF jr_exc # NIL THEN RETURN END;
+        Grid__u_showGrid_1__hZ(this, jgetf_isGridOn__cGrid(l_grid));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_isGridPossible := jgetf_isGridPossible__cGrid(l_grid);
+        IF jr_exc # NIL THEN RETURN END;
+        Grid__u_setZoom_1__hI(this, jm_getZoom_0__h__cGrid(l_grid));
+        IF jr_exc # NIL THEN RETURN END;
+END Grid__init_1__pO;
+PROCEDURE Grid__new_1__pO*(l_grid: Object): Object;
+  VAR this: Grid;
+BEGIN
+    Grid__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    Grid__init_1__pO(this, l_grid);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END Grid__new_1__pO;
+PROCEDURE (VAR this: GridDesc) m_isGridOn_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN this.f_isGridOn;
+    RETURN FALSE;
+END m_isGridOn_0__p_rZ;
+PROCEDURE (VAR this: GridDesc) m_isGridPossible_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN this.f_isGridPossible;
+    RETURN FALSE;
+END m_isGridPossible_0__p_rZ;
+PROCEDURE (VAR this: GridDesc) m_getGrid_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_grid;
+    RETURN NIL;
+END m_getGrid_0__p_rO;
+PROCEDURE (VAR this: GridDesc) m_getZoom_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_zoom;
+    RETURN 0;
+END m_getZoom_0__p_rI;
+PROCEDURE (VAR this: GridDesc) m_showGrid_1__pZ_rV*(l_value: BOOLEAN), EXTENSIBLE;
+BEGIN
+        this.f_isGridOn := l_value;
+END m_showGrid_1__pZ_rV;
+PROCEDURE (VAR this: GridDesc) m_setZoom_1__pI_rV*(l_zoom: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_zoom := l_zoom;
+        IF (this.f_zoom < 1) THEN
+            l_zoom := 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_isChanged := TRUE;
+END m_setZoom_1__pI_rV;
+

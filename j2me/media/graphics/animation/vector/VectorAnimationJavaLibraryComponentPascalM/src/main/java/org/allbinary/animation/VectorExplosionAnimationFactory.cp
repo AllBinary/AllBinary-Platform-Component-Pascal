@@ -1,0 +1,75 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jclass VectorExplosionAnimationFactory extends Object implements ProceduralAnimationInterfaceFactoryInterface*)
+TYPE
+  VectorExplosionAnimationFactory* = POINTER TO VectorExplosionAnimationFactoryDesc;
+  VectorExplosionAnimationFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_vectorExplosionGenerator*: Object;
+    f_basicColor*: Object;
+    f_animationBehaviorFactory*: Object;
+  END;
+VAR
+  VectorExplosionAnimationFactory__sinit: BOOLEAN;
+PROCEDURE VectorExplosionAnimationFactory__clinit*();
+BEGIN
+    IF VectorExplosionAnimationFactory__sinit THEN RETURN END;
+    VectorExplosionAnimationFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END VectorExplosionAnimationFactory__clinit;
+PROCEDURE VectorExplosionAnimationFactory__initFields*(this: VectorExplosionAnimationFactory);
+BEGIN
+    this.f_vectorExplosionGenerator := VectorExplosionGenerator__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_basicColor := jgetf_WHITE__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END VectorExplosionAnimationFactory__initFields;
+PROCEDURE VectorExplosionAnimationFactory__init_2__pOO*(this: VectorExplosionAnimationFactory; l_basicColor: Object; l_animationBehaviorFactory: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    VectorExplosionAnimationFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_animationBehaviorFactory := l_animationBehaviorFactory;
+        VectorExplosionAnimationFactory__u_setBasicColorP_1__hO(this, l_basicColor);
+        IF jr_exc # NIL THEN RETURN END;
+END VectorExplosionAnimationFactory__init_2__pOO;
+PROCEDURE VectorExplosionAnimationFactory__new_2__pOO*(l_basicColor: Object; l_animationBehaviorFactory: Object): Object;
+  VAR this: VectorExplosionAnimationFactory;
+BEGIN
+    VectorExplosionAnimationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    VectorExplosionAnimationFactory__init_2__pOO(this, l_basicColor, l_animationBehaviorFactory);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END VectorExplosionAnimationFactory__new_2__pOO;
+PROCEDURE (VAR this: VectorExplosionAnimationFactoryDesc) m_getInstanceAnimation_1__pO_rO*(l_animationInterface: Object): Object, EXTENSIBLE;
+  VAR
+    l_vectorRotationAnimationInterface: Object;
+    l_frame: INTEGER;
+    l_framePoints: JObjArray;
+    l_points: JObjArray;
+BEGIN
+        l_vectorRotationAnimationInterface := jcast_VectorAnimationInterface(l_animationInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_frame := jm_getFrame_0__h__cVectorAnimationInterface(l_vectorRotationAnimationInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_framePoints := jm_getPoints_1__hI__cVectorAnimationInterface(l_vectorRotationAnimationInterface, l_frame);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_points := jm_getInstance_3__hAI2IO__cVectorExplosionGenerator(this.f_vectorExplosionGenerator, l_framePoints, 6, jgetf_ROTATION__cVectorExplosionGenerator(this.f_vectorExplosionGenerator));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN VectorRotationAnimation__new_3__hAI3OO(l_points, VectorExplosionAnimationFactory__u_getBasicColorP_0__h(this.jself), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+    RETURN NIL;
+END m_getInstanceAnimation_1__pO_rO;
+PROCEDURE (VAR this: VectorExplosionAnimationFactoryDesc) m_setBasicColorP_1__pO_rV*(l_basicColor: Object), EXTENSIBLE;
+BEGIN
+        this.f_basicColor := l_basicColor;
+END m_setBasicColorP_1__pO_rV;
+PROCEDURE (VAR this: VectorExplosionAnimationFactoryDesc) m_getBasicColorP_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_basicColor;
+    RETURN NIL;
+END m_getBasicColorP_0__p_rO;
+

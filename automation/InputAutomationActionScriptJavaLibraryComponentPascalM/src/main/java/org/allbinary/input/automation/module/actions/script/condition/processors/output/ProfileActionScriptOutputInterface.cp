@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output*)
+
+(*jinterface ProfileActionScriptOutputInterface extends ProfileActionScriptProcessorInterface*)
+VAR
+  ProfileActionScriptOutputInterface__sinit: BOOLEAN;
+PROCEDURE ProfileActionScriptOutputInterface__clinit*();
+BEGIN
+    IF ProfileActionScriptOutputInterface__sinit THEN RETURN END;
+    ProfileActionScriptOutputInterface__sinit := TRUE;
+END ProfileActionScriptOutputInterface__clinit;
+

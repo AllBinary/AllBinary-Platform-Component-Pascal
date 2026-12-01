@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.advertisement.areas*)
+
+(*jinterface AdvertisementAreasEntityInterface extends BasicDataTableInterface*)
+(*jabstract AdvertisementAreasEntityInterface m_get_1__pT_rO*)
+(*jabstract AdvertisementAreasEntityInterface m_get_2__pTT_rO*)
+(*jabstract AdvertisementAreasEntityInterface m_delete_1__pT_rV*)
+(*jabstract AdvertisementAreasEntityInterface m_insert_1__pO_rV*)
+(*jabstract AdvertisementAreasEntityInterface m_update_1__pO_rV*)
+VAR
+  AdvertisementAreasEntityInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementAreasEntityInterface__clinit*();
+BEGIN
+    IF AdvertisementAreasEntityInterface__sinit THEN RETURN END;
+    AdvertisementAreasEntityInterface__sinit := TRUE;
+END AdvertisementAreasEntityInterface__clinit;
+

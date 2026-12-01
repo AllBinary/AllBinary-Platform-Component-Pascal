@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.address*)
+
+(*jinterface StreetAddressesEntityInterface extends BasicDataTableInterface*)
+(*jabstract StreetAddressesEntityInterface m_remove_1__pO_rV*)
+(*jabstract StreetAddressesEntityInterface m_add_1__pO_rV*)
+(*jabstract StreetAddressesEntityInterface m_update_1__pO_rV*)
+(*jabstract StreetAddressesEntityInterface m_getLastId_0__p_rT*)
+(*jabstract StreetAddressesEntityInterface m_getDefault_0__p_rO*)
+(*jabstract StreetAddressesEntityInterface m_setDefault_1__pT_rV*)
+VAR
+  StreetAddressesEntityInterface__sinit: BOOLEAN;
+PROCEDURE StreetAddressesEntityInterface__clinit*();
+BEGIN
+    IF StreetAddressesEntityInterface__sinit THEN RETURN END;
+    StreetAddressesEntityInterface__sinit := TRUE;
+END StreetAddressesEntityInterface__clinit;
+

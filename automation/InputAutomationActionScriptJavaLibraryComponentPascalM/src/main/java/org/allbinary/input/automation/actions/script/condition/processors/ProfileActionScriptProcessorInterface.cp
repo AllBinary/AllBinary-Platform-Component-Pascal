@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition.processors*)
+
+(*jinterface ProfileActionScriptProcessorInterface extends CustomTreeNodeInterface DomNodeInterface MutableTreeNode ProfileActionScriptItemInterface*)
+VAR
+  ProfileActionScriptProcessorInterface__sinit: BOOLEAN;
+PROCEDURE ProfileActionScriptProcessorInterface__clinit*();
+BEGIN
+    IF ProfileActionScriptProcessorInterface__sinit THEN RETURN END;
+    ProfileActionScriptProcessorInterface__sinit := TRUE;
+END ProfileActionScriptProcessorInterface__clinit;
+

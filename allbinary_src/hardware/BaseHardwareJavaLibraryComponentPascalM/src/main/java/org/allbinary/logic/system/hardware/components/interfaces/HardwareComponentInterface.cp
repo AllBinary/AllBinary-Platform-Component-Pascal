@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface HardwareComponentInterface*)
+(*jabstract HardwareComponentInterface m_compareTo_1__pO_rZ*)
+(*jabstract HardwareComponentInterface m_toString_0__p_rT*)
+VAR
+  HardwareComponentInterface__sinit: BOOLEAN;
+PROCEDURE HardwareComponentInterface__clinit*();
+BEGIN
+    IF HardwareComponentInterface__sinit THEN RETURN END;
+    HardwareComponentInterface__sinit := TRUE;
+END HardwareComponentInterface__clinit;
+

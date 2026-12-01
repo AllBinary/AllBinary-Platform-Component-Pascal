@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jinterface MenuListener extends GameKeyEventSourceInterface*)
+(*jabstract MenuListener m_open_0__p_rV*)
+(*jabstract MenuListener m_close_0__p_rV*)
+VAR
+  MenuListener__sinit: BOOLEAN;
+PROCEDURE MenuListener__clinit*();
+BEGIN
+    IF MenuListener__sinit THEN RETURN END;
+    MenuListener__sinit := TRUE;
+END MenuListener__clinit;
+

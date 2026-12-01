@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions*)
+
+(*jclass GenericProfileActionData extends Object*)
+TYPE
+  GenericProfileActionData* = POINTER TO GenericProfileActionDataDesc;
+  GenericProfileActionDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  GenericProfileActionData__sinit: BOOLEAN;
+  GenericProfileActionData__sv_NAME*: Object;
+  GenericProfileActionData__sv_SCRIPT*: Object;
+PROCEDURE GenericProfileActionData__sget_NAME*(): Object; BEGIN GenericProfileActionData__clinit(); RETURN GenericProfileActionData__sv_NAME END GenericProfileActionData__sget_NAME;
+PROCEDURE GenericProfileActionData__sset_NAME*(v: Object): Object; BEGIN GenericProfileActionData__clinit(); GenericProfileActionData__sv_NAME := v; RETURN v END GenericProfileActionData__sset_NAME;
+PROCEDURE GenericProfileActionData__sget_SCRIPT*(): Object; BEGIN GenericProfileActionData__clinit(); RETURN GenericProfileActionData__sv_SCRIPT END GenericProfileActionData__sget_SCRIPT;
+PROCEDURE GenericProfileActionData__sset_SCRIPT*(v: Object): Object; BEGIN GenericProfileActionData__clinit(); GenericProfileActionData__sv_SCRIPT := v; RETURN v END GenericProfileActionData__sset_SCRIPT;
+PROCEDURE GenericProfileActionData__clinit*();
+BEGIN
+    IF GenericProfileActionData__sinit THEN RETURN END;
+    GenericProfileActionData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfileActionData__sv_NAME := jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfileActionData__sv_SCRIPT := jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_SCRIPT");
+    IF jr_exc # NIL THEN RETURN END;
+END GenericProfileActionData__clinit;
+PROCEDURE GenericProfileActionData__initFields*(this: GenericProfileActionData);
+BEGIN
+END GenericProfileActionData__initFields;
+PROCEDURE GenericProfileActionData__init_0__p*(this: GenericProfileActionData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfileActionData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GenericProfileActionData__init_0__p;
+PROCEDURE GenericProfileActionData__new_0__p*(): Object;
+  VAR this: GenericProfileActionData;
+BEGIN
+    GenericProfileActionData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GenericProfileActionData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericProfileActionData__new_0__p;
+

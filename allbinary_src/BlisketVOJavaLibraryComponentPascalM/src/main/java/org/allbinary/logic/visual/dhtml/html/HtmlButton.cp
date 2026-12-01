@@ -1,0 +1,38 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.dhtml.html*)
+
+(*jclass HtmlButton extends Object*)
+TYPE
+  HtmlButton* = POINTER TO HtmlButtonDesc;
+  HtmlButtonDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  HtmlButton__sinit: BOOLEAN;
+PROCEDURE HtmlButton__clinit*();
+BEGIN
+    IF HtmlButton__sinit THEN RETURN END;
+    HtmlButton__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlButton__clinit;
+PROCEDURE HtmlButton__initFields*(this: HtmlButton);
+BEGIN
+END HtmlButton__initFields;
+PROCEDURE HtmlButton__init_0__p*(this: HtmlButton);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HtmlButton__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlButton__init_0__p;
+PROCEDURE HtmlButton__new_0__p*(): Object;
+  VAR this: HtmlButton;
+BEGIN
+    HtmlButton__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HtmlButton__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HtmlButton__new_0__p;
+

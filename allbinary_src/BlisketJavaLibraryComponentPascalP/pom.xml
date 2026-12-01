@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPComponentPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPComponentPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryComponentPascalP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryComponentPascalM</module>        
+
+        <module>../data/DataTableInterfacesComponentPascalM</module>
+        
+        <module>../QueueJavaLibraryComponentPascalM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryComponentPascalM</module>
+
+        <module>../JavaUtilLibraryComponentPascalM</module>
+        <module>../NullInitInfoJavaLibraryComponentPascalM</module>        
+        <module>../InitInfoJavaLibraryComponentPascalM</module>
+        <module>../PreLoaderHttpJavaLibraryComponentPascalM</module>
+        
+        <module>../TagsBaseJavaLibraryComponentPascalM</module>
+        <module>../CustomLoaderJavaLibraryComponentPascalM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryComponentPascalM</module>
+        <module>../logic/data/file/FileJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryComponentPascalM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryComponentPascalM</module>
+
+        <module>../VisualStyleJavaLibraryComponentPascalM</module>
+
+        <module>../ConfigurationJavaLibraryComponentPascalM</module>
+
+        <module>../VisualTransformBaseJavaLibraryComponentPascalM</module>
+
+        <module>../CategoryBaseJavaLibraryComponentPascalM</module>
+        <module>../CategoryJavaLibraryComponentPascalM</module>
+
+        <module>../UserJavaLibraryComponentPascalM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryComponentPascalM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryComponentPascalM</module>
+        <module>../PaymentGatewayJavaLibraryComponentPascalM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryComponentPascalM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryComponentPascalM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryComponentPascalM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryComponentPascalM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryComponentPascalM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryComponentPascalM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryComponentPascalM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryComponentPascalM</module>
+        <module>../data/EntityVisualTransformJavaLibraryComponentPascalM</module>
+        <module>../data/EntityUserJavaLibraryComponentPascalM</module>
+        <module>../data/EntityWorkflowJavaLibraryComponentPascalM</module>
+
+        <module>../SMTPConfigurationJavaLibraryComponentPascalM</module>
+        <module>../SMTPBaseJavaLibraryComponentPascalM</module>
+
+        <module>../VisualTransformJavaLibraryComponentPascalM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryComponentPascalM</module>
+        <module>../GatewayJavaLibraryComponentPascalM</module>
+        
+        <module>../WorkflowBaseJavaLibraryComponentPascalM</module>
+        <module>../WorkflowJavaLibraryComponentPascalM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryComponentPascalM</module>
+        <module>../BlisketPreVOJavaLibraryComponentPascalM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryComponentPascalM</module>
+
+        <module>../UserCommerceJavaLibraryComponentPascalM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryComponentPascalM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryComponentPascalM</module>
+        <module>../BlisketBaseJavaLibraryComponentPascalM</module>
+
+        <module>../logging/LoggingGAEAllComponentPascalM</module>
+        <module>../BlisketJavaLibraryComponentPascalM</module>
+        
+    </modules>
+
+</project>
+

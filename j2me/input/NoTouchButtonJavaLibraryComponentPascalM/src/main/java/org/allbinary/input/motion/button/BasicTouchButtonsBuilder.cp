@@ -1,0 +1,91 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.button*)
+
+(*jclass BasicTouchButtonsBuilder extends BaseTouchInput*)
+TYPE
+  BasicTouchButtonsBuilder* = POINTER TO BasicTouchButtonsBuilderDesc;
+  BasicTouchButtonsBuilderDesc* = EXTENSIBLE RECORD (BaseTouchInputDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  BasicTouchButtonsBuilder__sinit: BOOLEAN;
+  BasicTouchButtonsBuilder__sv_SINGLETON*: Object;
+PROCEDURE BasicTouchButtonsBuilder__sget_SINGLETON*(): Object; BEGIN BasicTouchButtonsBuilder__clinit(); RETURN BasicTouchButtonsBuilder__sv_SINGLETON END BasicTouchButtonsBuilder__sget_SINGLETON;
+PROCEDURE BasicTouchButtonsBuilder__sset_SINGLETON*(v: Object): Object; BEGIN BasicTouchButtonsBuilder__clinit(); BasicTouchButtonsBuilder__sv_SINGLETON := v; RETURN v END BasicTouchButtonsBuilder__sset_SINGLETON;
+PROCEDURE BasicTouchButtonsBuilder__clinit*();
+BEGIN
+    IF BasicTouchButtonsBuilder__sinit THEN RETURN END;
+    BasicTouchButtonsBuilder__sinit := TRUE;
+    BaseTouchInput__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BasicTouchButtonsBuilder__sv_SINGLETON := BasicTouchButtonsBuilder__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicTouchButtonsBuilder__clinit;
+PROCEDURE BasicTouchButtonsBuilder__initFields*(this: BasicTouchButtonsBuilder);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicTouchButtonsBuilder__initFields;
+PROCEDURE BasicTouchButtonsBuilder__init_0__p*(this: BasicTouchButtonsBuilder);
+BEGIN
+    BaseTouchInput__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicTouchButtonsBuilder__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicTouchButtonsBuilder__init_0__p;
+PROCEDURE BasicTouchButtonsBuilder__new_0__p*(): Object;
+  VAR this: BasicTouchButtonsBuilder;
+BEGIN
+    BasicTouchButtonsBuilder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicTouchButtonsBuilder__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicTouchButtonsBuilder__new_0__p;
+PROCEDURE BasicTouchButtonsBuilder__s_getInstance_0__p*(): Object;
+BEGIN
+    BasicTouchButtonsBuilder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN BasicTouchButtonsBuilder__sget_SINGLETON();
+    RETURN NIL;
+END BasicTouchButtonsBuilder__s_getInstance_0__p;
+PROCEDURE (VAR this: BasicTouchButtonsBuilderDesc) m_getList_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_list: Object;
+    l_e: Object;
+    jres_N68136: Object;
+    jexc_N68136: Object;
+    jtbrk_N68136: BOOLEAN;
+    jtcont_N68136: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N68136();
+  BEGIN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_LIST__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            l_list := BasicArrayListD__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_list; jret := TRUE; RETURN;
+  END jtry_N68136;
+BEGIN
+        jtbrk_N68136 := FALSE; jtcont_N68136 := FALSE;
+        jtry_N68136(); jres_N68136 := jr_takeExc();
+        IF jres_N68136 # NIL THEN
+            jexc_N68136 := jr_excObj(jres_N68136);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N68136) THEN
+                l_e := jexc_N68136;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_LIST__cCommonStrings(this.f_commonStrings), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N68136);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getList_0__p_rO;
+

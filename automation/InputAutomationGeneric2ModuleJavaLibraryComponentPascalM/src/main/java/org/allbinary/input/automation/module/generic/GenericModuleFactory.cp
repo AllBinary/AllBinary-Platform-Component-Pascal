@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.generic*)
+
+(*jclass GenericModuleFactory extends AbstractInputAutomationFactory*)
+TYPE
+  GenericModuleFactory* = POINTER TO GenericModuleFactoryDesc;
+  GenericModuleFactoryDesc* = EXTENSIBLE RECORD (AbstractInputAutomationFactoryDesc)
+  END;
+VAR
+  GenericModuleFactory__sinit: BOOLEAN;
+  GenericModuleFactory__sv_NAME*: Object;
+PROCEDURE GenericModuleFactory__sget_NAME*(): Object; BEGIN GenericModuleFactory__clinit(); RETURN GenericModuleFactory__sv_NAME END GenericModuleFactory__sget_NAME;
+PROCEDURE GenericModuleFactory__sset_NAME*(v: Object): Object; BEGIN GenericModuleFactory__clinit(); GenericModuleFactory__sv_NAME := v; RETURN v END GenericModuleFactory__sset_NAME;
+PROCEDURE GenericModuleFactory__clinit*();
+BEGIN
+    IF GenericModuleFactory__sinit THEN RETURN END;
+    GenericModuleFactory__sinit := TRUE;
+    AbstractInputAutomationFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GenericModuleFactory__sv_NAME := jr_concat(jr_str("Generic"), InputAutomationModuleData__sget_MODULE_NAME_END());
+    IF jr_exc # NIL THEN RETURN END;
+END GenericModuleFactory__clinit;
+PROCEDURE GenericModuleFactory__initFields*(this: GenericModuleFactory);
+BEGIN
+END GenericModuleFactory__initFields;
+PROCEDURE GenericModuleFactory__init_0__p*(this: GenericModuleFactory);
+BEGIN
+        AbstractInputAutomationFactory__init_2__hTO(this, GenericModuleFactory__uget_NAME(this), GenericModuleConfigurationJPanel__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        GenericModuleFactory__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GenericModuleFactory__init_0__p;
+PROCEDURE GenericModuleFactory__new_0__p*(): Object;
+  VAR this: GenericModuleFactory;
+BEGIN
+    GenericModuleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GenericModuleFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericModuleFactory__new_0__p;
+PROCEDURE (VAR this: GenericModuleFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_genericProfile: Object;
+    l_inputAutomationActionInterface: Object;
+BEGIN
+        l_genericProfile := jm_getSelectedGenericProfile_0__h__cGenericModuleConfigurationJPanel((jcast_GenericModuleConfigurationJPanel(GenericModuleFactory__u_getConfigurationJPanel_0__h(this.jself))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_inputAutomationActionInterface := jcast_InputAutomationActionInterface(GenericInputAutomationAction__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_RunnableInterface(GenericInputAutomationWorker__new_4__hOOOO(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0__h(), NoImageComparatorConstraints__new_0__h()));
+    RETURN NIL;
+END m_getInstance_0__p_rO;
+

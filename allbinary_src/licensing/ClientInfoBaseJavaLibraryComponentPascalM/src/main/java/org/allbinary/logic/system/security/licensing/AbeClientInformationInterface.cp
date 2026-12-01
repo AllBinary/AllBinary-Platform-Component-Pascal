@@ -1,0 +1,26 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.licensing*)
+
+(*jinterface AbeClientInformationInterface*)
+(*jabstract AbeClientInformationInterface m_init_0__p_rV*)
+(*jabstract AbeClientInformationInterface m_getOperatingSystemInterface_0__p_rO*)
+(*jabstract AbeClientInformationInterface m_getName_0__p_rT*)
+(*jabstract AbeClientInformationInterface m_getSpecialName_0__p_rT*)
+(*jabstract AbeClientInformationInterface m_getVersion_0__p_rT*)
+(*jabstract AbeClientInformationInterface m_getLicenseId_0__p_rT*)
+(*jabstract AbeClientInformationInterface m_getLicenseServers_0__p_rO*)
+(*jabstract AbeClientInformationInterface m_getLicenseServer_1__pI_rT*)
+(*jabstract AbeClientInformationInterface m_getNumberOfLicenseServers_0__p_rI*)
+(*jabstract AbeClientInformationInterface m_toHashtable_0__p_rO*)
+(*jabstract AbeClientInformationInterface m_isSameId_1__pT_rZ*)
+(*jabstract AbeClientInformationInterface m_isLargerOrDifferentServerList_1__pO_rZ*)
+(*jabstract AbeClientInformationInterface m_isHardSale_0__p_rZ*)
+(*jabstract AbeClientInformationInterface m_toShortString_0__p_rT*)
+VAR
+  AbeClientInformationInterface__sinit: BOOLEAN;
+PROCEDURE AbeClientInformationInterface__clinit*();
+BEGIN
+    IF AbeClientInformationInterface__sinit THEN RETURN END;
+    AbeClientInformationInterface__sinit := TRUE;
+END AbeClientInformationInterface__clinit;
+

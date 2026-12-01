@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.displayable*)
+
+(*jinterface ScalableListener*)
+(*jabstract ScalableListener m_getRatio_1__pF_rF*)
+(*jabstract ScalableListener m_getLeft_1__pI_rI*)
+(*jabstract ScalableListener m_getTop_1__pI_rI*)
+(*jabstract ScalableListener m_scale_1__pF_rV*)
+VAR
+  ScalableListener__sinit: BOOLEAN;
+PROCEDURE ScalableListener__clinit*();
+BEGIN
+    IF ScalableListener__sinit THEN RETURN END;
+    ScalableListener__sinit := TRUE;
+END ScalableListener__clinit;
+

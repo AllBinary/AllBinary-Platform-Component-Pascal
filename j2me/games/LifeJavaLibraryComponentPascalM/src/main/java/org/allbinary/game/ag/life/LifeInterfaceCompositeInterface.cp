@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.life*)
+
+(*jinterface LifeInterfaceCompositeInterface*)
+(*jabstract LifeInterfaceCompositeInterface m_getLifeInterface_0__p_rO*)
+VAR
+  LifeInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE LifeInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF LifeInterfaceCompositeInterface__sinit THEN RETURN END;
+    LifeInterfaceCompositeInterface__sinit := TRUE;
+END LifeInterfaceCompositeInterface__clinit;
+

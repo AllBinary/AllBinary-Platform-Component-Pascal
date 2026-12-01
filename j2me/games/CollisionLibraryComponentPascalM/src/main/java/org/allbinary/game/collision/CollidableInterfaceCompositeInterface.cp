@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.collision*)
+
+(*jinterface CollidableInterfaceCompositeInterface*)
+(*jabstract CollidableInterfaceCompositeInterface m_getCollidableInferface_0__p_rO*)
+VAR
+  CollidableInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE CollidableInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF CollidableInterfaceCompositeInterface__sinit THEN RETURN END;
+    CollidableInterfaceCompositeInterface__sinit := TRUE;
+END CollidableInterfaceCompositeInterface__clinit;
+

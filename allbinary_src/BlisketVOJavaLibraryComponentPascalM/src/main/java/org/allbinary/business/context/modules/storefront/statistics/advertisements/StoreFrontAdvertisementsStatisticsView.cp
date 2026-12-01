@@ -1,0 +1,52 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefront.statistics.advertisements*)
+
+(*jclass StoreFrontAdvertisementsStatisticsView extends Object implements DomNodeInterface*)
+TYPE
+  StoreFrontAdvertisementsStatisticsView* = POINTER TO StoreFrontAdvertisementsStatisticsViewDesc;
+  StoreFrontAdvertisementsStatisticsViewDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_storeFrontAdvertisementsStatisticsInterface*: Object;
+  END;
+VAR
+  StoreFrontAdvertisementsStatisticsView__sinit: BOOLEAN;
+PROCEDURE StoreFrontAdvertisementsStatisticsView__clinit*();
+BEGIN
+    IF StoreFrontAdvertisementsStatisticsView__sinit THEN RETURN END;
+    StoreFrontAdvertisementsStatisticsView__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontAdvertisementsStatisticsView__clinit;
+PROCEDURE StoreFrontAdvertisementsStatisticsView__initFields*(this: StoreFrontAdvertisementsStatisticsView);
+BEGIN
+END StoreFrontAdvertisementsStatisticsView__initFields;
+PROCEDURE StoreFrontAdvertisementsStatisticsView__init_1__pO*(this: StoreFrontAdvertisementsStatisticsView; l_storeFrontAdvertisementsStatisticsInterface: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StoreFrontAdvertisementsStatisticsView__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_storeFrontAdvertisementsStatisticsInterface := l_storeFrontAdvertisementsStatisticsInterface;
+END StoreFrontAdvertisementsStatisticsView__init_1__pO;
+PROCEDURE StoreFrontAdvertisementsStatisticsView__new_1__pO*(l_storeFrontAdvertisementsStatisticsInterface: Object): Object;
+  VAR this: StoreFrontAdvertisementsStatisticsView;
+BEGIN
+    StoreFrontAdvertisementsStatisticsView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreFrontAdvertisementsStatisticsView__init_1__pO(this, l_storeFrontAdvertisementsStatisticsInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreFrontAdvertisementsStatisticsView__new_1__pO;
+PROCEDURE (VAR this: StoreFrontAdvertisementsStatisticsViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_node: Object;
+BEGIN
+        l_hashMap := jm_toHashMap_0__h__cStoreFrontAdvertisementsStatisticsInterface(this.f_storeFrontAdvertisementsStatisticsInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_node := ModDomHelper__s_createNameValueNodes_3__hOTO(l_document, jgetf_NAME__cStoreFrontAdvertisementsStatisticsData(StoreFrontAdvertisementsStatisticsData__s_getInstance_0__h()), l_hashMap);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

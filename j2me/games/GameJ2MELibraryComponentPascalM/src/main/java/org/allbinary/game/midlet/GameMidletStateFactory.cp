@@ -1,0 +1,67 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.midlet*)
+
+(*jclass GameMidletStateFactory extends Object*)
+TYPE
+  GameMidletStateFactory* = POINTER TO GameMidletStateFactoryDesc;
+  GameMidletStateFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_currentGameState*: Object;
+  END;
+VAR
+  GameMidletStateFactory__sinit: BOOLEAN;
+  GameMidletStateFactory__sv_INSTANCE*: Object;
+PROCEDURE GameMidletStateFactory__sget_INSTANCE*(): Object; BEGIN GameMidletStateFactory__clinit(); RETURN GameMidletStateFactory__sv_INSTANCE END GameMidletStateFactory__sget_INSTANCE;
+PROCEDURE GameMidletStateFactory__sset_INSTANCE*(v: Object): Object; BEGIN GameMidletStateFactory__clinit(); GameMidletStateFactory__sv_INSTANCE := v; RETURN v END GameMidletStateFactory__sset_INSTANCE;
+PROCEDURE GameMidletStateFactory__clinit*();
+BEGIN
+    IF GameMidletStateFactory__sinit THEN RETURN END;
+    GameMidletStateFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameMidletStateFactory__sv_INSTANCE := GameMidletStateFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameMidletStateFactory__clinit;
+PROCEDURE GameMidletStateFactory__initFields*(this: GameMidletStateFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_currentGameState := jgetf_NO_GAME_STATE__cGameStateFactory(GameStateFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END GameMidletStateFactory__initFields;
+PROCEDURE GameMidletStateFactory__init_0__p*(this: GameMidletStateFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameMidletStateFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameMidletStateFactory__init_0__p;
+PROCEDURE GameMidletStateFactory__new_0__p*(): Object;
+  VAR this: GameMidletStateFactory;
+BEGIN
+    GameMidletStateFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameMidletStateFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameMidletStateFactory__new_0__p;
+PROCEDURE GameMidletStateFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    GameMidletStateFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameMidletStateFactory__sget_INSTANCE();
+    RETURN NIL;
+END GameMidletStateFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: GameMidletStateFactoryDesc) m_getCurrentGameState_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_currentGameState;
+    RETURN NIL;
+END m_getCurrentGameState_0__p_rO;
+PROCEDURE (VAR this: GameMidletStateFactoryDesc) m_setCurrentGameState_1__pO_rV*(l_currentGameState: Object), EXTENSIBLE;
+BEGIN
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_CURRENT__cCommonLabels(CommonLabels__s_getInstance_0__h())), jr_str(" GameState: ")), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_currentGameState))), this.jself, jr_str("setCurrentGameState"));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_currentGameState := l_currentGameState;
+END m_setCurrentGameState_1__pO_rV;
+

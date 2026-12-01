@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.configuration*)
+
+(*jclass ContextConfigurationData extends Object*)
+TYPE
+  ContextConfigurationData* = POINTER TO ContextConfigurationDataDesc;
+  ContextConfigurationDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_UNCRYPTED_EXTENSION*: Object;
+    f_ENCRYPTED_EXTENSION*: Object;
+  END;
+VAR
+  ContextConfigurationData__sinit: BOOLEAN;
+  ContextConfigurationData__sv_instance*: Object;
+PROCEDURE ContextConfigurationData__sget_instance*(): Object; BEGIN ContextConfigurationData__clinit(); RETURN ContextConfigurationData__sv_instance END ContextConfigurationData__sget_instance;
+PROCEDURE ContextConfigurationData__sset_instance*(v: Object): Object; BEGIN ContextConfigurationData__clinit(); ContextConfigurationData__sv_instance := v; RETURN v END ContextConfigurationData__sset_instance;
+PROCEDURE ContextConfigurationData__clinit*();
+BEGIN
+    IF ContextConfigurationData__sinit THEN RETURN END;
+    ContextConfigurationData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ContextConfigurationData__sv_instance := ContextConfigurationData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ContextConfigurationData__clinit;
+PROCEDURE ContextConfigurationData__initFields*(this: ContextConfigurationData);
+BEGIN
+    this.f_NAME := jr_str("CONTEXT_CONFIGURATION_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UNCRYPTED_EXTENSION := jgetf_UNCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ENCRYPTED_EXTENSION := jgetf_ENCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END ContextConfigurationData__initFields;
+PROCEDURE ContextConfigurationData__s_getInstance_0__p*(): Object;
+BEGIN
+    ContextConfigurationData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ContextConfigurationData__sget_instance();
+    RETURN NIL;
+END ContextConfigurationData__s_getInstance_0__p;
+PROCEDURE ContextConfigurationData__init_0__p*(this: ContextConfigurationData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ContextConfigurationData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ContextConfigurationData__init_0__p;
+PROCEDURE ContextConfigurationData__new_0__p*(): Object;
+  VAR this: ContextConfigurationData;
+BEGIN
+    ContextConfigurationData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ContextConfigurationData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ContextConfigurationData__new_0__p;
+

@@ -1,0 +1,188 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.os.android*)
+
+(*jclass AndroidSystemProperties extends Object*)
+TYPE
+  AndroidSystemProperties* = POINTER TO AndroidSystemPropertiesDesc;
+  AndroidSystemPropertiesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_commonStrings*: Object;
+  END;
+VAR
+  AndroidSystemProperties__sinit: BOOLEAN;
+  AndroidSystemProperties__sv_SINGLETON*: Object;
+PROCEDURE AndroidSystemProperties__sget_SINGLETON*(): Object; BEGIN AndroidSystemProperties__clinit(); RETURN AndroidSystemProperties__sv_SINGLETON END AndroidSystemProperties__sget_SINGLETON;
+PROCEDURE AndroidSystemProperties__sset_SINGLETON*(v: Object): Object; BEGIN AndroidSystemProperties__clinit(); AndroidSystemProperties__sv_SINGLETON := v; RETURN v END AndroidSystemProperties__sset_SINGLETON;
+PROCEDURE AndroidSystemProperties__clinit*();
+BEGIN
+    IF AndroidSystemProperties__sinit THEN RETURN END;
+    AndroidSystemProperties__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AndroidSystemProperties__sv_SINGLETON := AndroidSystemProperties__new_1__hO(jm_getContext_0__h__cResourceUtil(ResourceUtil__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END AndroidSystemProperties__clinit;
+PROCEDURE AndroidSystemProperties__initFields*(this: AndroidSystemProperties);
+BEGIN
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AndroidSystemProperties__initFields;
+PROCEDURE AndroidSystemProperties__s_getInstance_0__p*(): Object;
+BEGIN
+    AndroidSystemProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AndroidSystemProperties__sget_SINGLETON();
+    RETURN NIL;
+END AndroidSystemProperties__s_getInstance_0__p;
+PROCEDURE AndroidSystemProperties__init_1__pO*(this: AndroidSystemProperties; l_context: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AndroidSystemProperties__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AndroidSystemProperties__init_1__pO;
+PROCEDURE AndroidSystemProperties__new_1__pO*(l_context: Object): Object;
+  VAR this: AndroidSystemProperties;
+BEGIN
+    AndroidSystemProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AndroidSystemProperties__init_1__pO(this, l_context);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AndroidSystemProperties__new_1__pO;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getDeviceId_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    RETURN NIL;
+END m_getDeviceId_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getDeviceSoftwareVersion_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getDeviceSoftwareVersion_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getLine1Number_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getLine1Number_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getNetworkCountryIso_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getNetworkCountryIso_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getNetworkOperator_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getNetworkOperator_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getNetworkOperatorName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getNetworkOperatorName_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getSimCountryIso_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getSimCountryIso_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getSimOperator_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getSimOperator_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getSimOperatorName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getSimOperatorName_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getSimSerialNumber_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getSimSerialNumber_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getSubscriberId_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getSubscriberId_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getVoiceMailAlphaTag_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getVoiceMailAlphaTag_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getVoiceMailNumber_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_DISABLE__cCommonStrings(this.f_commonStrings);
+    RETURN NIL;
+END m_getVoiceMailNumber_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getNetworkType_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN (-1);
+    RETURN 0;
+END m_getNetworkType_0__p_rI;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getPhoneType_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN (-1);
+    RETURN 0;
+END m_getPhoneType_0__p_rI;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getBoard_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_BOARD();
+    RETURN NIL;
+END m_getBoard_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getBrand_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_BRAND();
+    RETURN NIL;
+END m_getBrand_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getDevice_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_DEVICE();
+    RETURN NIL;
+END m_getDevice_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getFingerprint_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_FINGERPRINT();
+    RETURN NIL;
+END m_getFingerprint_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getHost_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_HOST();
+    RETURN NIL;
+END m_getHost_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getId_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_ID();
+    RETURN NIL;
+END m_getId_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getModel_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_MODEL();
+    RETURN NIL;
+END m_getModel_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getProduct_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_PRODUCT();
+    RETURN NIL;
+END m_getProduct_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getTags_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_TAGS();
+    RETURN NIL;
+END m_getTags_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getTime_0__p_rJ*(): LONGINT, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_TIME();
+    RETURN 0;
+END m_getTime_0__p_rJ;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getType_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_TYPE();
+    RETURN NIL;
+END m_getType_0__p_rT;
+PROCEDURE (VAR this: AndroidSystemPropertiesDesc) m_getUser_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN Build__sget_USER();
+    RETURN NIL;
+END m_getUser_0__p_rT;
+

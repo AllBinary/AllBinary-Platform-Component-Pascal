@@ -1,0 +1,20 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.health*)
+
+(*jinterface HealthInterface*)
+(*jabstract HealthInterface m_isAlive_0__p_rZ*)
+(*jabstract HealthInterface m_damage_1__pI_rV*)
+(*jabstract HealthInterface m_heal_1__pI_rV*)
+(*jabstract HealthInterface m_healMax_0__p_rV*)
+(*jabstract HealthInterface m_getMaxHealth_0__p_rI*)
+(*jabstract HealthInterface m_setMaxHealth_1__pI_rV*)
+(*jabstract HealthInterface m_getHealth_0__p_rI*)
+(*jabstract HealthInterface m_addListener_1__pO_rV*)
+VAR
+  HealthInterface__sinit: BOOLEAN;
+PROCEDURE HealthInterface__clinit*();
+BEGIN
+    IF HealthInterface__sinit THEN RETURN END;
+    HealthInterface__sinit := TRUE;
+END HealthInterface__clinit;
+

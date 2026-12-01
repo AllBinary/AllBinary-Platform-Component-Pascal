@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category*)
+
+(*jclass CategoryData extends Object*)
+TYPE
+  CategoryData* = POINTER TO CategoryDataDesc;
+  CategoryDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_PARENT*: Object;
+    f_NAME*: Object;
+    f_PATH*: Object;
+    f_LABEL*: Object;
+    f_VIEW*: Object;
+    f_LEVEL*: Object;
+    f_REQUEST*: Object;
+    f_ROOTCATEGORY*: Object;
+    f_UNCRYPTED_EXTENSION*: Object;
+    f_ENCRYPTED_EXTENSION*: Object;
+  END;
+VAR
+  CategoryData__sinit: BOOLEAN;
+  CategoryData__sv_instance*: Object;
+PROCEDURE CategoryData__sget_instance*(): Object; BEGIN CategoryData__clinit(); RETURN CategoryData__sv_instance END CategoryData__sget_instance;
+PROCEDURE CategoryData__sset_instance*(v: Object): Object; BEGIN CategoryData__clinit(); CategoryData__sv_instance := v; RETURN v END CategoryData__sset_instance;
+PROCEDURE CategoryData__clinit*();
+BEGIN
+    IF CategoryData__sinit THEN RETURN END;
+    CategoryData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryData__sv_instance := CategoryData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryData__clinit;
+PROCEDURE CategoryData__initFields*(this: CategoryData);
+BEGIN
+    this.f_PARENT := jr_str("CATEGORY_PARENT");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NAME := jr_str("CATEGORY_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_PATH := jr_str("CATEGORY_PATH");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LABEL := jr_str("CATEGORY_LABEL");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VIEW := jr_str("CATEGORY_VIEW_CATEGORY");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LEVEL := jr_str("CATEGORY_LEVEL");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REQUEST := jr_str("request");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ROOTCATEGORY := jr_str("Category");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_UNCRYPTED_EXTENSION := jgetf_UNCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_ENCRYPTED_EXTENSION := jgetf_ENCRYPTED_EXTENSION__cCommonDataFileStrings(CommonDataFileStrings__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryData__initFields;
+PROCEDURE CategoryData__s_getInstance_0__p*(): Object;
+BEGIN
+    CategoryData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CategoryData__sget_instance();
+    RETURN NIL;
+END CategoryData__s_getInstance_0__p;
+PROCEDURE CategoryData__init_0__p*(this: CategoryData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryData__init_0__p;
+PROCEDURE CategoryData__new_0__p*(): Object;
+  VAR this: CategoryData;
+BEGIN
+    CategoryData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CategoryData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CategoryData__new_0__p;
+

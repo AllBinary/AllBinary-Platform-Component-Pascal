@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.gesture.observer*)
+
+(*jinterface CompleteMotionGestureListenerInterface*)
+(*jabstract CompleteMotionGestureListenerInterface m_onMotionGestureCompleted_1__pO_rV*)
+VAR
+  CompleteMotionGestureListenerInterface__sinit: BOOLEAN;
+PROCEDURE CompleteMotionGestureListenerInterface__clinit*();
+BEGIN
+    IF CompleteMotionGestureListenerInterface__sinit THEN RETURN END;
+    CompleteMotionGestureListenerInterface__sinit := TRUE;
+END CompleteMotionGestureListenerInterface__clinit;
+

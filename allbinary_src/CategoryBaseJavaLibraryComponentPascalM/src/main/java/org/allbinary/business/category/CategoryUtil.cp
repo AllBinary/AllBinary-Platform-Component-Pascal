@@ -1,0 +1,75 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category*)
+
+(*jclass CategoryUtil extends Object*)
+TYPE
+  CategoryUtil* = POINTER TO CategoryUtilDesc;
+  CategoryUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  CategoryUtil__sinit: BOOLEAN;
+PROCEDURE CategoryUtil__clinit*();
+BEGIN
+    IF CategoryUtil__sinit THEN RETURN END;
+    CategoryUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryUtil__clinit;
+PROCEDURE CategoryUtil__initFields*(this: CategoryUtil);
+BEGIN
+END CategoryUtil__initFields;
+PROCEDURE CategoryUtil__init_0__p*(this: CategoryUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CategoryUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CategoryUtil__init_0__p;
+PROCEDURE CategoryUtil__new_0__p*(): Object;
+  VAR this: CategoryUtil;
+BEGIN
+    CategoryUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CategoryUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CategoryUtil__new_0__p;
+PROCEDURE CategoryUtil__s_getPathLevel_1__pO*(l_categoryPath: Object): INTEGER;
+  VAR
+    l_count: INTEGER;
+BEGIN
+    CategoryUtil__clinit();
+    IF jr_exc # NIL THEN RETURN 0 END;
+        l_count := StringUtils__s_countMatches_2__hTT(jm_toString_0__h__cAbPath(l_categoryPath), jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN l_count;
+    RETURN 0;
+END CategoryUtil__s_getPathLevel_1__pO;
+PROCEDURE CategoryUtil__s_getNameFromNode_1__pO*(l_node: Object): Object;
+  VAR
+    l_attributes: Object;
+    l_attrNode: Object;
+    l_labelNode: Object;
+BEGIN
+    CategoryUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_attributes := jm_getAttributes_0__h__cNode(l_node);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_attrNode := jcast_Attr(jm_getNamedItem_1__hT__cNamedNodeMap(l_attributes, jgetf_LABEL__cCategoryData(CategoryData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_attrNode # NIL) THEN
+            RETURN jm_getValue_0__h__cAttr(l_attrNode);
+        ELSE
+            l_labelNode := DomSearchHelper__s_getNodeNoThrow_2__hTU(jgetf_LABEL__cCategoryData(CategoryData__s_getInstance_0__h()), jm_getChildNodes_0__h__cNode(l_node));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_labelNode # NIL) THEN
+                RETURN DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode);
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    RETURN NIL;
+END CategoryUtil__s_getNameFromNode_1__pO;
+

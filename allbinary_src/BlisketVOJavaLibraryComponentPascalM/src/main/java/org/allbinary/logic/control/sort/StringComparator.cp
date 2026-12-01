@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.sort*)
+
+(*jclass StringComparator extends Object implements Comparator*)
+TYPE
+  StringComparator* = POINTER TO StringComparatorDesc;
+  StringComparatorDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  StringComparator__sinit: BOOLEAN;
+PROCEDURE StringComparator__clinit*();
+BEGIN
+    IF StringComparator__sinit THEN RETURN END;
+    StringComparator__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StringComparator__clinit;
+PROCEDURE StringComparator__initFields*(this: StringComparator);
+BEGIN
+END StringComparator__initFields;
+PROCEDURE StringComparator__init_0__p*(this: StringComparator);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StringComparator__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END StringComparator__init_0__p;
+PROCEDURE StringComparator__new_0__p*(): Object;
+  VAR this: StringComparator;
+BEGIN
+    StringComparator__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StringComparator__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StringComparator__new_0__p;
+PROCEDURE (VAR this: StringComparatorDesc) m_compare_2__pOO_rI*(l_anyType: Object; l_object2: Object): INTEGER, EXTENSIBLE;
+  VAR
+    l_string: Object;
+    l_string2: Object;
+BEGIN
+        l_string := jcast_String(l_anyType);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        l_string2 := jcast_String(l_object2);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN jm_compareTo_1__hT__cString(l_string, l_string2);
+    RETURN 0;
+END m_compare_2__pOO_rI;
+

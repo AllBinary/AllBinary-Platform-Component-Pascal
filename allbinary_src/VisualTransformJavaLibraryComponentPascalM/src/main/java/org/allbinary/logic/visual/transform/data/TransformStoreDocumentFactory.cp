@@ -1,0 +1,52 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.data*)
+
+(*jclass TransformStoreDocumentFactory extends Object*)
+TYPE
+  TransformStoreDocumentFactory* = POINTER TO TransformStoreDocumentFactoryDesc;
+  TransformStoreDocumentFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TransformStoreDocumentFactory__sinit: BOOLEAN;
+PROCEDURE TransformStoreDocumentFactory__clinit*();
+BEGIN
+    IF TransformStoreDocumentFactory__sinit THEN RETURN END;
+    TransformStoreDocumentFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformStoreDocumentFactory__clinit;
+PROCEDURE TransformStoreDocumentFactory__initFields*(this: TransformStoreDocumentFactory);
+BEGIN
+END TransformStoreDocumentFactory__initFields;
+PROCEDURE TransformStoreDocumentFactory__init_0__p*(this: TransformStoreDocumentFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformStoreDocumentFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformStoreDocumentFactory__init_0__p;
+PROCEDURE TransformStoreDocumentFactory__new_0__p*(): Object;
+  VAR this: TransformStoreDocumentFactory;
+BEGIN
+    TransformStoreDocumentFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformStoreDocumentFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformStoreDocumentFactory__new_0__p;
+PROCEDURE TransformStoreDocumentFactory__s_getInstance_2__pOO*(l_pageContext: Object; l_weblisketSession: Object): Object;
+BEGIN
+    TransformStoreDocumentFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_TransformDocumentInterface(TransformStoreDocument__new_2__hOO(l_pageContext, l_weblisketSession));
+    RETURN NIL;
+END TransformStoreDocumentFactory__s_getInstance_2__pOO;
+PROCEDURE TransformStoreDocumentFactory__s_getInstance_1__pO*(l_searchRequest: Object): Object;
+BEGIN
+    TransformStoreDocumentFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_TransformDocumentInterface(TransformStoreDocument__new_1__hO(l_searchRequest));
+    RETURN NIL;
+END TransformStoreDocumentFactory__s_getInstance_1__pO;
+

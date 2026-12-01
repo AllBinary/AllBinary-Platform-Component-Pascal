@@ -1,0 +1,70 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.waypoint.event*)
+
+(*jclass WaypointEventHandlerFactory extends Object*)
+TYPE
+  WaypointEventHandlerFactory* = POINTER TO WaypointEventHandlerFactoryDesc;
+  WaypointEventHandlerFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  WaypointEventHandlerFactory__sinit: BOOLEAN;
+  WaypointEventHandlerFactory__sv_eventHandlerArray*: JObjArray;
+PROCEDURE WaypointEventHandlerFactory__sget_eventHandlerArray*(): JObjArray; BEGIN WaypointEventHandlerFactory__clinit(); RETURN WaypointEventHandlerFactory__sv_eventHandlerArray END WaypointEventHandlerFactory__sget_eventHandlerArray;
+PROCEDURE WaypointEventHandlerFactory__sset_eventHandlerArray*(v: JObjArray): JObjArray; BEGIN WaypointEventHandlerFactory__clinit(); WaypointEventHandlerFactory__sv_eventHandlerArray := v; RETURN v END WaypointEventHandlerFactory__sset_eventHandlerArray;
+PROCEDURE WaypointEventHandlerFactory__clinit*();
+BEGIN
+    IF WaypointEventHandlerFactory__sinit THEN RETURN END;
+    WaypointEventHandlerFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    WaypointEventHandlerFactory__sv_eventHandlerArray := jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(10), 0, WaypointEventHandler__new_0__h()), 1, WaypointEventHandler__new_0__h()), 2, WaypointEventHandler__new_0__h()), 3, WaypointEventHandler__new_0__h()), 4, WaypointEventHandler__new_0__h()), 5, WaypointEventHandler__new_0__h()), 6, WaypointEventHandler__new_0__h()), 7, WaypointEventHandler__new_0__h()), 8, WaypointEventHandler__new_0__h()), 9, WaypointEventHandler__new_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END WaypointEventHandlerFactory__clinit;
+PROCEDURE WaypointEventHandlerFactory__initFields*(this: WaypointEventHandlerFactory);
+BEGIN
+END WaypointEventHandlerFactory__initFields;
+PROCEDURE WaypointEventHandlerFactory__init_0__p*(this: WaypointEventHandlerFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    WaypointEventHandlerFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END WaypointEventHandlerFactory__init_0__p;
+PROCEDURE WaypointEventHandlerFactory__new_0__p*(): Object;
+  VAR this: WaypointEventHandlerFactory;
+BEGIN
+    WaypointEventHandlerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WaypointEventHandlerFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WaypointEventHandlerFactory__new_0__p;
+PROCEDURE WaypointEventHandlerFactory__s_getInstance_1__pO*(l_groupInterface: Object): Object;
+  VAR
+    l_groupId: INTEGER;
+BEGIN
+    WaypointEventHandlerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_groupId := jm_getGroupId_0__h__cGroup(l_groupInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jr_elemObjArray(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId);
+    RETURN NIL;
+END WaypointEventHandlerFactory__s_getInstance_1__pO;
+PROCEDURE WaypointEventHandlerFactory__s_removeAll_0__p*();
+  VAR
+    l_index: INTEGER;
+BEGIN
+    WaypointEventHandlerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_index := (jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1);
+        IF jr_exc # NIL THEN RETURN END;
+        WHILE (l_index >= 0) DO
+            IF jr_exc # NIL THEN RETURN END;
+            jm_removeAllListeners_0__h(jr_elemObjArray(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index - 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END WaypointEventHandlerFactory__s_removeAll_0__p;
+

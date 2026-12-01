@@ -1,0 +1,86 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.weapon.mine*)
+
+(*jclass MineCountedPickedUpLayerInterfaceFactory extends CountedPickedUpLayerInterfaceFactory*)
+TYPE
+  MineCountedPickedUpLayerInterfaceFactory* = POINTER TO MineCountedPickedUpLayerInterfaceFactoryDesc;
+  MineCountedPickedUpLayerInterfaceFactoryDesc* = EXTENSIBLE RECORD (CountedPickedUpLayerInterfaceFactoryDesc)
+    f_weaponLayerCircularStaticPool*: Object;
+    f_weaponProperties*: Object;
+    f_smallIntegerSingletonFactory*: Object;
+  END;
+VAR
+  MineCountedPickedUpLayerInterfaceFactory__sinit: BOOLEAN;
+  MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface*: Object;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface*(): Object; BEGIN MineCountedPickedUpLayerInterfaceFactory__clinit(); RETURN MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface END MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface*(v: Object): Object; BEGIN MineCountedPickedUpLayerInterfaceFactory__clinit(); MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface := v; RETURN v END MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__clinit*();
+BEGIN
+    IF MineCountedPickedUpLayerInterfaceFactory__sinit THEN RETURN END;
+    MineCountedPickedUpLayerInterfaceFactory__sinit := TRUE;
+    CountedPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface := CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY();
+    IF jr_exc # NIL THEN RETURN END;
+END MineCountedPickedUpLayerInterfaceFactory__clinit;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__initFields*(this: MineCountedPickedUpLayerInterfaceFactory);
+BEGIN
+    this.f_weaponLayerCircularStaticPool := MineLayerCircularStaticPool__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_weaponProperties := WeaponProperties__new_5__hJJIII((-jr_long(1)), (-jr_long(1)), 0, 8000, jr_i16(10));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_smallIntegerSingletonFactory := SmallIntegerSingletonFactory__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END MineCountedPickedUpLayerInterfaceFactory__initFields;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__s_init_0__p*();
+BEGIN
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        jr_setget(MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface(), MineCountedPickedUpLayerInterfaceFactory__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END MineCountedPickedUpLayerInterfaceFactory__s_init_0__p;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__init_0__p*(this: MineCountedPickedUpLayerInterfaceFactory);
+BEGIN
+        CountedPickedUpLayerInterfaceFactory__init_3__hOOU(this, jgetf_MINE__cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory__s_getInstance_0__h()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_DROP_ICON_RESOURCE__cMineWeaponResources(MineWeaponResources__s_getInstance_0__h())), 0), 10, 10), jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_DROP_RESOURCE__cMineWeaponResources(MineWeaponResources__s_getInstance_0__h())), 0));
+        IF jr_exc # NIL THEN RETURN END;
+        MineCountedPickedUpLayerInterfaceFactory__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END MineCountedPickedUpLayerInterfaceFactory__init_0__p;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__new_0__p*(): Object;
+  VAR this: MineCountedPickedUpLayerInterfaceFactory;
+BEGIN
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MineCountedPickedUpLayerInterfaceFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MineCountedPickedUpLayerInterfaceFactory__new_0__p;
+PROCEDURE MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
+    RETURN NIL;
+END MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: MineCountedPickedUpLayerInterfaceFactoryDesc) m_getTotal_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN 3;
+    RETURN 0;
+END m_getTotal_0__p_rI;
+PROCEDURE (VAR this: MineCountedPickedUpLayerInterfaceFactoryDesc) m_getNextInstance_4__pOIII_rO*(l_hashtable: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_sourceLayerInterface: Object;
+    l_angle: Object;
+    l_scoreableInterface: Object;
+BEGIN
+        l_sourceLayerInterface := jcast_AllBinaryLayer(jm_get_1__hO__cABHashtable(l_hashtable, jm_getAt_1__hI__cSmallIntegerSingletonFactory(this.f_smallIntegerSingletonFactory, 0)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_angle := jcast_Integer(jm_get_1__hO__cABHashtable(l_hashtable, jm_getAt_1__hI__cSmallIntegerSingletonFactory(this.f_smallIntegerSingletonFactory, 1)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_scoreableInterface := jcast_ScoreableInterface(l_sourceLayerInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_getInstanceWeaponLayer_8__hOIIIIIOO__cWeaponLayerCircularPool(this.f_weaponLayerCircularStaticPool, l_sourceLayerInterface, l_x, l_y, l_z, jm_intValue_0__h__cInteger(l_angle), 0, this.f_weaponProperties, l_scoreableInterface);
+    RETURN NIL;
+END m_getNextInstance_4__pOIII_rO;
+

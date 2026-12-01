@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jclass LayerCaptionResources extends Object*)
+TYPE
+  LayerCaptionResources* = POINTER TO LayerCaptionResourcesDesc;
+  LayerCaptionResourcesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_RESOURCE*: Object;
+  END;
+VAR
+  LayerCaptionResources__sinit: BOOLEAN;
+  LayerCaptionResources__sv_instance*: Object;
+PROCEDURE LayerCaptionResources__sget_instance*(): Object; BEGIN LayerCaptionResources__clinit(); RETURN LayerCaptionResources__sv_instance END LayerCaptionResources__sget_instance;
+PROCEDURE LayerCaptionResources__sset_instance*(v: Object): Object; BEGIN LayerCaptionResources__clinit(); LayerCaptionResources__sv_instance := v; RETURN v END LayerCaptionResources__sset_instance;
+PROCEDURE LayerCaptionResources__clinit*();
+BEGIN
+    IF LayerCaptionResources__sinit THEN RETURN END;
+    LayerCaptionResources__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LayerCaptionResources__sv_instance := LayerCaptionResources__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LayerCaptionResources__clinit;
+PROCEDURE LayerCaptionResources__initFields*(this: LayerCaptionResources);
+BEGIN
+    this.f_RESOURCE := jr_str("/unit_message_bubbled_box.png");
+    IF jr_exc # NIL THEN RETURN END;
+END LayerCaptionResources__initFields;
+PROCEDURE LayerCaptionResources__s_getInstance_0__p*(): Object;
+BEGIN
+    LayerCaptionResources__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LayerCaptionResources__sget_instance();
+    RETURN NIL;
+END LayerCaptionResources__s_getInstance_0__p;
+PROCEDURE LayerCaptionResources__init_0__p*(this: LayerCaptionResources);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LayerCaptionResources__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END LayerCaptionResources__init_0__p;
+PROCEDURE LayerCaptionResources__new_0__p*(): Object;
+  VAR this: LayerCaptionResources;
+BEGIN
+    LayerCaptionResources__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LayerCaptionResources__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LayerCaptionResources__new_0__p;
+

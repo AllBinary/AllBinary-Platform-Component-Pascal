@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.button*)
+
+(*jclass TouchButtonStrafeRightResource extends TouchButtonResource*)
+TYPE
+  TouchButtonStrafeRightResource* = POINTER TO TouchButtonStrafeRightResourceDesc;
+  TouchButtonStrafeRightResourceDesc* = EXTENSIBLE RECORD (TouchButtonResourceDesc)
+  END;
+VAR
+  TouchButtonStrafeRightResource__sinit: BOOLEAN;
+  TouchButtonStrafeRightResource__sv_instance*: Object;
+PROCEDURE TouchButtonStrafeRightResource__sget_instance*(): Object; BEGIN TouchButtonStrafeRightResource__clinit(); RETURN TouchButtonStrafeRightResource__sv_instance END TouchButtonStrafeRightResource__sget_instance;
+PROCEDURE TouchButtonStrafeRightResource__sset_instance*(v: Object): Object; BEGIN TouchButtonStrafeRightResource__clinit(); TouchButtonStrafeRightResource__sv_instance := v; RETURN v END TouchButtonStrafeRightResource__sset_instance;
+PROCEDURE TouchButtonStrafeRightResource__clinit*();
+BEGIN
+    IF TouchButtonStrafeRightResource__sinit THEN RETURN END;
+    TouchButtonStrafeRightResource__sinit := TRUE;
+    TouchButtonResource__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonStrafeRightResource__sv_instance := TouchButtonStrafeRightResource__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonStrafeRightResource__clinit;
+PROCEDURE TouchButtonStrafeRightResource__initFields*(this: TouchButtonStrafeRightResource);
+BEGIN
+END TouchButtonStrafeRightResource__initFields;
+PROCEDURE TouchButtonStrafeRightResource__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchButtonStrafeRightResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchButtonStrafeRightResource__sget_instance();
+    RETURN NIL;
+END TouchButtonStrafeRightResource__s_getInstance_0__p;
+PROCEDURE TouchButtonStrafeRightResource__init_0__p*(this: TouchButtonStrafeRightResource);
+BEGIN
+        TouchButtonResource__init_2__hTT(this, jr_str("/touch_button_strafe_right_arrow_64_by_64.png"), jr_str("/touch_button_strafe_right_arrow_hint_64_by_64.png"));
+        IF jr_exc # NIL THEN RETURN END;
+        TouchButtonStrafeRightResource__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TouchButtonStrafeRightResource__init_0__p;
+PROCEDURE TouchButtonStrafeRightResource__new_0__p*(): Object;
+  VAR this: TouchButtonStrafeRightResource;
+BEGIN
+    TouchButtonStrafeRightResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonStrafeRightResource__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonStrafeRightResource__new_0__p;
+

@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface VideoInterface*)
+VAR
+  VideoInterface__sinit: BOOLEAN;
+PROCEDURE VideoInterface__clinit*();
+BEGIN
+    IF VideoInterface__sinit THEN RETURN END;
+    VideoInterface__sinit := TRUE;
+END VideoInterface__clinit;
+

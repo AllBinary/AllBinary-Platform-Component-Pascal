@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics*)
+
+(*jclass RectangleFactory extends Object*)
+TYPE
+  RectangleFactory* = POINTER TO RectangleFactoryDesc;
+  RectangleFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  RectangleFactory__sinit: BOOLEAN;
+  RectangleFactory__sv_SINGLETON*: Object;
+  RectangleFactory__sv_ARRAY_OF_ARRAYS*: JObjArray;
+PROCEDURE RectangleFactory__sget_SINGLETON*(): Object; BEGIN RectangleFactory__clinit(); RETURN RectangleFactory__sv_SINGLETON END RectangleFactory__sget_SINGLETON;
+PROCEDURE RectangleFactory__sset_SINGLETON*(v: Object): Object; BEGIN RectangleFactory__clinit(); RectangleFactory__sv_SINGLETON := v; RETURN v END RectangleFactory__sset_SINGLETON;
+PROCEDURE RectangleFactory__sget_ARRAY_OF_ARRAYS*(): JObjArray; BEGIN RectangleFactory__clinit(); RETURN RectangleFactory__sv_ARRAY_OF_ARRAYS END RectangleFactory__sget_ARRAY_OF_ARRAYS;
+PROCEDURE RectangleFactory__sset_ARRAY_OF_ARRAYS*(v: JObjArray): JObjArray; BEGIN RectangleFactory__clinit(); RectangleFactory__sv_ARRAY_OF_ARRAYS := v; RETURN v END RectangleFactory__sset_ARRAY_OF_ARRAYS;
+PROCEDURE RectangleFactory__clinit*();
+BEGIN
+    IF RectangleFactory__sinit THEN RETURN END;
+    RectangleFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    RectangleFactory__sv_SINGLETON := Rectangle__new_3__hOII(jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h()), 0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+    RectangleFactory__sv_ARRAY_OF_ARRAYS := jr_newObjArray2(0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+END RectangleFactory__clinit;
+PROCEDURE RectangleFactory__initFields*(this: RectangleFactory);
+BEGIN
+END RectangleFactory__initFields;
+PROCEDURE RectangleFactory__init_0__p*(this: RectangleFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    RectangleFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END RectangleFactory__init_0__p;
+PROCEDURE RectangleFactory__new_0__p*(): Object;
+  VAR this: RectangleFactory;
+BEGIN
+    RectangleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RectangleFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RectangleFactory__new_0__p;
+

@@ -1,0 +1,88 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.color*)
+
+(*jclass ColorCacheFactory extends Object*)
+TYPE
+  ColorCacheFactory* = POINTER TO ColorCacheFactoryDesc;
+  ColorCacheFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ColorCacheFactory__sinit: BOOLEAN;
+  ColorCacheFactory__sv_cacheInterface*: Object;
+PROCEDURE ColorCacheFactory__sget_cacheInterface*(): Object; BEGIN ColorCacheFactory__clinit(); RETURN ColorCacheFactory__sv_cacheInterface END ColorCacheFactory__sget_cacheInterface;
+PROCEDURE ColorCacheFactory__sset_cacheInterface*(v: Object): Object; BEGIN ColorCacheFactory__clinit(); ColorCacheFactory__sv_cacheInterface := v; RETURN v END ColorCacheFactory__sset_cacheInterface;
+PROCEDURE ColorCacheFactory__clinit*();
+  VAR
+    l_logUtil: Object;
+    l_commonStrings: Object;
+    l_STATIC_BLOCK: Object;
+    l_e: Object;
+    jres_N67962: Object;
+    jexc_N67962: Object;
+    jtbrk_N67962: BOOLEAN;
+    jtcont_N67962: BOOLEAN;
+  PROCEDURE jtry_N67962();
+  BEGIN
+            jm_putF_3__hTOT__cLogUtil(l_logUtil, jgetf_START__cCommonStrings(l_commonStrings), jr_classNamed(jr_str("ColorCacheFactory")), l_STATIC_BLOCK);
+            IF jr_exc # NIL THEN RETURN END;
+            jr_setget(ColorCacheFactory__sget_cacheInterface(), AutomaticCacheInterfaceFactory__s_getInstance_3__hOOO(ColorCacheableFactory__new_0__h(), jgetf_CACHE__cCacheTypeFactory(CacheTypeFactory__s_getInstance_0__h()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX__cCachePolicyFactory(CachePolicyFactory__s_getInstance_0__h())));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(l_logUtil, jgetf_END__cCommonStrings(l_commonStrings), jr_classNamed(jr_str("ColorCacheFactory")), l_STATIC_BLOCK);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N67962;
+BEGIN
+    IF ColorCacheFactory__sinit THEN RETURN END;
+    ColorCacheFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ColorCacheFactory__sv_cacheInterface := NIL;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_STATIC_BLOCK := jr_str("Static Block");
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N67962 := FALSE; jtcont_N67962 := FALSE;
+        jtry_N67962(); jres_N67962 := jr_takeExc();
+        IF jres_N67962 # NIL THEN
+            jexc_N67962 := jr_excObj(jres_N67962);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N67962) THEN
+                l_e := jexc_N67962;
+            jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), jr_classNamed(jr_str("ColorCacheFactory")), l_STATIC_BLOCK, l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N67962);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END ColorCacheFactory__clinit;
+PROCEDURE ColorCacheFactory__initFields*(this: ColorCacheFactory);
+BEGIN
+END ColorCacheFactory__initFields;
+PROCEDURE ColorCacheFactory__init_0__p*(this: ColorCacheFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ColorCacheFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ColorCacheFactory__init_0__p;
+PROCEDURE ColorCacheFactory__new_0__p*(): Object;
+  VAR this: ColorCacheFactory;
+BEGIN
+    ColorCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ColorCacheFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ColorCacheFactory__new_0__p;
+PROCEDURE ColorCacheFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    ColorCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ColorCacheFactory__sget_cacheInterface();
+    RETURN NIL;
+END ColorCacheFactory__s_getInstance_0__p;
+

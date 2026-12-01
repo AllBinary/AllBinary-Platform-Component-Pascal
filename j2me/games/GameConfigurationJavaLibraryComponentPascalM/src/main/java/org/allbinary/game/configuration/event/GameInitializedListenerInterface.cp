@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.event*)
+
+(*jinterface GameInitializedListenerInterface extends EventListenerInterface*)
+(*jabstract GameInitializedListenerInterface m_onGameInitialized_1__pO_rV*)
+VAR
+  GameInitializedListenerInterface__sinit: BOOLEAN;
+PROCEDURE GameInitializedListenerInterface__clinit*();
+BEGIN
+    IF GameInitializedListenerInterface__sinit THEN RETURN END;
+    GameInitializedListenerInterface__sinit := TRUE;
+END GameInitializedListenerInterface__clinit;
+

@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.category*)
+
+(*jinterface CategoryLoaderFactoryInterface*)
+VAR
+  CategoryLoaderFactoryInterface__sinit: BOOLEAN;
+PROCEDURE CategoryLoaderFactoryInterface__clinit*();
+BEGIN
+    IF CategoryLoaderFactoryInterface__sinit THEN RETURN END;
+    CategoryLoaderFactoryInterface__sinit := TRUE;
+END CategoryLoaderFactoryInterface__clinit;
+

@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.opengles.vbo*)
+
+(*jclass VertexAttributePointerVBOOpenGLProcessor extends ObjectThreedOpenGLProcessor*)
+TYPE
+  VertexAttributePointerVBOOpenGLProcessor* = POINTER TO VertexAttributePointerVBOOpenGLProcessorDesc;
+  VertexAttributePointerVBOOpenGLProcessorDesc* = EXTENSIBLE RECORD (ObjectThreedOpenGLProcessorDesc)
+  END;
+VAR
+  VertexAttributePointerVBOOpenGLProcessor__sinit: BOOLEAN;
+  VertexAttributePointerVBOOpenGLProcessor__sv_instance*: Object;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__sget_instance*(): Object; BEGIN VertexAttributePointerVBOOpenGLProcessor__clinit(); RETURN VertexAttributePointerVBOOpenGLProcessor__sv_instance END VertexAttributePointerVBOOpenGLProcessor__sget_instance;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__sset_instance*(v: Object): Object; BEGIN VertexAttributePointerVBOOpenGLProcessor__clinit(); VertexAttributePointerVBOOpenGLProcessor__sv_instance := v; RETURN v END VertexAttributePointerVBOOpenGLProcessor__sset_instance;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__clinit*();
+BEGIN
+    IF VertexAttributePointerVBOOpenGLProcessor__sinit THEN RETURN END;
+    VertexAttributePointerVBOOpenGLProcessor__sinit := TRUE;
+    ObjectThreedOpenGLProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    VertexAttributePointerVBOOpenGLProcessor__sv_instance := VertexAttributePointerVBOOpenGLProcessor__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END VertexAttributePointerVBOOpenGLProcessor__clinit;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__initFields*(this: VertexAttributePointerVBOOpenGLProcessor);
+BEGIN
+END VertexAttributePointerVBOOpenGLProcessor__initFields;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__s_getInstance_0__p*(): Object;
+BEGIN
+    VertexAttributePointerVBOOpenGLProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN VertexAttributePointerVBOOpenGLProcessor__sget_instance();
+    RETURN NIL;
+END VertexAttributePointerVBOOpenGLProcessor__s_getInstance_0__p;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__init_0__p*(this: VertexAttributePointerVBOOpenGLProcessor);
+BEGIN
+    ObjectThreedOpenGLProcessor__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    VertexAttributePointerVBOOpenGLProcessor__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END VertexAttributePointerVBOOpenGLProcessor__init_0__p;
+PROCEDURE VertexAttributePointerVBOOpenGLProcessor__new_0__p*(): Object;
+  VAR this: VertexAttributePointerVBOOpenGLProcessor;
+BEGIN
+    VertexAttributePointerVBOOpenGLProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    VertexAttributePointerVBOOpenGLProcessor__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END VertexAttributePointerVBOOpenGLProcessor__new_0__p;
+PROCEDURE (VAR this: VertexAttributePointerVBOOpenGLProcessorDesc) m_process_2__pOO_rV*(l_gl: Object; l_anyType: Object), EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_2__pOO_rV;
+

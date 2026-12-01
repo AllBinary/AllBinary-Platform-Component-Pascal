@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.opengles*)
+
+(*jclass WithNormalAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor*)
+TYPE
+  WithNormalAttributePointerOpenGLProcessor* = POINTER TO WithNormalAttributePointerOpenGLProcessorDesc;
+  WithNormalAttributePointerOpenGLProcessorDesc* = EXTENSIBLE RECORD (ObjectThreedOpenGLProcessorDesc)
+  END;
+VAR
+  WithNormalAttributePointerOpenGLProcessor__sinit: BOOLEAN;
+  WithNormalAttributePointerOpenGLProcessor__sv_instance*: Object;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__sget_instance*(): Object; BEGIN WithNormalAttributePointerOpenGLProcessor__clinit(); RETURN WithNormalAttributePointerOpenGLProcessor__sv_instance END WithNormalAttributePointerOpenGLProcessor__sget_instance;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__sset_instance*(v: Object): Object; BEGIN WithNormalAttributePointerOpenGLProcessor__clinit(); WithNormalAttributePointerOpenGLProcessor__sv_instance := v; RETURN v END WithNormalAttributePointerOpenGLProcessor__sset_instance;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__clinit*();
+BEGIN
+    IF WithNormalAttributePointerOpenGLProcessor__sinit THEN RETURN END;
+    WithNormalAttributePointerOpenGLProcessor__sinit := TRUE;
+    ObjectThreedOpenGLProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    WithNormalAttributePointerOpenGLProcessor__sv_instance := WithNormalAttributePointerOpenGLProcessor__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END WithNormalAttributePointerOpenGLProcessor__clinit;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__initFields*(this: WithNormalAttributePointerOpenGLProcessor);
+BEGIN
+END WithNormalAttributePointerOpenGLProcessor__initFields;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__s_getInstance_0__p*(): Object;
+BEGIN
+    WithNormalAttributePointerOpenGLProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN WithNormalAttributePointerOpenGLProcessor__sget_instance();
+    RETURN NIL;
+END WithNormalAttributePointerOpenGLProcessor__s_getInstance_0__p;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__init_0__p*(this: WithNormalAttributePointerOpenGLProcessor);
+BEGIN
+    ObjectThreedOpenGLProcessor__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    WithNormalAttributePointerOpenGLProcessor__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END WithNormalAttributePointerOpenGLProcessor__init_0__p;
+PROCEDURE WithNormalAttributePointerOpenGLProcessor__new_0__p*(): Object;
+  VAR this: WithNormalAttributePointerOpenGLProcessor;
+BEGIN
+    WithNormalAttributePointerOpenGLProcessor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    WithNormalAttributePointerOpenGLProcessor__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END WithNormalAttributePointerOpenGLProcessor__new_0__p;
+PROCEDURE (VAR this: WithNormalAttributePointerOpenGLProcessorDesc) m_process_2__pOO_rV*(l_gl: Object; l_aObject3d: Object), EXTENSIBLE;
+BEGIN
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+END m_process_2__pOO_rV;
+

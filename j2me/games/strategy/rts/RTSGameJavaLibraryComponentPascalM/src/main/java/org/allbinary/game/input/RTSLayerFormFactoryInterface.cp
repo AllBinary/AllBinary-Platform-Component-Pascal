@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface RTSLayerFormFactoryInterface*)
+(*jabstract RTSLayerFormFactoryInterface m_getInstance_1__pO_rO*)
+VAR
+  RTSLayerFormFactoryInterface__sinit: BOOLEAN;
+PROCEDURE RTSLayerFormFactoryInterface__clinit*();
+BEGIN
+    IF RTSLayerFormFactoryInterface__sinit THEN RETURN END;
+    RTSLayerFormFactoryInterface__sinit := TRUE;
+END RTSLayerFormFactoryInterface__clinit;
+

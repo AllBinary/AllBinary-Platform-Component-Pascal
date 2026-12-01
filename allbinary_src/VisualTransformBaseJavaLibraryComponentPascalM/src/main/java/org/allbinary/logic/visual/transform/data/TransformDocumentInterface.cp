@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.data*)
+
+(*jinterface TransformDocumentInterface*)
+(*jabstract TransformDocumentInterface m_getBaseNode_0__p_rO*)
+(*jabstract TransformDocumentInterface m_getDoc_0__p_rO*)
+VAR
+  TransformDocumentInterface__sinit: BOOLEAN;
+PROCEDURE TransformDocumentInterface__clinit*();
+BEGIN
+    IF TransformDocumentInterface__sinit THEN RETURN END;
+    TransformDocumentInterface__sinit := TRUE;
+END TransformDocumentInterface__clinit;
+

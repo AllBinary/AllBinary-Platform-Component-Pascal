@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.android.input.motion.event*)
+
+(*jinterface AnalogControllerConfigurationEventListenerInterface extends EventListenerInterface*)
+(*jabstract AnalogControllerConfigurationEventListenerInterface m_onAnalogControllerConfigurationEvent_1__pO_rV*)
+VAR
+  AnalogControllerConfigurationEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE AnalogControllerConfigurationEventListenerInterface__clinit*();
+BEGIN
+    IF AnalogControllerConfigurationEventListenerInterface__sinit THEN RETURN END;
+    AnalogControllerConfigurationEventListenerInterface__sinit := TRUE;
+END AnalogControllerConfigurationEventListenerInterface__clinit;
+

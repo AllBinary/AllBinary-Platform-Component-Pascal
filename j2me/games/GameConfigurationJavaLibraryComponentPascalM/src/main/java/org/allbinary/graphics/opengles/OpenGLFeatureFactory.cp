@@ -1,0 +1,116 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.opengles*)
+
+(*jclass OpenGLFeatureFactory extends Object*)
+TYPE
+  OpenGLFeatureFactory* = POINTER TO OpenGLFeatureFactoryDesc;
+  OpenGLFeatureFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_OPENGL_OPTIONS*: Object;
+    f_OPENGL*: Object;
+    f_OPENGL_SURFACE_VIEW*: Object;
+    f_OPENGL_2D*: Object;
+    f_OPENGL_3D*: Object;
+    f_OPENGL_2D_AND_3D*: Object;
+    f_OPENGL_AUTO_SELECT*: Object;
+    f_OPENGL_MINIMUM*: Object;
+    f_OPENGL_AS_GAME_THREAD*: Object;
+    f_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS*: Object;
+    f_IMAGE_COLOR_DEPTH_4444*: Object;
+    f_IMAGE_COLOR_DEPTH_8888*: Object;
+    f_IMAGE_COLOR_DEPTH_565*: Object;
+    f_OPENGL_COLOR_DEPTH_4444*: Object;
+    f_OPENGL_COLOR_DEPTH_8888*: Object;
+    f_OPENGL_COLOR_DEPTH_565*: Object;
+    f_OPENGL_DRAW_TEXTURE*: Object;
+    f_OPENGL_VERTEX_BUFFER_OBJECT*: Object;
+    f_OPENGL_SIMPLE_OBJECT3D_PROCESSOR*: Object;
+    f_OPENGL_COMPLEX_OBJECT3D_PROCESSOR*: Object;
+    f_OPENGL_SIMPLE_TEXTURE_PROCESSOR*: Object;
+    f_OPENGL_COMPLEX_TEXTURE_PROCESSOR*: Object;
+  END;
+VAR
+  OpenGLFeatureFactory__sinit: BOOLEAN;
+  OpenGLFeatureFactory__sv_instance*: Object;
+PROCEDURE OpenGLFeatureFactory__sget_instance*(): Object; BEGIN OpenGLFeatureFactory__clinit(); RETURN OpenGLFeatureFactory__sv_instance END OpenGLFeatureFactory__sget_instance;
+PROCEDURE OpenGLFeatureFactory__sset_instance*(v: Object): Object; BEGIN OpenGLFeatureFactory__clinit(); OpenGLFeatureFactory__sv_instance := v; RETURN v END OpenGLFeatureFactory__sset_instance;
+PROCEDURE OpenGLFeatureFactory__clinit*();
+BEGIN
+    IF OpenGLFeatureFactory__sinit THEN RETURN END;
+    OpenGLFeatureFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLFeatureFactory__sv_instance := OpenGLFeatureFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLFeatureFactory__clinit;
+PROCEDURE OpenGLFeatureFactory__initFields*(this: OpenGLFeatureFactory);
+BEGIN
+    this.f_OPENGL_OPTIONS := OpenGLFeature__new_1__hT(jr_str("OpenGL Options"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL := OpenGLFeature__new_1__hT(jr_str("OpenGL"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_SURFACE_VIEW := OpenGLFeature__new_1__hT(jr_str("GLSurfaceView"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_2D := OpenGLFeature__new_1__hT(jr_str("OpenGL 2D"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_3D := OpenGLFeature__new_1__hT(jr_str("OpenGL 3D"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_2D_AND_3D := OpenGLFeature__new_1__hT(jr_str("OpenGL 2D/3D"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_AUTO_SELECT := OpenGLFeature__new_1__hT(jr_str("Auto Select"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_MINIMUM := OpenGLFeature__new_1__hT(jr_str("Minimum"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_AS_GAME_THREAD := OpenGLFeature__new_1__hT(jr_str("As game thread"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS := OpenGLFeature__new_1__hT(jr_str("As different threads"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IMAGE_COLOR_DEPTH_4444 := OpenGLFeature__new_1__hT(jr_str("4444"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IMAGE_COLOR_DEPTH_8888 := OpenGLFeature__new_1__hT(jr_str("8888"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IMAGE_COLOR_DEPTH_565 := OpenGLFeature__new_1__hT(jr_str("565"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_COLOR_DEPTH_4444 := OpenGLFeature__new_1__hT(jr_str("4444"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_COLOR_DEPTH_8888 := OpenGLFeature__new_1__hT(jr_str("8888"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_COLOR_DEPTH_565 := OpenGLFeature__new_1__hT(jr_str("565"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_DRAW_TEXTURE := OpenGLFeature__new_1__hT(jr_str("GL_OES_draw_texture"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_VERTEX_BUFFER_OBJECT := OpenGLFeature__new_1__hT(jr_str("vertex_buffer_object"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_SIMPLE_OBJECT3D_PROCESSOR := OpenGLFeature__new_1__hT(jr_str("Simple Object3d Processor"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_COMPLEX_OBJECT3D_PROCESSOR := OpenGLFeature__new_1__hT(jr_str("Complex Object3d Processor"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_SIMPLE_TEXTURE_PROCESSOR := OpenGLFeature__new_1__hT(jr_str("Simple Texture Processor"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OPENGL_COMPLEX_TEXTURE_PROCESSOR := OpenGLFeature__new_1__hT(jr_str("Complex Texture Processor"));
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLFeatureFactory__initFields;
+PROCEDURE OpenGLFeatureFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    OpenGLFeatureFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN OpenGLFeatureFactory__sget_instance();
+    RETURN NIL;
+END OpenGLFeatureFactory__s_getInstance_0__p;
+PROCEDURE OpenGLFeatureFactory__init_0__p*(this: OpenGLFeatureFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OpenGLFeatureFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLFeatureFactory__init_0__p;
+PROCEDURE OpenGLFeatureFactory__new_0__p*(): Object;
+  VAR this: OpenGLFeatureFactory;
+BEGIN
+    OpenGLFeatureFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLFeatureFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLFeatureFactory__new_0__p;
+

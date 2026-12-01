@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.transition*)
+
+(*jinterface AnimationListenerInterface*)
+(*jabstract AnimationListenerInterface m_onPlatformAnimationStart_0__p_rV*)
+(*jabstract AnimationListenerInterface m_onPlatformAnimationEnd_0__p_rV*)
+(*jabstract AnimationListenerInterface m_onPlatformAnimationRepeat_0__p_rV*)
+VAR
+  AnimationListenerInterface__sinit: BOOLEAN;
+PROCEDURE AnimationListenerInterface__clinit*();
+BEGIN
+    IF AnimationListenerInterface__sinit THEN RETURN END;
+    AnimationListenerInterface__sinit := TRUE;
+END AnimationListenerInterface__clinit;
+

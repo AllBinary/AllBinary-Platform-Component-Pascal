@@ -1,0 +1,47 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.content*)
+
+(*jclass NotificationBuilderAPI23 extends NotificationBuilder*)
+TYPE
+  NotificationBuilderAPI23* = POINTER TO NotificationBuilderAPI23Desc;
+  NotificationBuilderAPI23Desc* = EXTENSIBLE RECORD (NotificationBuilderDesc)
+  END;
+VAR
+  NotificationBuilderAPI23__sinit: BOOLEAN;
+PROCEDURE NotificationBuilderAPI23__clinit*();
+BEGIN
+    IF NotificationBuilderAPI23__sinit THEN RETURN END;
+    NotificationBuilderAPI23__sinit := TRUE;
+    NotificationBuilder__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationBuilderAPI23__clinit;
+PROCEDURE NotificationBuilderAPI23__initFields*(this: NotificationBuilderAPI23);
+BEGIN
+END NotificationBuilderAPI23__initFields;
+PROCEDURE NotificationBuilderAPI23__init_0__p*(this: NotificationBuilderAPI23);
+BEGIN
+    NotificationBuilder__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NotificationBuilderAPI23__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationBuilderAPI23__init_0__p;
+PROCEDURE NotificationBuilderAPI23__new_0__p*(): Object;
+  VAR this: NotificationBuilderAPI23;
+BEGIN
+    NotificationBuilderAPI23__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NotificationBuilderAPI23__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NotificationBuilderAPI23__new_0__p;
+PROCEDURE (VAR this: NotificationBuilderAPI23Desc) m_build_5__pOOTOO_rO*(l_context: Object; l_command: Object; l_message: Object; l_integer: Object; l_pendingIntent: Object): Object, EXTENSIBLE;
+  VAR
+    l_notification: Object;
+BEGIN
+        l_notification := jm_build_0__h(jm_setContentIntent_1__hO(jm_setContentText_1__hT(jm_setContentTitle_1__hT(jm_setWhen_1__hJ(jm_setTicker_1__hT(jm_setSmallIcon_1__hI__cBuilder(Builder__new_1__hO(l_context), jm_intValue_0__h__cInteger(l_integer)), l_message), System__s_currentTimeMillis_0__h()), jm_getLabel_0__h__cCommand(l_command)), l_message), l_pendingIntent));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_notification;
+    RETURN NIL;
+END m_build_5__pOOTOO_rO;
+

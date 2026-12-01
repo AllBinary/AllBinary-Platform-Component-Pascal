@@ -1,0 +1,125 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.io.file.directory*)
+
+(*jclass DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor extends IncludeFileExtensionsBooleanFileVisitor*)
+TYPE
+  DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor* = POINTER TO DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitorDesc;
+  DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitorDesc* = EXTENSIBLE RECORD (IncludeFileExtensionsBooleanFileVisitorDesc)
+    f_trackedStrings*: Object;
+    f_gitProcessHelper*: Object;
+    f_includesString*: Object;
+  END;
+VAR
+  DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit: BOOLEAN;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit*();
+BEGIN
+    IF DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit THEN RETURN END;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit := TRUE;
+    IncludeFileExtensionsBooleanFileVisitor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields*(this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor);
+BEGIN
+    this.f_trackedStrings := TrackedStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gitProcessHelper := GitProcessHelper__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1__pO*(this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor; l_filterStringBasicArrayList: Object);
+BEGIN
+        IncludeFileExtensionsBooleanFileVisitor__init_1__hO(this, l_filterStringBasicArrayList);
+        IF jr_exc # NIL THEN RETURN END;
+        DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_includesString := NIL;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1__pO;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1__pO*(l_filterStringBasicArrayList: Object): Object;
+  VAR this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor;
+BEGIN
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1__pO(this, l_filterStringBasicArrayList);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1__pO;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2__pOT*(this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor; l_filterStringBasicArrayList: Object; l_includesString: Object);
+BEGIN
+        IncludeFileExtensionsBooleanFileVisitor__init_1__hO(this, l_filterStringBasicArrayList);
+        IF jr_exc # NIL THEN RETURN END;
+        DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_includesString := l_includesString;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2__pOT;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2__pOT*(l_filterStringBasicArrayList: Object; l_includesString: Object): Object;
+  VAR this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor;
+BEGIN
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2__pOT(this, l_filterStringBasicArrayList, l_includesString);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2__pOT;
+PROCEDURE (VAR this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitorDesc) m_visit_1__pO_rO*(l_file: Object): Object, EXTENSIBLE;
+BEGIN
+        IF jm_isDirectory_0__h__cAbFile(l_file) THEN
+            RETURN TRUE;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF ((this.f_includesString = NIL) OR (jm_indexOf_1__hT__cString(jm_getAbsolutePath_0__h__cAbFile(l_file), this.f_includesString) >= 0)) THEN
+            RETURN DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__super_visit_1__hO(this.jself, l_file);
+        ELSE
+            RETURN FALSE;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_visit_1__pO_rO;
+PROCEDURE (VAR this: DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitorDesc) m_visit_2__pOT_rO*(l_file: Object; l_fileNameString: Object): Object, EXTENSIBLE;
+  VAR
+    l_filePath: Object;
+BEGIN
+        l_filePath := jm_getPath_0__h__cAbFile(l_file);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__super_visit_2__hOT(this.jself, l_file, l_fileNameString) THEN
+            IF (~(((jm_contains_1__hT__cString(l_filePath, jgetf_APPLICATION__cTrackedStrings(this.f_trackedStrings)) OR jm_contains_1__hT__cString(l_filePath, jgetf_APP__cTrackedStrings(this.f_trackedStrings))) OR jm_contains_1__hT__cString(l_filePath, jgetf_HTML_TEMP__cTrackedStrings(this.f_trackedStrings))))) THEN
+                IF (~((jm_contains_1__hT__cString(l_filePath, jgetf_TARGET_PATH_WINDOWS__cTrackedStrings(this.f_trackedStrings)) OR jm_contains_1__hT__cString(l_filePath, jgetf_TARGET_PATH_UNIX__cTrackedStrings(this.f_trackedStrings))))) THEN
+                    IF jm_isTracked_1__hO__cGitProcessHelper(this.f_gitProcessHelper, l_file) THEN
+                        RETURN TRUE;
+                    ELSE
+                    END;
+                    IF jr_exc # NIL THEN RETURN NIL END;
+                ELSE
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN FALSE;
+    RETURN NIL;
+END m_visit_2__pOT_rO;
+PROCEDURE DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pAT*(l_args: JObjArray);
+  VAR
+    l_commonFileStrings: Object;
+    l_list: Object;
+    l_filePath: Object;
+    l_result: BOOLEAN;
+BEGIN
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_commonFileStrings := CommonDataFileStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_list := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(l_list, jgetf_JAVA__cCommonDataFileStrings(l_commonFileStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        l_filePath := jr_strx("G:\\mnt\\bc\\mydev\\games\\ZeptoRacer\\platform\\j2se\\ZeptoRacerStaticPathsJ2SEM\\target\\dependency\\org\\allbinary\\logic\\system\\security\\licensing\\ZeptoRacerPCClientInformation.java");
+        IF jr_exc # NIL THEN RETURN END;
+        l_result := jm_visit_1__hO__cDirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1__hO(l_list), AbFile__s_createAbFileFromRawPath_1__hT(l_filePath));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(l_filePath, jr_str(" is Tracked: ")), jr_strZ(l_result)));
+        IF jr_exc # NIL THEN RETURN END;
+END DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pAT;
+

@@ -1,0 +1,219 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.quoterequest*)
+
+(*jclass QuoteRequestEntity extends AbSqlBean implements QuoteRequestEntityInterface*)
+TYPE
+  QuoteRequestEntity* = POINTER TO QuoteRequestEntityDesc;
+  QuoteRequestEntityDesc* = EXTENSIBLE RECORD (AbSqlBeanDesc)
+    f_logUtil*: Object;
+    f_tableName*: Object;
+  END;
+VAR
+  QuoteRequestEntity__sinit: BOOLEAN;
+PROCEDURE QuoteRequestEntity__clinit*();
+BEGIN
+    IF QuoteRequestEntity__sinit THEN RETURN END;
+    QuoteRequestEntity__sinit := TRUE;
+    AbSqlBean__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END QuoteRequestEntity__clinit;
+PROCEDURE QuoteRequestEntity__initFields*(this: QuoteRequestEntity);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_tableName := jr_str("quoterequest");
+    IF jr_exc # NIL THEN RETURN END;
+END QuoteRequestEntity__initFields;
+PROCEDURE QuoteRequestEntity__init_0__p*(this: QuoteRequestEntity);
+BEGIN
+        AbSqlBean__init_1__hO(this, UserDbInitInfo__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        QuoteRequestEntity__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        QuoteRequestEntity__u_setTableName_1__hT(this, this.f_tableName);
+        IF jr_exc # NIL THEN RETURN END;
+END QuoteRequestEntity__init_0__p;
+PROCEDURE QuoteRequestEntity__new_0__p*(): Object;
+  VAR this: QuoteRequestEntity;
+BEGIN
+    QuoteRequestEntity__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    QuoteRequestEntity__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END QuoteRequestEntity__new_0__p;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_insert_1__pO_rV*(l_values: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N75345: Object;
+    jexc_N75345: Object;
+    jtbrk_N75345: BOOLEAN;
+    jtcont_N75345: BOOLEAN;
+  PROCEDURE jtry_N75345();
+  BEGIN
+            QuoteRequestEntity__super_insert_1__hO(this.jself, l_values);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jgetf_SUCCESS__cCommonStrings(this.f_commonStrings), this.jself, QuoteRequestEntity__uget_INSERT(this.jself));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N75345;
+BEGIN
+        jtbrk_N75345 := FALSE; jtcont_N75345 := FALSE;
+        jtry_N75345(); jres_N75345 := jr_takeExc();
+        IF jres_N75345 # NIL THEN
+            jexc_N75345 := jr_excObj(jres_N75345);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N75345) THEN
+                l_e := jexc_N75345;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, QuoteRequestEntity__uget_INSERT(this.jself), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N75345);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_insert_1__pO_rV;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_get_2__pTI_rO*(l_userName: Object; l_id: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_row: Object;
+    l_quoteRequestHashMap: Object;
+BEGIN
+        l_row := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_row, UserData__sget_USERNAME(), l_userName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_row, jgetf_ID__cQuoteRequestData(QuoteRequestData__s_getInstance_0__h()), Integer__s_toString_1__hI(l_id));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_quoteRequestHashMap := QuoteRequestEntity__super_getRow_1__hO(this.jself, l_row);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_quoteRequestHashMap # NIL) THEN
+            RETURN QuoteRequest__new_1__hO(l_quoteRequestHashMap);
+        ELSE
+            RETURN NIL;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_get_2__pTI_rO;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_getIds_1__pT_rO*(l_userName: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN QuoteRequestEntity__super_getColumnWhere_3__hTTT(this.jself, jgetf_ID__cQuoteRequestData(QuoteRequestData__s_getInstance_0__h()), UserData__sget_USERNAME(), l_userName);
+    RETURN NIL;
+END m_getIds_1__pT_rO;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_deleteWhere_2__pTT_rV*(l_key: Object; l_value: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N76181: Object;
+    jexc_N76181: Object;
+    jtbrk_N76181: BOOLEAN;
+    jtcont_N76181: BOOLEAN;
+  PROCEDURE jtry_N76181();
+  BEGIN
+            QuoteRequestEntity__super_deleteWhere_2__hTT(this.jself, l_key, l_value);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_SUCCESS__cCommonStrings(this.f_commonStrings), this.jself, jr_str("deleteWhere"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N76181;
+BEGIN
+        jtbrk_N76181 := FALSE; jtcont_N76181 := FALSE;
+        jtry_N76181(); jres_N76181 := jr_takeExc();
+        IF jres_N76181 # NIL THEN
+            jexc_N76181 := jr_excObj(jres_N76181);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N76181) THEN
+                l_e := jexc_N76181;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("deleteWhere"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N76181);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_deleteWhere_2__pTT_rV;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_createTableStatement_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_quoteRequestData: Object;
+    l_stringBuffer: Object;
+BEGIN
+        l_quoteRequestData := QuoteRequestData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_CREATE_TABLE__cSqlStrings(this.f_sqlStrings)), QuoteRequestEntity__uget_tableName(this.jself)), jgetf_START__cSqlStrings(this.f_sqlStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_ID__cQuoteRequestData(l_quoteRequestData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, UserData__sget_USERNAME());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_PROJECT_INFO__cQuoteRequestData(l_quoteRequestData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BLOB_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_CUSTOMER_COMMENTS__cQuoteRequestData(l_quoteRequestData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BLOB_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BUDGET__cQuoteRequestData(l_quoteRequestData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BLOB_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_TIMEFRAME__cQuoteRequestData(l_quoteRequestData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BLOB_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_COMMENTS__cQuoteRequestData(l_quoteRequestData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BLOB_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_TIMECREATED__cEntryData(EntryData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_LASTMODIFIED__cEntryData(EntryData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_PRIMARY_KEY__cSqlStrings(this.f_sqlStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_ID__cQuoteRequestData(l_quoteRequestData));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_END__cSqlStrings(this.f_sqlStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_createTableStatement_0__p_rT;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_createTable_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN QuoteRequestEntity__super_createTable_1__hO(this.jself, QuoteRequestEntity__u_createTableStatement_0__h(this.jself));
+    RETURN NIL;
+END m_createTable_0__p_rT;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_dropTable_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_result: Object;
+BEGIN
+        l_result := String__new_1__hT(QuoteRequestEntity__super_dropTable_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_result;
+    RETURN NIL;
+END m_dropTable_0__p_rT;
+PROCEDURE (VAR this: QuoteRequestEntityDesc) m_update_2__pTO_rV*(l_userName: Object; l_updatedValues: Object), EXTENSIBLE;
+BEGIN
+        QuoteRequestEntity__super_updateWhere_3__hTTO(this.jself, UserData__sget_USERNAME(), l_userName, l_updatedValues);
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_2__pTO_rV;
+

@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition.processors.input*)
+
+(*jinterface ProfileActionScriptInputInterface extends ProfileActionScriptProcessorInterface*)
+(*jabstract ProfileActionScriptInputInterface m_setInputRobotInterface_1__pO_rV*)
+(*jabstract ProfileActionScriptInputInterface m_getInputRobotInterface_0__p_rO*)
+(*jabstract ProfileActionScriptInputInterface m_getTime_0__p_rI*)
+(*jabstract ProfileActionScriptInputInterface m_setTime_1__pI_rV*)
+VAR
+  ProfileActionScriptInputInterface__sinit: BOOLEAN;
+PROCEDURE ProfileActionScriptInputInterface__clinit*();
+BEGIN
+    IF ProfileActionScriptInputInterface__sinit THEN RETURN END;
+    ProfileActionScriptInputInterface__sinit := TRUE;
+END ProfileActionScriptInputInterface__clinit;
+

@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.gyro.action*)
+
+(*jclass LeftOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent*)
+TYPE
+  LeftOrientationInputToGameKeyEventAction* = POINTER TO LeftOrientationInputToGameKeyEventActionDesc;
+  LeftOrientationInputToGameKeyEventActionDesc* = EXTENSIBLE RECORD (GameKeyCompleteMotionGestureInputEventDesc)
+  END;
+VAR
+  LeftOrientationInputToGameKeyEventAction__sinit: BOOLEAN;
+  LeftOrientationInputToGameKeyEventAction__sv_instance*: Object;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__sget_instance*(): Object; BEGIN LeftOrientationInputToGameKeyEventAction__clinit(); RETURN LeftOrientationInputToGameKeyEventAction__sv_instance END LeftOrientationInputToGameKeyEventAction__sget_instance;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__sset_instance*(v: Object): Object; BEGIN LeftOrientationInputToGameKeyEventAction__clinit(); LeftOrientationInputToGameKeyEventAction__sv_instance := v; RETURN v END LeftOrientationInputToGameKeyEventAction__sset_instance;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__clinit*();
+BEGIN
+    IF LeftOrientationInputToGameKeyEventAction__sinit THEN RETURN END;
+    LeftOrientationInputToGameKeyEventAction__sinit := TRUE;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LeftOrientationInputToGameKeyEventAction__sv_instance := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+END LeftOrientationInputToGameKeyEventAction__clinit;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__initFields*(this: LeftOrientationInputToGameKeyEventAction);
+BEGIN
+END LeftOrientationInputToGameKeyEventAction__initFields;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__s_getInstance_0__p*(): Object;
+BEGIN
+    LeftOrientationInputToGameKeyEventAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF (LeftOrientationInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h())) THEN
+            jr_setget(LeftOrientationInputToGameKeyEventAction__sget_instance(), LeftOrientationInputToGameKeyEventAction__new_0__h());
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_GameKeyCompleteMotionGestureInputEvent(LeftOrientationInputToGameKeyEventAction__sget_instance());
+    RETURN NIL;
+END LeftOrientationInputToGameKeyEventAction__s_getInstance_0__p;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__init_0__p*(this: LeftOrientationInputToGameKeyEventAction);
+BEGIN
+        GameKeyCompleteMotionGestureInputEvent__init_3__hTOU(this, jr_str("Left Action"), jgetf_LEFT__cOrientationMotionGestureFactory(OrientationMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        LeftOrientationInputToGameKeyEventAction__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END LeftOrientationInputToGameKeyEventAction__init_0__p;
+PROCEDURE LeftOrientationInputToGameKeyEventAction__new_0__p*(): Object;
+  VAR this: LeftOrientationInputToGameKeyEventAction;
+BEGIN
+    LeftOrientationInputToGameKeyEventAction__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LeftOrientationInputToGameKeyEventAction__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LeftOrientationInputToGameKeyEventAction__new_0__p;
+

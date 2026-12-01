@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.util*)
+
+(*jclass ABCharacter extends Object*)
+TYPE
+  ABCharacter* = POINTER TO ABCharacterDesc;
+  ABCharacterDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ABCharacter__sinit: BOOLEAN;
+PROCEDURE ABCharacter__clinit*();
+BEGIN
+    IF ABCharacter__sinit THEN RETURN END;
+    ABCharacter__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ABCharacter__clinit;
+PROCEDURE ABCharacter__initFields*(this: ABCharacter);
+BEGIN
+END ABCharacter__initFields;
+PROCEDURE ABCharacter__init_0__p*(this: ABCharacter);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ABCharacter__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ABCharacter__init_0__p;
+PROCEDURE ABCharacter__new_0__p*(): Object;
+  VAR this: ABCharacter;
+BEGIN
+    ABCharacter__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ABCharacter__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ABCharacter__new_0__p;
+PROCEDURE ABCharacter__s_toString_1__pC*(l_ch: INTEGER): Object;
+BEGIN
+    ABCharacter__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN Character__s_toString_1__hC(l_ch);
+    RETURN NIL;
+END ABCharacter__s_toString_1__pC;
+

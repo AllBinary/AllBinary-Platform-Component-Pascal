@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.product*)
+
+(*jinterface AdvertisementProductInterface*)
+(*jabstract AdvertisementProductInterface m_getType_0__p_rT*)
+(*jabstract AdvertisementProductInterface m_getLink_0__p_rT*)
+(*jabstract AdvertisementProductInterface m_getNumber_0__p_rI*)
+(*jabstract AdvertisementProductInterface m_getTwoDimensionalConstraint_0__p_rO*)
+VAR
+  AdvertisementProductInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementProductInterface__clinit*();
+BEGIN
+    IF AdvertisementProductInterface__sinit THEN RETURN END;
+    AdvertisementProductInterface__sinit := TRUE;
+END AdvertisementProductInterface__clinit;
+

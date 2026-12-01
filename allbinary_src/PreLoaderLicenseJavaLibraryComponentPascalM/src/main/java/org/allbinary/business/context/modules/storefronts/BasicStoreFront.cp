@@ -1,0 +1,380 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefronts*)
+
+(*jclass BasicStoreFront extends Object implements BasicStoreFrontInterface*)
+TYPE
+  BasicStoreFront* = POINTER TO BasicStoreFrontDesc;
+  BasicStoreFrontDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_name*: Object;
+    f_userName*: Object;
+    f_basketName*: Object;
+    f_homeHostName*: Object;
+    f_homeHostNamePath*: Object;
+    f_hostName*: Object;
+    f_hostNamePath*: Object;
+    f_testHomeHostName*: Object;
+    f_testHomeHostNamePath*: Object;
+    f_testHostName*: Object;
+    f_testHostNamePath*: Object;
+    f_imagePath*: Object;
+    f_staticPath*: Object;
+    f_categoryPath*: Object;
+    f_inventoryControl*: Object;
+    f_subStores*: Object;
+    f_tagLocation*: Object;
+    f_packageLocation*: Object;
+    f_ftp*: Object;
+    f_ftpPath*: Object;
+    f_ftpUserName*: Object;
+    f_ftpPassword*: Object;
+    f_testFtp*: Object;
+    f_testFtpPath*: Object;
+    f_testFtpUserName*: Object;
+    f_testFtpPassword*: Object;
+    f_timeCreated*: Object;
+    f_lastModified*: Object;
+  END;
+VAR
+  BasicStoreFront__sinit: BOOLEAN;
+PROCEDURE BasicStoreFront__clinit*();
+BEGIN
+    IF BasicStoreFront__sinit THEN RETURN END;
+    BasicStoreFront__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicStoreFront__clinit;
+PROCEDURE BasicStoreFront__initFields*(this: BasicStoreFront);
+BEGIN
+END BasicStoreFront__initFields;
+PROCEDURE BasicStoreFront__init_0__p*(this: BasicStoreFront);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicStoreFront__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicStoreFront__init_0__p;
+PROCEDURE BasicStoreFront__new_0__p*(): Object;
+  VAR this: BasicStoreFront;
+BEGIN
+    BasicStoreFront__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicStoreFront__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicStoreFront__new_0__p;
+PROCEDURE BasicStoreFront__init_1__pO*(this: BasicStoreFront; l_storeHashMap: Object);
+  VAR
+    l_storeFrontData: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicStoreFront__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_storeFrontData := StoreFrontData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_name := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_NAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_userName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, UserData__sget_USERNAME()));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_basketName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_NAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_homeHostName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_HOMEHOSTNAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_homeHostNamePath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_HOMEHOSTNAMEPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_hostName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_HOSTNAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_hostNamePath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_HOSTNAMEPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testHomeHostName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTHOMEHOSTNAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testHomeHostNamePath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTHOMEHOSTNAMEPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testHostName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTHOSTNAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testHostNamePath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTHOSTNAMEPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_imagePath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_IMAGEPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_staticPath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_STATICPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_categoryPath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_CATEGORYPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_inventoryControl := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_INVENTORYCONTROL__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_subStores := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_SUBSTORES__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_tagLocation := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TAGLOCATION__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_packageLocation := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_PACKAGELOCATION__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_ftp := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_FTP__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_ftpPath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_FTPPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_ftpUserName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_FTPUSERNAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_ftpPassword := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_FTPPASSWORD__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testFtp := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTFTP__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testFtpPath := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTFTPPATH__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testFtpUserName := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTFTPUSERNAME__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_testFtpPassword := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TESTFTPPASSWORD__cStoreFrontData(l_storeFrontData)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_timeCreated := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_TIMECREATED__cEntryData(EntryData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_lastModified := jcast_String(jm_get_1__hT__cHashMap(l_storeHashMap, jgetf_LASTMODIFIED__cEntryData(EntryData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+END BasicStoreFront__init_1__pO;
+PROCEDURE BasicStoreFront__new_1__pO*(l_storeHashMap: Object): Object;
+  VAR this: BasicStoreFront;
+BEGIN
+    BasicStoreFront__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicStoreFront__init_1__pO(this, l_storeHashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicStoreFront__new_1__pO;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestHtmlPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN (URLGLOBALS__s_getTestHtmlPath_0__h() + BasicStoreFront__u_getCurrentHostNamePath_0__h(this.jself));
+    RETURN NIL;
+END m_getTestHtmlPath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getCurrentHostName_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_location: Object;
+BEGIN
+        l_location := NIL;
+        IF URLGLOBALS__s_isTestingMode_0__h() THEN
+            l_location := BasicStoreFront__u_getTestHostName_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_location := BasicStoreFront__u_getHostName_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_location;
+    RETURN NIL;
+END m_getCurrentHostName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getCurrentHostNamePath_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_location: Object;
+BEGIN
+        l_location := NIL;
+        IF URLGLOBALS__s_isTestingMode_0__h() THEN
+            l_location := BasicStoreFront__u_getTestHostNamePath_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_location := BasicStoreFront__u_getHostNamePath_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_location;
+    RETURN NIL;
+END m_getCurrentHostNamePath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getCurrentHomeHostName_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_location: Object;
+BEGIN
+        l_location := NIL;
+        IF URLGLOBALS__s_isTestingMode_0__h() THEN
+            l_location := BasicStoreFront__u_getTestHomeHostName_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_location := BasicStoreFront__u_getHomeHostName_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_location;
+    RETURN NIL;
+END m_getCurrentHomeHostName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getCurrentHomeHostNamePath_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_location: Object;
+BEGIN
+        l_location := NIL;
+        IF URLGLOBALS__s_isTestingMode_0__h() THEN
+            l_location := BasicStoreFront__u_getTestHomeHostNamePath_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            l_location := BasicStoreFront__u_getHomeHostNamePath_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_location;
+    RETURN NIL;
+END m_getCurrentHomeHostNamePath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getUserName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_userName;
+    RETURN NIL;
+END m_getUserName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getBasketName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_basketName;
+    RETURN NIL;
+END m_getBasketName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getHomeHostName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_homeHostName;
+    RETURN NIL;
+END m_getHomeHostName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getHomeHostNamePath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_homeHostNamePath;
+    RETURN NIL;
+END m_getHomeHostNamePath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getHostName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_hostName;
+    RETURN NIL;
+END m_getHostName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getHostNamePath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_hostNamePath;
+    RETURN NIL;
+END m_getHostNamePath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestHomeHostName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testHomeHostName;
+    RETURN NIL;
+END m_getTestHomeHostName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestHomeHostNamePath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testHomeHostNamePath;
+    RETURN NIL;
+END m_getTestHomeHostNamePath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestHostName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testHostName;
+    RETURN NIL;
+END m_getTestHostName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestHostNamePath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testHostNamePath;
+    RETURN NIL;
+END m_getTestHostNamePath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getStaticPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_staticPath;
+    RETURN NIL;
+END m_getStaticPath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getCategoryPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_categoryPath;
+    RETURN NIL;
+END m_getCategoryPath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getInventoryControl_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_inventoryControl;
+    RETURN NIL;
+END m_getInventoryControl_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getSubStores_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_tokenizer: Object;
+    l_subStoreVector: Object;
+    l_e: Object;
+    jres_N72877: Object;
+    jexc_N72877: Object;
+    jtbrk_N72877: BOOLEAN;
+    jtcont_N72877: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72877();
+  BEGIN
+            l_tokenizer := Tokenizer__new_1__hT(jgetf_SEMICOLON__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_subStoreVector := jm_getTokensFromString_2__hTO__cTokenizer(l_tokenizer, this.f_subStores, BasicArrayListD__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_subStoreVector; jret := TRUE; RETURN;
+  END jtry_N72877;
+BEGIN
+        jtbrk_N72877 := FALSE; jtcont_N72877 := FALSE;
+        jtry_N72877(); jres_N72877 := jr_takeExc();
+        IF jres_N72877 # NIL THEN
+            jexc_N72877 := jr_excObj(jres_N72877);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72877) THEN
+                l_e := jexc_N72877;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N72877);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getSubStores_0__p_rO;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTagLocation_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_tagLocation;
+    RETURN NIL;
+END m_getTagLocation_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getPackageLocation_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_packageLocation;
+    RETURN NIL;
+END m_getPackageLocation_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getFtp_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_ftp;
+    RETURN NIL;
+END m_getFtp_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getFtpUserName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_ftpUserName;
+    RETURN NIL;
+END m_getFtpUserName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getFtpPassword_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_ftpPassword;
+    RETURN NIL;
+END m_getFtpPassword_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestFtp_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testFtp;
+    RETURN NIL;
+END m_getTestFtp_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestFtpUserName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testFtpUserName;
+    RETURN NIL;
+END m_getTestFtpUserName_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestFtpPassword_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testFtpPassword;
+    RETURN NIL;
+END m_getTestFtpPassword_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getFtpPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_ftpPath;
+    RETURN NIL;
+END m_getFtpPath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTestFtpPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_testFtpPath;
+    RETURN NIL;
+END m_getTestFtpPath_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getTimeCreated_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_timeCreated;
+    RETURN NIL;
+END m_getTimeCreated_0__p_rT;
+PROCEDURE (VAR this: BasicStoreFrontDesc) m_getLastModified_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_lastModified;
+    RETURN NIL;
+END m_getLastModified_0__p_rT;
+

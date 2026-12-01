@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.button*)
+
+(*jclass TouchButtonTurnLeftResource extends TouchButtonResource*)
+TYPE
+  TouchButtonTurnLeftResource* = POINTER TO TouchButtonTurnLeftResourceDesc;
+  TouchButtonTurnLeftResourceDesc* = EXTENSIBLE RECORD (TouchButtonResourceDesc)
+  END;
+VAR
+  TouchButtonTurnLeftResource__sinit: BOOLEAN;
+  TouchButtonTurnLeftResource__sv_instance*: Object;
+PROCEDURE TouchButtonTurnLeftResource__sget_instance*(): Object; BEGIN TouchButtonTurnLeftResource__clinit(); RETURN TouchButtonTurnLeftResource__sv_instance END TouchButtonTurnLeftResource__sget_instance;
+PROCEDURE TouchButtonTurnLeftResource__sset_instance*(v: Object): Object; BEGIN TouchButtonTurnLeftResource__clinit(); TouchButtonTurnLeftResource__sv_instance := v; RETURN v END TouchButtonTurnLeftResource__sset_instance;
+PROCEDURE TouchButtonTurnLeftResource__clinit*();
+BEGIN
+    IF TouchButtonTurnLeftResource__sinit THEN RETURN END;
+    TouchButtonTurnLeftResource__sinit := TRUE;
+    TouchButtonResource__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonTurnLeftResource__sv_instance := TouchButtonTurnLeftResource__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonTurnLeftResource__clinit;
+PROCEDURE TouchButtonTurnLeftResource__initFields*(this: TouchButtonTurnLeftResource);
+BEGIN
+END TouchButtonTurnLeftResource__initFields;
+PROCEDURE TouchButtonTurnLeftResource__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchButtonTurnLeftResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchButtonTurnLeftResource__sget_instance();
+    RETURN NIL;
+END TouchButtonTurnLeftResource__s_getInstance_0__p;
+PROCEDURE TouchButtonTurnLeftResource__init_0__p*(this: TouchButtonTurnLeftResource);
+BEGIN
+        TouchButtonResource__init_2__hTT(this, jr_str("/touch_button_turn_left_arrow_64_by_64.png"), jr_str("/touch_button_turn_left_arrow_hint_64_by_64.png"));
+        IF jr_exc # NIL THEN RETURN END;
+        TouchButtonTurnLeftResource__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TouchButtonTurnLeftResource__init_0__p;
+PROCEDURE TouchButtonTurnLeftResource__new_0__p*(): Object;
+  VAR this: TouchButtonTurnLeftResource;
+BEGIN
+    TouchButtonTurnLeftResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonTurnLeftResource__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonTurnLeftResource__new_0__p;
+

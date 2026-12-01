@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.contraints*)
+
+(*jinterface MinMaxIntConstraintInterface*)
+(*jabstract MinMaxIntConstraintInterface m_getMax_0__p_rI*)
+(*jabstract MinMaxIntConstraintInterface m_getMin_0__p_rI*)
+(*jabstract MinMaxIntConstraintInterface m_setMax_1__pI_rV*)
+(*jabstract MinMaxIntConstraintInterface m_setMin_1__pI_rV*)
+VAR
+  MinMaxIntConstraintInterface__sinit: BOOLEAN;
+PROCEDURE MinMaxIntConstraintInterface__clinit*();
+BEGIN
+    IF MinMaxIntConstraintInterface__sinit THEN RETURN END;
+    MinMaxIntConstraintInterface__sinit := TRUE;
+END MinMaxIntConstraintInterface__clinit;
+

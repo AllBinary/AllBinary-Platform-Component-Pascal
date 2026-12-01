@@ -1,0 +1,108 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.init*)
+
+(*jclass GameInitializationUtil extends Object*)
+TYPE
+  GameInitializationUtil* = POINTER TO GameInitializationUtilDesc;
+  GameInitializationUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_EVENT*: Object;
+  END;
+VAR
+  GameInitializationUtil__sinit: BOOLEAN;
+  GameInitializationUtil__sv_instance*: Object;
+PROCEDURE GameInitializationUtil__sget_instance*(): Object; BEGIN GameInitializationUtil__clinit(); RETURN GameInitializationUtil__sv_instance END GameInitializationUtil__sget_instance;
+PROCEDURE GameInitializationUtil__sset_instance*(v: Object): Object; BEGIN GameInitializationUtil__clinit(); GameInitializationUtil__sv_instance := v; RETURN v END GameInitializationUtil__sset_instance;
+PROCEDURE GameInitializationUtil__clinit*();
+BEGIN
+    IF GameInitializationUtil__sinit THEN RETURN END;
+    GameInitializationUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameInitializationUtil__sv_instance := GameInitializationUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameInitializationUtil__clinit;
+PROCEDURE GameInitializationUtil__initFields*(this: GameInitializationUtil);
+BEGIN
+    this.f_EVENT := GameInitializedEvent__new_1__hO(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameInitializationUtil__initFields;
+PROCEDURE GameInitializationUtil__init_0__p*(this: GameInitializationUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameInitializationUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GameInitializationUtil__init_0__p;
+PROCEDURE GameInitializationUtil__new_0__p*(): Object;
+  VAR this: GameInitializationUtil;
+BEGIN
+    GameInitializationUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameInitializationUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameInitializationUtil__new_0__p;
+PROCEDURE (VAR this: GameInitializationUtilDesc) m_initDemo_3__pOOO_rV*(l_abeClientInformation: Object; l_canvas: Object; l_gameInitializationInterfaceFactoryInterface: Object), EXTENSIBLE;
+  VAR
+    l_mainFeatureFactory: Object;
+    l_gameInitializationInterface: Object;
+    l_features: Object;
+    l_resourceLoadingLevelFactory: Object;
+BEGIN
+        l_mainFeatureFactory := MainFeatureFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isChangedFeature_1__hO__cChangedGameFeatureListener(ChangedGameFeatureListener__s_getInstance_0__h(), jgetf_STATIC__cMainFeatureFactory(l_mainFeatureFactory)) THEN
+            l_gameInitializationInterface := jm_getInstance_0__h__cBasicBuildGameInitializerFactory(l_gameInitializationInterfaceFactoryInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_features := Features__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_isFeature_1__hO__cFeatures(l_features, jgetf_LOAD_ALL__cMainFeatureFactory(l_mainFeatureFactory)) THEN
+                GameInitializationUtil__u_initGame_3__hOOO(this.jself, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF jm_isFeature_1__hO__cFeatures(l_features, jgetf_LOAD_ONDEMAND__cMainFeatureFactory(l_mainFeatureFactory)) THEN
+                l_resourceLoadingLevelFactory := ResourceLoadingLevelFactory__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN END;
+                jm_init_3__hOOI__cGameInitializationInterface(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0__h__cMyCanvas(l_canvas), jm_getLevel_0__h__cResourceLoadingLevel(jgetf_LOAD_EARLY__cResourceLoadingLevelFactory(l_resourceLoadingLevelFactory)));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setResourceLoadingLevel_1__hO__cGameInitializedEvent(this.f_EVENT, jgetf_LOAD_EARLY__cResourceLoadingLevelFactory(l_resourceLoadingLevelFactory));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(Exception__new_1__hT(jr_str("No Loading Feature Available")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_fireEvent_1__hO__cGameInitializedEventHandler(GameInitializedEventHandler__s_getInstance_0__h(), this.f_EVENT);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_initDemo_3__pOOO_rV;
+PROCEDURE (VAR this: GameInitializationUtilDesc) m_initGame_3__pOOO_rV*(l_abeClientInformation: Object; l_canvas: Object; l_gameInitializationInterfaceFactoryInterface: Object), EXTENSIBLE;
+  VAR
+    l_gameInitializationInterface: Object;
+    l_resourceLoadingLevelFactory: Object;
+BEGIN
+        IF jm_isChangedFeature_1__hO__cChangedGameFeatureListener(ChangedGameFeatureListener__s_getInstance_0__h(), jgetf_STATIC__cMainFeatureFactory(MainFeatureFactory__s_getInstance_0__h())) THEN
+            l_gameInitializationInterface := jm_getInstance_0__h__cBasicBuildGameInitializerFactory(l_gameInitializationInterfaceFactoryInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_resourceLoadingLevelFactory := ResourceLoadingLevelFactory__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_init_3__hOOI__cGameInitializationInterface(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0__h__cMyCanvas(l_canvas), jm_getLevel_0__h__cResourceLoadingLevel(jgetf_LOAD_ALL__cResourceLoadingLevelFactory(l_resourceLoadingLevelFactory)));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setResourceLoadingLevel_1__hO__cGameInitializedEvent(this.f_EVENT, jgetf_LOAD_ALL__cResourceLoadingLevelFactory(l_resourceLoadingLevelFactory));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_fireEvent_1__hO__cGameInitializedEventHandler(GameInitializedEventHandler__s_getInstance_0__h(), this.f_EVENT);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_remove_1__hO__cChangedGameFeatureListener(ChangedGameFeatureListener__s_getInstance_0__h(), jgetf_STATIC__cMainFeatureFactory(MainFeatureFactory__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_initGame_3__pOOO_rV;
+PROCEDURE GameInitializationUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    GameInitializationUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameInitializationUtil__sget_instance();
+    RETURN NIL;
+END GameInitializationUtil__s_getInstance_0__p;
+

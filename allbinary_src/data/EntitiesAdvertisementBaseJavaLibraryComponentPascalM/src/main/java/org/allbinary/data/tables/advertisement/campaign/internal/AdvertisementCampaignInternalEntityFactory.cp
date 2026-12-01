@@ -1,0 +1,87 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.advertisement.campaign.internal*)
+
+(*jclass AdvertisementCampaignInternalEntityFactory extends Object*)
+TYPE
+  AdvertisementCampaignInternalEntityFactory* = POINTER TO AdvertisementCampaignInternalEntityFactoryDesc;
+  AdvertisementCampaignInternalEntityFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  AdvertisementCampaignInternalEntityFactory__sinit: BOOLEAN;
+  AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME*: Object;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__sget_CLASSNAME*(): Object; BEGIN AdvertisementCampaignInternalEntityFactory__clinit(); RETURN AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME END AdvertisementCampaignInternalEntityFactory__sget_CLASSNAME;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__sset_CLASSNAME*(v: Object): Object; BEGIN AdvertisementCampaignInternalEntityFactory__clinit(); AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME := v; RETURN v END AdvertisementCampaignInternalEntityFactory__sset_CLASSNAME;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__clinit*();
+BEGIN
+    IF AdvertisementCampaignInternalEntityFactory__sinit THEN RETURN END;
+    AdvertisementCampaignInternalEntityFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME := jr_str("org.allbinary.data.tables.AdvertisementCampaignEntity");
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementCampaignInternalEntityFactory__clinit;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__initFields*(this: AdvertisementCampaignInternalEntityFactory);
+BEGIN
+END AdvertisementCampaignInternalEntityFactory__initFields;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__init_0__p*(this: AdvertisementCampaignInternalEntityFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AdvertisementCampaignInternalEntityFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementCampaignInternalEntityFactory__init_0__p;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__new_0__p*(): Object;
+  VAR this: AdvertisementCampaignInternalEntityFactory;
+BEGIN
+    AdvertisementCampaignInternalEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AdvertisementCampaignInternalEntityFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AdvertisementCampaignInternalEntityFactory__new_0__p;
+PROCEDURE AdvertisementCampaignInternalEntityFactory__s_getInstance_0__p*(): Object;
+  VAR
+    l_logUtil: Object;
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N71472: Object;
+    jexc_N71472: Object;
+    jtbrk_N71472: BOOLEAN;
+    jtcont_N71472: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71472();
+  BEGIN
+            jretv := jcast_AdvertisementCampaignInternalEntityInterface(AdvertisementCampaignInternalEntity__new_0__h()); jret := TRUE; RETURN;
+  END jtry_N71472;
+BEGIN
+    AdvertisementCampaignInternalEntityFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jtbrk_N71472 := FALSE; jtcont_N71472 := FALSE;
+        jtry_N71472(); jres_N71472 := jr_takeExc();
+        IF jres_N71472 # NIL THEN
+            jexc_N71472 := jr_excObj(jres_N71472);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71472) THEN
+                l_e := jexc_N71472;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                l_commonStrings := CommonStrings__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_put_4__hTTTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), jr_str("AdvertisementCampaignEntityFactory"), jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N71472);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END AdvertisementCampaignInternalEntityFactory__s_getInstance_0__p;
+

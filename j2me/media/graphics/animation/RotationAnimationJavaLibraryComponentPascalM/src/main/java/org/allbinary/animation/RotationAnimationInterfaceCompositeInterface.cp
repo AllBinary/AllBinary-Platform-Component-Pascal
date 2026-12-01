@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface RotationAnimationInterfaceCompositeInterface extends IndexedAnimationInterfaceCompositeInterface*)
+(*jabstract RotationAnimationInterfaceCompositeInterface m_getRotationAnimationInterface_0__p_rO*)
+(*jabstract RotationAnimationInterfaceCompositeInterface m_setFrame_1__pI_rV*)
+VAR
+  RotationAnimationInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE RotationAnimationInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF RotationAnimationInterfaceCompositeInterface__sinit THEN RETURN END;
+    RotationAnimationInterfaceCompositeInterface__sinit := TRUE;
+END RotationAnimationInterfaceCompositeInterface__clinit;
+

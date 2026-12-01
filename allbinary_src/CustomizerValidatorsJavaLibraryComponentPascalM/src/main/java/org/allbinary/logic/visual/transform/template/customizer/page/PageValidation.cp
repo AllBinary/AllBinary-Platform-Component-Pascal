@@ -1,0 +1,208 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.template.customizer.page*)
+
+(*jclass PageValidation extends Validation implements DomNodeInterface*)
+TYPE
+  PageValidation* = POINTER TO PageValidationDesc;
+  PageValidationDesc* = EXTENSIBLE RECORD (ValidationDesc)
+    f_logUtil*: Object;
+    f_title*: Object;
+  END;
+VAR
+  PageValidation__sinit: BOOLEAN;
+PROCEDURE PageValidation__clinit*();
+BEGIN
+    IF PageValidation__sinit THEN RETURN END;
+    PageValidation__sinit := TRUE;
+    Validation__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PageValidation__clinit;
+PROCEDURE PageValidation__initFields*(this: PageValidation);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END PageValidation__initFields;
+PROCEDURE PageValidation__init_0__p*(this: PageValidation);
+BEGIN
+    Validation__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PageValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_title := TitleValidation__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+END PageValidation__init_0__p;
+PROCEDURE PageValidation__new_0__p*(): Object;
+  VAR this: PageValidation;
+BEGIN
+    PageValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PageValidation__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PageValidation__new_0__p;
+PROCEDURE PageValidation__init_1__pO*(this: PageValidation; l_document: Object);
+  VAR
+    l_node: Object;
+BEGIN
+    Validation__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PageValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_node := DomSearchHelper__s_getNode_2__hTU(jgetf_NAME__cTitleData(TitleData__s_getInstance_0__h()), jm_getElementsByTagName_1__hT__cDocument(l_document, jgetf_NAME__cPageData(PageData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_title := TitleValidation__new_1__hO(l_node);
+        IF jr_exc # NIL THEN RETURN END;
+END PageValidation__init_1__pO;
+PROCEDURE PageValidation__new_1__pO*(l_document: Object): Object;
+  VAR this: PageValidation;
+BEGIN
+    PageValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PageValidation__init_1__pO(this, l_document);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PageValidation__new_1__pO;
+PROCEDURE PageValidation__init_1__pO*(this: PageValidation; l_hashMap: Object);
+BEGIN
+    Validation__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PageValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        PageValidation__u_getFormData_1__hO(this, l_hashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END PageValidation__init_1__pO;
+PROCEDURE PageValidation__new_1__pO*(l_hashMap: Object): Object;
+  VAR this: PageValidation;
+BEGIN
+    PageValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PageValidation__init_1__pO(this, l_hashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PageValidation__new_1__pO;
+PROCEDURE (VAR this: PageValidationDesc) m_getFormData_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
+BEGIN
+        this.f_title := TitleValidation__new_1__hO(l_hashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END m_getFormData_1__pO_rV;
+PROCEDURE (VAR this: PageValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_valid: Object;
+    l_e: Object;
+    jres_N71840: Object;
+    jexc_N71840: Object;
+    jtbrk_N71840: BOOLEAN;
+    jtcont_N71840: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71840();
+  BEGIN
+            l_valid := TRUE;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("PageValidation"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~jm_booleanValue_0__h__cBoolean(jm_isValid_0__h__cTitleValidation(this.f_title))) THEN
+                l_valid := FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("PageValidation: "), jr_strO(l_valid)), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_valid; jret := TRUE; RETURN;
+  END jtry_N71840;
+BEGIN
+        jtbrk_N71840 := FALSE; jtcont_N71840 := FALSE;
+        jtry_N71840(); jres_N71840 := jr_takeExc();
+        IF jres_N71840 # NIL THEN
+            jexc_N71840 := jr_excObj(jres_N71840);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71840) THEN
+                l_e := jexc_N71840;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate form"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N71840);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: PageValidationDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N72426: Object;
+    jexc_N72426: Object;
+    jtbrk_N72426: BOOLEAN;
+    jtcont_N72426: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72426();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF (~jm_booleanValue_0__h__cBoolean(jm_isValid_0__h__cTitleValidation(this.f_title))) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_validationInfo_0__h__cTitleValidation(this.f_title));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N72426;
+BEGIN
+        jtbrk_N72426 := FALSE; jtcont_N72426 := FALSE;
+        jtry_N72426(); jres_N72426 := jr_takeExc();
+        IF jres_N72426 # NIL THEN
+            jexc_N72426 := jr_excObj(jres_N72426);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72426) THEN
+                l_e := jexc_N72426;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_str("Error Validating Form");
+            ELSE
+                jr_throw(jres_N72426);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+PROCEDURE (VAR this: PageValidationDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: PageValidationDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+PROCEDURE (VAR this: PageValidationDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+BEGIN
+        l_node := jm_createElement_1__hT__cDocument(l_document, jgetf_NAME__cPageData(PageData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendChild_1__hO__cNode(l_node, jm_toXmlNode_1__hO__cTitleValidation(this.f_title, l_document));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

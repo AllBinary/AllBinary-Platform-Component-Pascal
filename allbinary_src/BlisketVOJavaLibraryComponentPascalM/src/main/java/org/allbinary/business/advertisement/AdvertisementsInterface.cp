@@ -1,0 +1,29 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement*)
+
+(*jinterface AdvertisementsInterface*)
+(*jabstract AdvertisementsInterface m_add_1__pO_rV*)
+(*jabstract AdvertisementsInterface m_get_1__pI_rO*)
+(*jabstract AdvertisementsInterface m_getCurrentPageNum_0__p_rI*)
+(*jabstract AdvertisementsInterface m_getErrorDescription_0__p_rT*)
+(*jabstract AdvertisementsInterface m_getErrorNum_0__p_rT*)
+(*jabstract AdvertisementsInterface m_getNumberOfPosters_0__p_rI*)
+(*jabstract AdvertisementsInterface m_getNumberOfProductsInPage_0__p_rI*)
+(*jabstract AdvertisementsInterface m_getStatusCode_0__p_rI*)
+(*jabstract AdvertisementsInterface m_getTotalNumberOfProducts_0__p_rI*)
+(*jabstract AdvertisementsInterface m_isSearchValid_0__p_rZ*)
+(*jabstract AdvertisementsInterface m_setCurrentPageNum_1__pI_rV*)
+(*jabstract AdvertisementsInterface m_setErrorDescription_1__pT_rV*)
+(*jabstract AdvertisementsInterface m_setErrorNum_1__pT_rV*)
+(*jabstract AdvertisementsInterface m_setNumberOfProductsInPage_1__pI_rV*)
+(*jabstract AdvertisementsInterface m_setStatusCode_1__pI_rV*)
+(*jabstract AdvertisementsInterface m_setTotalNumberOfProducts_1__pI_rV*)
+(*jabstract AdvertisementsInterface m_toString_0__p_rT*)
+VAR
+  AdvertisementsInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementsInterface__clinit*();
+BEGIN
+    IF AdvertisementsInterface__sinit THEN RETURN END;
+    AdvertisementsInterface__sinit := TRUE;
+END AdvertisementsInterface__clinit;
+

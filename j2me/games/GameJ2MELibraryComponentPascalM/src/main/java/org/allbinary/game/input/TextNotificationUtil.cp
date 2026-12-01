@@ -1,0 +1,89 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass TextNotificationUtil extends Object*)
+TYPE
+  TextNotificationUtil* = POINTER TO TextNotificationUtilDesc;
+  TextNotificationUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_TWO*: Object;
+    f_FALSE*: Object;
+    f_gameNotificationEventHandler*: Object;
+  END;
+VAR
+  TextNotificationUtil__sinit: BOOLEAN;
+  TextNotificationUtil__sv_instance*: Object;
+PROCEDURE TextNotificationUtil__sget_instance*(): Object; BEGIN TextNotificationUtil__clinit(); RETURN TextNotificationUtil__sv_instance END TextNotificationUtil__sget_instance;
+PROCEDURE TextNotificationUtil__sset_instance*(v: Object): Object; BEGIN TextNotificationUtil__clinit(); TextNotificationUtil__sv_instance := v; RETURN v END TextNotificationUtil__sset_instance;
+PROCEDURE TextNotificationUtil__clinit*();
+BEGIN
+    IF TextNotificationUtil__sinit THEN RETURN END;
+    TextNotificationUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TextNotificationUtil__sv_instance := TextNotificationUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TextNotificationUtil__clinit;
+PROCEDURE TextNotificationUtil__initFields*(this: TextNotificationUtil);
+BEGIN
+    this.f_TWO := jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), 2);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FALSE := jgetf_FALSE__cBooleanFactory(BooleanFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gameNotificationEventHandler := GameNotificationEventHandler__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TextNotificationUtil__initFields;
+PROCEDURE TextNotificationUtil__init_0__p*(this: TextNotificationUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TextNotificationUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TextNotificationUtil__init_0__p;
+PROCEDURE TextNotificationUtil__new_0__p*(): Object;
+  VAR this: TextNotificationUtil;
+BEGIN
+    TextNotificationUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TextNotificationUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TextNotificationUtil__new_0__p;
+PROCEDURE TextNotificationUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    TextNotificationUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TextNotificationUtil__sget_instance();
+    RETURN NIL;
+END TextNotificationUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: TextNotificationUtilDesc) m_fireError_1__pT_rV*(l_message: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hO__cPlayerQueue(PrimaryPlayerQueueFactory__s_getInstance_0__h(), ErrorSound__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        TextNotificationUtil__u_fire_1__hT(this.jself, l_message);
+        IF jr_exc # NIL THEN RETURN END;
+END m_fireError_1__pT_rV;
+PROCEDURE (VAR this: TextNotificationUtilDesc) m_fireNew_1__pT_rV*(l_message: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hO__cPlayerQueue(PrimaryPlayerQueueFactory__s_getInstance_0__h(), SelectSound__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        TextNotificationUtil__u_fire_1__hT(this.jself, l_message);
+        IF jr_exc # NIL THEN RETURN END;
+END m_fireNew_1__pT_rV;
+PROCEDURE (VAR this: TextNotificationUtilDesc) m_fireSuccess_1__pT_rV*(l_message: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hO__cPlayerQueue(PrimaryPlayerQueueFactory__s_getInstance_0__h(), SelectSound__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        TextNotificationUtil__u_fire_1__hT(this.jself, l_message);
+        IF jr_exc # NIL THEN RETURN END;
+END m_fireSuccess_1__pT_rV;
+PROCEDURE (VAR this: TextNotificationUtilDesc) m_fire_1__pT_rV*(l_message: Object), EXTENSIBLE;
+  VAR
+    l_gameNotificationEvent: Object;
+BEGIN
+        l_gameNotificationEvent := GameNotificationEvent__new_5__hOTOOO(this.jself, l_message, this.f_TWO, jgetf_RED__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h()), this.f_FALSE);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_fireEvent_1__hO__cGameNotificationEventHandler(this.f_gameNotificationEventHandler, l_gameNotificationEvent);
+        IF jr_exc # NIL THEN RETURN END;
+END m_fire_1__pT_rV;
+

@@ -1,0 +1,236 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.string.tokens*)
+
+(*jclass UniqueTokens extends Object*)
+TYPE
+  UniqueTokens* = POINTER TO UniqueTokensDesc;
+  UniqueTokensDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_specialCharacters*: Object;
+  END;
+VAR
+  UniqueTokens__sinit: BOOLEAN;
+PROCEDURE UniqueTokens__clinit*();
+BEGIN
+    IF UniqueTokens__sinit THEN RETURN END;
+    UniqueTokens__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END UniqueTokens__clinit;
+PROCEDURE UniqueTokens__initFields*(this: UniqueTokens);
+BEGIN
+    this.f_specialCharacters := BasicArrayListD__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END UniqueTokens__initFields;
+PROCEDURE UniqueTokens__init_0__p*(this: UniqueTokens);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UniqueTokens__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("!"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("@"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jgetf_POUND__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("$"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("%"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("^"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jgetf_AMPERSAND__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jgetf_STAR__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("("));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str(")"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("-"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("_"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("+"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("="));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_strx("\\"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("|"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str(","));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("<"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str(">"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("?"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("/"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("~"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hT__cBasicArrayList(this.f_specialCharacters, jr_str("`"));
+        IF jr_exc # NIL THEN RETURN END;
+END UniqueTokens__init_0__p;
+PROCEDURE UniqueTokens__new_0__p*(): Object;
+  VAR this: UniqueTokens;
+BEGIN
+    UniqueTokens__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UniqueTokens__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UniqueTokens__new_0__p;
+PROCEDURE (VAR this: UniqueTokensDesc) m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO_rO*(l_stringVector: Object): Object, EXTENSIBLE;
+  VAR
+    l_hashSet: Object;
+    l_index: INTEGER;
+    l_commonSeps: Object;
+    l_keywords: Object;
+    l_tokenizer: Object;
+    l_keywordVector: Object;
+    l_cleanString: Object;
+    l_spaceTokenizer: Object;
+    l_subKeywordVector: Object;
+    l_subCleanString: Object;
+    l_spaceIndex: INTEGER;
+    l_forIndex: INTEGER;
+    l_e: Object;
+    jres_N70731: Object;
+    jexc_N70731: Object;
+    jtbrk_N70731: BOOLEAN;
+    jtcont_N70731: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N70731();
+  BEGIN
+            l_hashSet := HashSet__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            l_commonSeps := CommonSeps__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            WHILE (l_index < jm_size_0__h__cBasicArrayList(l_stringVector)) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_keywords := jcast_String(jm_get_1__hI__cBasicArrayList(l_stringVector, l_index));
+                IF jr_exc # NIL THEN RETURN END;
+                l_tokenizer := Tokenizer__new_1__hT(jgetf_COMMA__cCommonSeps(l_commonSeps));
+                IF jr_exc # NIL THEN RETURN END;
+                l_keywordVector := jm_getTokensFromString_2__hTO__cTokenizer(l_tokenizer, l_keywords, BasicArrayListD__new_0__h());
+                IF jr_exc # NIL THEN RETURN END;
+                l_forIndex := 0;
+                WHILE (l_forIndex < jm_size_0__h__cBasicArrayList(l_keywordVector)) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_cleanString := jcast_String(jm_get_1__hI__cBasicArrayList(l_keywordVector, l_forIndex));
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_cleanString := jm_trim_0__h__cString(l_cleanString);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF (jm_indexOf_1__hC__cString(l_cleanString, 45) # (-1)) THEN
+                        l_cleanString := jm_all_1__hT__cReplace(Replace__new_2__hTT(jr_str("-"), jgetf_SPACE__cCommonSeps(l_commonSeps)), l_cleanString);
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    jm_add_1__hT__cHashSet(l_hashSet, l_cleanString);
+                    IF jr_exc # NIL THEN RETURN END;
+                    IF (jm_indexOf_1__hC__cString(l_cleanString, 32) # (-1)) THEN
+                        l_spaceTokenizer := Tokenizer__new_1__hT(jgetf_SPACE__cCommonSeps(l_commonSeps));
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_subKeywordVector := jm_getTokensFromString_2__hTO__cTokenizer(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0__h());
+                        IF jr_exc # NIL THEN RETURN END;
+                        l_spaceIndex := 0;
+                WHILE (l_spaceIndex < jm_size_0__h__cBasicArrayList(l_subKeywordVector)) DO
+                    IF jr_exc # NIL THEN RETURN END;
+                            l_subCleanString := jcast_String(jm_get_1__hI__cBasicArrayList(l_subKeywordVector, l_spaceIndex));
+                            IF jr_exc # NIL THEN RETURN END;
+                            IF ((~UniqueTokens__u_isSpecialCharacter_1__hT(this.jself, l_subCleanString)) & (~UniqueTokens__u_numberOnly_1__hT(this.jself, l_subCleanString))) THEN
+                                jm_add_1__hT__cHashSet(l_hashSet, l_subCleanString);
+                                IF jr_exc # NIL THEN RETURN END;
+                            END;
+                            IF jr_exc # NIL THEN RETURN END;
+                    l_spaceIndex := l_spaceIndex + 1;
+                        END;
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                    l_forIndex := l_forIndex + 1;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_hashSet; jret := TRUE; RETURN;
+  END jtry_N70731;
+BEGIN
+        jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE;
+        jtry_N70731(); jres_N70731 := jr_takeExc();
+        IF jres_N70731 # NIL THEN
+            jexc_N70731 := jr_excObj(jres_N70731);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N70731) THEN
+                l_e := jexc_N70731;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N70731);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO_rO;
+PROCEDURE (VAR this: UniqueTokensDesc) m_numberOnly_1__pT_rZ*(l_subCleaningString: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N71953: Object;
+    jexc_N71953: Object;
+    jtbrk_N71953: BOOLEAN;
+    jtcont_N71953: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: BOOLEAN;
+  PROCEDURE jtry_N71953();
+  BEGIN
+            Integer__s_parseInt_1__hT(l_subCleaningString);
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := TRUE; jret := TRUE; RETURN;
+  END jtry_N71953;
+BEGIN
+        jtbrk_N71953 := FALSE; jtcont_N71953 := FALSE;
+        jtry_N71953(); jres_N71953 := jr_takeExc();
+        IF jres_N71953 # NIL THEN
+            jexc_N71953 := jr_excObj(jres_N71953);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jisa_NumberFormatException(jexc_N71953) THEN
+                l_e := jexc_N71953;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N71953);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN FALSE;
+END m_numberOnly_1__pT_rZ;
+PROCEDURE (VAR this: UniqueTokensDesc) m_isSpecialCharacter_1__pT_rZ*(l_subCleaningString: Object): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_index: INTEGER;
+BEGIN
+        l_index := 0;
+        WHILE (l_index < jm_size_0__h__cBasicArrayList(this.f_specialCharacters)) DO
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF (jm_compareTo_1__hT__cString(l_subCleaningString, jcast_String(jm_get_1__hI__cBasicArrayList(this.f_specialCharacters, l_index))) = 0) THEN
+                RETURN TRUE;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m_isSpecialCharacter_1__pT_rZ;
+

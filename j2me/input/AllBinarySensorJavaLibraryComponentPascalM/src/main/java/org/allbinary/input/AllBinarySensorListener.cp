@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input*)
+
+(*jinterface AllBinarySensorListener*)
+(*jabstract AllBinarySensorListener m_onSensorChange_0__p_rV*)
+VAR
+  AllBinarySensorListener__sinit: BOOLEAN;
+PROCEDURE AllBinarySensorListener__clinit*();
+BEGIN
+    IF AllBinarySensorListener__sinit THEN RETURN END;
+    AllBinarySensorListener__sinit := TRUE;
+END AllBinarySensorListener__clinit;
+

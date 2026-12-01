@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.part.weapon*)
+
+(*jinterface BasicWeaponPartFactoryInterface*)
+(*jabstract BasicWeaponPartFactoryInterface m_getInstance_0__p_rO*)
+VAR
+  BasicWeaponPartFactoryInterface__sinit: BOOLEAN;
+PROCEDURE BasicWeaponPartFactoryInterface__clinit*();
+BEGIN
+    IF BasicWeaponPartFactoryInterface__sinit THEN RETURN END;
+    BasicWeaponPartFactoryInterface__sinit := TRUE;
+END BasicWeaponPartFactoryInterface__clinit;
+

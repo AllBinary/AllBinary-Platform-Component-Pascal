@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.init*)
+
+(*jinterface InitInterface*)
+(*jabstract InitInterface m_init_0__p_rV*)
+VAR
+  InitInterface__sinit: BOOLEAN;
+PROCEDURE InitInterface__clinit*();
+BEGIN
+    IF InitInterface__sinit THEN RETURN END;
+    InitInterface__sinit := TRUE;
+END InitInterface__clinit;
+

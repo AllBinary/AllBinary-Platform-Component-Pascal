@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game*)
+
+(*jinterface RestGameObjectInterface*)
+(*jabstract RestGameObjectInterface m_isRestNeeded_0__p_rZ*)
+(*jabstract RestGameObjectInterface m_isAGoodTimeToRest_0__p_rZ*)
+VAR
+  RestGameObjectInterface__sinit: BOOLEAN;
+PROCEDURE RestGameObjectInterface__clinit*();
+BEGIN
+    IF RestGameObjectInterface__sinit THEN RETURN END;
+    RestGameObjectInterface__sinit := TRUE;
+END RestGameObjectInterface__clinit;
+

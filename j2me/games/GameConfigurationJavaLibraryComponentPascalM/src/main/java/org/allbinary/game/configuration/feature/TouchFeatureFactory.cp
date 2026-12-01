@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.feature*)
+
+(*jclass TouchFeatureFactory extends Object*)
+TYPE
+  TouchFeatureFactory* = POINTER TO TouchFeatureFactoryDesc;
+  TouchFeatureFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_TOUCH_ENABLED*: Object;
+    f_SHOW_SCREEN_BUTTONS*: Object;
+    f_AUTO_HIDE_SHOW_SCREEN_BUTTONS*: Object;
+    f_HIDE_SCREEN_BUTTONS*: Object;
+  END;
+VAR
+  TouchFeatureFactory__sinit: BOOLEAN;
+  TouchFeatureFactory__sv_instance*: Object;
+PROCEDURE TouchFeatureFactory__sget_instance*(): Object; BEGIN TouchFeatureFactory__clinit(); RETURN TouchFeatureFactory__sv_instance END TouchFeatureFactory__sget_instance;
+PROCEDURE TouchFeatureFactory__sset_instance*(v: Object): Object; BEGIN TouchFeatureFactory__clinit(); TouchFeatureFactory__sv_instance := v; RETURN v END TouchFeatureFactory__sset_instance;
+PROCEDURE TouchFeatureFactory__clinit*();
+BEGIN
+    IF TouchFeatureFactory__sinit THEN RETURN END;
+    TouchFeatureFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchFeatureFactory__sv_instance := TouchFeatureFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchFeatureFactory__clinit;
+PROCEDURE TouchFeatureFactory__initFields*(this: TouchFeatureFactory);
+BEGIN
+    this.f_TOUCH_ENABLED := TouchFeature__new_1__hT(jr_str("Touch Enabled"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SHOW_SCREEN_BUTTONS := TouchFeature__new_1__hT(jr_str("Show"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_AUTO_HIDE_SHOW_SCREEN_BUTTONS := TouchFeature__new_1__hT(jr_str("Auto Hide (One Level)"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_HIDE_SCREEN_BUTTONS := TouchFeature__new_1__hT(jr_str("Hide"));
+    IF jr_exc # NIL THEN RETURN END;
+END TouchFeatureFactory__initFields;
+PROCEDURE TouchFeatureFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchFeatureFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchFeatureFactory__sget_instance();
+    RETURN NIL;
+END TouchFeatureFactory__s_getInstance_0__p;
+PROCEDURE TouchFeatureFactory__init_0__p*(this: TouchFeatureFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TouchFeatureFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TouchFeatureFactory__init_0__p;
+PROCEDURE TouchFeatureFactory__new_0__p*(): Object;
+  VAR this: TouchFeatureFactory;
+BEGIN
+    TouchFeatureFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchFeatureFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchFeatureFactory__new_0__p;
+

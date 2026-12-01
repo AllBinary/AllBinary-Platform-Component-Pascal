@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.physics.velocity*)
+
+(*jinterface VelocityInterfaceCompositeInterface*)
+(*jabstract VelocityInterfaceCompositeInterface m_getVelocityProperties_0__p_rO*)
+VAR
+  VelocityInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE VelocityInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF VelocityInterfaceCompositeInterface__sinit THEN RETURN END;
+    VelocityInterfaceCompositeInterface__sinit := TRUE;
+END VelocityInterfaceCompositeInterface__clinit;
+

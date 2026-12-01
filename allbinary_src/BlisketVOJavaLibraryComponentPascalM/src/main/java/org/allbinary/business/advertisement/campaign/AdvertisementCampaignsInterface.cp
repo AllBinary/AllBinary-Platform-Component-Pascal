@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement.campaign*)
+
+(*jinterface AdvertisementCampaignsInterface*)
+(*jabstract AdvertisementCampaignsInterface m_add_1__pO_rV*)
+(*jabstract AdvertisementCampaignsInterface m_get_1__pI_rO*)
+(*jabstract AdvertisementCampaignsInterface m_size_0__p_rI*)
+(*jabstract AdvertisementCampaignsInterface m_isEnabled_0__p_rZ*)
+VAR
+  AdvertisementCampaignsInterface__sinit: BOOLEAN;
+PROCEDURE AdvertisementCampaignsInterface__clinit*();
+BEGIN
+    IF AdvertisementCampaignsInterface__sinit THEN RETURN END;
+    AdvertisementCampaignsInterface__sinit := TRUE;
+END AdvertisementCampaignsInterface__clinit;
+

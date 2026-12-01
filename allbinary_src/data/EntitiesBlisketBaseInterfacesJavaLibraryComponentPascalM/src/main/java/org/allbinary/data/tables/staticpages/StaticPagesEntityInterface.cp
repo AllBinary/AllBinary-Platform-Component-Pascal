@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.staticpages*)
+
+(*jinterface StaticPagesEntityInterface extends BasicDataTableInterface*)
+(*jabstract StaticPagesEntityInterface m_getFile_2__pTT_rT*)
+(*jabstract StaticPagesEntityInterface m_delete_1__pT_rV*)
+(*jabstract StaticPagesEntityInterface m_insert_1__pO_rV*)
+(*jabstract StaticPagesEntityInterface m_update_1__pO_rV*)
+VAR
+  StaticPagesEntityInterface__sinit: BOOLEAN;
+PROCEDURE StaticPagesEntityInterface__clinit*();
+BEGIN
+    IF StaticPagesEntityInterface__sinit THEN RETURN END;
+    StaticPagesEntityInterface__sinit := TRUE;
+END StaticPagesEntityInterface__clinit;
+

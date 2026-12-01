@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.content*)
+
+(*jclass NotificationBuilder extends Object*)
+TYPE
+  NotificationBuilder* = POINTER TO NotificationBuilderDesc;
+  NotificationBuilderDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  NotificationBuilder__sinit: BOOLEAN;
+  NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER*: Object;
+PROCEDURE NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER*(): Object; BEGIN NotificationBuilder__clinit(); RETURN NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER END NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER;
+PROCEDURE NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER*(v: Object): Object; BEGIN NotificationBuilder__clinit(); NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER := v; RETURN v END NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER;
+PROCEDURE NotificationBuilder__clinit*();
+BEGIN
+    IF NotificationBuilder__sinit THEN RETURN END;
+    NotificationBuilder__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER := NotificationBuilder__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationBuilder__clinit;
+PROCEDURE NotificationBuilder__initFields*(this: NotificationBuilder);
+BEGIN
+END NotificationBuilder__initFields;
+PROCEDURE NotificationBuilder__init_0__p*(this: NotificationBuilder);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NotificationBuilder__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NotificationBuilder__init_0__p;
+PROCEDURE NotificationBuilder__new_0__p*(): Object;
+  VAR this: NotificationBuilder;
+BEGIN
+    NotificationBuilder__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NotificationBuilder__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NotificationBuilder__new_0__p;
+PROCEDURE (VAR this: NotificationBuilderDesc) m_build_5__pOOTOO_rO*(l_context: Object; l_command: Object; l_message: Object; l_integer: Object; l_pendingIntent: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NullParcelable__sget_NULL_PARCELABLE();
+    RETURN NIL;
+END m_build_5__pOOTOO_rO;
+

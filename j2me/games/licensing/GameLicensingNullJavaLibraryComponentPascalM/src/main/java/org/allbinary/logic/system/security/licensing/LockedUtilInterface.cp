@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.licensing*)
+
+(*jinterface LockedUtilInterface*)
+(*jabstract LockedUtilInterface m_isLocked_0__p_rZ*)
+(*jabstract LockedUtilInterface m_isLockedFeature_1__pO_rZ*)
+VAR
+  LockedUtilInterface__sinit: BOOLEAN;
+PROCEDURE LockedUtilInterface__clinit*();
+BEGIN
+    IF LockedUtilInterface__sinit THEN RETURN END;
+    LockedUtilInterface__sinit := TRUE;
+END LockedUtilInterface__clinit;
+

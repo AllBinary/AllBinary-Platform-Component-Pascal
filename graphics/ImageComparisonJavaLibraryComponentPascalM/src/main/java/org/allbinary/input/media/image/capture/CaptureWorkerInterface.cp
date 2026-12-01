@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.media.image.capture*)
+
+(*jinterface CaptureWorkerInterface extends RunnableInterface BasicEventHandlerInterface*)
+VAR
+  CaptureWorkerInterface__sinit: BOOLEAN;
+PROCEDURE CaptureWorkerInterface__clinit*();
+BEGIN
+    IF CaptureWorkerInterface__sinit THEN RETURN END;
+    CaptureWorkerInterface__sinit := TRUE;
+END CaptureWorkerInterface__clinit;
+

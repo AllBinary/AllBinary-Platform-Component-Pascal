@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.io.path*)
+
+(*jclass AbPathUtil extends Object*)
+TYPE
+  AbPathUtil* = POINTER TO AbPathUtilDesc;
+  AbPathUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NO_ABPATH*: Object;
+  END;
+VAR
+  AbPathUtil__sinit: BOOLEAN;
+  AbPathUtil__sv_instance*: Object;
+PROCEDURE AbPathUtil__sget_instance*(): Object; BEGIN AbPathUtil__clinit(); RETURN AbPathUtil__sv_instance END AbPathUtil__sget_instance;
+PROCEDURE AbPathUtil__sset_instance*(v: Object): Object; BEGIN AbPathUtil__clinit(); AbPathUtil__sv_instance := v; RETURN v END AbPathUtil__sset_instance;
+PROCEDURE AbPathUtil__clinit*();
+BEGIN
+    IF AbPathUtil__sinit THEN RETURN END;
+    AbPathUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AbPathUtil__sv_instance := AbPathUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbPathUtil__clinit;
+PROCEDURE AbPathUtil__initFields*(this: AbPathUtil);
+BEGIN
+    this.f_NO_ABPATH := AbPath__s_createAbPath_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbPathUtil__initFields;
+PROCEDURE AbPathUtil__init_0__p*(this: AbPathUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbPathUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AbPathUtil__init_0__p;
+PROCEDURE AbPathUtil__new_0__p*(): Object;
+  VAR this: AbPathUtil;
+BEGIN
+    AbPathUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbPathUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbPathUtil__new_0__p;
+PROCEDURE AbPathUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    AbPathUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbPathUtil__sget_instance();
+    RETURN NIL;
+END AbPathUtil__s_getInstance_0__p;
+

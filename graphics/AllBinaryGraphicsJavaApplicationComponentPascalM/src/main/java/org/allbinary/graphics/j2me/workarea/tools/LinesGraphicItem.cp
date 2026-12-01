@@ -1,0 +1,634 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jclass LinesGraphicItem extends Object implements GraphicItemInterface*)
+TYPE
+  LinesGraphicItem* = POINTER TO LinesGraphicItemDesc;
+  LinesGraphicItemDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_gameInputStrings*: Object;
+    f_treeNode*: Object;
+    f_pointTreeNodeVector*: Object;
+    f_currentMousePoint*: Object;
+    f_fulcrumPoint*: Object;
+    f_active*: BOOLEAN;
+    f_theta*: REAL;
+    f_color*: Object;
+    f_points*: Object;
+  END;
+VAR
+  LinesGraphicItem__sinit: BOOLEAN;
+  LinesGraphicItem__sv_RECT*: Object;
+  LinesGraphicItem__sv_ARC*: Object;
+  LinesGraphicItem__sv_STRING*: Object;
+  LinesGraphicItem__sv_CHAR*: Object;
+  LinesGraphicItem__sv_IMAGE*: Object;
+  LinesGraphicItem__sv_item*: INTEGER;
+  LinesGraphicItem__sv_NAME*: Object;
+PROCEDURE LinesGraphicItem__sget_RECT*(): Object; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_RECT END LinesGraphicItem__sget_RECT;
+PROCEDURE LinesGraphicItem__sset_RECT*(v: Object): Object; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_RECT := v; RETURN v END LinesGraphicItem__sset_RECT;
+PROCEDURE LinesGraphicItem__sget_ARC*(): Object; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_ARC END LinesGraphicItem__sget_ARC;
+PROCEDURE LinesGraphicItem__sset_ARC*(v: Object): Object; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_ARC := v; RETURN v END LinesGraphicItem__sset_ARC;
+PROCEDURE LinesGraphicItem__sget_STRING*(): Object; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_STRING END LinesGraphicItem__sget_STRING;
+PROCEDURE LinesGraphicItem__sset_STRING*(v: Object): Object; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_STRING := v; RETURN v END LinesGraphicItem__sset_STRING;
+PROCEDURE LinesGraphicItem__sget_CHAR*(): Object; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_CHAR END LinesGraphicItem__sget_CHAR;
+PROCEDURE LinesGraphicItem__sset_CHAR*(v: Object): Object; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_CHAR := v; RETURN v END LinesGraphicItem__sset_CHAR;
+PROCEDURE LinesGraphicItem__sget_IMAGE*(): Object; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_IMAGE END LinesGraphicItem__sget_IMAGE;
+PROCEDURE LinesGraphicItem__sset_IMAGE*(v: Object): Object; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_IMAGE := v; RETURN v END LinesGraphicItem__sset_IMAGE;
+PROCEDURE LinesGraphicItem__sget_item*(): INTEGER; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_item END LinesGraphicItem__sget_item;
+PROCEDURE LinesGraphicItem__sset_item*(v: INTEGER): INTEGER; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_item := v; RETURN v END LinesGraphicItem__sset_item;
+PROCEDURE LinesGraphicItem__sget_NAME*(): Object; BEGIN LinesGraphicItem__clinit(); RETURN LinesGraphicItem__sv_NAME END LinesGraphicItem__sget_NAME;
+PROCEDURE LinesGraphicItem__sset_NAME*(v: Object): Object; BEGIN LinesGraphicItem__clinit(); LinesGraphicItem__sv_NAME := v; RETURN v END LinesGraphicItem__sset_NAME;
+PROCEDURE LinesGraphicItem__clinit*();
+BEGIN
+    IF LinesGraphicItem__sinit THEN RETURN END;
+    LinesGraphicItem__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__sv_RECT := jr_str("rect");
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__sv_ARC := jr_str("arc");
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__sv_STRING := jr_str("string");
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__sv_CHAR := jr_str("char");
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__sv_IMAGE := jr_str("image");
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__sv_item := 0;
+    LinesGraphicItem__sv_NAME := jr_str("Line Tool");
+    IF jr_exc # NIL THEN RETURN END;
+END LinesGraphicItem__clinit;
+PROCEDURE LinesGraphicItem__initFields*(this: LinesGraphicItem);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_gameInputStrings := GameInputStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_active := FALSE;
+    this.f_theta := 0.0E0;
+    this.f_color := Color__new_1__hI(jm_intValue_0__h__cBasicColor(jgetf_WHITE__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h())));
+    IF jr_exc # NIL THEN RETURN END;
+END LinesGraphicItem__initFields;
+PROCEDURE LinesGraphicItem__init_0__p*(this: LinesGraphicItem);
+  VAR
+    l_e: Object;
+    jres_N79300: Object;
+    jexc_N79300: Object;
+    jtbrk_N79300: BOOLEAN;
+    jtcont_N79300: BOOLEAN;
+  PROCEDURE jtry_N79300();
+  BEGIN
+            LinesGraphicItem__u_init_0__h(this);
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_active := TRUE;
+  END jtry_N79300;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_points := Points__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N79300 := FALSE; jtcont_N79300 := FALSE;
+        jtry_N79300(); jres_N79300 := jr_takeExc();
+        IF jres_N79300 # NIL THEN
+            jexc_N79300 := jr_excObj(jres_N79300);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N79300) THEN
+                l_e := jexc_N79300;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N79300);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END LinesGraphicItem__init_0__p;
+PROCEDURE LinesGraphicItem__new_0__p*(): Object;
+  VAR this: LinesGraphicItem;
+BEGIN
+    LinesGraphicItem__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LinesGraphicItem__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LinesGraphicItem__new_0__p;
+PROCEDURE LinesGraphicItem__init_1__pO*(this: LinesGraphicItem; l_linesNode: Object);
+  VAR
+    l_lineNodes: Object;
+    l_numberOfLines: INTEGER;
+    l_lineNode: Object;
+    l_pointNodes: Object;
+    l_pointOneNode: Object;
+    l_pointTwoNode: Object;
+    l_index: INTEGER;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LinesGraphicItem__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_points := Points__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        LinesGraphicItem__u_init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_active := FALSE;
+        l_lineNodes := jm_getWithoutTextNodes_1__hU__cDomHelper(DomHelper__s_getInstance_0__h(), jm_getChildNodes_0__h__cNode(l_linesNode));
+        IF jr_exc # NIL THEN RETURN END;
+        l_numberOfLines := jm_size_0__h__cBasicArrayList(l_lineNodes);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_numberOfLines) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_lineNode := jcast_Node(jm_get_1__hI__cBasicArrayList(l_lineNodes, l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_pointNodes := jm_getWithoutTextNodes_1__hU__cDomHelper(DomHelper__s_getInstance_0__h(), jm_getChildNodes_0__h__cNode(l_lineNode));
+            IF jr_exc # NIL THEN RETURN END;
+            l_pointOneNode := jm_searchNodeList_2__hTO__cDomHelper(DomHelper__s_getInstance_0__h(), jgetf_POINTONE__cPointsDomUtil(PointsDomUtil__s_getInstance_0__h()), l_pointNodes);
+            IF jr_exc # NIL THEN RETURN END;
+            LinesGraphicItem__u_addPoint_1__hU(this, jm_getChildNodes_0__h__cNode(l_pointOneNode));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_index = (l_numberOfLines - 1)) THEN
+                l_pointTwoNode := jm_searchNodeList_2__hTO__cDomHelper(DomHelper__s_getInstance_0__h(), jgetf_POINTTWO__cPointsDomUtil(PointsDomUtil__s_getInstance_0__h()), l_pointNodes);
+                IF jr_exc # NIL THEN RETURN END;
+                LinesGraphicItem__u_addPoint_1__hU(this, jm_getChildNodes_0__h__cNode(l_pointTwoNode));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_numberOfLines = 0) THEN
+            jr_throw(Exception__new_1__hT(jr_str("Lines node does not contain a line")));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END LinesGraphicItem__init_1__pO;
+PROCEDURE LinesGraphicItem__new_1__pO*(l_linesNode: Object): Object;
+  VAR this: LinesGraphicItem;
+BEGIN
+    LinesGraphicItem__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LinesGraphicItem__init_1__pO(this, l_linesNode);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LinesGraphicItem__new_1__pO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_init_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_treeNode := DefaultMutableTreeNode__new_1__hT(jr_concat(jgetf_LINES__cPointsDomUtil(PointsDomUtil__s_getInstance_0__h()), jr_strI(LinesGraphicItem__sget_item())));
+        IF jr_exc # NIL THEN RETURN END;
+        jr_setget(LinesGraphicItem__sget_item(), LinesGraphicItem__sget_item() + 1);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_init_0__h__cPoints(this.f_points);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_pointTreeNodeVector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_fulcrumPoint := jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), 0, 0);
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_translate_2__pII_rV*(l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_basicGraphicsPipeline: Object;
+BEGIN
+        jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_concat(jr_str("Translating: "), jr_strO(jm_getPoints_0__h__cPoints(this.f_points))));
+        IF jr_exc # NIL THEN RETURN END;
+        l_basicGraphicsPipeline := BasicGraphicsPipeline__new_1__hO(jm_getPoints_0__h__cPoints(this.f_points));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_translate_2__hII__cBasicGraphicsPipeline(l_basicGraphicsPipeline, l_x, l_y);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_points := Points__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_addPoints_1__hO__cPoints(this.f_points, jm_getMatrix_0__h__cBasicGraphicsPipeline(l_basicGraphicsPipeline));
+        IF jr_exc # NIL THEN RETURN END;
+END m_translate_2__pII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_setRotate_1__pD_rV*(l_theta: REAL), EXTENSIBLE;
+BEGIN
+        WHILE (l_theta > (2.0E0 * Math__sget_PI())) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_theta := (l_theta - (2.0E0 * Math__sget_PI()));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        WHILE (l_theta < 0.0E0) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_theta := (l_theta + (2.0E0 * Math__sget_PI()));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_theta := l_theta;
+END m_setRotate_1__pD_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_addRotate_1__pD_rV*(l_theta: REAL), EXTENSIBLE;
+BEGIN
+        LinesGraphicItem__u_setRotate_1__hD(this.jself, (this.f_theta + l_theta));
+        IF jr_exc # NIL THEN RETURN END;
+END m_addRotate_1__pD_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_setAngle_1__pD_rV*(l_angle: REAL), EXTENSIBLE;
+BEGIN
+        LinesGraphicItem__u_setRotate_1__hD(this.jself, Math__s_toRadians_1__hD(l_angle));
+        IF jr_exc # NIL THEN RETURN END;
+END m_setAngle_1__pD_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_addAngle_1__pD_rV*(l_angle: REAL), EXTENSIBLE;
+BEGIN
+        LinesGraphicItem__u_setRotate_1__hD(this.jself, (this.f_theta + Math__s_toRadians_1__hD(l_angle)));
+        IF jr_exc # NIL THEN RETURN END;
+END m_addAngle_1__pD_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_getTreeNode_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_MutableTreeNode(this.f_treeNode);
+    RETURN NIL;
+END m_getTreeNode_0__p_rO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN LinesGraphicItem__sget_NAME();
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE LinesGraphicItem__s_getStaticName_0__p*(): Object;
+BEGIN
+    LinesGraphicItem__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LinesGraphicItem__sget_NAME();
+    RETURN NIL;
+END LinesGraphicItem__s_getStaticName_0__p;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_addPoint_1__pO_rV*(l_pointNodes: Object), EXTENSIBLE;
+  VAR
+    l_list: Object;
+    l_xNode: Object;
+    l_xTextNode: Object;
+    l_xInteger: Object;
+    l_yNode: Object;
+    l_yTextNode: Object;
+    l_yInteger: Object;
+    l_point: Object;
+BEGIN
+        l_list := jm_getWithoutTextNodes_1__hO__cDomHelper(DomHelper__s_getInstance_0__h(), l_pointNodes);
+        IF jr_exc # NIL THEN RETURN END;
+        l_xNode := jm_searchNodeList_2__hTO__cDomHelper(DomHelper__s_getInstance_0__h(), jgetf_X__cPositionStrings(PositionStrings__s_getInstance_0__h()), l_list);
+        IF jr_exc # NIL THEN RETURN END;
+        l_xTextNode := jm_getFirstChild_0__h__cNode(l_xNode);
+        IF jr_exc # NIL THEN RETURN END;
+        l_xInteger := Integer__new_1__hU(jm_getNodeValue_0__h__cNode(l_xTextNode));
+        IF jr_exc # NIL THEN RETURN END;
+        l_yNode := jm_searchNodeList_2__hTO__cDomHelper(DomHelper__s_getInstance_0__h(), jgetf_Y__cPositionStrings(PositionStrings__s_getInstance_0__h()), l_list);
+        IF jr_exc # NIL THEN RETURN END;
+        l_yTextNode := jm_getFirstChild_0__h__cNode(l_yNode);
+        IF jr_exc # NIL THEN RETURN END;
+        l_yInteger := Integer__new_1__hU(jm_getNodeValue_0__h__cNode(l_yTextNode));
+        IF jr_exc # NIL THEN RETURN END;
+        l_point := jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jm_intValue_0__h__cInteger(l_xInteger), jm_intValue_0__h__cInteger(l_yInteger));
+        IF jr_exc # NIL THEN RETURN END;
+        LinesGraphicItem__u_addPoint_1__hO(this.jself, l_point);
+        IF jr_exc # NIL THEN RETURN END;
+END m_addPoint_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_addPoint_1__pO_rV*(l_point: Object), EXTENSIBLE;
+BEGIN
+        jm_add_1__hO__cBasicArrayList(jm_getPoints_0__h__cPoints(this.f_points), l_point);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cGPoint(l_point), this.jself, jr_str("addPoint"));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cBasicArrayList(this.f_pointTreeNodeVector, DefaultMutableTreeNode__new_1__hT(jm_toString_0__h__cGPoint(l_point)));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cDefaultMutableTreeNode(this.f_treeNode, jcast_DefaultMutableTreeNode(jm_get_1__hI__cBasicArrayList(this.f_pointTreeNodeVector, (jm_size_0__h__cBasicArrayList(this.f_pointTreeNodeVector) - 1))));
+        IF jr_exc # NIL THEN RETURN END;
+END m_addPoint_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_removePoint_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_point: Object;
+    l_lastPoint: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_point := NIL;
+        IF (jm_getSize_0__h__cPoints(this.f_points) > 0) THEN
+            l_lastPoint := (jm_getSize_0__h__cPoints(this.f_points) - 1);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_point := jcast_GPoint(jm_removeAt_1__hI__cBasicArrayList(jm_getPoints_0__h__cPoints(this.f_points), l_lastPoint));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := (jm_size_0__h__cBasicArrayList(this.f_pointTreeNodeVector) - 1);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_index > 0) THEN
+                jm_remove_1__hO__cDefaultMutableTreeNode(this.f_treeNode, jcast_DefaultMutableTreeNode(jm_get_1__hI__cBasicArrayList(this.f_pointTreeNodeVector, l_index)));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_remove_1__hI__cBasicArrayList(this.f_pointTreeNodeVector, l_index);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_point;
+    RETURN NIL;
+END m_removePoint_0__p_rO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_isActive_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN this.f_active;
+    RETURN FALSE;
+END m_isActive_0__p_rZ;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_deactivate_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_active := FALSE;
+END m_deactivate_0__p_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_activate_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        this.f_active := TRUE;
+END m_activate_0__p_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_duplicatePoints_1__pO_rV*(l_list: Object), EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_point: Object;
+    l_index: INTEGER;
+BEGIN
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_point := jcast_GPoint(jm_get_1__hI__cBasicArrayList(l_list, l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_point # NIL) THEN
+                jm_add_1__hO__cBasicArrayList(jm_getPoints_0__h__cPoints(this.f_points), jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jm_getX_0__h__cGPoint(l_point), jm_getY_0__h__cGPoint(l_point)));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_add_1__hO__cBasicArrayList(this.f_pointTreeNodeVector, DefaultMutableTreeNode__new_1__hT(jm_toString_0__h__cGPoint(l_point)));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_add_1__hO__cDefaultMutableTreeNode(this.f_treeNode, jcast_DefaultMutableTreeNode(jm_get_1__hI__cBasicArrayList(this.f_pointTreeNodeVector, (jm_size_0__h__cBasicArrayList(this.f_pointTreeNodeVector) - 1))));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_duplicatePoints_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_duplicate_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_linesGraphicItem: Object;
+BEGIN
+        l_linesGraphicItem := LinesGraphicItem__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_duplicatePoints_1__hO__cLinesGraphicItem(l_linesGraphicItem, jm_getPoints_0__h__cPoints(this.f_points));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_deactivate_0__h__cLinesGraphicItem(l_linesGraphicItem);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_linesGraphicItem;
+    RETURN NIL;
+END m_duplicate_0__p_rO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_getAngle_0__p_rD*(): REAL, EXTENSIBLE;
+BEGIN
+        RETURN Math__s_toDegrees_1__hD(this.f_theta);
+    RETURN 0.0E0;
+END m_getAngle_0__p_rD;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_setFulcrumPoint_1__pO_rV*(l_point: Object), EXTENSIBLE;
+BEGIN
+        this.f_fulcrumPoint := l_point;
+END m_setFulcrumPoint_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_paint_5__pOOOII_rV*(l_g: Object; l_canvasAngle: Object; l_dimension: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_graphics: Object;
+    l_tempPointVector: Object;
+    l_size: INTEGER;
+    l_firstPoint: Object;
+    l_secondPoint: Object;
+    l_index: INTEGER;
+    l_e: Object;
+    jres_N83744: Object;
+    jexc_N83744: Object;
+    jtbrk_N83744: BOOLEAN;
+    jtcont_N83744: BOOLEAN;
+  PROCEDURE jtry_N83744();
+  BEGIN
+            l_graphics := jcast_Graphics2D(l_g);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setColor_1__hO__cGraphics2D(l_graphics, LinesGraphicItem__u_getColor_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setStroke_1__hO__cGraphics2D(l_graphics, BasicStroke__new_1__hI(l_x));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (LinesGraphicItem__u_isActive_0__h(this.jself) & (this.f_currentMousePoint # NIL)) THEN
+                jm_add_1__hO__cBasicArrayList(jm_getPoints_0__h__cPoints(this.f_points), this.f_currentMousePoint);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_tempPointVector := jm_doTransforms_3__hOOO__cPointsUtil(PointsUtil__s_getInstance_0__h(), jm_getPoints_0__h__cPoints(this.f_points), l_canvasAngle, jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jm_getWidth_0__h__cIntegerDimension(l_dimension), jm_getHeight_0__h__cIntegerDimension(l_dimension)));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (LinesGraphicItem__u_isActive_0__h(this.jself) & (this.f_currentMousePoint # NIL)) THEN
+                this.f_currentMousePoint := jcast_GPoint(jm_removeAt_1__hI__cBasicArrayList(jm_getPoints_0__h__cPoints(this.f_points), (jm_getSize_0__h__cPoints(this.f_points) - 1)));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jm_size_0__h__cBasicArrayList(l_tempPointVector);
+            IF jr_exc # NIL THEN RETURN END;
+            l_firstPoint := NIL;
+            IF (l_size > 0) THEN
+                l_firstPoint := jcast_GPoint(jm_get_1__hI__cBasicArrayList(l_tempPointVector, 0));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 1;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_secondPoint := jcast_GPoint(jm_get_1__hI__cBasicArrayList(l_tempPointVector, l_index));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_drawLine_4__hIIII__cGraphics2D(l_graphics, (((jm_getX_0__h__cGPoint(l_firstPoint) * l_x)) - (jr_idiv(l_x, 4))), (((jm_getY_0__h__cGPoint(l_firstPoint) * l_y)) - (jr_idiv(l_y, 4))), (((jm_getX_0__h__cGPoint(l_secondPoint) * l_x)) - (jr_idiv(l_x, 4))), (((jm_getY_0__h__cGPoint(l_secondPoint) * l_y)) - (jr_idiv(l_y, 4))));
+                IF jr_exc # NIL THEN RETURN END;
+                l_firstPoint := l_secondPoint;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N83744;
+BEGIN
+        jtbrk_N83744 := FALSE; jtcont_N83744 := FALSE;
+        jtry_N83744(); jres_N83744 := jr_takeExc();
+        IF jres_N83744 # NIL THEN
+            jexc_N83744 := jr_excObj(jres_N83744);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N83744) THEN
+                l_e := jexc_N83744;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("mouseMoved"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N83744);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_paint_5__pOOOII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_toDom_1__pO_rO*(l_canvasDom: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toDom_2__hOO__cPointsDomUtil(PointsDomUtil__s_getInstance_0__h(), l_canvasDom, jm_getPoints_0__h__cPoints(this.f_points));
+    RETURN NIL;
+END m_toDom_1__pO_rO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_isValid_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_isValid_0__h__cPoints(this.f_points);
+    RETURN FALSE;
+END m_isValid_0__p_rZ;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_getPointsInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_points;
+    RETURN NIL;
+END m_getPointsInterface_0__p_rO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_setPointsInterface_1__pO_rV*(l_points: Object), EXTENSIBLE;
+BEGIN
+        this.f_points := l_points;
+END m_setPointsInterface_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_getColor_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_color;
+    RETURN NIL;
+END m_getColor_0__p_rO;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_setColor_1__pO_rV*(l_color: Object), EXTENSIBLE;
+BEGIN
+        this.f_color := l_color;
+END m_setColor_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseClicked_3__pOII_rV*(l_mouseEvent: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_mousePoint: Object;
+    l_point: Object;
+    l_e: Object;
+    jres_N85419: Object;
+    jexc_N85419: Object;
+    jtbrk_N85419: BOOLEAN;
+    jtcont_N85419: BOOLEAN;
+  PROCEDURE jtry_N85419();
+  BEGIN
+            l_mousePoint := jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jgetf_x(jm_getPoint_0__h__cMouseEvent(l_mouseEvent)), jgetf_y(jm_getPoint_0__h__cMouseEvent(l_mouseEvent)));
+            IF jr_exc # NIL THEN RETURN END;
+            IF ((jr_bandI(jm_getModifiers_0__h__cMouseEvent(l_mouseEvent), jgetf_BUTTON1_MASK__cMouseEvent(l_mouseEvent))) = jgetf_BUTTON1_MASK__cMouseEvent(l_mouseEvent)) THEN
+                l_point := jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jr_idiv(jm_getX_0__h__cGPoint(l_mousePoint), l_x), jr_idiv(jm_getY_0__h__cGPoint(l_mousePoint), l_y));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_concat(jr_str("Line Point Added: "), jm_toString_0__h__cGPoint(l_point)));
+                IF jr_exc # NIL THEN RETURN END;
+                LinesGraphicItem__u_addPoint_1__hO(this.jself, l_point);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF ((jr_bandI(jm_getModifiers_0__h__cMouseEvent(l_mouseEvent), jgetf_BUTTON3_MASK__cMouseEvent(l_mouseEvent))) = jgetf_BUTTON3_MASK__cMouseEvent(l_mouseEvent)) THEN
+                jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_str("Line Point Removed"));
+                IF jr_exc # NIL THEN RETURN END;
+                LinesGraphicItem__u_removePoint_0__h(this.jself);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_currentMousePoint := l_mousePoint;
+  END jtry_N85419;
+BEGIN
+        jtbrk_N85419 := FALSE; jtcont_N85419 := FALSE;
+        jtry_N85419(); jres_N85419 := jr_takeExc();
+        IF jres_N85419 # NIL THEN
+            jexc_N85419 := jr_excObj(jres_N85419);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N85419) THEN
+                l_e := jexc_N85419;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("mouseMoved"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N85419);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_mouseClicked_3__pOII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseEntered_1__pO_rV*(l_mouseEvent: Object), EXTENSIBLE;
+BEGIN
+END m_mouseEntered_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseExited_1__pO_rV*(l_mouseEvent: Object), EXTENSIBLE;
+BEGIN
+END m_mouseExited_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mousePressed_3__pOII_rV*(l_mouseEvent: Object; l_xPixelsPerCell: INTEGER; l_yPixelsPerCell: INTEGER), EXTENSIBLE;
+BEGIN
+END m_mousePressed_3__pOII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseReleased_3__pOII_rV*(l_mouseEvent: Object; l_xPixelsPerCell: INTEGER; l_yPixelsPerCell: INTEGER), EXTENSIBLE;
+BEGIN
+END m_mouseReleased_3__pOII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseDragged_3__pOII_rV*(l_mouseEvent: Object; l_xPixelsPerCell: INTEGER; l_yPixelsPerCell: INTEGER), EXTENSIBLE;
+BEGIN
+END m_mouseDragged_3__pOII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseMoved_3__pOII_rV*(l_mouseEvent: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
+  VAR
+    l_mousePoint: Object;
+    l_point: Object;
+    l_e: Object;
+    jres_N86399: Object;
+    jexc_N86399: Object;
+    jtbrk_N86399: BOOLEAN;
+    jtcont_N86399: BOOLEAN;
+  PROCEDURE jtry_N86399();
+  BEGIN
+            l_mousePoint := jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jgetf_x(jm_getPoint_0__h__cMouseEvent(l_mouseEvent)), jgetf_y(jm_getPoint_0__h__cMouseEvent(l_mouseEvent)));
+            IF jr_exc # NIL THEN RETURN END;
+            l_point := jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jr_idiv(jm_getX_0__h__cGPoint(l_mousePoint), l_x), jr_idiv(jm_getY_0__h__cGPoint(l_mousePoint), l_y));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_currentMousePoint := l_point;
+  END jtry_N86399;
+BEGIN
+        jtbrk_N86399 := FALSE; jtcont_N86399 := FALSE;
+        jtry_N86399(); jres_N86399 := jr_takeExc();
+        IF jres_N86399 # NIL THEN
+            jexc_N86399 := jr_excObj(jres_N86399);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N86399) THEN
+                l_e := jexc_N86399;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("mouseMoved"), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N86399);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_mouseMoved_3__pOII_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_keyPressed_1__pO_rV*(l_keyEvent: Object), EXTENSIBLE;
+  VAR
+    l_keyCode: INTEGER;
+    l_e: Object;
+    jres_N86814: Object;
+    jexc_N86814: Object;
+    jtbrk_N86814: BOOLEAN;
+    jtcont_N86814: BOOLEAN;
+  PROCEDURE jtry_N86814();
+  BEGIN
+            l_keyCode := jm_getKeyCode_0__h__cAwtKeyEvent(l_keyEvent);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_keyCode = jgetf_VK_ESCAPE__cAwtKeyEvent(l_keyEvent)) THEN
+                jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_str("Deactivated"));
+                IF jr_exc # NIL THEN RETURN END;
+                LinesGraphicItem__u_deactivate_0__h(this.jself);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_keyCode = jgetf_VK_UP__cAwtKeyEvent(l_keyEvent)) THEN
+                LinesGraphicItem__u_translate_2__hII(this.jself, 0, (-1));
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_keyCode = jgetf_VK_DOWN__cAwtKeyEvent(l_keyEvent)) THEN
+                LinesGraphicItem__u_translate_2__hII(this.jself, 0, 1);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_keyCode = jgetf_VK_LEFT__cAwtKeyEvent(l_keyEvent)) THEN
+                LinesGraphicItem__u_translate_2__hII(this.jself, (-1), 0);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSIF (l_keyCode = jgetf_VK_RIGHT__cAwtKeyEvent(l_keyEvent)) THEN
+                LinesGraphicItem__u_translate_2__hII(this.jself, 1, 0);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N86814;
+BEGIN
+        jtbrk_N86814 := FALSE; jtcont_N86814 := FALSE;
+        jtry_N86814(); jres_N86814 := jr_takeExc();
+        IF jres_N86814 # NIL THEN
+            jexc_N86814 := jr_excObj(jres_N86814);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N86814) THEN
+                l_e := jexc_N86814;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_KEY_PRESSED__cGameInputStrings(LinesGraphicItem__uget_gameInputStrings(this.jself)), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N86814);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_keyPressed_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_keyReleased_1__pO_rV*(l_keyEvent: Object), EXTENSIBLE;
+BEGIN
+END m_keyReleased_1__pO_rV;
+PROCEDURE (VAR this: LinesGraphicItemDesc) m_keyTyped_1__pO_rV*(l_keyEvent: Object), EXTENSIBLE;
+BEGIN
+END m_keyTyped_1__pO_rV;
+

@@ -1,0 +1,23 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition.processors.input*)
+
+(*jinterface KeyboardActionScriptInputInterface extends ProfileActionScriptInputInterface*)
+(*jabstract KeyboardActionScriptInputInterface m_getDelayBetweenKeys_0__p_rI*)
+(*jabstract KeyboardActionScriptInputInterface m_getKeyArray_0__p_rAO*)
+(*jabstract KeyboardActionScriptInputInterface m_isPress_0__p_rZ*)
+(*jabstract KeyboardActionScriptInputInterface m_isRelease_0__p_rZ*)
+(*jabstract KeyboardActionScriptInputInterface m_isNormal_0__p_rZ*)
+(*jabstract KeyboardActionScriptInputInterface m_setPress_1__pZ_rV*)
+(*jabstract KeyboardActionScriptInputInterface m_setRelease_1__pZ_rV*)
+(*jabstract KeyboardActionScriptInputInterface m_setNormal_0__p_rV*)
+(*jabstract KeyboardActionScriptInputInterface m_getText_0__p_rT*)
+(*jabstract KeyboardActionScriptInputInterface m_setText_1__pT_rV*)
+(*jabstract KeyboardActionScriptInputInterface m_log_0__p_rV*)
+VAR
+  KeyboardActionScriptInputInterface__sinit: BOOLEAN;
+PROCEDURE KeyboardActionScriptInputInterface__clinit*();
+BEGIN
+    IF KeyboardActionScriptInputInterface__sinit THEN RETURN END;
+    KeyboardActionScriptInputInterface__sinit := TRUE;
+END KeyboardActionScriptInputInterface__clinit;
+

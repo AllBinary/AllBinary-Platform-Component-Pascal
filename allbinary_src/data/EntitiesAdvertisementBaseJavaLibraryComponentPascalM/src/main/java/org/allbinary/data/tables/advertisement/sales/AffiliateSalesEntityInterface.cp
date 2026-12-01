@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.advertisement.sales*)
+
+(*jinterface AffiliateSalesEntityInterface extends BasicDataTableInterface*)
+(*jabstract AffiliateSalesEntityInterface m_delete_1__pT_rV*)
+(*jabstract AffiliateSalesEntityInterface m_insert_1__pO_rV*)
+(*jabstract AffiliateSalesEntityInterface m_update_1__pO_rV*)
+VAR
+  AffiliateSalesEntityInterface__sinit: BOOLEAN;
+PROCEDURE AffiliateSalesEntityInterface__clinit*();
+BEGIN
+    IF AffiliateSalesEntityInterface__sinit THEN RETURN END;
+    AffiliateSalesEntityInterface__sinit := TRUE;
+END AffiliateSalesEntityInterface__clinit;
+

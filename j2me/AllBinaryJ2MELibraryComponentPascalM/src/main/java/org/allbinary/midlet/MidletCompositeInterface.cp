@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.midlet*)
+
+(*jinterface MidletCompositeInterface*)
+(*jabstract MidletCompositeInterface m_setMidlet_1__pO_rV*)
+(*jabstract MidletCompositeInterface m_getMidlet_0__p_rO*)
+(*jabstract MidletCompositeInterface m_getDisplayable_0__p_rO*)
+VAR
+  MidletCompositeInterface__sinit: BOOLEAN;
+PROCEDURE MidletCompositeInterface__clinit*();
+BEGIN
+    IF MidletCompositeInterface__sinit THEN RETURN END;
+    MidletCompositeInterface__sinit := TRUE;
+END MidletCompositeInterface__clinit;
+

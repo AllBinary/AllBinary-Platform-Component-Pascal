@@ -1,0 +1,36 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request.session*)
+
+(*jinterface WeblisketSessionInterface*)
+(*jabstract WeblisketSessionInterface m_clear_0__p_rV*)
+(*jabstract WeblisketSessionInterface m_getAttempts_0__p_rO*)
+(*jabstract WeblisketSessionInterface m_getAuthentication_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getCreationTime_0__p_rJ*)
+(*jabstract WeblisketSessionInterface m_getId_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getLastAccessedTime_0__p_rJ*)
+(*jabstract WeblisketSessionInterface m_getOrder_0__p_rO*)
+(*jabstract WeblisketSessionInterface m_getPassword_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getPaymentMethod_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getRole_0__p_rO*)
+(*jabstract WeblisketSessionInterface m_getStoreName_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getTimeout_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getUserName_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_getWebAppPath_0__p_rT*)
+(*jabstract WeblisketSessionInterface m_removeBasket_0__p_rV*)
+(*jabstract WeblisketSessionInterface m_setAttempts_1__pO_rV*)
+(*jabstract WeblisketSessionInterface m_setAuthenticated_0__p_rV*)
+(*jabstract WeblisketSessionInterface m_setAuthenticated_1__pZ_rV*)
+(*jabstract WeblisketSessionInterface m_setPassword_1__pT_rV*)
+(*jabstract WeblisketSessionInterface m_setPaymentMethod_1__pT_rV*)
+(*jabstract WeblisketSessionInterface m_setRole_1__pO_rV*)
+(*jabstract WeblisketSessionInterface m_setStoreName_1__pT_rV*)
+(*jabstract WeblisketSessionInterface m_setTimeout_1__pT_rV*)
+(*jabstract WeblisketSessionInterface m_setUserName_1__pT_rV*)
+VAR
+  WeblisketSessionInterface__sinit: BOOLEAN;
+PROCEDURE WeblisketSessionInterface__clinit*();
+BEGIN
+    IF WeblisketSessionInterface__sinit THEN RETURN END;
+    WeblisketSessionInterface__sinit := TRUE;
+END WeblisketSessionInterface__clinit;
+

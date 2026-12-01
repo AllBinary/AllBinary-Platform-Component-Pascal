@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game*)
+
+(*jinterface IntermissionInterface*)
+(*jabstract IntermissionInterface m_getTimeDelayHelper_0__p_rO*)
+(*jabstract IntermissionInterface m_isEnabled_0__p_rZ*)
+(*jabstract IntermissionInterface m_setEnabled_1__pZ_rV*)
+(*jabstract IntermissionInterface m_setListener_1__pO_rV*)
+VAR
+  IntermissionInterface__sinit: BOOLEAN;
+PROCEDURE IntermissionInterface__clinit*();
+BEGIN
+    IF IntermissionInterface__sinit THEN RETURN END;
+    IntermissionInterface__sinit := TRUE;
+END IntermissionInterface__clinit;
+

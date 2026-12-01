@@ -1,0 +1,263 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jclass AbResponseHandler extends Object*)
+TYPE
+  AbResponseHandler* = POINTER TO AbResponseHandlerDesc;
+  AbResponseHandlerDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  AbResponseHandler__sinit: BOOLEAN;
+PROCEDURE AbResponseHandler__clinit*();
+BEGIN
+    IF AbResponseHandler__sinit THEN RETURN END;
+    AbResponseHandler__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END AbResponseHandler__clinit;
+PROCEDURE AbResponseHandler__initFields*(this: AbResponseHandler);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbResponseHandler__initFields;
+PROCEDURE AbResponseHandler__init_0__p*(this: AbResponseHandler);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbResponseHandler__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AbResponseHandler__init_0__p;
+PROCEDURE AbResponseHandler__new_0__p*(): Object;
+  VAR this: AbResponseHandler;
+BEGIN
+    AbResponseHandler__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbResponseHandler__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbResponseHandler__new_0__p;
+PROCEDURE AbResponseHandler__s_sendJspTagRedirect_2__pOO*(l_pageContext: Object; l_e: Object);
+  VAR
+    l_logUtil: Object;
+    l_e2: Object;
+    jres_N68267: Object;
+    jexc_N68267: Object;
+    jtbrk_N68267: BOOLEAN;
+    jtcont_N68267: BOOLEAN;
+  PROCEDURE jtry_N68267();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Jsp Tag Exception"), jr_str("AbResponseHandler"), jr_str("sendJspRedirect()"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            AbResponseHandler__s_sendRedirect_2__hOT(l_pageContext, jgetf_ERRORPAGE__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N68267;
+BEGIN
+    AbResponseHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N68267 := FALSE; jtcont_N68267 := FALSE;
+        jtry_N68267(); jres_N68267 := jr_takeExc();
+        IF jres_N68267 # NIL THEN
+            jexc_N68267 := jr_excObj(jres_N68267);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N68267) THEN
+                l_e2 := jexc_N68267;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Exception in Redirect Handling"), jr_str("AbResponseHandler"), jr_str("sendJspRedirect"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(JspTagException__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N68267);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END AbResponseHandler__s_sendJspTagRedirect_2__pOO;
+PROCEDURE AbResponseHandler__s_sendServletRedirect_2__pOO*(l_pageContext: Object; l_e: Object);
+  VAR
+    l_logUtil: Object;
+    l_e2: Object;
+    jres_N68731: Object;
+    jexc_N68731: Object;
+    jtbrk_N68731: BOOLEAN;
+    jtcont_N68731: BOOLEAN;
+  PROCEDURE jtry_N68731();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Jsp Tag Exception"), jr_str("AbResponseHandler"), jr_str("sendJspRedirect()"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            AbResponseHandler__s_sendRedirect_2__hOT(l_pageContext, jgetf_ERRORPAGE__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N68731;
+BEGIN
+    AbResponseHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N68731 := FALSE; jtcont_N68731 := FALSE;
+        jtry_N68731(); jres_N68731 := jr_takeExc();
+        IF jres_N68731 # NIL THEN
+            jexc_N68731 := jr_excObj(jres_N68731);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N68731) THEN
+                l_e2 := jexc_N68731;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Exception in Redirect Handling"), jr_str("AbResponseHandler"), jr_str("sendJspRedirect"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(ServletException__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N68731);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END AbResponseHandler__s_sendServletRedirect_2__pOO;
+PROCEDURE AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO*(l_pageContext: Object; l_e: Object);
+  VAR
+    l_logUtil: Object;
+    l_e2: Object;
+    jres_N69195: Object;
+    jexc_N69195: Object;
+    jtbrk_N69195: BOOLEAN;
+    jtcont_N69195: BOOLEAN;
+  PROCEDURE jtry_N69195();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Licensing Exception"), jr_str("AbResponseHandler"), jr_str("sendJspTagLicensingRedirect()"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            AbResponseHandler__s_sendRedirect_2__hOT(l_pageContext, jgetf_LICENSEERRORPAGE__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N69195;
+BEGIN
+    AbResponseHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N69195 := FALSE; jtcont_N69195 := FALSE;
+        jtry_N69195(); jres_N69195 := jr_takeExc();
+        IF jres_N69195 # NIL THEN
+            jexc_N69195 := jr_excObj(jres_N69195);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N69195) THEN
+                l_e2 := jexc_N69195;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Exception in Redirect Handling"), jr_str("AbResponseHandler"), jr_str("sendJspTagLicensingRedirect"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(JspTagException__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N69195);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO;
+PROCEDURE AbResponseHandler__s_sendServletLicensingRedirect_2__pOO*(l_pageContext: Object; l_e: Object);
+  VAR
+    l_logUtil: Object;
+    l_e2: Object;
+    jres_N69659: Object;
+    jexc_N69659: Object;
+    jtbrk_N69659: BOOLEAN;
+    jtcont_N69659: BOOLEAN;
+  PROCEDURE jtry_N69659();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Licensing Exception"), jr_str("AbResponseHandler"), jr_str("sendServletLicensingRedirect()"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            AbResponseHandler__s_sendRedirect_2__hOT(l_pageContext, jgetf_LICENSEERRORPAGE__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N69659;
+BEGIN
+    AbResponseHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_logUtil := LogUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N69659 := FALSE; jtcont_N69659 := FALSE;
+        jtry_N69659(); jres_N69659 := jr_takeExc();
+        IF jres_N69659 # NIL THEN
+            jexc_N69659 := jr_excObj(jres_N69659);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N69659) THEN
+                l_e2 := jexc_N69659;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTTTO__cLogUtil(l_logUtil, jr_str("Exception in Redirect Handling"), jr_str("AbResponseHandler"), jr_str("sendServletLicensingRedirect"), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(ServletException__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N69659);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END AbResponseHandler__s_sendServletLicensingRedirect_2__pOO;
+PROCEDURE AbResponseHandler__s_sendRedirect_2__pOT*(l_pageContext: Object; l_page: Object);
+  VAR
+    l_request: Object;
+    l_response: Object;
+    l_requestDispatcher: Object;
+    l_e: Object;
+    jres_N70282: Object;
+    jexc_N70282: Object;
+    jtbrk_N70282: BOOLEAN;
+    jtcont_N70282: BOOLEAN;
+  PROCEDURE jtry_N70282();
+  BEGIN
+                jm_forward_2__hOO__cRequestDispatcher(l_requestDispatcher, l_request, l_response);
+                IF jr_exc # NIL THEN RETURN END;
+  END jtry_N70282;
+BEGIN
+    AbResponseHandler__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_request := jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(l_pageContext));
+        IF jr_exc # NIL THEN RETURN END;
+        l_response := jcast_HttpServletResponse(jm_getResponse_0__h__cPageContext(l_pageContext));
+        IF jr_exc # NIL THEN RETURN END;
+        l_requestDispatcher := jm_getRequestDispatcher_1__hT__cHttpServletRequest(l_request, l_page);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isCommitted_0__h__cHttpServletResponse(l_response) THEN
+            jm_sendRedirect_1__hT__cHttpServletResponse(l_response, l_page);
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            jtbrk_N70282 := FALSE; jtcont_N70282 := FALSE;
+            jtry_N70282(); jres_N70282 := jr_takeExc();
+            IF jres_N70282 # NIL THEN
+                jexc_N70282 := jr_excObj(jres_N70282);
+                IF jr_exc # NIL THEN RETURN END;
+                IF jisa_Exception(jexc_N70282) THEN
+                    l_e := jexc_N70282;
+                jm_print_1__hT(jm_getOut_0__h__cPageContext(l_pageContext), jr_concat(jr_str("Error: "), l_page));
+                IF jr_exc # NIL THEN RETURN END;
+                ELSE
+                    jr_throw(jres_N70282);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END AbResponseHandler__s_sendRedirect_2__pOT;
+

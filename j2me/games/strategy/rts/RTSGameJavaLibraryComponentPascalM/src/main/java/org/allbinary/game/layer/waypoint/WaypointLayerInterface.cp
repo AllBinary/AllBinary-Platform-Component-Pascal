@@ -1,0 +1,34 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.waypoint*)
+
+(*jinterface WaypointLayerInterface*)
+(*jabstract WaypointLayerInterface m_init_2__pOO_rV*)
+(*jabstract WaypointLayerInterface m_getMoveOutOfBuildAreaPath_1__pO_rO*)
+(*jabstract WaypointLayerInterface m_setClosestGeographicMapCellHistory_1__pO_rV*)
+(*jabstract WaypointLayerInterface m_teleportTo_1__pO_rV*)
+(*jabstract WaypointLayerInterface m_setLoad_1__pI_rV*)
+(*jabstract WaypointLayerInterface m_getSurroundingGeographicMapCellPositionList_0__p_rO*)
+(*jabstract WaypointLayerInterface m_isSelected_0__p_rZ*)
+(*jabstract WaypointLayerInterface m_shouldAddWaypointFromBuilding_0__p_rZ*)
+(*jabstract WaypointLayerInterface m_isShowMoreCaptionStates_0__p_rZ*)
+(*jabstract WaypointLayerInterface m_trackTo_1__pT_rV*)
+(*jabstract WaypointLayerInterface m_trackToDXY_2__pII_rV*)
+(*jabstract WaypointLayerInterface m_buildingChase_2__pOO_rZ*)
+(*jabstract WaypointLayerInterface m_getTrackingEvent_0__p_rO*)
+(*jabstract WaypointLayerInterface m_allStop_0__p_rV*)
+(*jabstract WaypointLayerInterface m_isWaypointListEmptyOrOnlyTargets_0__p_rZ*)
+(*jabstract WaypointLayerInterface m_getCurrentGeographicMapCellPosition_0__p_rO*)
+(*jabstract WaypointLayerInterface m_getTopLeftGeographicMapCellPosition_0__p_rO*)
+(*jabstract WaypointLayerInterface m_getCaptionAnimationHelper_0__p_rO*)
+(*jabstract WaypointLayerInterface m_getWaypointBehavior_0__p_rO*)
+(*jabstract WaypointLayerInterface m_getWaypointLogHelper_0__p_rO*)
+(*jabstract WaypointLayerInterface m_getWaypoint2LogHelper_0__p_rO*)
+(*jabstract WaypointLayerInterface m_getWaypointRunnableLogHelper_0__p_rO*)
+VAR
+  WaypointLayerInterface__sinit: BOOLEAN;
+PROCEDURE WaypointLayerInterface__clinit*();
+BEGIN
+    IF WaypointLayerInterface__sinit THEN RETURN END;
+    WaypointLayerInterface__sinit := TRUE;
+END WaypointLayerInterface__clinit;
+

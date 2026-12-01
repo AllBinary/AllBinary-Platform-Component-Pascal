@@ -1,0 +1,203 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form*)
+
+(*jclass MultipleScrollSelectionHorizontalForm extends ScrollSelectionForm implements UpdateMyFontInterface*)
+TYPE
+  MultipleScrollSelectionHorizontalForm* = POINTER TO MultipleScrollSelectionHorizontalFormDesc;
+  MultipleScrollSelectionHorizontalFormDesc* = EXTENSIBLE RECORD (ScrollSelectionFormDesc)
+    f_rectPaintable*: Object;
+    f_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable*: Object;
+    f_backgroundColor*: INTEGER;
+    f_myFontProcessor*: Object;
+    f_logged*: BOOLEAN;
+    f_fontHeight*: INTEGER;
+  END;
+VAR
+  MultipleScrollSelectionHorizontalForm__sinit: BOOLEAN;
+PROCEDURE MultipleScrollSelectionHorizontalForm__clinit*();
+BEGIN
+    IF MultipleScrollSelectionHorizontalForm__sinit THEN RETURN END;
+    MultipleScrollSelectionHorizontalForm__sinit := TRUE;
+    ScrollSelectionForm__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END MultipleScrollSelectionHorizontalForm__clinit;
+PROCEDURE MultipleScrollSelectionHorizontalForm__initFields*(this: MultipleScrollSelectionHorizontalForm);
+BEGIN
+    this.f_rectPaintable := NullPaintable__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable := ItemIndexPaintable__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_backgroundColor := jm_intValue_0__h__cBasicColor(jgetf_TRANSPARENT_GREY__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_myFontProcessor := UpdateMyFontProcessor__new_1__hO(this);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_logged := FALSE;
+    this.f_fontHeight := 0;
+END MultipleScrollSelectionHorizontalForm__initFields;
+PROCEDURE MultipleScrollSelectionHorizontalForm__s_createForm_7__pTAOOOIOO*(l_title: Object; l_items: JObjArray; l_rectangle: Object; l_formType: Object; l_border: INTEGER; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object): Object;
+  VAR
+    l_scrollSelectionForm: Object;
+BEGIN
+    MultipleScrollSelectionHorizontalForm__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        l_scrollSelectionForm := MultipleScrollSelectionHorizontalForm__new_6__hTAOOIOO(l_title, l_items, ItemPaintableFactory__s_getInstance_0__h(), l_border, l_backgroundBasicColor, l_foregroundBasicColor);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_init_2__hOO__cScrollSelectionForm(l_scrollSelectionForm, l_rectangle, l_formType);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_scrollSelectionForm;
+    RETURN NIL;
+END MultipleScrollSelectionHorizontalForm__s_createForm_7__pTAOOOIOO;
+PROCEDURE MultipleScrollSelectionHorizontalForm__init_6__pTAOOIOO*(this: MultipleScrollSelectionHorizontalForm; l_title: Object; l_items: JObjArray; l_formPaintableFactory: Object; l_border: INTEGER; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object);
+BEGIN
+        ScrollSelectionForm__init_7__hTAOOIIOO(this, l_title, l_items, l_formPaintableFactory, l_border, 3, l_backgroundBasicColor, l_foregroundBasicColor);
+        IF jr_exc # NIL THEN RETURN END;
+        MultipleScrollSelectionHorizontalForm__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF (J2MEUtil__s_isJ2ME_0__h() OR J2MEUtil__s_isHTML_0__h()) THEN
+        ELSE
+            this.f_rectPaintable := MultipleScrollSelectionFormRectPaintable__new_1__hO(this);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END MultipleScrollSelectionHorizontalForm__init_6__pTAOOIOO;
+PROCEDURE MultipleScrollSelectionHorizontalForm__new_6__pTAOOIOO*(l_title: Object; l_items: JObjArray; l_formPaintableFactory: Object; l_border: INTEGER; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object): Object;
+  VAR this: MultipleScrollSelectionHorizontalForm;
+BEGIN
+    MultipleScrollSelectionHorizontalForm__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MultipleScrollSelectionHorizontalForm__init_6__pTAOOIOO(this, l_title, l_items, l_formPaintableFactory, l_border, l_backgroundBasicColor, l_foregroundBasicColor);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MultipleScrollSelectionHorizontalForm__new_6__pTAOOIOO;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_fillRect_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+BEGIN
+        jm_setColor_1__hI__cGraphics(l_graphics, this.f_backgroundColor);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_fillRect_4__hUUII__cGraphics(l_graphics, this.f_x, this.f_y, jm_getWidth_0__h__cRectangle(this.f_rectangle), jm_getHeight_0__h__cRectangle(this.f_rectangle));
+        IF jr_exc # NIL THEN RETURN END;
+END m_fillRect_1__pO_rV;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_init_2__pOO_rV*(l_rectangle: Object; l_formType: Object), EXTENSIBLE;
+  VAR
+    l_formTypeFactory: Object;
+BEGIN
+        MultipleScrollSelectionHorizontalForm__super_init_2__hOO(this.jself, l_rectangle, l_formType);
+        IF jr_exc # NIL THEN RETURN END;
+        l_formTypeFactory := FormTypeFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        IF (l_formType = jgetf_HORIZONTAL_FORM__cFormTypeFactory(l_formTypeFactory)) THEN
+            this.f_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable := MultipleScrollSelectionFormHorizontalPaintable__new_1__hO(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+        ELSIF (l_formType = jgetf_VERTICAL_CENTER_FORM__cFormTypeFactory(l_formTypeFactory)) THEN
+            this.f_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable := MultipleScrollSelectionFormVerticalPaintable__new_1__hO(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+        ELSIF (l_formType = jgetf_NULL_FORM_TYPE__cFormTypeFactory(l_formTypeFactory)) THEN
+        ELSE
+            jr_throw(Exception__new_1__hT(jgetf_UNK__cFormTypeFactory(l_formTypeFactory)));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_2__pOO_rV;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_updateMeasurement_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+  VAR
+    l_font: Object;
+BEGIN
+        l_font := jm_getFont_0__h__cGraphics(l_graphics);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_fontHeight := jm_getHeight_0__h__cFont(l_font);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_myFontProcessor := MyFontProcessor__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+END m_updateMeasurement_1__pO_rV;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_paintHorizontal_5__pOIOII_rI*(l_graphics: Object; l_index: INTEGER; l_item: Object; l_dx: INTEGER; l_dy: INTEGER): INTEGER, EXTENSIBLE;
+  VAR
+    l_dx2: INTEGER;
+BEGIN
+        l_dx2 := (MultipleScrollSelectionHorizontalForm__u_paintItem_5__hOIOII(this.jself, l_graphics, l_index, l_item, l_dx, l_dy) + this.f_border);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        jm_paint_4__hOIII__cItemPaintable(this.f_paintable, l_graphics, l_index, l_dx, l_dy);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        l_dx := l_dx2;
+        RETURN l_dx;
+    RETURN 0;
+END m_paintHorizontal_5__pOIOII_rI;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_paintVertical_5__pOIOII_rI*(l_graphics: Object; l_index: INTEGER; l_item: Object; l_dx: INTEGER; l_dy: INTEGER): INTEGER, EXTENSIBLE;
+BEGIN
+        MultipleScrollSelectionHorizontalForm__u_paintItem_5__hOIOII(this.jself, l_graphics, l_index, l_item, l_dx, l_dy);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        jm_paint_4__hOIII__cItemPaintable(this.f_paintable, l_graphics, l_index, l_dx, l_dy);
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN l_dx;
+    RETURN 0;
+END m_paintVertical_5__pOIOII_rI;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_getStartIndex_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN MultipleScrollSelectionHorizontalForm__u_getSelectedIndex_0__h(this.jself);
+    RETURN 0;
+END m_getStartIndex_0__p_rI;
+PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+  VAR
+    l_start: INTEGER;
+    l_size: INTEGER;
+    l_dx: INTEGER;
+    l_dy: INTEGER;
+    l_item: Object;
+    l_index: INTEGER;
+    l_e: Object;
+    jres_N78569: Object;
+    jexc_N78569: Object;
+    jtbrk_N78569: BOOLEAN;
+    jtcont_N78569: BOOLEAN;
+  PROCEDURE jtry_N78569();
+  BEGIN
+            jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);
+            IF jr_exc # NIL THEN RETURN END;
+            l_start := MultipleScrollSelectionHorizontalForm__u_getStartIndex_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := MultipleScrollSelectionHorizontalForm__u_size_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            l_dx := this.f_x;
+            l_dy := this.f_y;
+            jm_paint_1__hO__cPaintable(this.f_rectPaintable, l_graphics);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_drawString_4__hTUUI__cGraphics(l_graphics, MultipleScrollSelectionHorizontalForm__u_getTitle_0__h(this.jself), this.f_x, (this.f_y - this.f_fontHeight), 0);
+            IF jr_exc # NIL THEN RETURN END;
+            
+            l_index := l_start;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_item := MultipleScrollSelectionHorizontalForm__u_get_1__hI(this.jself, l_index);
+                IF jr_exc # NIL THEN RETURN END;
+                IF (l_dx >= jm_getMaxX_0__h__cRectangle(this.f_rectangle)) THEN
+                    IF this.f_logged THEN
+                    ELSE
+                        this.f_logged := TRUE;
+                        PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("painting beyond maxx: ")), jm_getMaxX_0__h__cRectangle(this.f_rectangle))), this.jself, jgetf_PAINT__cCanvasStrings(this.f_canvasStrings));
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+                l_dx := jm_paint_5__hOIOII__cItemIndexPaintable(this.f_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable, l_graphics, l_index, l_item, l_dx, l_dy);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N78569;
+BEGIN
+        jtbrk_N78569 := FALSE; jtcont_N78569 := FALSE;
+        jtry_N78569(); jres_N78569 := jr_takeExc();
+        IF jres_N78569 # NIL THEN
+            jexc_N78569 := jr_excObj(jres_N78569);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N78569) THEN
+                l_e := jexc_N78569;
+            PreLogUtil__s_put_3__hTOT(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PAINT__cCanvasStrings(this.f_canvasStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N78569);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_paint_1__pO_rV;
+

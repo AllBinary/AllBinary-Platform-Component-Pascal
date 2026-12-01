@@ -1,0 +1,104 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass BufferedImageUtil2 extends Object*)
+TYPE
+  BufferedImageUtil2* = POINTER TO BufferedImageUtil2Desc;
+  BufferedImageUtil2Desc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_imageUtil*: Object;
+  END;
+VAR
+  BufferedImageUtil2__sinit: BOOLEAN;
+  BufferedImageUtil2__sv_instance*: Object;
+PROCEDURE BufferedImageUtil2__sget_instance*(): Object; BEGIN BufferedImageUtil2__clinit(); RETURN BufferedImageUtil2__sv_instance END BufferedImageUtil2__sget_instance;
+PROCEDURE BufferedImageUtil2__sset_instance*(v: Object): Object; BEGIN BufferedImageUtil2__clinit(); BufferedImageUtil2__sv_instance := v; RETURN v END BufferedImageUtil2__sset_instance;
+PROCEDURE BufferedImageUtil2__clinit*();
+BEGIN
+    IF BufferedImageUtil2__sinit THEN RETURN END;
+    BufferedImageUtil2__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BufferedImageUtil2__sv_instance := BufferedImageUtil2__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BufferedImageUtil2__clinit;
+PROCEDURE BufferedImageUtil2__initFields*(this: BufferedImageUtil2);
+BEGIN
+    this.f_imageUtil := ImageUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BufferedImageUtil2__initFields;
+PROCEDURE BufferedImageUtil2__init_0__p*(this: BufferedImageUtil2);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BufferedImageUtil2__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BufferedImageUtil2__init_0__p;
+PROCEDURE BufferedImageUtil2__new_0__p*(): Object;
+  VAR this: BufferedImageUtil2;
+BEGIN
+    BufferedImageUtil2__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BufferedImageUtil2__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BufferedImageUtil2__new_0__p;
+PROCEDURE BufferedImageUtil2__s_getInstance_0__p*(): Object;
+BEGIN
+    BufferedImageUtil2__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN BufferedImageUtil2__sget_instance();
+    RETURN NIL;
+END BufferedImageUtil2__s_getInstance_0__p;
+PROCEDURE (VAR this: BufferedImageUtil2Desc) m_createSpriteImage_1__pAO_rO*(l_bufferedImageArray: JObjArray): Object, EXTENSIBLE;
+  VAR
+    l_columns: INTEGER;
+    l_max: INTEGER;
+    l_rows: INTEGER;
+    l_bufferedImage: Object;
+    l_g: Object;
+    l_columnIndex: INTEGER;
+    l_rowIndex: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_columns := jr_alen(l_bufferedImageArray);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_max := l_columns;
+        l_rows := 0;
+        IF (jr_alen(l_bufferedImageArray) < l_columns) THEN
+            l_columns := jr_alen(l_bufferedImageArray);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_rows := (jr_idiv(jr_alen(l_bufferedImageArray), l_columns));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (jr_irem(jr_alen(l_bufferedImageArray), l_columns) # 0) THEN
+            l_rows := l_rows + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_bufferedImage := jm_create_2__hUU__cImageUtil(this.f_imageUtil, (jm_getWidth_1__hN(l_bufferedImageArray.a[0], NIL) * l_columns), (jm_getHeight_1__hN(l_bufferedImageArray.a[0], NIL) * l_rows));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_g := jm_createGraphics_0__h__cBufferedImage(l_bufferedImage);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_columnIndex := 0;
+        l_rowIndex := 0;
+        l_index := 0;
+        WHILE (l_index < jr_alen(l_bufferedImageArray)) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF ((jr_idiv(l_index, l_max) # 0) & (jr_irem(l_index, l_max) = 0)) THEN
+                l_rowIndex := l_rowIndex + 1;
+                l_columnIndex := 0;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_drawImage_6__hOUUUUN__cGraphics2D(l_g, l_bufferedImageArray.a[l_index], (jm_getWidth_1__hN(l_bufferedImageArray.a[l_index], NIL) * l_columnIndex), (jm_getHeight_1__hN(l_bufferedImageArray.a[l_index], NIL) * l_rowIndex), jm_getWidth_1__hN(l_bufferedImageArray.a[l_index], NIL), jm_getHeight_1__hN(l_bufferedImageArray.a[l_index], NIL), NIL);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_columnIndex := l_columnIndex + 1;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_dispose_0__h__cGraphics2D(l_g);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_bufferedImage;
+    RETURN NIL;
+END m_createSpriteImage_1__pAO_rO;
+

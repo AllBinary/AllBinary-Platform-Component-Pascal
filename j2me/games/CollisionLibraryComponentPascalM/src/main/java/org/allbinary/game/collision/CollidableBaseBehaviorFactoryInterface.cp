@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.collision*)
+
+(*jinterface CollidableBaseBehaviorFactoryInterface*)
+(*jabstract CollidableBaseBehaviorFactoryInterface m_createBehavior_0__p_rO*)
+VAR
+  CollidableBaseBehaviorFactoryInterface__sinit: BOOLEAN;
+PROCEDURE CollidableBaseBehaviorFactoryInterface__clinit*();
+BEGIN
+    IF CollidableBaseBehaviorFactoryInterface__sinit THEN RETURN END;
+    CollidableBaseBehaviorFactoryInterface__sinit := TRUE;
+END CollidableBaseBehaviorFactoryInterface__clinit;
+

@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image*)
+
+(*jclass ImageCacheFactory extends Object*)
+TYPE
+  ImageCacheFactory* = POINTER TO ImageCacheFactoryDesc;
+  ImageCacheFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ImageCacheFactory__sinit: BOOLEAN;
+  ImageCacheFactory__sv_IMAGE_CACHE*: Object;
+PROCEDURE ImageCacheFactory__sget_IMAGE_CACHE*(): Object; BEGIN ImageCacheFactory__clinit(); RETURN ImageCacheFactory__sv_IMAGE_CACHE END ImageCacheFactory__sget_IMAGE_CACHE;
+PROCEDURE ImageCacheFactory__sset_IMAGE_CACHE*(v: Object): Object; BEGIN ImageCacheFactory__clinit(); ImageCacheFactory__sv_IMAGE_CACHE := v; RETURN v END ImageCacheFactory__sset_IMAGE_CACHE;
+PROCEDURE ImageCacheFactory__clinit*();
+BEGIN
+    IF ImageCacheFactory__sinit THEN RETURN END;
+    ImageCacheFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ImageCacheFactory__sv_IMAGE_CACHE := ImageCache__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageCacheFactory__clinit;
+PROCEDURE ImageCacheFactory__initFields*(this: ImageCacheFactory);
+BEGIN
+END ImageCacheFactory__initFields;
+PROCEDURE ImageCacheFactory__init_0__p*(this: ImageCacheFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ImageCacheFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ImageCacheFactory__init_0__p;
+PROCEDURE ImageCacheFactory__new_0__p*(): Object;
+  VAR this: ImageCacheFactory;
+BEGIN
+    ImageCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ImageCacheFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ImageCacheFactory__new_0__p;
+PROCEDURE ImageCacheFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    ImageCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ImageCacheFactory__sget_IMAGE_CACHE();
+    RETURN NIL;
+END ImageCacheFactory__s_getInstance_0__p;
+PROCEDURE ImageCacheFactory__s_init_0__p*();
+BEGIN
+    ImageCacheFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ImageCacheFactory__s_init_0__p;
+

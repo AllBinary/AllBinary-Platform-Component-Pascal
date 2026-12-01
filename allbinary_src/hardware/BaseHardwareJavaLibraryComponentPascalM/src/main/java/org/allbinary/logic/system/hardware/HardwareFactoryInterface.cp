@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware*)
+
+(*jinterface HardwareFactoryInterface*)
+VAR
+  HardwareFactoryInterface__sinit: BOOLEAN;
+PROCEDURE HardwareFactoryInterface__clinit*();
+BEGIN
+    IF HardwareFactoryInterface__sinit THEN RETURN END;
+    HardwareFactoryInterface__sinit := TRUE;
+END HardwareFactoryInterface__clinit;
+

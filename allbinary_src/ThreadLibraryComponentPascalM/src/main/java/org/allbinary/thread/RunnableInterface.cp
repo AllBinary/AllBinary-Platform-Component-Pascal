@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.thread*)
+
+(*jinterface RunnableInterface extends Runnable*)
+(*jabstract RunnableInterface m_isRunning_0__p_rZ*)
+(*jabstract RunnableInterface m_setRunning_1__pZ_rV*)
+(*jabstract RunnableInterface m_setThread_1__pO_rV*)
+VAR
+  RunnableInterface__sinit: BOOLEAN;
+PROCEDURE RunnableInterface__clinit*();
+BEGIN
+    IF RunnableInterface__sinit THEN RETURN END;
+    RunnableInterface__sinit := TRUE;
+END RunnableInterface__clinit;
+

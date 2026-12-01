@@ -1,0 +1,20 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.inventory.order*)
+
+(*jinterface OrderHistoryEntityInterface extends BasicDataTableInterface*)
+(*jabstract OrderHistoryEntityInterface m_insert_2__pTO_rV*)
+(*jabstract OrderHistoryEntityInterface m_setStatus_2__pTT_rV*)
+(*jabstract OrderHistoryEntityInterface m_setPaymentMethod_2__pTT_rV*)
+(*jabstract OrderHistoryEntityInterface m_getStoreOrders_1__pO_rO*)
+(*jabstract OrderHistoryEntityInterface m_getOrders_1__pT_rO*)
+(*jabstract OrderHistoryEntityInterface m_getOrders_3__pTTT_rO*)
+(*jabstract OrderHistoryEntityInterface m_getOrder_1__pT_rO*)
+(*jabstract OrderHistoryEntityInterface m_update_2__pOO_rV*)
+VAR
+  OrderHistoryEntityInterface__sinit: BOOLEAN;
+PROCEDURE OrderHistoryEntityInterface__clinit*();
+BEGIN
+    IF OrderHistoryEntityInterface__sinit THEN RETURN END;
+    OrderHistoryEntityInterface__sinit := TRUE;
+END OrderHistoryEntityInterface__clinit;
+

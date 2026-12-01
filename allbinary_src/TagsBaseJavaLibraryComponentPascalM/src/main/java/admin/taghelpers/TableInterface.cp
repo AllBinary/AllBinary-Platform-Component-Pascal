@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jinterface TableInterface extends BasicTableInterface ModifyTableInterface*)
+VAR
+  TableInterface__sinit: BOOLEAN;
+PROCEDURE TableInterface__clinit*();
+BEGIN
+    IF TableInterface__sinit THEN RETURN END;
+    TableInterface__sinit := TRUE;
+END TableInterface__clinit;
+

@@ -1,0 +1,94 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.compound*)
+
+(*jclass CompoundAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface*)
+TYPE
+  CompoundAnimationInterfaceFactory* = POINTER TO CompoundAnimationInterfaceFactoryDesc;
+  CompoundAnimationInterfaceFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_basicAnimationInterfaceFactoryInterfaceArrayP*: JObjArray;
+    f_animationBehaviorFactory*: Object;
+  END;
+VAR
+  CompoundAnimationInterfaceFactory__sinit: BOOLEAN;
+PROCEDURE CompoundAnimationInterfaceFactory__clinit*();
+BEGIN
+    IF CompoundAnimationInterfaceFactory__sinit THEN RETURN END;
+    CompoundAnimationInterfaceFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CompoundAnimationInterfaceFactory__clinit;
+PROCEDURE CompoundAnimationInterfaceFactory__initFields*(this: CompoundAnimationInterfaceFactory);
+BEGIN
+END CompoundAnimationInterfaceFactory__initFields;
+PROCEDURE CompoundAnimationInterfaceFactory__init_2__pAOO*(this: CompoundAnimationInterfaceFactory; l_basicAnimationInterfaceFactoryInterfaceArray: JObjArray; l_animationBehaviorFactory: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CompoundAnimationInterfaceFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_basicAnimationInterfaceFactoryInterfaceArrayP := l_basicAnimationInterfaceFactoryInterfaceArray;
+        this.f_animationBehaviorFactory := l_animationBehaviorFactory;
+END CompoundAnimationInterfaceFactory__init_2__pAOO;
+PROCEDURE CompoundAnimationInterfaceFactory__new_2__pAOO*(l_basicAnimationInterfaceFactoryInterfaceArray: JObjArray; l_animationBehaviorFactory: Object): Object;
+  VAR this: CompoundAnimationInterfaceFactory;
+BEGIN
+    CompoundAnimationInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CompoundAnimationInterfaceFactory__init_2__pAOO(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CompoundAnimationInterfaceFactory__new_2__pAOO;
+PROCEDURE (VAR this: CompoundAnimationInterfaceFactoryDesc) m_getInstance_1__pI_rO*(l_instanceId: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_animationInterfaceArray: JObjArray;
+    l_index: INTEGER;
+BEGIN
+        l_size := jr_alen(this.f_basicAnimationInterfaceFactoryInterfaceArrayP);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_animationInterfaceArray := CompoundAnimationInterfaceFactory__u_createArray_1__hI(this.jself, l_size);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_animationInterfaceArray.a[l_index] := jm_getInstance_1__hI(this.f_basicAnimationInterfaceFactoryInterfaceArrayP.a[l_index], l_instanceId);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CompoundAnimationInterfaceFactory__u_createAnimation_1__hAO(this.jself, l_animationInterfaceArray);
+    RETURN NIL;
+END m_getInstance_1__pI_rO;
+PROCEDURE (VAR this: CompoundAnimationInterfaceFactoryDesc) m_createArray_1__pI_rAO*(l_size: INTEGER): JObjArray, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_EMPTY_ARRAY__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h());
+    RETURN NIL;
+END m_createArray_1__pI_rAO;
+PROCEDURE (VAR this: CompoundAnimationInterfaceFactoryDesc) m_createAnimation_1__pAO_rO*(l_animationInterfaceArray: JObjArray): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0);
+    RETURN NIL;
+END m_createAnimation_1__pAO_rO;
+PROCEDURE (VAR this: CompoundAnimationInterfaceFactoryDesc) m_getBasicAnimationInterfaceFactoryInterfaceArray_0__p_rAO*(): JObjArray, EXTENSIBLE;
+BEGIN
+        RETURN this.f_basicAnimationInterfaceFactoryInterfaceArrayP;
+    RETURN NIL;
+END m_getBasicAnimationInterfaceFactoryInterfaceArray_0__p_rAO;
+PROCEDURE (VAR this: CompoundAnimationInterfaceFactoryDesc) m_setInitialScale_1__pO_rV*(l_scaleProperties: Object), EXTENSIBLE;
+  VAR
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_size := jr_alen(this.f_basicAnimationInterfaceFactoryInterfaceArrayP);
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN END;
+            jm_setInitialScale_1__hO(this.f_basicAnimationInterfaceFactoryInterfaceArrayP.a[l_index], l_scaleProperties);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_setInitialScale_1__pO_rV;
+

@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass UpdateOrderHelperFactory extends Object implements TagHelperFactoryInterface*)
+TYPE
+  UpdateOrderHelperFactory* = POINTER TO UpdateOrderHelperFactoryDesc;
+  UpdateOrderHelperFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  UpdateOrderHelperFactory__sinit: BOOLEAN;
+  UpdateOrderHelperFactory__sv_CLASSNAME*: Object;
+  UpdateOrderHelperFactory__sv_FACTORYNAME*: Object;
+PROCEDURE UpdateOrderHelperFactory__sget_CLASSNAME*(): Object; BEGIN UpdateOrderHelperFactory__clinit(); RETURN UpdateOrderHelperFactory__sv_CLASSNAME END UpdateOrderHelperFactory__sget_CLASSNAME;
+PROCEDURE UpdateOrderHelperFactory__sset_CLASSNAME*(v: Object): Object; BEGIN UpdateOrderHelperFactory__clinit(); UpdateOrderHelperFactory__sv_CLASSNAME := v; RETURN v END UpdateOrderHelperFactory__sset_CLASSNAME;
+PROCEDURE UpdateOrderHelperFactory__sget_FACTORYNAME*(): Object; BEGIN UpdateOrderHelperFactory__clinit(); RETURN UpdateOrderHelperFactory__sv_FACTORYNAME END UpdateOrderHelperFactory__sget_FACTORYNAME;
+PROCEDURE UpdateOrderHelperFactory__sset_FACTORYNAME*(v: Object): Object; BEGIN UpdateOrderHelperFactory__clinit(); UpdateOrderHelperFactory__sv_FACTORYNAME := v; RETURN v END UpdateOrderHelperFactory__sset_FACTORYNAME;
+PROCEDURE UpdateOrderHelperFactory__clinit*();
+BEGIN
+    IF UpdateOrderHelperFactory__sinit THEN RETURN END;
+    UpdateOrderHelperFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    UpdateOrderHelperFactory__sv_CLASSNAME := jr_str("admin.taghelpers.UpdateOrderHelper");
+    IF jr_exc # NIL THEN RETURN END;
+    UpdateOrderHelperFactory__sv_FACTORYNAME := jr_str("UpdateOrderHelperFactory");
+    IF jr_exc # NIL THEN RETURN END;
+END UpdateOrderHelperFactory__clinit;
+PROCEDURE UpdateOrderHelperFactory__initFields*(this: UpdateOrderHelperFactory);
+BEGIN
+END UpdateOrderHelperFactory__initFields;
+PROCEDURE UpdateOrderHelperFactory__init_0__p*(this: UpdateOrderHelperFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UpdateOrderHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END UpdateOrderHelperFactory__init_0__p;
+PROCEDURE UpdateOrderHelperFactory__new_0__p*(): Object;
+  VAR this: UpdateOrderHelperFactory;
+BEGIN
+    UpdateOrderHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UpdateOrderHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UpdateOrderHelperFactory__new_0__p;
+PROCEDURE (VAR this: UpdateOrderHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN HelperFactory__s_getInstance_4__hTTOO(UpdateOrderHelperFactory__uget_FACTORYNAME(this.jself), UpdateOrderHelperFactory__uget_CLASSNAME(this.jself), l_hashMap, l_pageContext);
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

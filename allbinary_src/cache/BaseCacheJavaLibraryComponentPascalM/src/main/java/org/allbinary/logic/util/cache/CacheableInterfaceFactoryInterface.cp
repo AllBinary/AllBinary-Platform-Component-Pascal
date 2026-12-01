@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jinterface CacheableInterfaceFactoryInterface*)
+(*jabstract CacheableInterfaceFactoryInterface m_getInstance_1__pO_rO*)
+VAR
+  CacheableInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE CacheableInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF CacheableInterfaceFactoryInterface__sinit THEN RETURN END;
+    CacheableInterfaceFactoryInterface__sinit := TRUE;
+END CacheableInterfaceFactoryInterface__clinit;
+

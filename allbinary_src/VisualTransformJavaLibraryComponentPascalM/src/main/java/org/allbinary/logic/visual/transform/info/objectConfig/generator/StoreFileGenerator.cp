@@ -1,0 +1,163 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator*)
+
+(*jclass StoreFileGenerator extends TransformInfoObjectConfigGenerator*)
+TYPE
+  StoreFileGenerator* = POINTER TO StoreFileGeneratorDesc;
+  StoreFileGeneratorDesc* = EXTENSIBLE RECORD (TransformInfoObjectConfigGeneratorDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_output*: Object;
+    f_fileAbPath*: Object;
+    f_file*: Object;
+  END;
+VAR
+  StoreFileGenerator__sinit: BOOLEAN;
+PROCEDURE StoreFileGenerator__clinit*();
+BEGIN
+    IF StoreFileGenerator__sinit THEN RETURN END;
+    StoreFileGenerator__sinit := TRUE;
+    TransformInfoObjectConfigGenerator__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFileGenerator__clinit;
+PROCEDURE StoreFileGenerator__initFields*(this: StoreFileGenerator);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFileGenerator__initFields;
+PROCEDURE StoreFileGenerator__init_1__pO*(this: StoreFileGenerator; l_transformInfoInterface: Object);
+  VAR
+    l_httpTransformInfoInterface: Object;
+    l_weblisketSession: Object;
+    l_stringBuffer: Object;
+    l_abPath: Object;
+    l_fileName: Object;
+    l_stringValidationUtil: Object;
+    l_transformInfoHttpStoreInterface: Object;
+    l_outputMappingHashMap: Object;
+    l_replace: Object;
+    l_tempOutput: Object;
+BEGIN
+    TransformInfoObjectConfigGenerator__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StoreFileGenerator__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_httpTransformInfoInterface := jcast_TransformInfoHttpInterface(l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        l_weblisketSession := WeblisketSession__new_2__hOO(jm_getPropertiesHashMap_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface), jm_getPageContext_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, URLGLOBALS__s_getWebappPath_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getStoreName_0__h__cWeblisketSession(l_weblisketSession));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        l_abPath := AbPath__new_2__hTT(jm_toString_0__h__cStringMaker(l_stringBuffer), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        l_fileName := jcast_String(jm_get_1__hT__cHashMap(jm_getPropertiesHashMap_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface), jgetf_FILE__cInputOutputTypeData(InputOutputTypeData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isEmpty_1__hT__cStringValidationUtil(l_stringValidationUtil, l_fileName) THEN
+            l_transformInfoHttpStoreInterface := jcast_TransformInfoHttpStoreInterface(l_transformInfoInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_fileName := jm_substring_1__hI__cString(jm_getName_0__h__cTransformInfoInterface(l_transformInfoInterface), (jm_length_0__h__cString(jm_getStoreName_0__h__cTransformInfoHttpStoreInterface(l_transformInfoHttpStoreInterface)) + 1));
+            IF jr_exc # NIL THEN RETURN END;
+            l_outputMappingHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_2__hTT__cHashMap(l_outputMappingHashMap, jgetf_PREVIEW__cTransformInfosData(TransformInfosData__s_getInstance_0__h()), jr_str("Preview"));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_2__hTT__cHashMap(l_outputMappingHashMap, jgetf_SMALL_PREVIEW__cTransformInfosData(TransformInfosData__s_getInstance_0__h()), jr_str("SmallPreview"));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_2__hTT__cHashMap(l_outputMappingHashMap, jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_replace := Replace__new_1__hO(l_outputMappingHashMap);
+            IF jr_exc # NIL THEN RETURN END;
+            l_fileName := jm_all_1__hT__cReplace(l_replace, l_fileName);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isEmpty_1__hT__cStringValidationUtil(l_stringValidationUtil, l_fileName) THEN
+            jr_throw(Exception__new_1__hT(jr_str("TransformInfoObjectConfigGenerator FileName Not Specified")));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_tempOutput := jcast_String(jm_get_1__hT__cHashMap(jm_getPropertiesHashMap_0__h__cTransformInfoHttpInterface(l_httpTransformInfoInterface), jgetf_NAME__cInputOutputTypeData(InputOutputTypeData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isEmpty_1__hT__cStringValidationUtil(l_stringValidationUtil, l_tempOutput) THEN
+            l_tempOutput := jgetf_DEFAULT__cInputOutputTypeData(InputOutputTypeData__s_getInstance_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_output := l_tempOutput;
+        IF jm_isEmpty_1__hT__cStringValidationUtil(l_stringValidationUtil, this.f_output) THEN
+            jr_throw(Exception__new_1__hT(jr_str("TransformInfoObjectConfigGenerator Output=extension Not Specified")));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, l_fileName);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_EXTENSION_SEP__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_output);
+        IF jr_exc # NIL THEN RETURN END;
+        l_abPath := AbPath__new_2__hTT(jm_toString_0__h__cAbPath(l_abPath), jm_toString_0__h__cStringMaker(l_stringBuffer));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_fileAbPath := l_abPath;
+        this.f_file := AbFile__s_createAbFileFromAbPath_1__hO(this.f_fileAbPath);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("File: "), jm_toString_0__h__cAbPath(this.f_fileAbPath)), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END StoreFileGenerator__init_1__pO;
+PROCEDURE StoreFileGenerator__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: StoreFileGenerator;
+BEGIN
+    StoreFileGenerator__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreFileGenerator__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreFileGenerator__new_1__pO;
+PROCEDURE (VAR this: StoreFileGeneratorDesc) m_process_1__pT_rT*(l_input: Object): Object, EXTENSIBLE;
+  VAR
+    l_inputStream: Object;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Processing"), this.jself, jgetf_PROCESS__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (~jm_exists_0__h__cAbFile(this.f_file)) THEN
+            jm_createNewFile_0__h__cAbFile(this.f_file);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_exists_0__h__cAbFile(this.f_file) THEN
+            l_inputStream := ByteArrayInputStream__new_1__hAB(jm_getBytes_0__h__cString(l_input));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_write_2__hOO__cFileUtil(FileUtil__s_getInstance_0__h(), l_inputStream, this.f_file);
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            jr_throw(Exception__new_1__hT(jr_concat(jr_str("Could Not Create: "), jm_toString_0__h__cAbPath(this.f_fileAbPath))));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Processed"), this.jself, jgetf_PROCESS__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+    RETURN NIL;
+END m_process_1__pT_rT;
+

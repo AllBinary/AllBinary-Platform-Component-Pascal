@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.health*)
+
+(*jinterface HealthVisitorInterface*)
+(*jabstract HealthVisitorInterface m_visit_1__pO_rV*)
+VAR
+  HealthVisitorInterface__sinit: BOOLEAN;
+PROCEDURE HealthVisitorInterface__clinit*();
+BEGIN
+    IF HealthVisitorInterface__sinit THEN RETURN END;
+    HealthVisitorInterface__sinit := TRUE;
+END HealthVisitorInterface__clinit;
+

@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.audio*)
+
+(*jinterface TimeBaseInterface*)
+(*jabstract TimeBaseInterface m_getTimeBase_0__p_rO*)
+(*jabstract TimeBaseInterface m_setTimeBase_1__pO_rV*)
+VAR
+  TimeBaseInterface__sinit: BOOLEAN;
+PROCEDURE TimeBaseInterface__clinit*();
+BEGIN
+    IF TimeBaseInterface__sinit THEN RETURN END;
+    TimeBaseInterface__sinit := TRUE;
+END TimeBaseInterface__clinit;
+

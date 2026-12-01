@@ -1,0 +1,20 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.configuration.server*)
+
+(*jinterface EmailServerConfigurationInterface*)
+(*jabstract EmailServerConfigurationInterface m_setSmtpServer_1__pT_rV*)
+(*jabstract EmailServerConfigurationInterface m_getSmtpServer_0__p_rT*)
+(*jabstract EmailServerConfigurationInterface m_getAccountName_0__p_rT*)
+(*jabstract EmailServerConfigurationInterface m_setAccountName_1__pT_rV*)
+(*jabstract EmailServerConfigurationInterface m_getPassword_0__p_rT*)
+(*jabstract EmailServerConfigurationInterface m_setPassword_1__pT_rV*)
+(*jabstract EmailServerConfigurationInterface m_log_0__p_rV*)
+(*jabstract EmailServerConfigurationInterface m_toString_0__p_rT*)
+VAR
+  EmailServerConfigurationInterface__sinit: BOOLEAN;
+PROCEDURE EmailServerConfigurationInterface__clinit*();
+BEGIN
+    IF EmailServerConfigurationInterface__sinit THEN RETURN END;
+    EmailServerConfigurationInterface__sinit := TRUE;
+END EmailServerConfigurationInterface__clinit;
+

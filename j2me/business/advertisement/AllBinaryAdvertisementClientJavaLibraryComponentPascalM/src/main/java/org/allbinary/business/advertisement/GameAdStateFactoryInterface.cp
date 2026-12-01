@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.advertisement*)
+
+(*jinterface GameAdStateFactoryInterface*)
+(*jabstract GameAdStateFactoryInterface m_getInstanceForApp_1__pO_rO*)
+VAR
+  GameAdStateFactoryInterface__sinit: BOOLEAN;
+PROCEDURE GameAdStateFactoryInterface__clinit*();
+BEGIN
+    IF GameAdStateFactoryInterface__sinit THEN RETURN END;
+    GameAdStateFactoryInterface__sinit := TRUE;
+END GameAdStateFactoryInterface__clinit;
+

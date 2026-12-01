@@ -1,0 +1,211 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.data*)
+
+(*jclass TransformHttpRequestDocument extends Object implements TransformDocumentInterface*)
+TYPE
+  TransformHttpRequestDocument* = POINTER TO TransformHttpRequestDocumentDesc;
+  TransformHttpRequestDocumentDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_baseNode*: Object;
+    f_document*: Object;
+  END;
+VAR
+  TransformHttpRequestDocument__sinit: BOOLEAN;
+  TransformHttpRequestDocument__sv_language*: Object;
+  TransformHttpRequestDocument__sv_local*: Object;
+PROCEDURE TransformHttpRequestDocument__sget_language*(): Object; BEGIN TransformHttpRequestDocument__clinit(); RETURN TransformHttpRequestDocument__sv_language END TransformHttpRequestDocument__sget_language;
+PROCEDURE TransformHttpRequestDocument__sset_language*(v: Object): Object; BEGIN TransformHttpRequestDocument__clinit(); TransformHttpRequestDocument__sv_language := v; RETURN v END TransformHttpRequestDocument__sset_language;
+PROCEDURE TransformHttpRequestDocument__sget_local*(): Object; BEGIN TransformHttpRequestDocument__clinit(); RETURN TransformHttpRequestDocument__sv_local END TransformHttpRequestDocument__sget_local;
+PROCEDURE TransformHttpRequestDocument__sset_local*(v: Object): Object; BEGIN TransformHttpRequestDocument__clinit(); TransformHttpRequestDocument__sv_local := v; RETURN v END TransformHttpRequestDocument__sset_local;
+PROCEDURE TransformHttpRequestDocument__clinit*();
+BEGIN
+    IF TransformHttpRequestDocument__sinit THEN RETURN END;
+    TransformHttpRequestDocument__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformHttpRequestDocument__sv_language := jr_str("en");
+    IF jr_exc # NIL THEN RETURN END;
+    TransformHttpRequestDocument__sv_local := jr_str("US");
+    IF jr_exc # NIL THEN RETURN END;
+END TransformHttpRequestDocument__clinit;
+PROCEDURE TransformHttpRequestDocument__initFields*(this: TransformHttpRequestDocument);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformHttpRequestDocument__initFields;
+PROCEDURE TransformHttpRequestDocument__init_2__pOO*(this: TransformHttpRequestDocument; l_pageContext: Object; l_weblisketSession: Object);
+  VAR
+    l_contentType: Object;
+    l_contentTypeNode: Object;
+    l_languageTypeNode: Object;
+    l_localTypeNode: Object;
+    l_e: Object;
+    jres_N72752: Object;
+    jexc_N72752: Object;
+    jtbrk_N72752: BOOLEAN;
+    jtcont_N72752: BOOLEAN;
+  PROCEDURE jtry_N72752();
+  BEGIN
+            l_contentType := jm_get_1__hO__cAcceptableResponseGenerator(AcceptableResponseGenerator__s_getInstance_0__h(), jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(l_pageContext)));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_document := DomDocumentHelper__s_create_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_contentTypeNode := jm_createElement_1__hT__cDocument(this.f_document, l_contentType);
+            IF jr_exc # NIL THEN RETURN END;
+            l_languageTypeNode := jm_createElement_1__hT__cDocument(this.f_document, TransformHttpRequestDocument__uget_language(this));
+            IF jr_exc # NIL THEN RETURN END;
+            l_localTypeNode := jm_createElement_1__hT__cDocument(this.f_document, TransformHttpRequestDocument__uget_local(this));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_baseNode := l_localTypeNode;
+            jm_appendChild_1__hO__cNode(l_languageTypeNode, l_localTypeNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_contentTypeNode, l_languageTypeNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cDocument(this.f_document, l_contentTypeNode);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hOOT__cLogUtil(this.f_logUtil, TransformHttpRequestDocument__u_log_0__h(this), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N72752;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformHttpRequestDocument__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N72752 := FALSE; jtcont_N72752 := FALSE;
+        jtry_N72752(); jres_N72752 := jr_takeExc();
+        IF jres_N72752 # NIL THEN
+            jexc_N72752 := jr_excObj(jres_N72752);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N72752) THEN
+                l_e := jexc_N72752;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N72752);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END TransformHttpRequestDocument__init_2__pOO;
+PROCEDURE TransformHttpRequestDocument__new_2__pOO*(l_pageContext: Object; l_weblisketSession: Object): Object;
+  VAR this: TransformHttpRequestDocument;
+BEGIN
+    TransformHttpRequestDocument__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformHttpRequestDocument__init_2__pOO(this, l_pageContext, l_weblisketSession);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformHttpRequestDocument__new_2__pOO;
+PROCEDURE TransformHttpRequestDocument__init_1__pO*(this: TransformHttpRequestDocument; l_searchRequest: Object);
+  VAR
+    l_contentType: Object;
+    l_contentTypeNode: Object;
+    l_languageTypeNode: Object;
+    l_localTypeNode: Object;
+    l_e: Object;
+    jres_N73547: Object;
+    jexc_N73547: Object;
+    jtbrk_N73547: BOOLEAN;
+    jtcont_N73547: BOOLEAN;
+  PROCEDURE jtry_N73547();
+  BEGIN
+            l_contentType := jm_getContentType_0__h__cSearchRequest(l_searchRequest);
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_document := DomDocumentHelper__s_create_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_contentTypeNode := jm_createElement_1__hT__cDocument(this.f_document, l_contentType);
+            IF jr_exc # NIL THEN RETURN END;
+            l_languageTypeNode := jm_createElement_1__hT__cDocument(this.f_document, TransformHttpRequestDocument__uget_language(this));
+            IF jr_exc # NIL THEN RETURN END;
+            l_localTypeNode := jm_createElement_1__hT__cDocument(this.f_document, TransformHttpRequestDocument__uget_local(this));
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_baseNode := l_localTypeNode;
+            jm_appendChild_1__hO__cNode(l_languageTypeNode, l_localTypeNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cNode(l_contentTypeNode, l_languageTypeNode);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_appendChild_1__hO__cDocument(this.f_document, l_contentTypeNode);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N73547;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformHttpRequestDocument__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N73547 := FALSE; jtcont_N73547 := FALSE;
+        jtry_N73547(); jres_N73547 := jr_takeExc();
+        IF jres_N73547 # NIL THEN
+            jexc_N73547 := jr_excObj(jres_N73547);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N73547) THEN
+                l_e := jexc_N73547;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N73547);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END TransformHttpRequestDocument__init_1__pO;
+PROCEDURE TransformHttpRequestDocument__new_1__pO*(l_searchRequest: Object): Object;
+  VAR this: TransformHttpRequestDocument;
+BEGIN
+    TransformHttpRequestDocument__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformHttpRequestDocument__init_1__pO(this, l_searchRequest);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformHttpRequestDocument__new_1__pO;
+PROCEDURE (VAR this: TransformHttpRequestDocumentDesc) m_getBaseNode_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_baseNode;
+    RETURN NIL;
+END m_getBaseNode_0__p_rO;
+PROCEDURE (VAR this: TransformHttpRequestDocumentDesc) m_getDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_document;
+    RETURN NIL;
+END m_getDoc_0__p_rO;
+PROCEDURE (VAR this: TransformHttpRequestDocumentDesc) m_log_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (this.f_baseNode # NIL) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("BaseNode: "));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_append_1__hU__cStringMaker(l_stringBuffer, jm_getNodeName_0__h__cNode(this.f_baseNode));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        ELSE
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Log-Error: BaseNode is Null"));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_strx("\nDocument: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, XmlDocumentHelper__s_toString_1__hO(this.f_document));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_log_0__p_rT;
+

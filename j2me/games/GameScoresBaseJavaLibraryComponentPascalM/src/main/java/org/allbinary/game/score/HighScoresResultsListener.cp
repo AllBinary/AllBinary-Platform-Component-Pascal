@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score*)
+
+(*jinterface HighScoresResultsListener*)
+(*jabstract HighScoresResultsListener m_setHighScoresArray_1__pAO_rV*)
+VAR
+  HighScoresResultsListener__sinit: BOOLEAN;
+PROCEDURE HighScoresResultsListener__clinit*();
+BEGIN
+    IF HighScoresResultsListener__sinit THEN RETURN END;
+    HighScoresResultsListener__sinit := TRUE;
+END HighScoresResultsListener__clinit;
+

@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.licensing*)
+
+(*jclass LockableFeature extends Object*)
+TYPE
+  LockableFeature* = POINTER TO LockableFeatureDesc;
+  LockableFeatureDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_name*: Object;
+  END;
+VAR
+  LockableFeature__sinit: BOOLEAN;
+PROCEDURE LockableFeature__clinit*();
+BEGIN
+    IF LockableFeature__sinit THEN RETURN END;
+    LockableFeature__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END LockableFeature__clinit;
+PROCEDURE LockableFeature__initFields*(this: LockableFeature);
+BEGIN
+END LockableFeature__initFields;
+PROCEDURE LockableFeature__init_1__pT*(this: LockableFeature; l_name: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LockableFeature__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_name := l_name;
+END LockableFeature__init_1__pT;
+PROCEDURE LockableFeature__new_1__pT*(l_name: Object): Object;
+  VAR this: LockableFeature;
+BEGIN
+    LockableFeature__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LockableFeature__init_1__pT(this, l_name);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LockableFeature__new_1__pT;
+PROCEDURE (VAR this: LockableFeatureDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+

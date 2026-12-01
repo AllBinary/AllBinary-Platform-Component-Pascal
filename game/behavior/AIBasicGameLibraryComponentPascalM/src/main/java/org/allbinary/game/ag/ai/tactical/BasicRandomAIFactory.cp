@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai.tactical*)
+
+(*jclass BasicRandomAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface*)
+TYPE
+  BasicRandomAIFactory* = POINTER TO BasicRandomAIFactoryDesc;
+  BasicRandomAIFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  BasicRandomAIFactory__sinit: BOOLEAN;
+PROCEDURE BasicRandomAIFactory__clinit*();
+BEGIN
+    IF BasicRandomAIFactory__sinit THEN RETURN END;
+    BasicRandomAIFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicRandomAIFactory__clinit;
+PROCEDURE BasicRandomAIFactory__initFields*(this: BasicRandomAIFactory);
+BEGIN
+END BasicRandomAIFactory__initFields;
+PROCEDURE BasicRandomAIFactory__init_0__p*(this: BasicRandomAIFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicRandomAIFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicRandomAIFactory__init_0__p;
+PROCEDURE BasicRandomAIFactory__new_0__p*(): Object;
+  VAR this: BasicRandomAIFactory;
+BEGIN
+    BasicRandomAIFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicRandomAIFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicRandomAIFactory__new_0__p;
+PROCEDURE (VAR this: BasicRandomAIFactoryDesc) m_getInstance_3__pOOO_rO*(l_hashtable: Object; l_ownerLayerInterface: Object; l_gameInput: Object): Object, EXTENSIBLE;
+  VAR
+    l_visitor: Object;
+    l_inputProbability: Object;
+BEGIN
+        l_visitor := jcast_Visitor(jm_get_1__hO__cABHashtable(l_hashtable, BasicAI__sget_AI_VISITOR()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_visitor = NIL) THEN
+            jr_throw(Exception__new_1__hT(jr_str("No Visitor Provided")));
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_inputProbability := jcast_InputProbability(jm_get_1__hO__cABHashtable(l_hashtable, InputProbability__sget_INPUT_PROBABILITY()));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN BasicRandomAI__new_4__hOOOO(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor);
+    RETURN NIL;
+END m_getInstance_3__pOOO_rO;
+

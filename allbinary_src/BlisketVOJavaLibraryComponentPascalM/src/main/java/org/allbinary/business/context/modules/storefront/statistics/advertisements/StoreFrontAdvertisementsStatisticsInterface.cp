@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefront.statistics.advertisements*)
+
+(*jinterface StoreFrontAdvertisementsStatisticsInterface extends TableMappingInterface*)
+VAR
+  StoreFrontAdvertisementsStatisticsInterface__sinit: BOOLEAN;
+PROCEDURE StoreFrontAdvertisementsStatisticsInterface__clinit*();
+BEGIN
+    IF StoreFrontAdvertisementsStatisticsInterface__sinit THEN RETURN END;
+    StoreFrontAdvertisementsStatisticsInterface__sinit := TRUE;
+END StoreFrontAdvertisementsStatisticsInterface__clinit;
+

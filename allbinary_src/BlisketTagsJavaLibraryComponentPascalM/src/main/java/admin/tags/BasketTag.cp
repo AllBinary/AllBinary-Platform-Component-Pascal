@@ -1,0 +1,323 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.tags*)
+
+(*jclass BasketTag extends CustomTagSupport*)
+TYPE
+  BasketTag* = POINTER TO BasketTagDesc;
+  BasketTagDesc* = EXTENSIBLE RECORD (CustomTagSupportDesc)
+    f_logUtil*: Object;
+    f_command*: Object;
+    f_storeName*: Object;
+    f_propertiesHashMap*: Object;
+  END;
+VAR
+  BasketTag__sinit: BOOLEAN;
+PROCEDURE BasketTag__clinit*();
+BEGIN
+    IF BasketTag__sinit THEN RETURN END;
+    BasketTag__sinit := TRUE;
+    CustomTagSupport__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasketTag__clinit;
+PROCEDURE BasketTag__initFields*(this: BasketTag);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasketTag__initFields;
+PROCEDURE BasketTag__init_0__p*(this: BasketTag);
+BEGIN
+    CustomTagSupport__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasketTag__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasketTag__init_0__p;
+PROCEDURE BasketTag__new_0__p*(): Object;
+  VAR this: BasketTag;
+BEGIN
+    BasketTag__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasketTag__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasketTag__new_0__p;
+PROCEDURE (VAR this: BasketTagDesc) m_setCommand_1__pT_rV*(l_command: Object), EXTENSIBLE;
+BEGIN
+        this.f_command := l_command;
+END m_setCommand_1__pT_rV;
+PROCEDURE (VAR this: BasketTagDesc) m_setStoreName_1__pT_rV*(l_value: Object), EXTENSIBLE;
+BEGIN
+        this.f_storeName := l_value;
+END m_setStoreName_1__pT_rV;
+PROCEDURE (VAR this: BasketTagDesc) m_isBasketEmpty_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_anyType: Object;
+    l_method: Object;
+    l_emptyBoolean: Object;
+    l_e: Object;
+    jres_N72613: Object;
+    jexc_N72613: Object;
+    jtbrk_N72613: BOOLEAN;
+    jtcont_N72613: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: BOOLEAN;
+  PROCEDURE jtry_N72613();
+  BEGIN
+            l_anyType := jm_getInstance_2__hOU__cBasketHelperFactory(BasketHelperFactory__new_0__h(), this.f_propertiesHashMap, this.f_pageContext);
+            IF jr_exc # NIL THEN RETURN END;
+            l_method := jm_getMethod_2__hTN__cClass(jr_classOf(l_anyType), jr_str("isBasketEmpty"), NIL);
+            IF jr_exc # NIL THEN RETURN END;
+            l_emptyBoolean := jcast_Boolean(jm_invoke_2__hON__cMethod(l_method, l_anyType, NIL));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
+  END jtry_N72613;
+BEGIN
+        jtbrk_N72613 := FALSE; jtcont_N72613 := FALSE;
+        jtry_N72613(); jres_N72613 := jr_takeExc();
+        IF jres_N72613 # NIL THEN
+            jexc_N72613 := jr_excObj(jres_N72613);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jisa_LicensingException(jexc_N72613) THEN
+                l_e := jexc_N72613;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            ELSIF jisa_Exception(jexc_N72613) THEN
+                l_e := jexc_N72613;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isBasketEmpty()"), l_e);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            RETURN TRUE;
+            ELSE
+                jr_throw(jres_N72613);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN FALSE;
+END m_isBasketEmpty_0__p_rZ;
+PROCEDURE (VAR this: BasketTagDesc) m_addItemToBasket_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_anyType: Object;
+    l_method: Object;
+    l_emptyBoolean: Object;
+    l_e: Object;
+    l_error: Object;
+    jres_N73084: Object;
+    jexc_N73084: Object;
+    jtbrk_N73084: BOOLEAN;
+    jtcont_N73084: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: BOOLEAN;
+  PROCEDURE jtry_N73084();
+  BEGIN
+            l_anyType := jm_getInstance_2__hOU__cBasketRequestHelperFactory(BasketRequestHelperFactory__new_0__h(), this.f_propertiesHashMap, this.f_pageContext);
+            IF jr_exc # NIL THEN RETURN END;
+            l_method := jm_getMethod_2__hTN__cClass(jr_classOf(l_anyType), jr_str("addItemToBasket"), NIL);
+            IF jr_exc # NIL THEN RETURN END;
+            l_emptyBoolean := jcast_Boolean(jm_invoke_2__hON__cMethod(l_method, l_anyType, NIL));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
+  END jtry_N73084;
+BEGIN
+        jtbrk_N73084 := FALSE; jtcont_N73084 := FALSE;
+        jtry_N73084(); jres_N73084 := jr_takeExc();
+        IF jres_N73084 # NIL THEN
+            jexc_N73084 := jr_excObj(jres_N73084);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jisa_LicensingException(jexc_N73084) THEN
+                l_e := jexc_N73084;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            ELSIF jisa_Exception(jexc_N73084) THEN
+                l_e := jexc_N73084;
+            l_error := jr_str("Failed to add item from Basket");
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("addItemToBasket()"), l_e);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N73084);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN FALSE;
+END m_addItemToBasket_0__p_rZ;
+PROCEDURE (VAR this: BasketTagDesc) m_removeItemFromBasket_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_anyType: Object;
+    l_method: Object;
+    l_emptyBoolean: Object;
+    l_e: Object;
+    l_error: Object;
+    jres_N73586: Object;
+    jexc_N73586: Object;
+    jtbrk_N73586: BOOLEAN;
+    jtcont_N73586: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: BOOLEAN;
+  PROCEDURE jtry_N73586();
+  BEGIN
+            l_anyType := jm_getInstance_2__hOU__cBasketRequestHelperFactory(BasketRequestHelperFactory__new_0__h(), this.f_propertiesHashMap, this.f_pageContext);
+            IF jr_exc # NIL THEN RETURN END;
+            l_method := jm_getMethod_2__hTN__cClass(jr_classOf(l_anyType), jr_str("removeItemFromBasket"), NIL);
+            IF jr_exc # NIL THEN RETURN END;
+            l_emptyBoolean := jcast_Boolean(jm_invoke_2__hON__cMethod(l_method, l_anyType, NIL));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
+  END jtry_N73586;
+BEGIN
+        jtbrk_N73586 := FALSE; jtcont_N73586 := FALSE;
+        jtry_N73586(); jres_N73586 := jr_takeExc();
+        IF jres_N73586 # NIL THEN
+            jexc_N73586 := jr_excObj(jres_N73586);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jisa_LicensingException(jexc_N73586) THEN
+                l_e := jexc_N73586;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            ELSIF jisa_Exception(jexc_N73586) THEN
+                l_e := jexc_N73586;
+            l_error := jr_str("Failed to remove item from Basket");
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("removeItemFromBasket()"), l_e);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N73586);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN FALSE;
+END m_removeItemFromBasket_0__p_rZ;
+PROCEDURE (VAR this: BasketTagDesc) m_adjustBasket_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
+  VAR
+    l_anyType: Object;
+    l_method: Object;
+    l_emptyBoolean: Object;
+    l_e: Object;
+    l_error: Object;
+    jres_N74088: Object;
+    jexc_N74088: Object;
+    jtbrk_N74088: BOOLEAN;
+    jtcont_N74088: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: BOOLEAN;
+  PROCEDURE jtry_N74088();
+  BEGIN
+            l_anyType := jm_getInstance_2__hOU__cBasketRequestHelperFactory(BasketRequestHelperFactory__new_0__h(), this.f_propertiesHashMap, this.f_pageContext);
+            IF jr_exc # NIL THEN RETURN END;
+            l_method := jm_getMethod_2__hTN__cClass(jr_classOf(l_anyType), jr_str("adjustBasket"), NIL);
+            IF jr_exc # NIL THEN RETURN END;
+            l_emptyBoolean := jcast_Boolean(jm_invoke_2__hON__cMethod(l_method, l_anyType, NIL));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
+  END jtry_N74088;
+BEGIN
+        jtbrk_N74088 := FALSE; jtcont_N74088 := FALSE;
+        jtry_N74088(); jres_N74088 := jr_takeExc();
+        IF jres_N74088 # NIL THEN
+            jexc_N74088 := jr_excObj(jres_N74088);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jisa_LicensingException(jexc_N74088) THEN
+                l_e := jexc_N74088;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            ELSIF jisa_Exception(jexc_N74088) THEN
+                l_e := jexc_N74088;
+            l_error := jr_str("Failed to Adjust Basket");
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("adjustBasket()"), l_e);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N74088);
+                IF jr_exc # NIL THEN RETURN FALSE END;
+            END;
+            IF jr_exc # NIL THEN RETURN FALSE END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN FALSE;
+END m_adjustBasket_0__p_rZ;
+PROCEDURE (VAR this: BasketTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N74590: Object;
+    jexc_N74590: Object;
+    jtbrk_N74590: BOOLEAN;
+    jtcont_N74590: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: INTEGER;
+  PROCEDURE jtry_N74590();
+  BEGIN
+            IF (this.f_command # NIL) THEN
+                this.f_propertiesHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_put_2__hTT__cHashMap(this.f_propertiesHashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()), this.f_storeName);
+                IF jr_exc # NIL THEN RETURN END;
+                IF (jm_compareTo_1__hT__cString(this.f_command, BasketData__sget_INSERT()) = 0) THEN
+                    IF (~BasketTag__u_addItemToBasket_0__h(this.jself)) THEN
+                        jm_println_1__hT(jm_getOut_0__h(this.f_pageContext), jr_str("Item is not currently being sold.<p/>"));
+                        IF jr_exc # NIL THEN RETURN END;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(this.f_command, BasketData__sget_DELETE()) = 0) THEN
+                    BasketTag__u_removeItemFromBasket_0__h(this.jself);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(this.f_command, BasketData__sget_ADJUST()) = 0) THEN
+                    BasketTag__u_adjustBasket_0__h(this.jself);
+                    IF jr_exc # NIL THEN RETURN END;
+                ELSIF (jm_compareTo_1__hT__cString(this.f_command, BasketData__sget_ISEMPTY()) = 0) THEN
+                    IF BasketTag__u_isBasketEmpty_0__h(this.jself) THEN
+                        jretv := this.f_EVAL_BODY_INCLUDE; jret := TRUE; RETURN;
+                    ELSE
+                        jretv := BasketTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
+                    END;
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := BasketTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
+  END jtry_N74590;
+BEGIN
+        jtbrk_N74590 := FALSE; jtcont_N74590 := FALSE;
+        jtry_N74590(); jres_N74590 := jr_takeExc();
+        IF jres_N74590 # NIL THEN
+            jexc_N74590 := jr_excObj(jres_N74590);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            IF jisa_LicensingException(jexc_N74590) THEN
+                l_e := jexc_N74590;
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(this.f_pageContext, l_e);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN BasketTag__uget_SKIP_BODY(this.jself);
+            ELSIF jisa_Exception(jexc_N74590) THEN
+                l_e := jexc_N74590;
+            AbResponseHandler__s_sendJspTagRedirect_2__hUU(this.f_pageContext, l_e);
+            IF jr_exc # NIL THEN RETURN 0 END;
+            RETURN BasketTag__uget_SKIP_BODY(this.jself);
+            ELSE
+                jr_throw(jres_N74590);
+                IF jr_exc # NIL THEN RETURN 0 END;
+            END;
+            IF jr_exc # NIL THEN RETURN 0 END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN 0;
+END m_doStartTag_0__p_rI;
+

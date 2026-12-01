@@ -1,0 +1,61 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.bounds*)
+
+(*jclass RectangleLayerBounds extends LayerBounds*)
+TYPE
+  RectangleLayerBounds* = POINTER TO RectangleLayerBoundsDesc;
+  RectangleLayerBoundsDesc* = EXTENSIBLE RECORD (LayerBoundsDesc)
+  END;
+VAR
+  RectangleLayerBounds__sinit: BOOLEAN;
+PROCEDURE RectangleLayerBounds__clinit*();
+BEGIN
+    IF RectangleLayerBounds__sinit THEN RETURN END;
+    RectangleLayerBounds__sinit := TRUE;
+    LayerBounds__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END RectangleLayerBounds__clinit;
+PROCEDURE RectangleLayerBounds__initFields*(this: RectangleLayerBounds);
+BEGIN
+END RectangleLayerBounds__initFields;
+PROCEDURE RectangleLayerBounds__init_1__pO*(this: RectangleLayerBounds; l_rectangle: Object);
+BEGIN
+        LayerBounds__init_1__hO(this, l_rectangle);
+        IF jr_exc # NIL THEN RETURN END;
+        RectangleLayerBounds__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END RectangleLayerBounds__init_1__pO;
+PROCEDURE RectangleLayerBounds__new_1__pO*(l_rectangle: Object): Object;
+  VAR this: RectangleLayerBounds;
+BEGIN
+    RectangleLayerBounds__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RectangleLayerBounds__init_1__pO(this, l_rectangle);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RectangleLayerBounds__new_1__pO;
+PROCEDURE (VAR this: RectangleLayerBoundsDesc) m_visit_1__pO_rV*(l_boundsVisitorInterface: Object), EXTENSIBLE;
+BEGIN
+        IF (jm_getX_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface) > jm_getMaxX_0__h__cRectangle(this.f_rectangle)) THEN
+            jm_maxX_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getY_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface) > jm_getMaxY_0__h__cRectangle(this.f_rectangle)) THEN
+            jm_maxY_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getX_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface) < jm_getX_0__h__cGPoint(jm_getPoint_0__h__cRectangle(this.f_rectangle))) THEN
+            jm_minX_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (jm_getY_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface) < jm_getY_0__h__cGPoint(jm_getPoint_0__h__cRectangle(this.f_rectangle))) THEN
+            jm_minY_0__h__cBoundsVisitorInterface(l_boundsVisitorInterface);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_visit_1__pO_rV;
+

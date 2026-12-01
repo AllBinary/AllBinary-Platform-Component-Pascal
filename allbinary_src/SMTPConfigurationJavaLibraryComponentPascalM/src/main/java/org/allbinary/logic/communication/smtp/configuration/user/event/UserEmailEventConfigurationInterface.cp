@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.configuration.user.event*)
+
+(*jinterface UserEmailEventConfigurationInterface*)
+(*jabstract UserEmailEventConfigurationInterface m_getName_0__p_rT*)
+(*jabstract UserEmailEventConfigurationInterface m_setName_1__pT_rV*)
+(*jabstract UserEmailEventConfigurationInterface m_getEventListenerClassPath_0__p_rT*)
+(*jabstract UserEmailEventConfigurationInterface m_setEventListenerClassPath_1__pT_rV*)
+(*jabstract UserEmailEventConfigurationInterface m_log_0__p_rT*)
+VAR
+  UserEmailEventConfigurationInterface__sinit: BOOLEAN;
+PROCEDURE UserEmailEventConfigurationInterface__clinit*();
+BEGIN
+    IF UserEmailEventConfigurationInterface__sinit THEN RETURN END;
+    UserEmailEventConfigurationInterface__sinit := TRUE;
+END UserEmailEventConfigurationInterface__clinit;
+

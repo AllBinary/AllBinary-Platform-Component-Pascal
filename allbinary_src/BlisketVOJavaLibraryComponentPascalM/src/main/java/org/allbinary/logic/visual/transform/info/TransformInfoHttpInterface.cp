@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jinterface TransformInfoHttpInterface extends TransformInfoInterface*)
+(*jabstract TransformInfoHttpInterface m_getWeblisketSession_0__p_rO*)
+(*jabstract TransformInfoHttpInterface m_getPageContext_0__p_rO*)
+(*jabstract TransformInfoHttpInterface m_getPropertiesHashMap_0__p_rO*)
+VAR
+  TransformInfoHttpInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoHttpInterface__clinit*();
+BEGIN
+    IF TransformInfoHttpInterface__sinit THEN RETURN END;
+    TransformInfoHttpInterface__sinit := TRUE;
+END TransformInfoHttpInterface__clinit;
+

@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.device*)
+
+(*jinterface GraphicsInterface*)
+(*jabstract GraphicsInterface m_setFontDebug_2__pOO_rV*)
+VAR
+  GraphicsInterface__sinit: BOOLEAN;
+PROCEDURE GraphicsInterface__clinit*();
+BEGIN
+    IF GraphicsInterface__sinit THEN RETURN END;
+    GraphicsInterface__sinit := TRUE;
+END GraphicsInterface__clinit;
+

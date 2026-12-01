@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module*)
+
+(*jinterface InputAutomationWorkerInterface*)
+VAR
+  InputAutomationWorkerInterface__sinit: BOOLEAN;
+PROCEDURE InputAutomationWorkerInterface__clinit*();
+BEGIN
+    IF InputAutomationWorkerInterface__sinit THEN RETURN END;
+    InputAutomationWorkerInterface__sinit := TRUE;
+END InputAutomationWorkerInterface__clinit;
+

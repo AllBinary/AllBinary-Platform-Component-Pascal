@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form.item*)
+
+(*jinterface ItemArraySingletonFactoryInterface*)
+(*jabstract ItemArraySingletonFactoryInterface m_getItems_0__p_rAO*)
+VAR
+  ItemArraySingletonFactoryInterface__sinit: BOOLEAN;
+PROCEDURE ItemArraySingletonFactoryInterface__clinit*();
+BEGIN
+    IF ItemArraySingletonFactoryInterface__sinit THEN RETURN END;
+    ItemArraySingletonFactoryInterface__sinit := TRUE;
+END ItemArraySingletonFactoryInterface__clinit;
+

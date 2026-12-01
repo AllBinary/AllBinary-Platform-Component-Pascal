@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.money.payment.transaction*)
+
+(*jinterface TransactionEntityInterface extends BasicDataTableInterface*)
+(*jabstract TransactionEntityInterface m_remove_2__pTT_rV*)
+(*jabstract TransactionEntityInterface m_add_3__pTTO_rV*)
+VAR
+  TransactionEntityInterface__sinit: BOOLEAN;
+PROCEDURE TransactionEntityInterface__clinit*();
+BEGIN
+    IF TransactionEntityInterface__sinit THEN RETURN END;
+    TransactionEntityInterface__sinit := TRUE;
+END TransactionEntityInterface__clinit;
+

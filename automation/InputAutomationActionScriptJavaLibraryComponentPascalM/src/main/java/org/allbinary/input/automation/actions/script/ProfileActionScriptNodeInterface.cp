@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script*)
+
+(*jinterface ProfileActionScriptNodeInterface extends DomNodeInterface MutableTreeNode*)
+(*jabstract ProfileActionScriptNodeInterface m_addCondition_1__pO_rV*)
+(*jabstract ProfileActionScriptNodeInterface m_removeCondition_1__pO_rV*)
+VAR
+  ProfileActionScriptNodeInterface__sinit: BOOLEAN;
+PROCEDURE ProfileActionScriptNodeInterface__clinit*();
+BEGIN
+    IF ProfileActionScriptNodeInterface__sinit THEN RETURN END;
+    ProfileActionScriptNodeInterface__sinit := TRUE;
+END ProfileActionScriptNodeInterface__clinit;
+

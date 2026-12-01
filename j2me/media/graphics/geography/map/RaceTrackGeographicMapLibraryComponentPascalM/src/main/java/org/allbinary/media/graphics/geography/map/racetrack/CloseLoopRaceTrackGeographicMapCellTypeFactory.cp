@@ -1,0 +1,54 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jclass CloseLoopRaceTrackGeographicMapCellTypeFactory extends RaceTrackGeographicMapCellTypeFactory*)
+TYPE
+  CloseLoopRaceTrackGeographicMapCellTypeFactory* = POINTER TO CloseLoopRaceTrackGeographicMapCellTypeFactoryDesc;
+  CloseLoopRaceTrackGeographicMapCellTypeFactoryDesc* = EXTENSIBLE RECORD (RaceTrackGeographicMapCellTypeFactoryDesc)
+  END;
+VAR
+  CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit: BOOLEAN;
+  CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC*: Object;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC*(): Object; BEGIN CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit(); RETURN CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC END CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__sset_instanceC*(v: Object): Object; BEGIN CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit(); CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC := v; RETURN v END CloseLoopRaceTrackGeographicMapCellTypeFactory__sset_instanceC;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit*();
+BEGIN
+    IF CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit THEN RETURN END;
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit := TRUE;
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC := CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields*(this: CloseLoopRaceTrackGeographicMapCellTypeFactory);
+BEGIN
+END CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC();
+    RETURN NIL;
+END CloseLoopRaceTrackGeographicMapCellTypeFactory__s_getInstance_0__p;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0__p*(this: CloseLoopRaceTrackGeographicMapCellTypeFactory);
+BEGIN
+    RaceTrackGeographicMapCellTypeFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_EMPTY_CELL_TYPE := jgetf_EMPTY_CELL_TYPE__cEmptyRaceRaceTrackGeographicMapCellTypeFactory(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_EASY_CELL_TYPE := this.f_EMPTY_CELL_TYPE;
+        this.f_FINISH_LINE_ROAD_CELL_TYPE := this.f_START_LINE_ROAD_CELL_TYPE;
+END CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0__p;
+PROCEDURE CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0__p*(): Object;
+  VAR this: CloseLoopRaceTrackGeographicMapCellTypeFactory;
+BEGIN
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0__p;
+

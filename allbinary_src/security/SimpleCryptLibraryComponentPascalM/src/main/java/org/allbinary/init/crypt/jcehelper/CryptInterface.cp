@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.init.crypt.jcehelper*)
+
+(*jinterface CryptInterface*)
+(*jabstract CryptInterface m_encrypt_1__pAB_rAB*)
+(*jabstract CryptInterface m_decrypt_1__pAB_rAB*)
+VAR
+  CryptInterface__sinit: BOOLEAN;
+PROCEDURE CryptInterface__clinit*();
+BEGIN
+    IF CryptInterface__sinit THEN RETURN END;
+    CryptInterface__sinit := TRUE;
+END CryptInterface__clinit;
+

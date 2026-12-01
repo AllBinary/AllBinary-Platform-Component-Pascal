@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.life*)
+
+(*jinterface LifeVisitorInterface*)
+(*jabstract LifeVisitorInterface m_visit_1__pO_rV*)
+VAR
+  LifeVisitorInterface__sinit: BOOLEAN;
+PROCEDURE LifeVisitorInterface__clinit*();
+BEGIN
+    IF LifeVisitorInterface__sinit THEN RETURN END;
+    LifeVisitorInterface__sinit := TRUE;
+END LifeVisitorInterface__clinit;
+

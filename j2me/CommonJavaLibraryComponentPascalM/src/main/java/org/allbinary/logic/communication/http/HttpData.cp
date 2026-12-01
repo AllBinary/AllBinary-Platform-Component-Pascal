@@ -1,0 +1,66 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http*)
+
+(*jclass HttpData extends Object*)
+TYPE
+  HttpData* = POINTER TO HttpDataDesc;
+  HttpDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_EQUALS*: Object;
+    f_PARAM_SEP*: Object;
+    f_URL_PARAM_SEP*: Object;
+    f_URL_LABEL*: Object;
+  END;
+VAR
+  HttpData__sinit: BOOLEAN;
+  HttpData__sv_instance*: Object;
+PROCEDURE HttpData__sget_instance*(): Object; BEGIN HttpData__clinit(); RETURN HttpData__sv_instance END HttpData__sget_instance;
+PROCEDURE HttpData__sset_instance*(v: Object): Object; BEGIN HttpData__clinit(); HttpData__sv_instance := v; RETURN v END HttpData__sset_instance;
+PROCEDURE HttpData__clinit*();
+BEGIN
+    IF HttpData__sinit THEN RETURN END;
+    HttpData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HttpData__sv_instance := HttpData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HttpData__clinit;
+PROCEDURE HttpData__initFields*(this: HttpData);
+BEGIN
+    this.f_URL_LABEL := jr_str("Url: ");
+    IF jr_exc # NIL THEN RETURN END;
+END HttpData__initFields;
+PROCEDURE HttpData__s_getInstance_0__p*(): Object;
+BEGIN
+    HttpData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HttpData__sget_instance();
+    RETURN NIL;
+END HttpData__s_getInstance_0__p;
+PROCEDURE HttpData__init_0__p*(this: HttpData);
+  VAR
+    l_commonSeps: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HttpData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_commonSeps := CommonSeps__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_EQUALS := jgetf_EQUALS__cCommonSeps(l_commonSeps);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_PARAM_SEP := jgetf_AMPERSAND__cCommonSeps(l_commonSeps);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_URL_PARAM_SEP := jgetf_QUESTION__cCommonSeps(l_commonSeps);
+        IF jr_exc # NIL THEN RETURN END;
+END HttpData__init_0__p;
+PROCEDURE HttpData__new_0__p*(): Object;
+  VAR this: HttpData;
+BEGIN
+    HttpData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HttpData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HttpData__new_0__p;
+

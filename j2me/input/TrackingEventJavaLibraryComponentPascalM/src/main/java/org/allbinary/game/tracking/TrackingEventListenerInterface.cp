@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.tracking*)
+
+(*jinterface TrackingEventListenerInterface extends EventListenerInterface*)
+(*jabstract TrackingEventListenerInterface m_onMovement_1__pO_rV*)
+VAR
+  TrackingEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE TrackingEventListenerInterface__clinit*();
+BEGIN
+    IF TrackingEventListenerInterface__sinit THEN RETURN END;
+    TrackingEventListenerInterface__sinit := TRUE;
+END TrackingEventListenerInterface__clinit;
+

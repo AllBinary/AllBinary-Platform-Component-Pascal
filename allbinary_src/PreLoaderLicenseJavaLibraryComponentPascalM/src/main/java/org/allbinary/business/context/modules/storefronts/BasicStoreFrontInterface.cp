@@ -1,0 +1,44 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefronts*)
+
+(*jinterface BasicStoreFrontInterface*)
+(*jabstract BasicStoreFrontInterface m_getTestHtmlPath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getCurrentHostName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getCurrentHostNamePath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getCurrentHomeHostName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getCurrentHomeHostNamePath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getUserName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getBasketName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getHomeHostName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getHomeHostNamePath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getHostName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getHostNamePath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestHomeHostName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestHomeHostNamePath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestHostName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestHostNamePath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getStaticPath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getCategoryPath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getSubStores_0__p_rO*)
+(*jabstract BasicStoreFrontInterface m_getTagLocation_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getPackageLocation_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getInventoryControl_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getFtp_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getFtpPath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getFtpUserName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getFtpPassword_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestFtp_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestFtpPath_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestFtpUserName_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTestFtpPassword_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getTimeCreated_0__p_rT*)
+(*jabstract BasicStoreFrontInterface m_getLastModified_0__p_rT*)
+VAR
+  BasicStoreFrontInterface__sinit: BOOLEAN;
+PROCEDURE BasicStoreFrontInterface__clinit*();
+BEGIN
+    IF BasicStoreFrontInterface__sinit THEN RETURN END;
+    BasicStoreFrontInterface__sinit := TRUE;
+END BasicStoreFrontInterface__clinit;
+

@@ -1,0 +1,74 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jclass RaceTrackGeographicMapCellTypes extends Object*)
+TYPE
+  RaceTrackGeographicMapCellTypes* = POINTER TO RaceTrackGeographicMapCellTypesDesc;
+  RaceTrackGeographicMapCellTypesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE*: Object;
+    f_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE*: Object;
+    f_TOP_LEFT_TURN_ROAD_CELL_TYPE*: Object;
+    f_TOP_RIGHT_TURN_ROAD_CELL_TYPE*: Object;
+    f_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE*: Object;
+    f_VERTICAL_STRAIGHT_ROAD_CELL_TYPE*: Object;
+    f_START_LINE_ROAD_CELL_TYPE*: Object;
+    f_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE*: Object;
+  END;
+VAR
+  RaceTrackGeographicMapCellTypes__sinit: BOOLEAN;
+  RaceTrackGeographicMapCellTypes__sv_instance*: Object;
+PROCEDURE RaceTrackGeographicMapCellTypes__sget_instance*(): Object; BEGIN RaceTrackGeographicMapCellTypes__clinit(); RETURN RaceTrackGeographicMapCellTypes__sv_instance END RaceTrackGeographicMapCellTypes__sget_instance;
+PROCEDURE RaceTrackGeographicMapCellTypes__sset_instance*(v: Object): Object; BEGIN RaceTrackGeographicMapCellTypes__clinit(); RaceTrackGeographicMapCellTypes__sv_instance := v; RETURN v END RaceTrackGeographicMapCellTypes__sset_instance;
+PROCEDURE RaceTrackGeographicMapCellTypes__clinit*();
+BEGIN
+    IF RaceTrackGeographicMapCellTypes__sinit THEN RETURN END;
+    RaceTrackGeographicMapCellTypes__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    RaceTrackGeographicMapCellTypes__sv_instance := RaceTrackGeographicMapCellTypes__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END RaceTrackGeographicMapCellTypes__clinit;
+PROCEDURE RaceTrackGeographicMapCellTypes__initFields*(this: RaceTrackGeographicMapCellTypes);
+BEGIN
+END RaceTrackGeographicMapCellTypes__initFields;
+PROCEDURE RaceTrackGeographicMapCellTypes__s_getInstance_0__p*(): Object;
+BEGIN
+    RaceTrackGeographicMapCellTypes__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN RaceTrackGeographicMapCellTypes__sget_instance();
+    RETURN NIL;
+END RaceTrackGeographicMapCellTypes__s_getInstance_0__p;
+PROCEDURE RaceTrackGeographicMapCellTypes__init_0__p*(this: RaceTrackGeographicMapCellTypes);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    RaceTrackGeographicMapCellTypes__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Bottom Left Turn"), 1, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Bottom Right Turn"), 2, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_TOP_LEFT_TURN_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Top Left Turn"), 3, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_TOP_RIGHT_TURN_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Top Right Turne"), 4, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Horizontal Straight"), 5, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_VERTICAL_STRAIGHT_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Vertical Straight"), 6, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_START_LINE_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Start Line"), 7, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE := RaceTrackGeographicMapCellType__new_4__hTIII(jr_str("Finish Line"), 8, 1, 0);
+        IF jr_exc # NIL THEN RETURN END;
+END RaceTrackGeographicMapCellTypes__init_0__p;
+PROCEDURE RaceTrackGeographicMapCellTypes__new_0__p*(): Object;
+  VAR this: RaceTrackGeographicMapCellTypes;
+BEGIN
+    RaceTrackGeographicMapCellTypes__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RaceTrackGeographicMapCellTypes__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RaceTrackGeographicMapCellTypes__new_0__p;
+

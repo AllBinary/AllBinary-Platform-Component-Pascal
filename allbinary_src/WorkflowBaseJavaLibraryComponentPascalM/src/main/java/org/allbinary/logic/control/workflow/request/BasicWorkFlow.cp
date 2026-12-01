@@ -1,0 +1,371 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.workflow.request*)
+
+(*jclass BasicWorkFlow extends Object*)
+TYPE
+  BasicWorkFlow* = POINTER TO BasicWorkFlowDesc;
+  BasicWorkFlowDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_workFlowDoc*: Object;
+    f_workFlowName*: Object;
+    f_storeName*: Object;
+  END;
+VAR
+  BasicWorkFlow__sinit: BOOLEAN;
+PROCEDURE BasicWorkFlow__clinit*();
+BEGIN
+    IF BasicWorkFlow__sinit THEN RETURN END;
+    BasicWorkFlow__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__clinit;
+PROCEDURE BasicWorkFlow__initFields*(this: BasicWorkFlow);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__initFields;
+PROCEDURE BasicWorkFlow__init_0__p*(this: BasicWorkFlow);
+  VAR
+    l_workFlowNode: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicWorkFlow__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_workFlowName := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_workFlowDoc := DomDocumentHelper__s_create_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_workFlowNode := jm_createElement_1__hT__cDocument(this.f_workFlowDoc, jgetf_WORKFLOW__cWorkFlowData(WorkFlowData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_appendChild_1__hO__cDocument(this.f_workFlowDoc, l_workFlowNode);
+        IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__init_0__p;
+PROCEDURE BasicWorkFlow__new_0__p*(): Object;
+  VAR this: BasicWorkFlow;
+BEGIN
+    BasicWorkFlow__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicWorkFlow__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicWorkFlow__new_0__p;
+PROCEDURE BasicWorkFlow__init_2__pOO*(this: BasicWorkFlow; l_hashMap: Object; l_pageContext: Object);
+  VAR
+    l_weblisketSession: Object;
+    l_requestHashMap: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicWorkFlow__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_weblisketSession := WeblisketSession__new_2__hOO(l_hashMap, l_pageContext);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_storeName := jm_getStoreName_0__h__cWeblisketSession(l_weblisketSession);
+        IF jr_exc # NIL THEN RETURN END;
+        l_requestHashMap := jm_toHashMap_0__h__cRequestParams(RequestParams__new_1__hO(l_pageContext));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_workFlowName := jcast_String(jm_get_1__hT__cHashMap(l_requestHashMap, jgetf_NAME__cWorkFlowData(WorkFlowData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_workFlowDoc := DomDocumentHelper__s_create_1__hT(jcast_String(jm_get_1__hT__cHashMap(l_requestHashMap, jgetf_DATA__cWorkFlowData(WorkFlowData__s_getInstance_0__h()))));
+        IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__init_2__pOO;
+PROCEDURE BasicWorkFlow__new_2__pOO*(l_hashMap: Object; l_pageContext: Object): Object;
+  VAR this: BasicWorkFlow;
+BEGIN
+    BasicWorkFlow__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicWorkFlow__init_2__pOO(this, l_hashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicWorkFlow__new_2__pOO;
+PROCEDURE BasicWorkFlow__init_1__pO*(this: BasicWorkFlow; l_hashMap: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicWorkFlow__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_workFlowName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_NAME__cWorkFlowData(WorkFlowData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_storeName := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_workFlowDoc := DomDocumentHelper__s_create_1__hT(jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_DATA__cWorkFlowData(WorkFlowData__s_getInstance_0__h()))));
+        IF jr_exc # NIL THEN RETURN END;
+END BasicWorkFlow__init_1__pO;
+PROCEDURE BasicWorkFlow__new_1__pO*(l_hashMap: Object): Object;
+  VAR this: BasicWorkFlow;
+BEGIN
+    BasicWorkFlow__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicWorkFlow__init_1__pO(this, l_hashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicWorkFlow__new_1__pO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_workFlowName;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_getStoreName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_storeName;
+    RETURN NIL;
+END m_getStoreName_0__p_rT;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicWorkFlow__u_getName_0__h(this.jself);
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_values: Object;
+    l_calendar: Object;
+    l_time: Object;
+BEGIN
+        l_values := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_values, this.f_workFlowName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_values, this.f_storeName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_values, XmlDocumentHelper__s_toString_1__hO(this.f_workFlowDoc));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_calendar := Calendar__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_time := String__new_1__hT(jm_toString_0__h__cLong(Long__new_1__hJ(jm_getTimeInMillis_0__h__cCalendar(l_calendar))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_values, l_time);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_values, l_time);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_values;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_calendar: Object;
+    l_time: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_NAME__cWorkFlowData(WorkFlowData__s_getInstance_0__h()), this.f_workFlowName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()), this.f_storeName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_DATA__cWorkFlowData(WorkFlowData__s_getInstance_0__h()), XmlDocumentHelper__s_toString_1__hO(this.f_workFlowDoc));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_calendar := Calendar__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_time := String__new_1__hT(jm_toString_0__h__cLong(Long__new_1__hJ(jm_getTimeInMillis_0__h__cCalendar(l_calendar))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_LASTMODIFIED__cEntryData(EntryData__s_getInstance_0__h()), l_time);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_keySet: Object;
+    l_node: Object;
+    l_nameArray: JObjArray;
+    l_size: INTEGER;
+    l_name: Object;
+    l_value: Object;
+    l_index: INTEGER;
+    l_e: Object;
+    jres_N76606: Object;
+    jexc_N76606: Object;
+    jtbrk_N76606: BOOLEAN;
+    jtcont_N76606: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N76606();
+  BEGIN
+            l_hashMap := BasicWorkFlow__u_toHashMap_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            l_keySet := jm_keySet_0__h__cHashMap(l_hashMap);
+            IF jr_exc # NIL THEN RETURN END;
+            l_node := jm_createElement_1__hT__cDocument(l_document, jgetf_WORKFLOW__cWorkFlowData(WorkFlowData__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_nameArray := jm_toArray_0__h__cSet(l_keySet);
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jr_alen(l_nameArray);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_name := jcast_String(l_nameArray.a[l_index]);
+                IF jr_exc # NIL THEN RETURN END;
+                l_value := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, l_name));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_appendChild_1__hO__cNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOTT(l_document, l_name, l_value));
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_node; jret := TRUE; RETURN;
+  END jtry_N76606;
+BEGIN
+        jtbrk_N76606 := FALSE; jtcont_N76606 := FALSE;
+        jtry_N76606(); jres_N76606 := jr_takeExc();
+        IF jres_N76606 # NIL THEN
+            jexc_N76606 := jr_excObj(jres_N76606);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N76606) THEN
+                l_e := jexc_N76606;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N76606);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_toXmlDoc_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N77373: Object;
+    jexc_N77373: Object;
+    jtbrk_N77373: BOOLEAN;
+    jtcont_N77373: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N77373();
+  BEGIN
+            jretv := this.f_workFlowDoc; jret := TRUE; RETURN;
+  END jtry_N77373;
+BEGIN
+        jtbrk_N77373 := FALSE; jtcont_N77373 := FALSE;
+        jtry_N77373(); jres_N77373 := jr_takeExc();
+        IF jres_N77373 # NIL THEN
+            jexc_N77373 := jr_excObj(jres_N77373);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N77373) THEN
+                l_e := jexc_N77373;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlDoc()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N77373);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_toXmlDoc_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_returnBoolean: Object;
+    l_e: Object;
+    jres_N77589: Object;
+    jexc_N77589: Object;
+    jtbrk_N77589: BOOLEAN;
+    jtcont_N77589: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N77589();
+  BEGIN
+            l_returnBoolean := TRUE;
+            IF (this.f_workFlowName = NIL) THEN
+                l_returnBoolean := FALSE;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_returnBoolean; jret := TRUE; RETURN;
+  END jtry_N77589;
+BEGIN
+        jtbrk_N77589 := FALSE; jtcont_N77589 := FALSE;
+        jtry_N77589(); jres_N77589 := jr_takeExc();
+        IF jres_N77589 # NIL THEN
+            jexc_N77589 := jr_excObj(jres_N77589);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N77589) THEN
+                l_e := jexc_N77589;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N77589);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N77925: Object;
+    jexc_N77925: Object;
+    jtbrk_N77925: BOOLEAN;
+    jtcont_N77925: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N77925();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            IF (this.f_workFlowName = NIL) THEN
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("No WorkFlow name specified."));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N77925;
+BEGIN
+        jtbrk_N77925 := FALSE; jtcont_N77925 := FALSE;
+        jtry_N77925(); jres_N77925 := jr_takeExc();
+        IF jres_N77925 # NIL THEN
+            jexc_N77925 := jr_excObj(jres_N77925);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N77925) THEN
+                l_e := jexc_N77925;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_str("Error Getting Validation Info");
+            ELSE
+                jr_throw(jres_N77925);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: BasicWorkFlowDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+

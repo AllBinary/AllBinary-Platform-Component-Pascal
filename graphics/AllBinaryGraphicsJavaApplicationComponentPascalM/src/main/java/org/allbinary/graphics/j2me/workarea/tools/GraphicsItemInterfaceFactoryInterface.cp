@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.tools*)
+
+(*jinterface GraphicsItemInterfaceFactoryInterface*)
+(*jabstract GraphicsItemInterfaceFactoryInterface m_getInstance_1__pO_rO*)
+VAR
+  GraphicsItemInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE GraphicsItemInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF GraphicsItemInterfaceFactoryInterface__sinit THEN RETURN END;
+    GraphicsItemInterfaceFactoryInterface__sinit := TRUE;
+END GraphicsItemInterfaceFactoryInterface__clinit;
+

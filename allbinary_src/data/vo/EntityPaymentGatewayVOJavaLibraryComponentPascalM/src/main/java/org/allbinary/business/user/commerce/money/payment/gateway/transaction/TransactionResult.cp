@@ -1,0 +1,315 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction*)
+
+(*jclass TransactionResult extends Object implements TransactionResultInterface*)
+TYPE
+  TransactionResult* = POINTER TO TransactionResultDesc;
+  TransactionResultDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_commonStrings*: Object;
+    f_keyValuePairs*: Object;
+    f_result*: Object;
+  END;
+VAR
+  TransactionResult__sinit: BOOLEAN;
+PROCEDURE TransactionResult__clinit*();
+BEGIN
+    IF TransactionResult__sinit THEN RETURN END;
+    TransactionResult__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransactionResult__clinit;
+PROCEDURE TransactionResult__initFields*(this: TransactionResult);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransactionResult__initFields;
+PROCEDURE TransactionResult__init_1__pT*(this: TransactionResult; l_result: Object);
+  VAR
+    l_tokenizer: Object;
+    l_tokens: Object;
+    l_tokenizer2: Object;
+    l_hashtable: Object;
+    l_exceptionMessage: Object;
+    l_e: Object;
+    jres_N70011: Object;
+    jexc_N70011: Object;
+    jtbrk_N70011: BOOLEAN;
+    jtcont_N70011: BOOLEAN;
+  PROCEDURE jtry_N70011();
+  BEGIN
+            this.f_result := l_result;
+            l_tokenizer := Tokenizer__new_1__hT(jgetf_AMPERSAND__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_tokens := jm_getTokensFromString_2__hTO__cTokenizer(l_tokenizer, l_result, BasicArrayListD__new_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            l_tokenizer2 := Tokenizer__new_1__hT(jgetf_EQUALS__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_hashtable := jm_getTokens_1__hO__cTokenizer(l_tokenizer2, l_tokens);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putAll_1__hO__cHashMap(this.f_keyValuePairs, l_hashtable);
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N70011;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransactionResult__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jtbrk_N70011 := FALSE; jtcont_N70011 := FALSE;
+        jtry_N70011(); jres_N70011 := jr_takeExc();
+        IF jres_N70011 # NIL THEN
+            jexc_N70011 := jr_excObj(jres_N70011);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N70011) THEN
+                l_e := jexc_N70011;
+            l_exceptionMessage := jr_str("TransactionResult Constructor Failed");
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_exceptionMessage, this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N70011);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END TransactionResult__init_1__pT;
+PROCEDURE TransactionResult__new_1__pT*(l_result: Object): Object;
+  VAR this: TransactionResult;
+BEGIN
+    TransactionResult__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransactionResult__init_1__pT(this, l_result);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransactionResult__new_1__pT;
+PROCEDURE TransactionResult__init_1__pO*(this: TransactionResult; l_keyValuePairs: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransactionResult__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_keyValuePairs := l_keyValuePairs;
+        this.f_result := jr_str("Needs to have the hashmap converted to string for other constructor");
+        IF jr_exc # NIL THEN RETURN END;
+END TransactionResult__init_1__pO;
+PROCEDURE TransactionResult__new_1__pO*(l_keyValuePairs: Object): Object;
+  VAR this: TransactionResult;
+BEGIN
+    TransactionResult__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransactionResult__init_1__pO(this, l_keyValuePairs);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransactionResult__new_1__pO;
+PROCEDURE (VAR this: TransactionResultDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_result;
+    RETURN NIL;
+END m_toString_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_keyValuePairs;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: TransactionResultDesc) m_getAllPossibleKeys_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_paymentTransactionKeysFactory: Object;
+    l_verisignResponseKeys: Object;
+BEGIN
+        l_paymentTransactionKeysFactory := PaymentTransactionKeysFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_verisignResponseKeys := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_RESULT__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_PNREF__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_RESPMSG__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_AUTHCODE__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_AVSADDR__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_AVSZIP__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_ORIGRESULT__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_STATUS__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_FRAUDCODE__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_FRAUDMSG__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_ERRCODE__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_SCORE__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_REASON1__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_REASON2__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_REASON3__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION1__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION2__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION3__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION4__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION5__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION6__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_verisignResponseKeys, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION7__cPaymentTransactionKeysFactory(l_paymentTransactionKeysFactory)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_verisignResponseKeys;
+    RETURN NIL;
+END m_getAllPossibleKeys_0__p_rO;
+PROCEDURE (VAR this: TransactionResultDesc) m_getValues_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_keyVector: Object;
+    l_valueVector: Object;
+    l_size: INTEGER;
+    l_key: Object;
+    l_stringUtil: Object;
+    l_i: INTEGER;
+BEGIN
+        l_keyVector := TransactionResult__u_getAllPossibleKeys_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_valueVector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_keyVector);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_i := 0;
+        WHILE (l_i < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_key := jcast_String(jm_get_1__hI__cBasicArrayList(l_keyVector, l_i));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_containsKey_1__hT__cHashMap(this.f_keyValuePairs, l_key) THEN
+                jm_add_1__hO__cBasicArrayList(l_valueVector, jm_get_1__hT__cHashMap(this.f_keyValuePairs, l_key));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                l_stringUtil := StringUtil__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_add_1__hT__cBasicArrayList(l_valueVector, jgetf_EMPTY_STRING__cStringUtil(l_stringUtil));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_i := l_i + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_valueVector;
+    RETURN NIL;
+END m_getValues_0__p_rO;
+PROCEDURE (VAR this: TransactionResultDesc) m_getPnRef_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_PNREF__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getPnRef_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getRespMsg_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_RESPMSG__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getRespMsg_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getResult_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_RESULT__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getResult_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getScore_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_SCORE__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getScore_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getStatus_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_STATUS__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getStatus_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getFraudCode_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_FRAUDCODE__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getFraudCode_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getFraudMsg_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_FRAUDMSG__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getFraudMsg_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getOrigResult_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_ORIGRESULT__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getOrigResult_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getAvsAddr_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_AVSADDR__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getAvsAddr_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getAvsZip_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_AVSZIP__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getAvsZip_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getErrCode_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_ERRCODE__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getErrCode_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException1_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION1__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException1_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException2_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION2__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException2_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException3_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION3__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException3_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException4_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION4__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException4_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException5_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION5__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException5_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException6_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION6__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException6_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getException7_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_EXCEPTION7__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getException7_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getReason1_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_REASON1__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getReason1_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getReason2_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_REASON2__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getReason2_0__p_rT;
+PROCEDURE (VAR this: TransactionResultDesc) m_getReason3_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jcast_String(jm_get_1__hT__cHashMap(this.f_keyValuePairs, jm_toString_0__h__cPaymentTransactionKeys(jgetf_REASON3__cPaymentTransactionKeysFactory(PaymentTransactionKeysFactory__s_getInstance_0__h()))));
+    RETURN NIL;
+END m_getReason3_0__p_rT;
+

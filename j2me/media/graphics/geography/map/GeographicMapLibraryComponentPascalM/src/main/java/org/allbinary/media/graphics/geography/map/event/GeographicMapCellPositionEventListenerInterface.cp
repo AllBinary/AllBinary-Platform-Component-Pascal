@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.event*)
+
+(*jinterface GeographicMapCellPositionEventListenerInterface extends EventListenerInterface*)
+(*jabstract GeographicMapCellPositionEventListenerInterface m_onGeographicMapCellPositionEvent_1__pO_rV*)
+(*jabstract GeographicMapCellPositionEventListenerInterface m_onRemoveGeographicMapCellPositionEvent_1__pO_rV*)
+VAR
+  GeographicMapCellPositionEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE GeographicMapCellPositionEventListenerInterface__clinit*();
+BEGIN
+    IF GeographicMapCellPositionEventListenerInterface__sinit THEN RETURN END;
+    GeographicMapCellPositionEventListenerInterface__sinit := TRUE;
+END GeographicMapCellPositionEventListenerInterface__clinit;
+

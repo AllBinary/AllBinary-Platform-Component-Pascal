@@ -1,0 +1,183 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.advertisement.areas*)
+
+(*jclass AdvertisementAreasEntity extends AbSqlBean implements AdvertisementAreasEntityInterface*)
+TYPE
+  AdvertisementAreasEntity* = POINTER TO AdvertisementAreasEntityDesc;
+  AdvertisementAreasEntityDesc* = EXTENSIBLE RECORD (AbSqlBeanDesc)
+    f_logUtil*: Object;
+    f_tableName*: Object;
+  END;
+VAR
+  AdvertisementAreasEntity__sinit: BOOLEAN;
+PROCEDURE AdvertisementAreasEntity__clinit*();
+BEGIN
+    IF AdvertisementAreasEntity__sinit THEN RETURN END;
+    AdvertisementAreasEntity__sinit := TRUE;
+    AbSqlBean__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementAreasEntity__clinit;
+PROCEDURE AdvertisementAreasEntity__initFields*(this: AdvertisementAreasEntity);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_tableName := jr_str("advertisements");
+    IF jr_exc # NIL THEN RETURN END;
+END AdvertisementAreasEntity__initFields;
+PROCEDURE AdvertisementAreasEntity__init_0__p*(this: AdvertisementAreasEntity);
+BEGIN
+        AbSqlBean__init_1__hO(this, UserDbInitInfo__new_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        AdvertisementAreasEntity__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        AdvertisementAreasEntity__u_setTableName_1__hT(this, this.f_tableName);
+        IF jr_exc # NIL THEN RETURN END;
+END AdvertisementAreasEntity__init_0__p;
+PROCEDURE AdvertisementAreasEntity__new_0__p*(): Object;
+  VAR this: AdvertisementAreasEntity;
+BEGIN
+    AdvertisementAreasEntity__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AdvertisementAreasEntity__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AdvertisementAreasEntity__new_0__p;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_delete_1__pT_rV*(l_value: Object), EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N75190: Object;
+    jexc_N75190: Object;
+    jtbrk_N75190: BOOLEAN;
+    jtcont_N75190: BOOLEAN;
+  PROCEDURE jtry_N75190();
+  BEGIN
+            AdvertisementAreasEntity__super_deleteWhere_2__hTT(this.jself, jgetf_ID__cEntryData(EntryData__s_getInstance_0__h()), l_value);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_SUCCESS__cCommonStrings(this.f_commonStrings), this.jself, jgetf_delete__cCommonStrings(this.f_commonStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N75190;
+BEGIN
+        jtbrk_N75190 := FALSE; jtcont_N75190 := FALSE;
+        jtry_N75190(); jres_N75190 := jr_takeExc();
+        IF jres_N75190 # NIL THEN
+            jexc_N75190 := jr_excObj(jres_N75190);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N75190) THEN
+                l_e := jexc_N75190;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_delete__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N75190);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_delete_1__pT_rV;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_get_1__pT_rO*(l_storeName: Object): Object, EXTENSIBLE;
+  VAR
+    l_keysAndValues: Object;
+    l_hashMapVector: Object;
+    l_vector: Object;
+    l_size: INTEGER;
+    l_hashMap: Object;
+    l_index: INTEGER;
+BEGIN
+        l_keysAndValues := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_keysAndValues, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()), l_storeName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashMapVector := AdvertisementAreasEntity__super_getRows_1__hO(this.jself, l_keysAndValues);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_vector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_hashMapVector);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_hashMap := jcast_HashMap(jm_get_1__hI__cBasicArrayList(l_hashMapVector, l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF (l_hashMap # NIL) THEN
+                jm_add_1__hO__cBasicArrayList(l_vector, jcast_AdvertisementAreaInterface(AdvertisementArea__new_1__hO(l_hashMap)));
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_vector;
+    RETURN NIL;
+END m_get_1__pT_rO;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_get_2__pTT_rO*(l_storeName: Object; l_advertisementAreaName: Object): Object, EXTENSIBLE;
+  VAR
+    l_keysAndValues: Object;
+    l_hashMap: Object;
+BEGIN
+        l_keysAndValues := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_keysAndValues, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()), l_storeName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_keysAndValues, jgetf_NAME__cAdvertisementAreaData(AdvertisementAreaData__s_getInstance_0__h()), l_advertisementAreaName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_hashMap := AdvertisementAreasEntity__super_getRow_1__hO(this.jself, l_keysAndValues);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF (l_hashMap # NIL) THEN
+            RETURN jcast_AdvertisementAreaInterface(AdvertisementArea__new_1__hO(l_hashMap));
+        ELSE
+            RETURN NIL;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_get_2__pTT_rO;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_createTableStatement_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_advertisementAreaData: Object;
+    l_stringBuffer: Object;
+BEGIN
+        l_advertisementAreaData := AdvertisementAreaData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_CREATE_TABLE__cSqlStrings(this.f_sqlStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, AdvertisementAreasEntity__u_getTableName_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_START__cSqlStrings(this.f_sqlStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_NAME__cAdvertisementAreaData(l_advertisementAreaData)), jgetf_MAX_CHAR_COLUMN_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h())), jgetf_MAX_CHAR_COLUMN_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_DESCRIPTION__cAdvertisementAreaData(l_advertisementAreaData)), jgetf_MAX_CHAR_COLUMN_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_CONSTRAINTS__cAdvertisementAreaData(l_advertisementAreaData)), jgetf_BLOB_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_NAME__cAdvertisementCampaignData(AdvertisementCampaignData__s_getInstance_0__h())), jgetf_MAX_CHAR_COLUMN_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_TIMECREATED__cEntryData(EntryData__s_getInstance_0__h())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_LASTMODIFIED__cEntryData(EntryData__s_getInstance_0__h())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL__cSqlTypeStrings(this.f_sqlTypeStrings)), jgetf_PRIMARY_KEY__cSqlStrings(this.f_sqlStrings)), jgetf_NAME__cAdvertisementAreaData(l_advertisementAreaData)), jgetf_END__cSqlStrings(this.f_sqlStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_createTableStatement_0__p_rT;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_createTable_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_returnStr: Object;
+BEGIN
+        l_returnStr := AdvertisementAreasEntity__super_createTable_1__hO(this.jself, AdvertisementAreasEntity__u_createTableStatement_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_returnStr;
+    RETURN NIL;
+END m_createTable_0__p_rT;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_update_1__pO_rV*(l_updatedValues: Object), EXTENSIBLE;
+BEGIN
+        AdvertisementAreasEntity__super_updateWhere_3__hTTO(this.jself, jgetf_NAME__cAdvertisementAreaData(AdvertisementAreaData__s_getInstance_0__h()), jcast_String(jm_get_1__hT__cHashMap(l_updatedValues, jgetf_NAME__cAdvertisementAreaData(AdvertisementAreaData__s_getInstance_0__h()))), l_updatedValues);
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_1__pO_rV;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_dropTable_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AdvertisementAreasEntity__super_dropTable_0__h(this.jself);
+    RETURN NIL;
+END m_dropTable_0__p_rT;
+PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_insert_1__pO_rV*(l_values: Object), EXTENSIBLE;
+BEGIN
+        AdvertisementAreasEntity__super_insert_1__hO(this.jself, l_values);
+        IF jr_exc # NIL THEN RETURN END;
+END m_insert_1__pO_rV;
+

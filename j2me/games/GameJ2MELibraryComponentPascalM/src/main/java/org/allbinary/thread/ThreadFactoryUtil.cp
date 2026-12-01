@@ -1,0 +1,105 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.thread*)
+
+(*jclass ThreadFactoryUtil extends Object*)
+TYPE
+  ThreadFactoryUtil* = POINTER TO ThreadFactoryUtilDesc;
+  ThreadFactoryUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  ThreadFactoryUtil__sinit: BOOLEAN;
+  ThreadFactoryUtil__sv_instance*: Object;
+PROCEDURE ThreadFactoryUtil__sget_instance*(): Object; BEGIN ThreadFactoryUtil__clinit(); RETURN ThreadFactoryUtil__sv_instance END ThreadFactoryUtil__sget_instance;
+PROCEDURE ThreadFactoryUtil__sset_instance*(v: Object): Object; BEGIN ThreadFactoryUtil__clinit(); ThreadFactoryUtil__sv_instance := v; RETURN v END ThreadFactoryUtil__sset_instance;
+PROCEDURE ThreadFactoryUtil__clinit*();
+BEGIN
+    IF ThreadFactoryUtil__sinit THEN RETURN END;
+    ThreadFactoryUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ThreadFactoryUtil__sv_instance := ThreadFactoryUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ThreadFactoryUtil__clinit;
+PROCEDURE ThreadFactoryUtil__initFields*(this: ThreadFactoryUtil);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ThreadFactoryUtil__initFields;
+PROCEDURE ThreadFactoryUtil__init_0__p*(this: ThreadFactoryUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ThreadFactoryUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ThreadFactoryUtil__init_0__p;
+PROCEDURE ThreadFactoryUtil__new_0__p*(): Object;
+  VAR this: ThreadFactoryUtil;
+BEGIN
+    ThreadFactoryUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ThreadFactoryUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ThreadFactoryUtil__new_0__p;
+PROCEDURE ThreadFactoryUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ThreadFactoryUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ThreadFactoryUtil__sget_instance();
+    RETURN NIL;
+END ThreadFactoryUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: ThreadFactoryUtilDesc) m_getInstanceGameCanvasRunnable_1__pO_rO*(l_runnable: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN ThreadFactoryUtil__u_getInstanceType_2__hOI(this.jself, l_runnable, jm_getType_0__h__cGameCanvasRunnableInterface(l_runnable));
+    RETURN NIL;
+END m_getInstanceGameCanvasRunnable_1__pO_rO;
+PROCEDURE (VAR this: ThreadFactoryUtilDesc) m_getInstanceForRunnable_1__pO_rO*(l_runnable: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN ThreadFactoryUtil__u_getInstanceType_2__hOI(this.jself, l_runnable, jm_getType_0__h__cABRunnable(l_runnable));
+    RETURN NIL;
+END m_getInstanceForRunnable_1__pO_rO;
+PROCEDURE (VAR this: ThreadFactoryUtilDesc) m_getInstanceType_2__pOI_rO*(l_runnable: Object; l_type: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_primaryThreadPool: Object;
+    l_demoGameSingleThreadStartRunnable: Object;
+    l_thread: Object;
+BEGIN
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        IF J2MEUtil__s_isHTML_0__h() THEN
+            IF ((l_type = DemoCanvas__sget_TYPE()) OR (l_type = AllBinaryGameCanvas__sget_TYPE())) THEN
+                l_demoGameSingleThreadStartRunnable := RunnableCanvasSingleThreadStartRunnable__new_1__hO(jcast_RunnableCanvas(l_runnable));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_runnable))), this.jself, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_primaryThreadPool := PrimaryThreadPool__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_runTask_1__hO__cThreadPool(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_runnable))), this.jself, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings));
+                IF jr_exc # NIL THEN RETURN NIL END;
+                l_primaryThreadPool := PrimaryThreadPool__s_getInstance_0__h();
+                IF jr_exc # NIL THEN RETURN NIL END;
+                jm_runTask_1__hO__cThreadPool(l_primaryThreadPool, l_runnable);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_thread := Thread__new_2__hOT(l_runnable, jm_toString_0__h__cRunnable(l_runnable));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cThread(l_thread), this.jself, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_thread;
+    RETURN NIL;
+END m_getInstanceType_2__pOI_rO;
+PROCEDURE (VAR this: ThreadFactoryUtilDesc) m_start_1__pO_rV*(l_thread: Object), EXTENSIBLE;
+BEGIN
+        jm_start_0__h__cThread(l_thread);
+        IF jr_exc # NIL THEN RETURN END;
+END m_start_1__pO_rV;
+

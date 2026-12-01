@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.template*)
+
+(*jinterface TransformTemplateInterface*)
+(*jabstract TransformTemplateInterface m_getName_0__p_rT*)
+VAR
+  TransformTemplateInterface__sinit: BOOLEAN;
+PROCEDURE TransformTemplateInterface__clinit*();
+BEGIN
+    IF TransformTemplateInterface__sinit THEN RETURN END;
+    TransformTemplateInterface__sinit := TRUE;
+END TransformTemplateInterface__clinit;
+

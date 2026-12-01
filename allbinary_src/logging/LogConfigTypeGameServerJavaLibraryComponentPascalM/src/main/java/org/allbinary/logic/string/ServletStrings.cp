@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.string*)
+
+(*jclass ServletStrings extends Object*)
+TYPE
+  ServletStrings* = POINTER TO ServletStringsDesc;
+  ServletStringsDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_DOPOST*: Object;
+    f_DOGET*: Object;
+    f_REQUEST_EXCEPTION*: Object;
+  END;
+VAR
+  ServletStrings__sinit: BOOLEAN;
+  ServletStrings__sv_instance*: Object;
+PROCEDURE ServletStrings__sget_instance*(): Object; BEGIN ServletStrings__clinit(); RETURN ServletStrings__sv_instance END ServletStrings__sget_instance;
+PROCEDURE ServletStrings__sset_instance*(v: Object): Object; BEGIN ServletStrings__clinit(); ServletStrings__sv_instance := v; RETURN v END ServletStrings__sset_instance;
+PROCEDURE ServletStrings__clinit*();
+BEGIN
+    IF ServletStrings__sinit THEN RETURN END;
+    ServletStrings__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ServletStrings__sv_instance := ServletStrings__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ServletStrings__clinit;
+PROCEDURE ServletStrings__initFields*(this: ServletStrings);
+BEGIN
+    this.f_DOPOST := jr_str("doPost");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_DOGET := jr_str("doGet");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REQUEST_EXCEPTION := jr_str("Request Failed");
+    IF jr_exc # NIL THEN RETURN END;
+END ServletStrings__initFields;
+PROCEDURE ServletStrings__init_0__p*(this: ServletStrings);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ServletStrings__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ServletStrings__init_0__p;
+PROCEDURE ServletStrings__new_0__p*(): Object;
+  VAR this: ServletStrings;
+BEGIN
+    ServletStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ServletStrings__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ServletStrings__new_0__p;
+PROCEDURE ServletStrings__s_getInstance_0__p*(): Object;
+BEGIN
+    ServletStrings__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ServletStrings__sget_instance();
+    RETURN NIL;
+END ServletStrings__s_getInstance_0__p;
+

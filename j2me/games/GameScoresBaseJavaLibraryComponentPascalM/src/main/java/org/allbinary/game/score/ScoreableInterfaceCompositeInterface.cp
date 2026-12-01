@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.score*)
+
+(*jinterface ScoreableInterfaceCompositeInterface*)
+(*jabstract ScoreableInterfaceCompositeInterface m_getScoreableInterface_0__p_rO*)
+VAR
+  ScoreableInterfaceCompositeInterface__sinit: BOOLEAN;
+PROCEDURE ScoreableInterfaceCompositeInterface__clinit*();
+BEGIN
+    IF ScoreableInterfaceCompositeInterface__sinit THEN RETURN END;
+    ScoreableInterfaceCompositeInterface__sinit := TRUE;
+END ScoreableInterfaceCompositeInterface__clinit;
+

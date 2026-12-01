@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.audio*)
+
+(*jinterface Controllable2*)
+(*jabstract Controllable2 m_setVolume_2__pII_rV*)
+VAR
+  Controllable2__sinit: BOOLEAN;
+PROCEDURE Controllable2__clinit*();
+BEGIN
+    IF Controllable2__sinit THEN RETURN END;
+    Controllable2__sinit := TRUE;
+END Controllable2__clinit;
+

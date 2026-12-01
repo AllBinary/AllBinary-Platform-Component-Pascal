@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.inventory.item.customs*)
+
+(*jinterface CustomItemsEntityInterface extends BasicDataTableInterface*)
+(*jabstract CustomItemsEntityInterface m_delete_1__pT_rV*)
+(*jabstract CustomItemsEntityInterface m_insert_1__pO_rV*)
+(*jabstract CustomItemsEntityInterface m_update_1__pO_rV*)
+VAR
+  CustomItemsEntityInterface__sinit: BOOLEAN;
+PROCEDURE CustomItemsEntityInterface__clinit*();
+BEGIN
+    IF CustomItemsEntityInterface__sinit THEN RETURN END;
+    CustomItemsEntityInterface__sinit := TRUE;
+END CustomItemsEntityInterface__clinit;
+

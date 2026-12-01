@@ -1,0 +1,82 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.comparison.pixel*)
+
+(*jclass PixelDelta extends Object implements CacheableInterface*)
+TYPE
+  PixelDelta* = POINTER TO PixelDeltaDesc;
+  PixelDeltaDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_point*: Object;
+    f_colorDelta*: Object;
+    f_key*: Object;
+  END;
+VAR
+  PixelDelta__sinit: BOOLEAN;
+PROCEDURE PixelDelta__clinit*();
+BEGIN
+    IF PixelDelta__sinit THEN RETURN END;
+    PixelDelta__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PixelDelta__clinit;
+PROCEDURE PixelDelta__initFields*(this: PixelDelta);
+BEGIN
+END PixelDelta__initFields;
+PROCEDURE PixelDelta__init_2__pOO*(this: PixelDelta; l_point: Object; l_colorDelta: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PixelDelta__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        PixelDelta__u_setPoint_1__hO(this, l_point);
+        IF jr_exc # NIL THEN RETURN END;
+        PixelDelta__u_setColorDelta_1__hO(this, l_colorDelta);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_key := PixelDelta__s_getKey_2__hOO(PixelDelta__u_getPoint_0__h(this), PixelDelta__u_getColorDelta_0__h(this));
+        IF jr_exc # NIL THEN RETURN END;
+END PixelDelta__init_2__pOO;
+PROCEDURE PixelDelta__new_2__pOO*(l_point: Object; l_colorDelta: Object): Object;
+  VAR this: PixelDelta;
+BEGIN
+    PixelDelta__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PixelDelta__init_2__pOO(this, l_point, l_colorDelta);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PixelDelta__new_2__pOO;
+PROCEDURE (VAR this: PixelDeltaDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_key;
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE PixelDelta__s_getKey_2__pOO*(l_point: Object; l_colorDelta: Object): Object;
+BEGIN
+    PixelDelta__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(StringMaker__new_0__h(), jm_hashCode_1__hO__cTsUtil(TsUtil__s_getInstance_0__h(), l_point)), jgetf_UNDERSCORE__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_toString_0__h__cObject(jm_getKey_0__h__cColorDelta(l_colorDelta))));
+    RETURN NIL;
+END PixelDelta__s_getKey_2__pOO;
+PROCEDURE (VAR this: PixelDeltaDesc) m_getPoint_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_point;
+    RETURN NIL;
+END m_getPoint_0__p_rO;
+PROCEDURE (VAR this: PixelDeltaDesc) m_setPoint_1__pO_rV*(l_point: Object), EXTENSIBLE;
+BEGIN
+        this.f_point := l_point;
+END m_setPoint_1__pO_rV;
+PROCEDURE (VAR this: PixelDeltaDesc) m_getColorDelta_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_colorDelta;
+    RETURN NIL;
+END m_getColorDelta_0__p_rO;
+PROCEDURE (VAR this: PixelDeltaDesc) m_setColorDelta_1__pO_rV*(l_colorDelta: Object), EXTENSIBLE;
+BEGIN
+        this.f_colorDelta := l_colorDelta;
+END m_setColorDelta_1__pO_rV;
+PROCEDURE (VAR this: PixelDeltaDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("PixelDelta: Point: ")), jm_toString_0__h__cGPoint(this.f_point)), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_toString_0__h__cColorDelta(this.f_colorDelta)));
+    RETURN NIL;
+END m_toString_0__p_rT;
+

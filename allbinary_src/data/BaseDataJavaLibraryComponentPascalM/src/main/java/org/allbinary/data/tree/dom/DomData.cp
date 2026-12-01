@@ -1,0 +1,63 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom*)
+
+(*jclass DomData extends Object*)
+TYPE
+  DomData* = POINTER TO DomDataDesc;
+  DomDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  DomData__sinit: BOOLEAN;
+  DomData__sv_ID*: Object;
+  DomData__sv_CHILD*: Object;
+  DomData__sv_NAME*: Object;
+  DomData__sv_VALUE*: Object;
+  DomData__sv_INDEX*: Object;
+PROCEDURE DomData__sget_ID*(): Object; BEGIN DomData__clinit(); RETURN DomData__sv_ID END DomData__sget_ID;
+PROCEDURE DomData__sset_ID*(v: Object): Object; BEGIN DomData__clinit(); DomData__sv_ID := v; RETURN v END DomData__sset_ID;
+PROCEDURE DomData__sget_CHILD*(): Object; BEGIN DomData__clinit(); RETURN DomData__sv_CHILD END DomData__sget_CHILD;
+PROCEDURE DomData__sset_CHILD*(v: Object): Object; BEGIN DomData__clinit(); DomData__sv_CHILD := v; RETURN v END DomData__sset_CHILD;
+PROCEDURE DomData__sget_NAME*(): Object; BEGIN DomData__clinit(); RETURN DomData__sv_NAME END DomData__sget_NAME;
+PROCEDURE DomData__sset_NAME*(v: Object): Object; BEGIN DomData__clinit(); DomData__sv_NAME := v; RETURN v END DomData__sset_NAME;
+PROCEDURE DomData__sget_VALUE*(): Object; BEGIN DomData__clinit(); RETURN DomData__sv_VALUE END DomData__sget_VALUE;
+PROCEDURE DomData__sset_VALUE*(v: Object): Object; BEGIN DomData__clinit(); DomData__sv_VALUE := v; RETURN v END DomData__sset_VALUE;
+PROCEDURE DomData__sget_INDEX*(): Object; BEGIN DomData__clinit(); RETURN DomData__sv_INDEX END DomData__sget_INDEX;
+PROCEDURE DomData__sset_INDEX*(v: Object): Object; BEGIN DomData__clinit(); DomData__sv_INDEX := v; RETURN v END DomData__sset_INDEX;
+PROCEDURE DomData__clinit*();
+BEGIN
+    IF DomData__sinit THEN RETURN END;
+    DomData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DomData__sv_ID := jr_str("id");
+    IF jr_exc # NIL THEN RETURN END;
+    DomData__sv_CHILD := jr_str("child");
+    IF jr_exc # NIL THEN RETURN END;
+    DomData__sv_NAME := jr_str("name");
+    IF jr_exc # NIL THEN RETURN END;
+    DomData__sv_VALUE := jr_str("value");
+    IF jr_exc # NIL THEN RETURN END;
+    DomData__sv_INDEX := jr_str("index");
+    IF jr_exc # NIL THEN RETURN END;
+END DomData__clinit;
+PROCEDURE DomData__initFields*(this: DomData);
+BEGIN
+END DomData__initFields;
+PROCEDURE DomData__init_0__p*(this: DomData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DomData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DomData__init_0__p;
+PROCEDURE DomData__new_0__p*(): Object;
+  VAR this: DomData;
+BEGIN
+    DomData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DomData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DomData__new_0__p;
+

@@ -1,0 +1,73 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image*)
+
+(*jclass SwtOpenGLESImageBridge extends Object*)
+TYPE
+  SwtOpenGLESImageBridge* = POINTER TO SwtOpenGLESImageBridgeDesc;
+  SwtOpenGLESImageBridgeDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  SwtOpenGLESImageBridge__sinit: BOOLEAN;
+PROCEDURE SwtOpenGLESImageBridge__clinit*();
+BEGIN
+    IF SwtOpenGLESImageBridge__sinit THEN RETURN END;
+    SwtOpenGLESImageBridge__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SwtOpenGLESImageBridge__clinit;
+PROCEDURE SwtOpenGLESImageBridge__initFields*(this: SwtOpenGLESImageBridge);
+BEGIN
+END SwtOpenGLESImageBridge__initFields;
+PROCEDURE SwtOpenGLESImageBridge__init_0__p*(this: SwtOpenGLESImageBridge);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SwtOpenGLESImageBridge__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SwtOpenGLESImageBridge__init_0__p;
+PROCEDURE SwtOpenGLESImageBridge__new_0__p*(): Object;
+  VAR this: SwtOpenGLESImageBridge;
+BEGIN
+    SwtOpenGLESImageBridge__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SwtOpenGLESImageBridge__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SwtOpenGLESImageBridge__new_0__p;
+PROCEDURE SwtOpenGLESImageBridge__s_addImage_2__pOO*(l_util: Object; l_image: Object): Object;
+BEGIN
+    SwtOpenGLESImageBridge__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_addImage_1__hO__cOpenGLUtil(l_util, l_image);
+    RETURN NIL;
+END SwtOpenGLESImageBridge__s_addImage_2__pOO;
+PROCEDURE SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO*(l_util: Object; l_image: Object): BOOLEAN;
+BEGIN
+    SwtOpenGLESImageBridge__clinit();
+    IF jr_exc # NIL THEN RETURN FALSE END;
+        RETURN jm_isCustomScaling_1__hO__cOpenGLESImageExclusionUtil(l_util, l_image);
+    RETURN FALSE;
+END SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO;
+PROCEDURE SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO*(l_image: Object): Object;
+BEGIN
+    SwtOpenGLESImageBridge__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jcast_OpenGLESImage(l_image);
+    RETURN NIL;
+END SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO;
+PROCEDURE SwtOpenGLESImageBridge__s_getBitmapImage_1__pO*(l_image: Object): Object;
+BEGIN
+    SwtOpenGLESImageBridge__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_getImage_0__h__cPlatformBitmapBase(jgetf_openGLBitmap__cOpenGLESImage(l_image));
+    RETURN NIL;
+END SwtOpenGLESImageBridge__s_getBitmapImage_1__pO;
+PROCEDURE SwtOpenGLESImageBridge__s_asImage_1__pO*(l_image: Object): Object;
+BEGIN
+    SwtOpenGLESImageBridge__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_image;
+    RETURN NIL;
+END SwtOpenGLESImageBridge__s_asImage_1__pO;
+

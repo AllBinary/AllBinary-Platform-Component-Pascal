@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map*)
+
+(*jinterface TrackListenerInterface*)
+(*jabstract TrackListenerInterface m_finished_1__pO_rV*)
+VAR
+  TrackListenerInterface__sinit: BOOLEAN;
+PROCEDURE TrackListenerInterface__clinit*();
+BEGIN
+    IF TrackListenerInterface__sinit THEN RETURN END;
+    TrackListenerInterface__sinit := TRUE;
+END TrackListenerInterface__clinit;
+

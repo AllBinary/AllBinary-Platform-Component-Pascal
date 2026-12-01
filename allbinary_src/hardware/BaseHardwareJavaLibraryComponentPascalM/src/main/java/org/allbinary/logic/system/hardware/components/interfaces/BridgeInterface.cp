@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface BridgeInterface*)
+VAR
+  BridgeInterface__sinit: BOOLEAN;
+PROCEDURE BridgeInterface__clinit*();
+BEGIN
+    IF BridgeInterface__sinit THEN RETURN END;
+    BridgeInterface__sinit := TRUE;
+END BridgeInterface__clinit;
+

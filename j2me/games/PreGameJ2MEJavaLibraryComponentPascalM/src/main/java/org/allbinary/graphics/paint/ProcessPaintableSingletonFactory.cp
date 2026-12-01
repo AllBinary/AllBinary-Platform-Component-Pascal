@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.paint*)
+
+(*jclass ProcessPaintableSingletonFactory extends Object*)
+TYPE
+  ProcessPaintableSingletonFactory* = POINTER TO ProcessPaintableSingletonFactoryDesc;
+  ProcessPaintableSingletonFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ProcessPaintableSingletonFactory__sinit: BOOLEAN;
+  ProcessPaintableSingletonFactory__sv_SINGLETON*: Object;
+PROCEDURE ProcessPaintableSingletonFactory__sget_SINGLETON*(): Object; BEGIN ProcessPaintableSingletonFactory__clinit(); RETURN ProcessPaintableSingletonFactory__sv_SINGLETON END ProcessPaintableSingletonFactory__sget_SINGLETON;
+PROCEDURE ProcessPaintableSingletonFactory__sset_SINGLETON*(v: Object): Object; BEGIN ProcessPaintableSingletonFactory__clinit(); ProcessPaintableSingletonFactory__sv_SINGLETON := v; RETURN v END ProcessPaintableSingletonFactory__sset_SINGLETON;
+PROCEDURE ProcessPaintableSingletonFactory__clinit*();
+BEGIN
+    IF ProcessPaintableSingletonFactory__sinit THEN RETURN END;
+    ProcessPaintableSingletonFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ProcessPaintableSingletonFactory__sv_SINGLETON := ProcessPaintable__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ProcessPaintableSingletonFactory__clinit;
+PROCEDURE ProcessPaintableSingletonFactory__initFields*(this: ProcessPaintableSingletonFactory);
+BEGIN
+END ProcessPaintableSingletonFactory__initFields;
+PROCEDURE ProcessPaintableSingletonFactory__init_0__p*(this: ProcessPaintableSingletonFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ProcessPaintableSingletonFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ProcessPaintableSingletonFactory__init_0__p;
+PROCEDURE ProcessPaintableSingletonFactory__new_0__p*(): Object;
+  VAR this: ProcessPaintableSingletonFactory;
+BEGIN
+    ProcessPaintableSingletonFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ProcessPaintableSingletonFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ProcessPaintableSingletonFactory__new_0__p;
+PROCEDURE ProcessPaintableSingletonFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    ProcessPaintableSingletonFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ProcessPaintableSingletonFactory__sget_SINGLETON();
+    RETURN NIL;
+END ProcessPaintableSingletonFactory__s_getInstance_0__p;
+

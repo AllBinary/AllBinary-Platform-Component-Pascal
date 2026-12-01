@@ -1,0 +1,149 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image*)
+
+(*jclass ChoiceGroupImageUtil extends Object*)
+TYPE
+  ChoiceGroupImageUtil* = POINTER TO ChoiceGroupImageUtilDesc;
+  ChoiceGroupImageUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ChoiceGroupImageUtil__sinit: BOOLEAN;
+  ChoiceGroupImageUtil__sv_instance*: Object;
+PROCEDURE ChoiceGroupImageUtil__sget_instance*(): Object; BEGIN ChoiceGroupImageUtil__clinit(); RETURN ChoiceGroupImageUtil__sv_instance END ChoiceGroupImageUtil__sget_instance;
+PROCEDURE ChoiceGroupImageUtil__sset_instance*(v: Object): Object; BEGIN ChoiceGroupImageUtil__clinit(); ChoiceGroupImageUtil__sv_instance := v; RETURN v END ChoiceGroupImageUtil__sset_instance;
+PROCEDURE ChoiceGroupImageUtil__clinit*();
+BEGIN
+    IF ChoiceGroupImageUtil__sinit THEN RETURN END;
+    ChoiceGroupImageUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ChoiceGroupImageUtil__sv_instance := ChoiceGroupImageUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ChoiceGroupImageUtil__clinit;
+PROCEDURE ChoiceGroupImageUtil__initFields*(this: ChoiceGroupImageUtil);
+BEGIN
+END ChoiceGroupImageUtil__initFields;
+PROCEDURE ChoiceGroupImageUtil__init_0__p*(this: ChoiceGroupImageUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ChoiceGroupImageUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ChoiceGroupImageUtil__init_0__p;
+PROCEDURE ChoiceGroupImageUtil__new_0__p*(): Object;
+  VAR this: ChoiceGroupImageUtil;
+BEGIN
+    ChoiceGroupImageUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ChoiceGroupImageUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ChoiceGroupImageUtil__new_0__p;
+PROCEDURE ChoiceGroupImageUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    ChoiceGroupImageUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ChoiceGroupImageUtil__sget_instance();
+    RETURN NIL;
+END ChoiceGroupImageUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m_init_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_features: Object;
+    l_choiceGroupFactory: Object;
+    l_imageArray: JObjArray;
+    l_preResourceImageUtil: Object;
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_features := Features__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_choiceGroupFactory := ChoiceGroupImageFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_imageArray := jm_getImageArray_0__h__cChoiceGroupImageFactory(l_choiceGroupFactory);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+            l_preResourceImageUtil := PreResourceImageUtil__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jr_alen(l_imageArray);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                l_imageArray.a[l_index] := jm_encapsulate_1__hO__cPreResourceImageUtil(l_preResourceImageUtil, l_imageArray.a[l_index]);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jm_init_1__hAO__cChoiceGroupImageFactory(l_choiceGroupFactory, l_imageArray);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_init_0__p_rV;
+PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m_update_1__pO_rV*(l_gl: Object), EXTENSIBLE;
+  VAR
+    l_features: Object;
+    l_choiceGroupFactory: Object;
+    l_imageArray: JObjArray;
+    l_preResourceImageUtil: Object;
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_features := Features__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_choiceGroupFactory := ChoiceGroupImageFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_imageArray := jm_getImageArray_0__h__cChoiceGroupImageFactory(l_choiceGroupFactory);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+            l_preResourceImageUtil := PreResourceImageUtil__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jr_alen(l_imageArray);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                jm_updateGL_2__hOO__cPreResourceImageUtil(l_preResourceImageUtil, l_gl, l_imageArray.a[l_index]);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_init_1__hAO__cChoiceGroupImageFactory(l_choiceGroupFactory, l_imageArray);
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_1__pO_rV;
+PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m_update_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+  VAR
+    l_features: Object;
+    l_choiceGroupFactory: Object;
+    l_imageArray: JObjArray;
+    l_preResourceImageUtil: Object;
+    l_size: INTEGER;
+    l_index: INTEGER;
+BEGIN
+        l_features := Features__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_choiceGroupFactory := ChoiceGroupImageFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_imageArray := jm_getImageArray_0__h__cChoiceGroupImageFactory(l_choiceGroupFactory);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+            l_preResourceImageUtil := PreResourceImageUtil__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            l_size := jr_alen(l_imageArray);
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := 0;
+            WHILE (l_index < l_size) DO
+                IF jr_exc # NIL THEN RETURN END;
+                jm_update_2__hOO__cPreResourceImageUtil(l_preResourceImageUtil, l_graphics, l_imageArray.a[l_index]);
+                IF jr_exc # NIL THEN RETURN END;
+                l_index := l_index + 1;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_init_1__hAO__cChoiceGroupImageFactory(l_choiceGroupFactory, l_imageArray);
+        IF jr_exc # NIL THEN RETURN END;
+END m_update_1__pO_rV;
+

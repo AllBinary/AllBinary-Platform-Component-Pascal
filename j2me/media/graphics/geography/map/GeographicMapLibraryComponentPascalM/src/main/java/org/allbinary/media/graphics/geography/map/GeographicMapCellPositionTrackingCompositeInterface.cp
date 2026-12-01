@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map*)
+
+(*jinterface GeographicMapCellPositionTrackingCompositeInterface*)
+(*jabstract GeographicMapCellPositionTrackingCompositeInterface m_getGeographicMapCellPositionTracking_0__p_rO*)
+VAR
+  GeographicMapCellPositionTrackingCompositeInterface__sinit: BOOLEAN;
+PROCEDURE GeographicMapCellPositionTrackingCompositeInterface__clinit*();
+BEGIN
+    IF GeographicMapCellPositionTrackingCompositeInterface__sinit THEN RETURN END;
+    GeographicMapCellPositionTrackingCompositeInterface__sinit := TRUE;
+END GeographicMapCellPositionTrackingCompositeInterface__clinit;
+

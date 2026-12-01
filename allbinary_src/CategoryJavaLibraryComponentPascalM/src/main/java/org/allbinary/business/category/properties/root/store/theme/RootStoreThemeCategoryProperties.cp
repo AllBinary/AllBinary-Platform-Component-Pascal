@@ -1,0 +1,122 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category.properties.root.store.theme*)
+
+(*jclass RootStoreThemeCategoryProperties extends RootStoreCategoryProperties*)
+TYPE
+  RootStoreThemeCategoryProperties* = POINTER TO RootStoreThemeCategoryPropertiesDesc;
+  RootStoreThemeCategoryPropertiesDesc* = EXTENSIBLE RECORD (RootStoreCategoryPropertiesDesc)
+  END;
+VAR
+  RootStoreThemeCategoryProperties__sinit: BOOLEAN;
+PROCEDURE RootStoreThemeCategoryProperties__clinit*();
+BEGIN
+    IF RootStoreThemeCategoryProperties__sinit THEN RETURN END;
+    RootStoreThemeCategoryProperties__sinit := TRUE;
+    RootStoreCategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END RootStoreThemeCategoryProperties__clinit;
+PROCEDURE RootStoreThemeCategoryProperties__initFields*(this: RootStoreThemeCategoryProperties);
+BEGIN
+END RootStoreThemeCategoryProperties__initFields;
+PROCEDURE RootStoreThemeCategoryProperties__init_1__pO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object);
+BEGIN
+        RootStoreCategoryProperties__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        RootStoreThemeCategoryProperties__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END RootStoreThemeCategoryProperties__init_1__pO;
+PROCEDURE RootStoreThemeCategoryProperties__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: RootStoreThemeCategoryProperties;
+BEGIN
+    RootStoreThemeCategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RootStoreThemeCategoryProperties__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RootStoreThemeCategoryProperties__new_1__pO;
+PROCEDURE RootStoreThemeCategoryProperties__init_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_abPath: Object);
+BEGIN
+        RootStoreCategoryProperties__init_2__hOO(this, l_transformInfoInterface, l_abPath);
+        IF jr_exc # NIL THEN RETURN END;
+        RootStoreThemeCategoryProperties__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END RootStoreThemeCategoryProperties__init_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_abPath: Object): Object;
+  VAR this: RootStoreThemeCategoryProperties;
+BEGIN
+    RootStoreThemeCategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RootStoreThemeCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_abPath);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RootStoreThemeCategoryProperties__new_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__init_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_node: Object);
+BEGIN
+        RootStoreCategoryProperties__init_2__hOO(this, l_transformInfoInterface, l_node);
+        IF jr_exc # NIL THEN RETURN END;
+        RootStoreThemeCategoryProperties__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END RootStoreThemeCategoryProperties__init_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
+  VAR this: RootStoreThemeCategoryProperties;
+BEGIN
+    RootStoreThemeCategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RootStoreThemeCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_node);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RootStoreThemeCategoryProperties__new_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__init_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
+BEGIN
+        RootStoreCategoryProperties__init_2__hOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+        RootStoreThemeCategoryProperties__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END RootStoreThemeCategoryProperties__init_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
+  VAR this: RootStoreThemeCategoryProperties;
+BEGIN
+    RootStoreThemeCategoryProperties__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RootStoreThemeCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RootStoreThemeCategoryProperties__new_2__pOO;
+PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesDesc) m_initPath_0__p_rV*(), EXTENSIBLE;
+  VAR
+    l_transformInfoHttpStoreInterface: Object;
+    l_storeFrontInterface: Object;
+    l_stringBuffer: Object;
+    l_abPath: Object;
+    l_httpServletRequest: Object;
+BEGIN
+        l_transformInfoHttpStoreInterface := jcast_TransformInfoHttpStoreInterface(this.f_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        l_storeFrontInterface := StoreFrontFactory__s_getInstance_1__hT(jm_getStoreName_0__h__cTransformInfoHttpStoreInterface(l_transformInfoHttpStoreInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cStoreFrontInterface(l_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SEPARATOR__cAbPathData(AbPathData__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_THEMEPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        l_abPath := AbPath__new_2__hTT(jm_toString_0__h__cStringMaker(l_stringBuffer), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        l_httpServletRequest := jcast_HttpServletRequest(jm_getRequest_0__h(jm_getPageContext_0__h__cTransformInfoHttpStoreInterface(l_transformInfoHttpStoreInterface)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_webAppAbPath := AbPath__new_2__hTT(jr_concat(jr_strO(jm_getContextPath_0__h__cHttpServletRequest(l_httpServletRequest)), jm_toString_0__h__cAbPath(l_abPath)), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        RootStoreThemeCategoryProperties__u_setRootFilePath_1__hO(this.jself, AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jm_toString_0__h__cAbPath(l_abPath)), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+END m_initPath_0__p_rV;
+

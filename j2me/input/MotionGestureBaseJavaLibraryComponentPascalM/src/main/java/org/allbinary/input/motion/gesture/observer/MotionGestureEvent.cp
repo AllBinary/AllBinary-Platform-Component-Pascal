@@ -1,0 +1,122 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.gesture.observer*)
+
+(*jclass MotionGestureEvent extends AllBinaryEventObject*)
+TYPE
+  MotionGestureEvent* = POINTER TO MotionGestureEventDesc;
+  MotionGestureEventDesc* = EXTENSIBLE RECORD (AllBinaryEventObjectDesc)
+    f_motionGesture*: Object;
+    f_id*: INTEGER;
+    f_previousPoint*: Object;
+    f_currentPoint*: Object;
+    f_commonLabels*: Object;
+  END;
+VAR
+  MotionGestureEvent__sinit: BOOLEAN;
+  MotionGestureEvent__sv_PREVIOUS*: Object;
+  MotionGestureEvent__sv_HASHCODE*: Object;
+PROCEDURE MotionGestureEvent__sget_PREVIOUS*(): Object; BEGIN MotionGestureEvent__clinit(); RETURN MotionGestureEvent__sv_PREVIOUS END MotionGestureEvent__sget_PREVIOUS;
+PROCEDURE MotionGestureEvent__sset_PREVIOUS*(v: Object): Object; BEGIN MotionGestureEvent__clinit(); MotionGestureEvent__sv_PREVIOUS := v; RETURN v END MotionGestureEvent__sset_PREVIOUS;
+PROCEDURE MotionGestureEvent__sget_HASHCODE*(): Object; BEGIN MotionGestureEvent__clinit(); RETURN MotionGestureEvent__sv_HASHCODE END MotionGestureEvent__sget_HASHCODE;
+PROCEDURE MotionGestureEvent__sset_HASHCODE*(v: Object): Object; BEGIN MotionGestureEvent__clinit(); MotionGestureEvent__sv_HASHCODE := v; RETURN v END MotionGestureEvent__sset_HASHCODE;
+PROCEDURE MotionGestureEvent__clinit*();
+BEGIN
+    IF MotionGestureEvent__sinit THEN RETURN END;
+    MotionGestureEvent__sinit := TRUE;
+    AllBinaryEventObject__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    MotionGestureEvent__sv_PREVIOUS := jr_str(" Previous: ");
+    IF jr_exc # NIL THEN RETURN END;
+    MotionGestureEvent__sv_HASHCODE := jr_str(" hashcode: ");
+    IF jr_exc # NIL THEN RETURN END;
+END MotionGestureEvent__clinit;
+PROCEDURE MotionGestureEvent__initFields*(this: MotionGestureEvent);
+BEGIN
+    this.f_motionGesture := jgetf_NO_MOTION__cTouchMotionGestureFactory(TouchMotionGestureFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_previousPoint := jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_currentPoint := jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h());
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonLabels := CommonLabels__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END MotionGestureEvent__initFields;
+PROCEDURE MotionGestureEvent__init_3__pOIO*(this: MotionGestureEvent; l_source: Object; l_id: INTEGER; l_motionGesture: Object);
+BEGIN
+        AllBinaryEventObject__init_1__hO(this, l_source);
+        IF jr_exc # NIL THEN RETURN END;
+        MotionGestureEvent__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_id := l_id;
+        MotionGestureEvent__u_setMotionGesture_1__hO(this, l_motionGesture);
+        IF jr_exc # NIL THEN RETURN END;
+END MotionGestureEvent__init_3__pOIO;
+PROCEDURE MotionGestureEvent__new_3__pOIO*(l_source: Object; l_id: INTEGER; l_motionGesture: Object): Object;
+  VAR this: MotionGestureEvent;
+BEGIN
+    MotionGestureEvent__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MotionGestureEvent__init_3__pOIO(this, l_source, l_id, l_motionGesture);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MotionGestureEvent__new_3__pOIO;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_getMotionGesture_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_motionGesture;
+    RETURN NIL;
+END m_getMotionGesture_0__p_rO;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_setMotionGesture_1__pO_rV*(l_motionGesture: Object), EXTENSIBLE;
+BEGIN
+        this.f_motionGesture := l_motionGesture;
+END m_setMotionGesture_1__pO_rV;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_getPreviousPoint_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_previousPoint;
+    RETURN NIL;
+END m_getPreviousPoint_0__p_rO;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_setPreviousPoint_1__pO_rV*(l_previousPoint: Object), EXTENSIBLE;
+BEGIN
+        this.f_previousPoint := l_previousPoint;
+END m_setPreviousPoint_1__pO_rV;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_getCurrentPoint_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_currentPoint;
+    RETURN NIL;
+END m_getCurrentPoint_0__p_rO;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_setCurrentPoint_1__pO_rV*(l_currentPoint: Object), EXTENSIBLE;
+BEGIN
+        this.f_currentPoint := l_currentPoint;
+END m_setCurrentPoint_1__pO_rV;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_stringUtil: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringUtil := StringUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(l_stringUtil, this.f_motionGesture));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_CURRENT__cCommonLabels(this.f_commonLabels));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(l_stringUtil, this.f_currentPoint));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, MotionGestureEvent__sget_PREVIOUS());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(l_stringUtil, this.f_previousPoint));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, MotionGestureEvent__sget_HASHCODE());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendint_1__hI__cStringMaker(l_stringBuffer, jm_hashCode_1__hO__cTsUtil(TsUtil__s_getInstance_0__h(), this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+PROCEDURE (VAR this: MotionGestureEventDesc) m_getId_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN this.f_id;
+    RETURN 0;
+END m_getId_0__p_rI;
+

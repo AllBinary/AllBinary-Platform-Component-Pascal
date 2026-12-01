@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.event*)
+
+(*jinterface PressGameKeyEventListenerInterface extends EventListenerInterface*)
+(*jabstract PressGameKeyEventListenerInterface m_onPressGameKeyEvent_1__pO_rV*)
+VAR
+  PressGameKeyEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE PressGameKeyEventListenerInterface__clinit*();
+BEGIN
+    IF PressGameKeyEventListenerInterface__sinit THEN RETURN END;
+    PressGameKeyEventListenerInterface__sinit := TRUE;
+END PressGameKeyEventListenerInterface__clinit;
+

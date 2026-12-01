@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.workflow*)
+
+(*jinterface WorkFlowEntityInterface extends BasicDataTableInterface*)
+(*jabstract WorkFlowEntityInterface m_get_1__pT_rO*)
+(*jabstract WorkFlowEntityInterface m_get_2__pTT_rO*)
+(*jabstract WorkFlowEntityInterface m_delete_2__pTT_rV*)
+(*jabstract WorkFlowEntityInterface m_insert_1__pO_rV*)
+(*jabstract WorkFlowEntityInterface m_update_1__pO_rV*)
+VAR
+  WorkFlowEntityInterface__sinit: BOOLEAN;
+PROCEDURE WorkFlowEntityInterface__clinit*();
+BEGIN
+    IF WorkFlowEntityInterface__sinit THEN RETURN END;
+    WorkFlowEntityInterface__sinit := TRUE;
+END WorkFlowEntityInterface__clinit;
+

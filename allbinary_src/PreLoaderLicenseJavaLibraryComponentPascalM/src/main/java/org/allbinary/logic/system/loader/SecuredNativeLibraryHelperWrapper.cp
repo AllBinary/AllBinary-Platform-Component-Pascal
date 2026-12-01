@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.loader*)
+
+(*jclass SecuredNativeLibraryHelperWrapper extends NativeLibraryHelperWrapper*)
+TYPE
+  SecuredNativeLibraryHelperWrapper* = POINTER TO SecuredNativeLibraryHelperWrapperDesc;
+  SecuredNativeLibraryHelperWrapperDesc* = EXTENSIBLE RECORD (NativeLibraryHelperWrapperDesc)
+    f_securedNativeLibraryInterface*: Object;
+  END;
+VAR
+  SecuredNativeLibraryHelperWrapper__sinit: BOOLEAN;
+PROCEDURE SecuredNativeLibraryHelperWrapper__clinit*();
+BEGIN
+    IF SecuredNativeLibraryHelperWrapper__sinit THEN RETURN END;
+    SecuredNativeLibraryHelperWrapper__sinit := TRUE;
+    NativeLibraryHelperWrapper__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SecuredNativeLibraryHelperWrapper__clinit;
+PROCEDURE SecuredNativeLibraryHelperWrapper__initFields*(this: SecuredNativeLibraryHelperWrapper);
+BEGIN
+END SecuredNativeLibraryHelperWrapper__initFields;
+PROCEDURE SecuredNativeLibraryHelperWrapper__init_1__pO*(this: SecuredNativeLibraryHelperWrapper; l_securedNativeLibraryInterface: Object);
+BEGIN
+        NativeLibraryHelperWrapper__init_1__hT(this, jm_getLibraryName_0__h__cSecuredNativeLibraryInterface(l_securedNativeLibraryInterface));
+        IF jr_exc # NIL THEN RETURN END;
+        SecuredNativeLibraryHelperWrapper__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_securedNativeLibraryInterface := l_securedNativeLibraryInterface;
+END SecuredNativeLibraryHelperWrapper__init_1__pO;
+PROCEDURE SecuredNativeLibraryHelperWrapper__new_1__pO*(l_securedNativeLibraryInterface: Object): Object;
+  VAR this: SecuredNativeLibraryHelperWrapper;
+BEGIN
+    SecuredNativeLibraryHelperWrapper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SecuredNativeLibraryHelperWrapper__init_1__pO(this, l_securedNativeLibraryInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SecuredNativeLibraryHelperWrapper__new_1__pO;
+PROCEDURE (VAR this: SecuredNativeLibraryHelperWrapperDesc) m_unlock_1__pO_rZ*(l_abeClientInformation: Object): BOOLEAN, EXTENSIBLE;
+BEGIN
+        RETURN jm_unlock_1__hT__cSecuredNativeLibraryInterface(this.f_securedNativeLibraryInterface, jm_getKey_2__hOT__cAbKeys(AbKeys__s_getInstance_0__h(), l_abeClientInformation, jm_getName_0__h__cSecuredNativeLibraryInterface(this.f_securedNativeLibraryInterface)));
+    RETURN FALSE;
+END m_unlock_1__pO_rZ;
+

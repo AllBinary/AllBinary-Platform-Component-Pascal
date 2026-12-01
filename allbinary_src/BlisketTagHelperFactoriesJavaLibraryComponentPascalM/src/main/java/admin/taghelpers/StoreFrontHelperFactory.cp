@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass StoreFrontHelperFactory extends TagHelperFactory*)
+TYPE
+  StoreFrontHelperFactory* = POINTER TO StoreFrontHelperFactoryDesc;
+  StoreFrontHelperFactoryDesc* = EXTENSIBLE RECORD (TagHelperFactoryDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  StoreFrontHelperFactory__sinit: BOOLEAN;
+PROCEDURE StoreFrontHelperFactory__clinit*();
+BEGIN
+    IF StoreFrontHelperFactory__sinit THEN RETURN END;
+    StoreFrontHelperFactory__sinit := TRUE;
+    TagHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontHelperFactory__clinit;
+PROCEDURE StoreFrontHelperFactory__initFields*(this: StoreFrontHelperFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontHelperFactory__initFields;
+PROCEDURE StoreFrontHelperFactory__init_0__p*(this: StoreFrontHelperFactory);
+BEGIN
+    TagHelperFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StoreFrontHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontHelperFactory__init_0__p;
+PROCEDURE StoreFrontHelperFactory__new_0__p*(): Object;
+  VAR this: StoreFrontHelperFactory;
+BEGIN
+    StoreFrontHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreFrontHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreFrontHelperFactory__new_0__p;
+PROCEDURE (VAR this: StoreFrontHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: Object; l_pageContext: Object): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N69417: Object;
+    jexc_N69417: Object;
+    jtbrk_N69417: BOOLEAN;
+    jtcont_N69417: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N69417();
+  BEGIN
+            jretv := StoreFrontHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
+  END jtry_N69417;
+BEGIN
+        jtbrk_N69417 := FALSE; jtcont_N69417 := FALSE;
+        jtry_N69417(); jres_N69417 := jr_takeExc();
+        IF jres_N69417 # NIL THEN
+            jexc_N69417 := jr_excObj(jres_N69417);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N69417) THEN
+                l_e := jexc_N69417;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr_throw(jres_N69417);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_2__pOO_rO;
+

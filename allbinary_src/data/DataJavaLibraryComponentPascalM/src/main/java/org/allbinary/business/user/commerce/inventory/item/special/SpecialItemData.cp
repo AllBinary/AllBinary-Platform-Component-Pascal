@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item.special*)
+
+(*jclass SpecialItemData extends Object*)
+TYPE
+  SpecialItemData* = POINTER TO SpecialItemDataDesc;
+  SpecialItemDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  SpecialItemData__sinit: BOOLEAN;
+  SpecialItemData__sv_START_TIME*: Object;
+  SpecialItemData__sv_END_TIME*: Object;
+PROCEDURE SpecialItemData__sget_START_TIME*(): Object; BEGIN SpecialItemData__clinit(); RETURN SpecialItemData__sv_START_TIME END SpecialItemData__sget_START_TIME;
+PROCEDURE SpecialItemData__sset_START_TIME*(v: Object): Object; BEGIN SpecialItemData__clinit(); SpecialItemData__sv_START_TIME := v; RETURN v END SpecialItemData__sset_START_TIME;
+PROCEDURE SpecialItemData__sget_END_TIME*(): Object; BEGIN SpecialItemData__clinit(); RETURN SpecialItemData__sv_END_TIME END SpecialItemData__sget_END_TIME;
+PROCEDURE SpecialItemData__sset_END_TIME*(v: Object): Object; BEGIN SpecialItemData__clinit(); SpecialItemData__sv_END_TIME := v; RETURN v END SpecialItemData__sset_END_TIME;
+PROCEDURE SpecialItemData__clinit*();
+BEGIN
+    IF SpecialItemData__sinit THEN RETURN END;
+    SpecialItemData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialItemData__sv_START_TIME := jr_str("SPECIALITEM_START_TIME");
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialItemData__sv_END_TIME := jr_str("SPECIALITEM_END_TIME");
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialItemData__clinit;
+PROCEDURE SpecialItemData__initFields*(this: SpecialItemData);
+BEGIN
+END SpecialItemData__initFields;
+PROCEDURE SpecialItemData__init_0__p*(this: SpecialItemData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SpecialItemData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SpecialItemData__init_0__p;
+PROCEDURE SpecialItemData__new_0__p*(): Object;
+  VAR this: SpecialItemData;
+BEGIN
+    SpecialItemData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SpecialItemData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SpecialItemData__new_0__p;
+

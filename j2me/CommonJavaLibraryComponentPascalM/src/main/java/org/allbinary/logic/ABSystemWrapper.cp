@@ -1,0 +1,60 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic*)
+
+(*jclass ABSystemWrapper extends Object*)
+TYPE
+  ABSystemWrapper* = POINTER TO ABSystemWrapperDesc;
+  ABSystemWrapperDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  ABSystemWrapper__sinit: BOOLEAN;
+  ABSystemWrapper__sv_instance*: Object;
+PROCEDURE ABSystemWrapper__sget_instance*(): Object; BEGIN ABSystemWrapper__clinit(); RETURN ABSystemWrapper__sv_instance END ABSystemWrapper__sget_instance;
+PROCEDURE ABSystemWrapper__sset_instance*(v: Object): Object; BEGIN ABSystemWrapper__clinit(); ABSystemWrapper__sv_instance := v; RETURN v END ABSystemWrapper__sset_instance;
+PROCEDURE ABSystemWrapper__clinit*();
+BEGIN
+    IF ABSystemWrapper__sinit THEN RETURN END;
+    ABSystemWrapper__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    ABSystemWrapper__sv_instance := ABSystemWrapper__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END ABSystemWrapper__clinit;
+PROCEDURE ABSystemWrapper__initFields*(this: ABSystemWrapper);
+BEGIN
+END ABSystemWrapper__initFields;
+PROCEDURE ABSystemWrapper__init_0__p*(this: ABSystemWrapper);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    ABSystemWrapper__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END ABSystemWrapper__init_0__p;
+PROCEDURE ABSystemWrapper__new_0__p*(): Object;
+  VAR this: ABSystemWrapper;
+BEGIN
+    ABSystemWrapper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ABSystemWrapper__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ABSystemWrapper__new_0__p;
+PROCEDURE ABSystemWrapper__s_getInstance_0__p*(): Object;
+BEGIN
+    ABSystemWrapper__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ABSystemWrapper__sget_instance();
+    RETURN NIL;
+END ABSystemWrapper__s_getInstance_0__p;
+PROCEDURE (VAR this: ABSystemWrapperDesc) m_arraycopy_5__pOIOII_rV*(l_src: Object; l_srcPos: INTEGER; l_dest: Object; l_destPos: INTEGER; l_length: INTEGER), EXTENSIBLE;
+BEGIN
+        System__s_arraycopy_5__hOIOII(l_src, l_srcPos, l_dest, l_destPos, l_length);
+        IF jr_exc # NIL THEN RETURN END;
+END m_arraycopy_5__pOIOII_rV;
+PROCEDURE (VAR this: ABSystemWrapperDesc) m_currentTimeMillis_0__p_rJ*(): LONGINT, EXTENSIBLE;
+BEGIN
+        RETURN System__s_currentTimeMillis_0__h();
+    RETURN 0;
+END m_currentTimeMillis_0__p_rJ;
+

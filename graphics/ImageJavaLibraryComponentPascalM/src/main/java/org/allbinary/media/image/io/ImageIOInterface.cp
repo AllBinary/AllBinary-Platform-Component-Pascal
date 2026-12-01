@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.io*)
+
+(*jinterface ImageIOInterface*)
+(*jabstract ImageIOInterface m_save_1__pO_rV*)
+VAR
+  ImageIOInterface__sinit: BOOLEAN;
+PROCEDURE ImageIOInterface__clinit*();
+BEGIN
+    IF ImageIOInterface__sinit THEN RETURN END;
+    ImageIOInterface__sinit := TRUE;
+END ImageIOInterface__clinit;
+

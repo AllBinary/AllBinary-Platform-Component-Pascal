@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.dhtml.html.head.meta*)
+
+(*jclass HtmlMetaData extends Object*)
+TYPE
+  HtmlMetaData* = POINTER TO HtmlMetaDataDesc;
+  HtmlMetaDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_LABEL*: Object;
+    f_VALUE*: Object;
+  END;
+VAR
+  HtmlMetaData__sinit: BOOLEAN;
+  HtmlMetaData__sv_instance*: Object;
+PROCEDURE HtmlMetaData__sget_instance*(): Object; BEGIN HtmlMetaData__clinit(); RETURN HtmlMetaData__sv_instance END HtmlMetaData__sget_instance;
+PROCEDURE HtmlMetaData__sset_instance*(v: Object): Object; BEGIN HtmlMetaData__clinit(); HtmlMetaData__sv_instance := v; RETURN v END HtmlMetaData__sset_instance;
+PROCEDURE HtmlMetaData__clinit*();
+BEGIN
+    IF HtmlMetaData__sinit THEN RETURN END;
+    HtmlMetaData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HtmlMetaData__sv_instance := HtmlMetaData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlMetaData__clinit;
+PROCEDURE HtmlMetaData__initFields*(this: HtmlMetaData);
+BEGIN
+    this.f_NAME := jr_str("HTMLMETA_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_LABEL := jr_str("HTMLMETA_LABEL");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_VALUE := jr_str("meta");
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlMetaData__initFields;
+PROCEDURE HtmlMetaData__init_0__p*(this: HtmlMetaData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HtmlMetaData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HtmlMetaData__init_0__p;
+PROCEDURE HtmlMetaData__new_0__p*(): Object;
+  VAR this: HtmlMetaData;
+BEGIN
+    HtmlMetaData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HtmlMetaData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HtmlMetaData__new_0__p;
+PROCEDURE HtmlMetaData__s_getInstance_0__p*(): Object;
+BEGIN
+    HtmlMetaData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HtmlMetaData__sget_instance();
+    RETURN NIL;
+END HtmlMetaData__s_getInstance_0__p;
+

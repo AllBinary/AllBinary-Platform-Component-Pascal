@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.vector*)
+
+(*jclass MineVectorData extends Object*)
+TYPE
+  MineVectorData* = POINTER TO MineVectorDataDesc;
+  MineVectorDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  MineVectorData__sinit: BOOLEAN;
+  MineVectorData__sv_points*: JObjArray;
+PROCEDURE MineVectorData__sget_points*(): JObjArray; BEGIN MineVectorData__clinit(); RETURN MineVectorData__sv_points END MineVectorData__sget_points;
+PROCEDURE MineVectorData__sset_points*(v: JObjArray): JObjArray; BEGIN MineVectorData__clinit(); MineVectorData__sv_points := v; RETURN v END MineVectorData__sset_points;
+PROCEDURE MineVectorData__clinit*();
+BEGIN
+    IF MineVectorData__sinit THEN RETURN END;
+    MineVectorData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    MineVectorData__sv_points := jr_putObj(jr_newObjArray(1), 0, jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_putObj(jr_newObjArray(18), 0, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 10), 1, 5)), 1, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 2), 1, 6)), 2, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)), 3, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 2), 1, 2)), 4, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 10), 1, 9)), 5, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)), 6, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 10), 1, 2)), 7, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 2), 1, 9)), 8, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)), 9, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 2), 1, 5)), 10, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 10), 1, 6)), 11, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)), 12, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 7), 1, 9)), 13, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 5), 1, 2)), 14, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)), 15, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 7), 1, 2)), 16, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 5), 1, 9)), 17, jr_putInt(jr_putInt(jr_newIntArray(2), 0, 1000), 1, 1000)));
+    IF jr_exc # NIL THEN RETURN END;
+END MineVectorData__clinit;
+PROCEDURE MineVectorData__initFields*(this: MineVectorData);
+BEGIN
+END MineVectorData__initFields;
+PROCEDURE MineVectorData__init_0__p*(this: MineVectorData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MineVectorData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END MineVectorData__init_0__p;
+PROCEDURE MineVectorData__new_0__p*(): Object;
+  VAR this: MineVectorData;
+BEGIN
+    MineVectorData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MineVectorData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MineVectorData__new_0__p;
+

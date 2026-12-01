@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.security.crypt.jcehelper*)
+
+(*jclass BaseSecretComposite extends Object*)
+TYPE
+  BaseSecretComposite* = POINTER TO BaseSecretCompositeDesc;
+  BaseSecretCompositeDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  BaseSecretComposite__sinit: BOOLEAN;
+  BaseSecretComposite__sv_NULL_SECRET_COMPOSITE*: Object;
+PROCEDURE BaseSecretComposite__sget_NULL_SECRET_COMPOSITE*(): Object; BEGIN BaseSecretComposite__clinit(); RETURN BaseSecretComposite__sv_NULL_SECRET_COMPOSITE END BaseSecretComposite__sget_NULL_SECRET_COMPOSITE;
+PROCEDURE BaseSecretComposite__sset_NULL_SECRET_COMPOSITE*(v: Object): Object; BEGIN BaseSecretComposite__clinit(); BaseSecretComposite__sv_NULL_SECRET_COMPOSITE := v; RETURN v END BaseSecretComposite__sset_NULL_SECRET_COMPOSITE;
+PROCEDURE BaseSecretComposite__clinit*();
+BEGIN
+    IF BaseSecretComposite__sinit THEN RETURN END;
+    BaseSecretComposite__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    BaseSecretComposite__sv_NULL_SECRET_COMPOSITE := BaseSecretComposite__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BaseSecretComposite__clinit;
+PROCEDURE BaseSecretComposite__initFields*(this: BaseSecretComposite);
+BEGIN
+END BaseSecretComposite__initFields;
+PROCEDURE BaseSecretComposite__init_0__p*(this: BaseSecretComposite);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BaseSecretComposite__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BaseSecretComposite__init_0__p;
+PROCEDURE BaseSecretComposite__new_0__p*(): Object;
+  VAR this: BaseSecretComposite;
+BEGIN
+    BaseSecretComposite__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BaseSecretComposite__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BaseSecretComposite__new_0__p;
+PROCEDURE (VAR this: BaseSecretCompositeDesc) m_encrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    RETURN NIL;
+END m_encrypt_1__pAB_rAB;
+PROCEDURE (VAR this: BaseSecretCompositeDesc) m_decrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
+    RETURN NIL;
+END m_decrypt_1__pAB_rAB;
+

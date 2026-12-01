@@ -1,0 +1,79 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.ftp.configuration*)
+
+(*jclass FtpConfigurationMapping extends Object implements TableMappingInterface*)
+TYPE
+  FtpConfigurationMapping* = POINTER TO FtpConfigurationMappingDesc;
+  FtpConfigurationMappingDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_ftpConfigurationInterface*: Object;
+  END;
+VAR
+  FtpConfigurationMapping__sinit: BOOLEAN;
+PROCEDURE FtpConfigurationMapping__clinit*();
+BEGIN
+    IF FtpConfigurationMapping__sinit THEN RETURN END;
+    FtpConfigurationMapping__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END FtpConfigurationMapping__clinit;
+PROCEDURE FtpConfigurationMapping__initFields*(this: FtpConfigurationMapping);
+BEGIN
+END FtpConfigurationMapping__initFields;
+PROCEDURE FtpConfigurationMapping__init_1__pO*(this: FtpConfigurationMapping; l_ftpConfigurationInterface: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FtpConfigurationMapping__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_ftpConfigurationInterface := l_ftpConfigurationInterface;
+END FtpConfigurationMapping__init_1__pO;
+PROCEDURE FtpConfigurationMapping__new_1__pO*(l_ftpConfigurationInterface: Object): Object;
+  VAR this: FtpConfigurationMapping;
+BEGIN
+    FtpConfigurationMapping__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FtpConfigurationMapping__init_1__pO(this, l_ftpConfigurationInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FtpConfigurationMapping__new_1__pO;
+PROCEDURE (VAR this: FtpConfigurationMappingDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, FtpConfigurationData__sget_SERVER(), jm_getServer_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, FtpConfigurationData__sget_USERNAME(), jm_getUserName_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, FtpConfigurationData__sget_PASSWORD(), jm_getPassword_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, FtpConfigurationData__sget_PATH(), jm_getPath_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: FtpConfigurationMappingDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN FtpConfigurationData__sget_NAME();
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: FtpConfigurationMappingDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_vector: Object;
+BEGIN
+        l_vector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, jm_getServer_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, jm_getUserName_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, jm_getPassword_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, jm_getPath_0__h__cFtpConfigurationInterface(this.f_ftpConfigurationInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_vector;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+

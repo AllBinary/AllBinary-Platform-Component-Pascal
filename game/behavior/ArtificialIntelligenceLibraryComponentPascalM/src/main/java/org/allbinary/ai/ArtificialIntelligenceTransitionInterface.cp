@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.ai*)
+
+(*jinterface ArtificialIntelligenceTransitionInterface*)
+(*jabstract ArtificialIntelligenceTransitionInterface m_transition_0__p_rV*)
+VAR
+  ArtificialIntelligenceTransitionInterface__sinit: BOOLEAN;
+PROCEDURE ArtificialIntelligenceTransitionInterface__clinit*();
+BEGIN
+    IF ArtificialIntelligenceTransitionInterface__sinit THEN RETURN END;
+    ArtificialIntelligenceTransitionInterface__sinit := TRUE;
+END ArtificialIntelligenceTransitionInterface__clinit;
+

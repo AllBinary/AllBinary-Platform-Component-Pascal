@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.layer.pickup*)
+
+(*jclass FallingPickupLayerFactory extends Object implements AllBinaryLayerFactoryInterface*)
+TYPE
+  FallingPickupLayerFactory* = POINTER TO FallingPickupLayerFactoryDesc;
+  FallingPickupLayerFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  FallingPickupLayerFactory__sinit: BOOLEAN;
+PROCEDURE FallingPickupLayerFactory__clinit*();
+BEGIN
+    IF FallingPickupLayerFactory__sinit THEN RETURN END;
+    FallingPickupLayerFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END FallingPickupLayerFactory__clinit;
+PROCEDURE FallingPickupLayerFactory__initFields*(this: FallingPickupLayerFactory);
+BEGIN
+END FallingPickupLayerFactory__initFields;
+PROCEDURE FallingPickupLayerFactory__init_0__p*(this: FallingPickupLayerFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FallingPickupLayerFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END FallingPickupLayerFactory__init_0__p;
+PROCEDURE FallingPickupLayerFactory__new_0__p*(): Object;
+  VAR this: FallingPickupLayerFactory;
+BEGIN
+    FallingPickupLayerFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FallingPickupLayerFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FallingPickupLayerFactory__new_0__p;
+PROCEDURE (VAR this: FallingPickupLayerFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN FallingPickupLayer__new_1__hO(RemoteInfo__sget_REMOTE_INFO());
+    RETURN NIL;
+END m_getInstance_0__p_rO;
+

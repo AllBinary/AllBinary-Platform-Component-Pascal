@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.configuration*)
+
+(*jinterface ContextConfigurationInterface*)
+(*jabstract ContextConfigurationInterface m_getEmailServerConfigurationInterface_0__p_rO*)
+(*jabstract ContextConfigurationInterface m_setEmailServerConfigurationInterface_1__pO_rV*)
+VAR
+  ContextConfigurationInterface__sinit: BOOLEAN;
+PROCEDURE ContextConfigurationInterface__clinit*();
+BEGIN
+    IF ContextConfigurationInterface__sinit THEN RETURN END;
+    ContextConfigurationInterface__sinit := TRUE;
+END ContextConfigurationInterface__clinit;
+

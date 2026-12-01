@@ -1,0 +1,116 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.form*)
+
+(*jclass TechRTSFormInput extends RTSFormInput*)
+TYPE
+  TechRTSFormInput* = POINTER TO TechRTSFormInputDesc;
+  TechRTSFormInputDesc* = EXTENSIBLE RECORD (RTSFormInputDesc)
+    f_EVENT*: Object;
+    f_noMoneyGameNotificationEvent*: Object;
+  END;
+VAR
+  TechRTSFormInput__sinit: BOOLEAN;
+PROCEDURE TechRTSFormInput__clinit*();
+BEGIN
+    IF TechRTSFormInput__sinit THEN RETURN END;
+    TechRTSFormInput__sinit := TRUE;
+    RTSFormInput__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TechRTSFormInput__clinit;
+PROCEDURE TechRTSFormInput__initFields*(this: TechRTSFormInput);
+BEGIN
+    this.f_EVENT := AllBinaryEventObject__new_1__hO(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TechRTSFormInput__initFields;
+PROCEDURE TechRTSFormInput__init_1__pAO*(this: TechRTSFormInput; l_groupInterface: JObjArray);
+  VAR
+    l_basicColorFactory: Object;
+BEGIN
+        RTSFormInput__init_1__hAO(this, l_groupInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        TechRTSFormInput__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        l_basicColorFactory := BasicColorFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_noMoneyGameNotificationEvent := GameNotificationEvent__new_5__hOTOOO(this, jgetf_NO_MONEY__cRTSGameStrings(RTSGameStrings__s_getInstance_0__h()), jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), 2), jgetf_WHITE__cBasicColorFactory(l_basicColorFactory), jgetf_FALSE__cBooleanFactory(BooleanFactory__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+END TechRTSFormInput__init_1__pAO;
+PROCEDURE TechRTSFormInput__new_1__pAO*(l_groupInterface: JObjArray): Object;
+  VAR this: TechRTSFormInput;
+BEGIN
+    TechRTSFormInput__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TechRTSFormInput__init_1__pAO(this, l_groupInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TechRTSFormInput__new_1__pAO;
+PROCEDURE (VAR this: TechRTSFormInputDesc) m_setAllBinaryGameLayerManager_1__pO_rV*(l_allBinaryGameLayerManager: Object), EXTENSIBLE;
+  VAR
+    l_geographicMapCompositeInterface: Object;
+    l_geographicMapInterface: Object;
+BEGIN
+        TechRTSFormInput__super_setAllBinaryGameLayerManager_1__hO(this.jself, l_allBinaryGameLayerManager);
+        IF jr_exc # NIL THEN RETURN END;
+        l_geographicMapCompositeInterface := jcast_GeographicMapCompositeInterface(l_allBinaryGameLayerManager);
+        IF jr_exc # NIL THEN RETURN END;
+        l_geographicMapInterface := jr_elemObjArray(jm_getGeographicMapInterface_0__h__cGeographicMapCompositeInterface(l_geographicMapCompositeInterface), 0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_setBasicColorP_1__hO__cGameNotificationEvent(this.f_noMoneyGameNotificationEvent, jm_getForegroundBasicColor_0__h__cBasicGeographicMap(l_geographicMapInterface));
+        IF jr_exc # NIL THEN RETURN END;
+END m_setAllBinaryGameLayerManager_1__pO_rV;
+PROCEDURE (VAR this: TechRTSFormInputDesc) m_processGameSpecific_5__pOOOOI_rV*(l_associatedRtsLayer: Object; l_rtsPlayerLayerInterface: Object; l_layerManager: Object; l_item: Object; l_itemIndex: INTEGER), EXTENSIBLE;
+  VAR
+    l_commonStrings: Object;
+    l_stringMaker: Object;
+    l_technologyRTSInterfaceImageItem: Object;
+    l_rtsInterface: Object;
+    l_cost: INTEGER;
+    l_capital: Object;
+BEGIN
+        TechRTSFormInput__super_process_1__hO(this.jself, l_layerManager);
+        IF jr_exc # NIL THEN RETURN END;
+        l_commonStrings := CommonStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_stringMaker := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_technologyRTSInterfaceImageItem := jcast_TechnologyRTSInterfaceImageItem(l_item);
+        IF jr_exc # NIL THEN RETURN END;
+        l_rtsInterface := jm_getRtsInterface_0__h__cTechnologyRTSInterfaceImageItem(l_technologyRTSInterfaceImageItem);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendboolean_1__hZ__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, jr_str("isUpgradeable: ")), jm_isUpgradeable_0__h__cRTSInterface(l_rtsInterface))), this.jself, jgetf_PROCESS__cCommonStrings(l_commonStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isUpgradeable_0__h__cRTSInterface(l_rtsInterface) THEN
+            l_cost := jm_getUpgradeCost_0__h__cRTSInterface(l_rtsInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            l_capital := jm_getCapital_0__h__cRTSPlayerLayerInterface(l_rtsPlayerLayerInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_delete_2__hII__cStringMaker(l_stringMaker, 0, jm_length_0__h__cStringMaker(l_stringMaker));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(l_stringMaker, l_cost), jr_str("<=")), jm_getTotalMoney_0__h__cCapital(l_capital))), this.jself, jgetf_PROCESS__cCommonStrings(l_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_cost <= jm_getTotalMoney_0__h__cCapital(l_capital)) THEN
+                jm_add_1__hO__cRTSPlayerLayerInterface(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0__h());
+                IF jr_exc # NIL THEN RETURN END;
+                jm_removeMoney_1__hI__cCapital(l_capital, l_cost);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_upgrade_0__h__cRTSInterface(l_rtsInterface);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_update_0__h__cTechnologyRTSInterfaceImageItem(l_technologyRTSInterfaceImageItem);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_fireEvent_1__hO__cTechEventHandler(TechEventHandler__s_getInstance_0__h(), this.f_EVENT);
+                IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jm_add_1__hO__cRTSPlayerLayerInterface(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0__h());
+                IF jr_exc # NIL THEN RETURN END;
+                IF (~jm_implmentsArtificialIntelligenceCompositeInterface_0__h__cRTSPlayerLayerInterface(l_rtsPlayerLayerInterface)) THEN
+                    jm_fireEvent_1__hO__cGameNotificationEventHandler(GameNotificationEventHandler__s_getInstance_0__h(), this.f_noMoneyGameNotificationEvent);
+                    IF jr_exc # NIL THEN RETURN END;
+                END;
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_processGameSpecific_5__pOOOOI_rV;
+

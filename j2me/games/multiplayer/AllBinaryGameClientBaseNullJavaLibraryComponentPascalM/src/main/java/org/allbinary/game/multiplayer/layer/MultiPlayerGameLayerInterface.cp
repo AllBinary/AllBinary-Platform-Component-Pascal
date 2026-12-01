@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.multiplayer.layer*)
+
+(*jinterface MultiPlayerGameLayerInterface*)
+(*jabstract MultiPlayerGameLayerInterface m_getMultiplayerBehavior_0__p_rO*)
+VAR
+  MultiPlayerGameLayerInterface__sinit: BOOLEAN;
+PROCEDURE MultiPlayerGameLayerInterface__clinit*();
+BEGIN
+    IF MultiPlayerGameLayerInterface__sinit THEN RETURN END;
+    MultiPlayerGameLayerInterface__sinit := TRUE;
+END MultiPlayerGameLayerInterface__clinit;
+

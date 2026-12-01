@@ -1,0 +1,113 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.resource*)
+
+(*jclass FeaturedResourceRelativeRelationshipFactory extends FeaturedResourceFactory*)
+TYPE
+  FeaturedResourceRelativeRelationshipFactory* = POINTER TO FeaturedResourceRelativeRelationshipFactoryDesc;
+  FeaturedResourceRelativeRelationshipFactoryDesc* = EXTENSIBLE RECORD (FeaturedResourceFactoryDesc)
+    f_basicArrayListUtil*: Object;
+  END;
+VAR
+  FeaturedResourceRelativeRelationshipFactory__sinit: BOOLEAN;
+  FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE*: Object;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE*(): Object; BEGIN FeaturedResourceRelativeRelationshipFactory__clinit(); RETURN FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE END FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE*(v: Object): Object; BEGIN FeaturedResourceRelativeRelationshipFactory__clinit(); FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE := v; RETURN v END FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__clinit*();
+BEGIN
+    IF FeaturedResourceRelativeRelationshipFactory__sinit THEN RETURN END;
+    FeaturedResourceRelativeRelationshipFactory__sinit := TRUE;
+    FeaturedResourceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE := FeaturedResourceRelativeRelationshipFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END FeaturedResourceRelativeRelationshipFactory__clinit;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__initFields*(this: FeaturedResourceRelativeRelationshipFactory);
+BEGIN
+    this.f_basicArrayListUtil := BasicArrayListUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END FeaturedResourceRelativeRelationshipFactory__initFields;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__init_0__p*(this: FeaturedResourceRelativeRelationshipFactory);
+BEGIN
+    FeaturedResourceFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    FeaturedResourceRelativeRelationshipFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END FeaturedResourceRelativeRelationshipFactory__init_0__p;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__new_0__p*(): Object;
+  VAR this: FeaturedResourceRelativeRelationshipFactory;
+BEGIN
+    FeaturedResourceRelativeRelationshipFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    FeaturedResourceRelativeRelationshipFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END FeaturedResourceRelativeRelationshipFactory__new_0__p;
+PROCEDURE FeaturedResourceRelativeRelationshipFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    FeaturedResourceRelativeRelationshipFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE();
+    RETURN NIL;
+END FeaturedResourceRelativeRelationshipFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: FeaturedResourceRelativeRelationshipFactoryDesc) m_getRelativeRelationshipList_2__pTO_rO*(l_resource: Object; l_layer: Object): Object, EXTENSIBLE;
+  VAR
+    l_featureReleaseList: Object;
+    l_size: INTEGER;
+    l_featureInterface: Object;
+    l_list: Object;
+    l_index: INTEGER;
+BEGIN
+        l_featureReleaseList := FeaturedResourceRelativeRelationshipFactory__u_getList_0__h(this.jself);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(FeaturedResourceRelativeRelationshipFactory__u_getList_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_featureInterface := jcast_ResourceRelativeRelationshipFactoryInterface(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_featureReleaseList), l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jm_isFeature_0__h__cResourceRelativeRelationshipFactoryInterface(l_featureInterface) THEN
+                l_list := jm_getResourceRelativeRelationshipList_1__hT__cResourceRelativeRelationshipFactoryInterface(l_featureInterface, l_resource);
+                IF jr_exc # NIL THEN RETURN NIL END;
+                IF (l_list # jm_getImmutableInstance_0__h__cBasicArrayListUtil(this.f_basicArrayListUtil)) THEN
+                    RETURN FeaturedResourceRelativeRelationshipFactory__u_duplicate_2__hOO(this.jself, l_list, l_layer);
+                END;
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jr_throw(Exception__new_1__hT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Not available for current feature selection or Resource: ")), l_resource))));
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getRelativeRelationshipList_2__pTO_rO;
+PROCEDURE (VAR this: FeaturedResourceRelativeRelationshipFactoryDesc) m_duplicate_2__pOO_rO*(l_list: Object; l_layer: Object): Object, EXTENSIBLE;
+  VAR
+    l_pointFactory: Object;
+    l_newList: Object;
+    l_size: INTEGER;
+    l_relativeRelationship: Object;
+    l_index: INTEGER;
+BEGIN
+        l_pointFactory := PointFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_newList := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_size := jm_size_0__h__cBasicArrayList(l_list);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_index := 0;
+        WHILE (l_index < l_size) DO
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_relativeRelationship := jcast_RelativeRelationship(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_add_1__hO__cBasicArrayList(l_newList, RelativeLayerRelationship__new_3__hOOO(l_layer, jm_createXY_2__hII__cPointFactory(l_pointFactory, jm_getX_0__h__cRelativeRelationship(l_relativeRelationship), jm_getY_0__h__cRelativeRelationship(l_relativeRelationship)), jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h())));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_newList;
+    RETURN NIL;
+END m_duplicate_2__pOO_rO;
+

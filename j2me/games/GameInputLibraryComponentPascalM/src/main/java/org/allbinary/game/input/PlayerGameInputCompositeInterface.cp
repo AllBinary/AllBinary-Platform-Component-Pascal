@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jinterface PlayerGameInputCompositeInterface extends GameInputInterface*)
+(*jabstract PlayerGameInputCompositeInterface m_getPlayerGameInput_0__p_rO*)
+VAR
+  PlayerGameInputCompositeInterface__sinit: BOOLEAN;
+PROCEDURE PlayerGameInputCompositeInterface__clinit*();
+BEGIN
+    IF PlayerGameInputCompositeInterface__sinit THEN RETURN END;
+    PlayerGameInputCompositeInterface__sinit := TRUE;
+END PlayerGameInputCompositeInterface__clinit;
+

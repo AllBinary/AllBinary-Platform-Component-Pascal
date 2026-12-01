@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.osgi.framework*)
+
+(*jinterface ServiceRegistration*)
+(*jabstract ServiceRegistration m_getReference_0__p_rO*)
+VAR
+  ServiceRegistration__sinit: BOOLEAN;
+PROCEDURE ServiceRegistration__clinit*();
+BEGIN
+    IF ServiceRegistration__sinit THEN RETURN END;
+    ServiceRegistration__sinit := TRUE;
+END ServiceRegistration__clinit;
+

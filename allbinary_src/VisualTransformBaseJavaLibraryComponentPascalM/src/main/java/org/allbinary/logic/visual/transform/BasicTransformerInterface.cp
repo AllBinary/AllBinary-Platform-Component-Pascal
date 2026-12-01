@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform*)
+
+(*jinterface BasicTransformerInterface extends CompositeTransformInfoInterface*)
+(*jabstract BasicTransformerInterface m_setInputStream_1__pO_rV*)
+(*jabstract BasicTransformerInterface m_setURIResolver_1__pO_rV*)
+(*jabstract BasicTransformerInterface m_getStreamSource_0__p_rO*)
+(*jabstract BasicTransformerInterface m_getInputStream_0__p_rO*)
+(*jabstract BasicTransformerInterface m_getURIResolver_0__p_rO*)
+(*jabstract BasicTransformerInterface m_translate_1__pT_rT*)
+VAR
+  BasicTransformerInterface__sinit: BOOLEAN;
+PROCEDURE BasicTransformerInterface__clinit*();
+BEGIN
+    IF BasicTransformerInterface__sinit THEN RETURN END;
+    BasicTransformerInterface__sinit := TRUE;
+END BasicTransformerInterface__clinit;
+

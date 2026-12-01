@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form.item*)
+
+(*jinterface ABChoiceItemInterface*)
+VAR
+  ABChoiceItemInterface__sinit: BOOLEAN;
+PROCEDURE ABChoiceItemInterface__clinit*();
+BEGIN
+    IF ABChoiceItemInterface__sinit THEN RETURN END;
+    ABChoiceItemInterface__sinit := TRUE;
+END ABChoiceItemInterface__clinit;
+

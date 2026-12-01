@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass GameKey extends Input*)
+TYPE
+  GameKey* = POINTER TO GameKeyDesc;
+  GameKeyDesc* = EXTENSIBLE RECORD (InputDesc)
+  END;
+VAR
+  GameKey__sinit: BOOLEAN;
+  GameKey__sv_NULL_GAME_KEY*: Object;
+PROCEDURE GameKey__sget_NULL_GAME_KEY*(): Object; BEGIN GameKey__clinit(); RETURN GameKey__sv_NULL_GAME_KEY END GameKey__sget_NULL_GAME_KEY;
+PROCEDURE GameKey__sset_NULL_GAME_KEY*(v: Object): Object; BEGIN GameKey__clinit(); GameKey__sv_NULL_GAME_KEY := v; RETURN v END GameKey__sset_NULL_GAME_KEY;
+PROCEDURE GameKey__clinit*();
+BEGIN
+    IF GameKey__sinit THEN RETURN END;
+    GameKey__sinit := TRUE;
+    Input__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameKey__sv_NULL_GAME_KEY := GameKey__new_2__hIT((-1), jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END GameKey__clinit;
+PROCEDURE GameKey__initFields*(this: GameKey);
+BEGIN
+END GameKey__initFields;
+PROCEDURE GameKey__init_2__pIT*(this: GameKey; l_key: INTEGER; l_name: Object);
+BEGIN
+        Input__init_2__hIT(this, l_key, l_name);
+        IF jr_exc # NIL THEN RETURN END;
+        GameKey__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GameKey__init_2__pIT;
+PROCEDURE GameKey__new_2__pIT*(l_key: INTEGER; l_name: Object): Object;
+  VAR this: GameKey;
+BEGIN
+    GameKey__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameKey__init_2__pIT(this, l_key, l_name);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameKey__new_2__pIT;
+PROCEDURE (VAR this: GameKeyDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("GameKey ")), GameKey__super_toString_0__h(this.jself)));
+    RETURN NIL;
+END m_toString_0__p_rT;
+

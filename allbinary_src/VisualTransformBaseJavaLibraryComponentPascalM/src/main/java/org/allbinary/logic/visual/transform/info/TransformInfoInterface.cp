@@ -1,0 +1,36 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jinterface TransformInfoInterface extends TableMappingInterface*)
+(*jabstract TransformInfoInterface m_log_0__p_rT*)
+(*jabstract TransformInfoInterface m_override_1__pO_rV*)
+(*jabstract TransformInfoInterface m_getName_0__p_rT*)
+(*jabstract TransformInfoInterface m_setStoreName_1__pT_rV*)
+(*jabstract TransformInfoInterface m_getStoreName_0__p_rT*)
+(*jabstract TransformInfoInterface m_getObjectFile_0__p_rT*)
+(*jabstract TransformInfoInterface m_getObject_0__p_rO*)
+(*jabstract TransformInfoInterface m_getTemplateFilePath_0__p_rO*)
+(*jabstract TransformInfoInterface m_getTemplateFile_0__p_rT*)
+(*jabstract TransformInfoInterface m_getTemplate_0__p_rT*)
+(*jabstract TransformInfoInterface m_getDataFilePath_0__p_rO*)
+(*jabstract TransformInfoInterface m_getDataFile_0__p_rT*)
+(*jabstract TransformInfoInterface m_getDataDocument_0__p_rO*)
+(*jabstract TransformInfoInterface m_setName_1__pT_rV*)
+(*jabstract TransformInfoInterface m_setObjectFile_1__pT_rV*)
+(*jabstract TransformInfoInterface m_setObject_1__pO_rV*)
+(*jabstract TransformInfoInterface m_setObjectConfigInterface_1__pO_rV*)
+(*jabstract TransformInfoInterface m_getObjectConfigInterface_0__p_rO*)
+(*jabstract TransformInfoInterface m_setTemplateFile_1__pT_rV*)
+(*jabstract TransformInfoInterface m_setTemplate_1__pT_rV*)
+(*jabstract TransformInfoInterface m_setDataFile_1__pT_rV*)
+(*jabstract TransformInfoInterface m_setData_1__pT_rV*)
+(*jabstract TransformInfoInterface m_setChild_0__p_rV*)
+(*jabstract TransformInfoInterface m_isChild_0__p_rZ*)
+VAR
+  TransformInfoInterface__sinit: BOOLEAN;
+PROCEDURE TransformInfoInterface__clinit*();
+BEGIN
+    IF TransformInfoInterface__sinit THEN RETURN END;
+    TransformInfoInterface__sinit := TRUE;
+END TransformInfoInterface__clinit;
+

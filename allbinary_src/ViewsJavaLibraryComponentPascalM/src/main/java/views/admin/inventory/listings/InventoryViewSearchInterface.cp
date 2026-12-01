@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.admin.inventory.listings*)
+
+(*jinterface InventoryViewSearchInterface*)
+(*jabstract InventoryViewSearchInterface m_searchSingleStaticPage_0__p_rT*)
+(*jabstract InventoryViewSearchInterface m_searchSingleDynamicPage_0__p_rT*)
+(*jabstract InventoryViewSearchInterface m_search_0__p_rAT*)
+(*jabstract InventoryViewSearchInterface m_getProduct_1__pT_rT*)
+VAR
+  InventoryViewSearchInterface__sinit: BOOLEAN;
+PROCEDURE InventoryViewSearchInterface__clinit*();
+BEGIN
+    IF InventoryViewSearchInterface__sinit THEN RETURN END;
+    InventoryViewSearchInterface__sinit := TRUE;
+END InventoryViewSearchInterface__clinit;
+

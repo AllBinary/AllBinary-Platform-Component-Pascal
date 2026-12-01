@@ -1,0 +1,81 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.image.cache*)
+
+(*jclass BufferedImageFrameCacheable extends Object implements CacheableInterface*)
+TYPE
+  BufferedImageFrameCacheable* = POINTER TO BufferedImageFrameCacheableDesc;
+  BufferedImageFrameCacheableDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_frame*: Object;
+    f_bufferedImage*: Object;
+  END;
+VAR
+  BufferedImageFrameCacheable__sinit: BOOLEAN;
+PROCEDURE BufferedImageFrameCacheable__clinit*();
+BEGIN
+    IF BufferedImageFrameCacheable__sinit THEN RETURN END;
+    BufferedImageFrameCacheable__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BufferedImageFrameCacheable__clinit;
+PROCEDURE BufferedImageFrameCacheable__initFields*(this: BufferedImageFrameCacheable);
+BEGIN
+END BufferedImageFrameCacheable__initFields;
+PROCEDURE BufferedImageFrameCacheable__init_2__pOO*(this: BufferedImageFrameCacheable; l_bufferedImage: Object; l_frame: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BufferedImageFrameCacheable__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_frame := l_frame;
+        BufferedImageFrameCacheable__u_setBufferedImage_1__hO(this, l_bufferedImage);
+        IF jr_exc # NIL THEN RETURN END;
+END BufferedImageFrameCacheable__init_2__pOO;
+PROCEDURE BufferedImageFrameCacheable__new_2__pOO*(l_bufferedImage: Object; l_frame: Object): Object;
+  VAR this: BufferedImageFrameCacheable;
+BEGIN
+    BufferedImageFrameCacheable__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BufferedImageFrameCacheable__init_2__pOO(this, l_bufferedImage, l_frame);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BufferedImageFrameCacheable__new_2__pOO;
+PROCEDURE (VAR this: BufferedImageFrameCacheableDesc) m_getKey_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_frame;
+    RETURN NIL;
+END m_getKey_0__p_rO;
+PROCEDURE (VAR this: BufferedImageFrameCacheableDesc) m_getBufferedImage_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_bufferedImage;
+    RETURN NIL;
+END m_getBufferedImage_0__p_rO;
+PROCEDURE (VAR this: BufferedImageFrameCacheableDesc) m_setBufferedImage_1__pO_rV*(l_bufferedImage: Object), EXTENSIBLE;
+BEGIN
+        this.f_bufferedImage := l_bufferedImage;
+END m_setBufferedImage_1__pO_rV;
+PROCEDURE (VAR this: BufferedImageFrameCacheableDesc) m_getFrame_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_frame;
+    RETURN NIL;
+END m_getFrame_0__p_rO;
+PROCEDURE (VAR this: BufferedImageFrameCacheableDesc) m_setFrame_1__pO_rV*(l_frame: Object), EXTENSIBLE;
+BEGIN
+        this.f_frame := l_frame;
+END m_setFrame_1__pO_rV;
+PROCEDURE (VAR this: BufferedImageFrameCacheableDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h(jr_classOf(this.jself)));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Frame: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_appendlong_1__hO__cStringMaker(l_stringBuffer, BufferedImageFrameCacheable__u_getFrame_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

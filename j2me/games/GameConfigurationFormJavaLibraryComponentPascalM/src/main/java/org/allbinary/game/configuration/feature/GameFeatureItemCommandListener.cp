@@ -1,0 +1,83 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.configuration.feature*)
+
+(*jclass GameFeatureItemCommandListener extends Object implements ItemCommandListener*)
+TYPE
+  GameFeatureItemCommandListener* = POINTER TO GameFeatureItemCommandListenerDesc;
+  GameFeatureItemCommandListenerDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_gameOptionsForm*: Object;
+  END;
+VAR
+  GameFeatureItemCommandListener__sinit: BOOLEAN;
+PROCEDURE GameFeatureItemCommandListener__clinit*();
+BEGIN
+    IF GameFeatureItemCommandListener__sinit THEN RETURN END;
+    GameFeatureItemCommandListener__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureItemCommandListener__clinit;
+PROCEDURE GameFeatureItemCommandListener__initFields*(this: GameFeatureItemCommandListener);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameFeatureItemCommandListener__initFields;
+PROCEDURE GameFeatureItemCommandListener__init_1__pO*(this: GameFeatureItemCommandListener; l_gameOptionsForm: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GameFeatureItemCommandListener__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_gameOptionsForm := l_gameOptionsForm;
+END GameFeatureItemCommandListener__init_1__pO;
+PROCEDURE GameFeatureItemCommandListener__new_1__pO*(l_gameOptionsForm: Object): Object;
+  VAR this: GameFeatureItemCommandListener;
+BEGIN
+    GameFeatureItemCommandListener__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameFeatureItemCommandListener__init_1__pO(this, l_gameOptionsForm);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameFeatureItemCommandListener__new_1__pO;
+PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m_commandAction_2__pOO_rV*(l_command: Object; l_item: Object), EXTENSIBLE;
+  VAR
+    l_itemLabel: Object;
+    l_commonStrings: Object;
+    l_e: Object;
+    jres_N78567: Object;
+    jexc_N78567: Object;
+    jtbrk_N78567: BOOLEAN;
+    jtcont_N78567: BOOLEAN;
+  PROCEDURE jtry_N78567();
+  BEGIN
+            l_itemLabel := jm_getLabel_0__h__cLcduiItem(l_item);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_ITEM_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), l_itemLabel)), this.jself, jgetf_COMMAND_ACTION__cMidletStrings(MidletStrings__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_GameConfigurationGauge(l_item) THEN
+                jm_change_2__hOO__cGameConfigurationUtil(GameConfigurationUtil__s_getInstance_0__h(), this.f_gameOptionsForm, jcast_GameConfigurationGauge(l_item));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+  END jtry_N78567;
+BEGIN
+        jtbrk_N78567 := FALSE; jtcont_N78567 := FALSE;
+        jtry_N78567(); jres_N78567 := jr_takeExc();
+        IF jres_N78567 # NIL THEN
+            jexc_N78567 := jr_excObj(jres_N78567);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jisa_Exception(jexc_N78567) THEN
+                l_e := jexc_N78567;
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_COMMAND_ACTION__cMidletStrings(MidletStrings__s_getInstance_0__h()), l_e);
+            IF jr_exc # NIL THEN RETURN END;
+            ELSE
+                jr_throw(jres_N78567);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+END m_commandAction_2__pOO_rV;
+

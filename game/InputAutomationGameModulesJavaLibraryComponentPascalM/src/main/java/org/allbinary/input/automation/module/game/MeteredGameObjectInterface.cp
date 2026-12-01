@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.game*)
+
+(*jinterface MeteredGameObjectInterface*)
+(*jabstract MeteredGameObjectInterface m_getRatios_0__p_rAO*)
+(*jabstract MeteredGameObjectInterface m_isGood_0__p_rZ*)
+(*jabstract MeteredGameObjectInterface m_isDropping_0__p_rZ*)
+VAR
+  MeteredGameObjectInterface__sinit: BOOLEAN;
+PROCEDURE MeteredGameObjectInterface__clinit*();
+BEGIN
+    IF MeteredGameObjectInterface__sinit THEN RETURN END;
+    MeteredGameObjectInterface__sinit := TRUE;
+END MeteredGameObjectInterface__clinit;
+

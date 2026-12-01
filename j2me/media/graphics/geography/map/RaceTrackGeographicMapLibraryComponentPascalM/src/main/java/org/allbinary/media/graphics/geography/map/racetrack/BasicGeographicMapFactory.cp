@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jclass BasicGeographicMapFactory extends Object*)
+TYPE
+  BasicGeographicMapFactory* = POINTER TO BasicGeographicMapFactoryDesc;
+  BasicGeographicMapFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  BasicGeographicMapFactory__sinit: BOOLEAN;
+PROCEDURE BasicGeographicMapFactory__clinit*();
+BEGIN
+    IF BasicGeographicMapFactory__sinit THEN RETURN END;
+    BasicGeographicMapFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicGeographicMapFactory__clinit;
+PROCEDURE BasicGeographicMapFactory__initFields*(this: BasicGeographicMapFactory);
+BEGIN
+END BasicGeographicMapFactory__initFields;
+PROCEDURE BasicGeographicMapFactory__init_0__p*(this: BasicGeographicMapFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicGeographicMapFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END BasicGeographicMapFactory__init_0__p;
+PROCEDURE BasicGeographicMapFactory__new_0__p*(): Object;
+  VAR this: BasicGeographicMapFactory;
+BEGIN
+    BasicGeographicMapFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicGeographicMapFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicGeographicMapFactory__new_0__p;
+PROCEDURE (VAR this: BasicGeographicMapFactoryDesc) m_getInstance_5__pOOOOO_rO*(l_raceTrackInfo: Object; l_raceTrackData: Object; l_tiledLayerFactoryInterface: Object; l_geographicMapCellPositionFactoryInterface: Object; l_geographicMapCellTypeFactory: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN BasicGeographicMap__new_9__hOTAIOOOOOO(jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), ((jm_intValue_0__h__cInteger(jm_getId_0__h__cRaceTrackInfo(l_raceTrackInfo)) + 100) + 1)), jm_getName_0__h__cRaceTrackInfo(l_raceTrackInfo), jm_getCellTypeIdToGeographicMapCellTypeArray_0__h__cRaceTrackData(l_raceTrackData), jm_getMiniInstance_1__hO__cAllBinaryTiledLayerFactoryInterface(l_tiledLayerFactoryInterface, l_raceTrackData), jgetf_CLEAR_COLOR__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h()), jgetf_CLEAR_COLOR__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h()), l_geographicMapCellPositionFactoryInterface, GeographicMapCellPositionBaseFactory__new_0__h(), l_geographicMapCellTypeFactory);
+    RETURN NIL;
+END m_getInstance_5__pOOOOO_rO;
+

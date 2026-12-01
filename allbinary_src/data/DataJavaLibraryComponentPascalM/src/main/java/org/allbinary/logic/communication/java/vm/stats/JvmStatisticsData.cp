@@ -1,0 +1,98 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.java.vm.stats*)
+
+(*jclass JvmStatisticsData extends Object*)
+TYPE
+  JvmStatisticsData* = POINTER TO JvmStatisticsDataDesc;
+  JvmStatisticsDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  JvmStatisticsData__sinit: BOOLEAN;
+  JvmStatisticsData__sv_JVM_STATISTICS*: Object;
+  JvmStatisticsData__sv_NAME*: Object;
+  JvmStatisticsData__sv_TOTAL_MEMORY_BYTES*: Object;
+  JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES*: Object;
+  JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES*: Object;
+  JvmStatisticsData__sv_FREE_MEMORY_BYTES*: Object;
+  JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES*: Object;
+  JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES*: Object;
+  JvmStatisticsData__sv_MAX_MEMORY_BYTES*: Object;
+  JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES*: Object;
+  JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES*: Object;
+  JvmStatisticsData__sv_NUMBER_OF_THREADS*: Object;
+PROCEDURE JvmStatisticsData__sget_JVM_STATISTICS*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_JVM_STATISTICS END JvmStatisticsData__sget_JVM_STATISTICS;
+PROCEDURE JvmStatisticsData__sset_JVM_STATISTICS*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_JVM_STATISTICS := v; RETURN v END JvmStatisticsData__sset_JVM_STATISTICS;
+PROCEDURE JvmStatisticsData__sget_NAME*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_NAME END JvmStatisticsData__sget_NAME;
+PROCEDURE JvmStatisticsData__sset_NAME*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_NAME := v; RETURN v END JvmStatisticsData__sset_NAME;
+PROCEDURE JvmStatisticsData__sget_TOTAL_MEMORY_BYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_TOTAL_MEMORY_BYTES END JvmStatisticsData__sget_TOTAL_MEMORY_BYTES;
+PROCEDURE JvmStatisticsData__sset_TOTAL_MEMORY_BYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_TOTAL_MEMORY_BYTES := v; RETURN v END JvmStatisticsData__sset_TOTAL_MEMORY_BYTES;
+PROCEDURE JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES END JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES;
+PROCEDURE JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES := v; RETURN v END JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES;
+PROCEDURE JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES END JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES;
+PROCEDURE JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES := v; RETURN v END JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES;
+PROCEDURE JvmStatisticsData__sget_FREE_MEMORY_BYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_FREE_MEMORY_BYTES END JvmStatisticsData__sget_FREE_MEMORY_BYTES;
+PROCEDURE JvmStatisticsData__sset_FREE_MEMORY_BYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_FREE_MEMORY_BYTES := v; RETURN v END JvmStatisticsData__sset_FREE_MEMORY_BYTES;
+PROCEDURE JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES END JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES;
+PROCEDURE JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES := v; RETURN v END JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES;
+PROCEDURE JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES END JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES;
+PROCEDURE JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES := v; RETURN v END JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES;
+PROCEDURE JvmStatisticsData__sget_MAX_MEMORY_BYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_MAX_MEMORY_BYTES END JvmStatisticsData__sget_MAX_MEMORY_BYTES;
+PROCEDURE JvmStatisticsData__sset_MAX_MEMORY_BYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_MAX_MEMORY_BYTES := v; RETURN v END JvmStatisticsData__sset_MAX_MEMORY_BYTES;
+PROCEDURE JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES END JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES;
+PROCEDURE JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES := v; RETURN v END JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES;
+PROCEDURE JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES END JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES;
+PROCEDURE JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES := v; RETURN v END JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES;
+PROCEDURE JvmStatisticsData__sget_NUMBER_OF_THREADS*(): Object; BEGIN JvmStatisticsData__clinit(); RETURN JvmStatisticsData__sv_NUMBER_OF_THREADS END JvmStatisticsData__sget_NUMBER_OF_THREADS;
+PROCEDURE JvmStatisticsData__sset_NUMBER_OF_THREADS*(v: Object): Object; BEGIN JvmStatisticsData__clinit(); JvmStatisticsData__sv_NUMBER_OF_THREADS := v; RETURN v END JvmStatisticsData__sset_NUMBER_OF_THREADS;
+PROCEDURE JvmStatisticsData__clinit*();
+BEGIN
+    IF JvmStatisticsData__sinit THEN RETURN END;
+    JvmStatisticsData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_JVM_STATISTICS := jr_str("JVM_STATISTICS_");
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_NAME := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("NAME"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("TOTAL_MEMORY_BYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("TOTAL_MEMORY_KILOBYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("TOTAL_MEMORY_MEGABYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("FREE_MEMORY_BYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("FREE_MEMORY_KILOBYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("FREE_MEMORY_MEGABYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("MAX_MEMORY_BYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("MAX_MEMORY_KILOBYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("MAX_MEMORY_MEGABYTES"));
+    IF jr_exc # NIL THEN RETURN END;
+    JvmStatisticsData__sv_NUMBER_OF_THREADS := jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str("NUMBER_OF_THREADS"));
+    IF jr_exc # NIL THEN RETURN END;
+END JvmStatisticsData__clinit;
+PROCEDURE JvmStatisticsData__initFields*(this: JvmStatisticsData);
+BEGIN
+END JvmStatisticsData__initFields;
+PROCEDURE JvmStatisticsData__init_0__p*(this: JvmStatisticsData);
+BEGIN
+        Object__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        JvmStatisticsData__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END JvmStatisticsData__init_0__p;
+PROCEDURE JvmStatisticsData__new_0__p*(): Object;
+  VAR this: JvmStatisticsData;
+BEGIN
+    JvmStatisticsData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    JvmStatisticsData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END JvmStatisticsData__new_0__p;
+

@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.generic.configuration*)
+
+(*jinterface GenericModuleConfigurationInterface*)
+(*jabstract GenericModuleConfigurationInterface m_getSelectedGenericProfile_0__p_rO*)
+(*jabstract GenericModuleConfigurationInterface m_setSelectedGenericProfile_1__pO_rV*)
+VAR
+  GenericModuleConfigurationInterface__sinit: BOOLEAN;
+PROCEDURE GenericModuleConfigurationInterface__clinit*();
+BEGIN
+    IF GenericModuleConfigurationInterface__sinit THEN RETURN END;
+    GenericModuleConfigurationInterface__sinit := TRUE;
+END GenericModuleConfigurationInterface__clinit;
+

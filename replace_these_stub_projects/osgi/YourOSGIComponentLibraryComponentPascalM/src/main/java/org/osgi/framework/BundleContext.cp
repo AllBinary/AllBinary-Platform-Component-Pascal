@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.osgi.framework*)
+
+(*jinterface BundleContext*)
+(*jabstract BundleContext m_getBundles_0__p_rAO*)
+(*jabstract BundleContext m_installBundle_1__pT_rO*)
+(*jabstract BundleContext m_registerService_3__pTOO_rO*)
+(*jabstract BundleContext m_getService_1__pO_rO*)
+(*jabstract BundleContext m_getServiceReferences_2__pTT_rAO*)
+(*jabstract BundleContext m_getServiceReference_1__pT_rO*)
+VAR
+  BundleContext__sinit: BOOLEAN;
+PROCEDURE BundleContext__clinit*();
+BEGIN
+    IF BundleContext__sinit THEN RETURN END;
+    BundleContext__sinit := TRUE;
+END BundleContext__clinit;
+

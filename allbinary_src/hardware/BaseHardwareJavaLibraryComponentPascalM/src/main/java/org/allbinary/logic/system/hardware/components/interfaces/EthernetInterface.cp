@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface EthernetInterface*)
+VAR
+  EthernetInterface__sinit: BOOLEAN;
+PROCEDURE EthernetInterface__clinit*();
+BEGIN
+    IF EthernetInterface__sinit THEN RETURN END;
+    EthernetInterface__sinit := TRUE;
+END EthernetInterface__clinit;
+

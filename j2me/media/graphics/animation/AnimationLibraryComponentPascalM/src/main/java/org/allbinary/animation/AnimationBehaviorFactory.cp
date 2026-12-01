@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jclass AnimationBehaviorFactory extends Object*)
+TYPE
+  AnimationBehaviorFactory* = POINTER TO AnimationBehaviorFactoryDesc;
+  AnimationBehaviorFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  AnimationBehaviorFactory__sinit: BOOLEAN;
+  AnimationBehaviorFactory__sv_instance*: Object;
+PROCEDURE AnimationBehaviorFactory__sget_instance*(): Object; BEGIN AnimationBehaviorFactory__clinit(); RETURN AnimationBehaviorFactory__sv_instance END AnimationBehaviorFactory__sget_instance;
+PROCEDURE AnimationBehaviorFactory__sset_instance*(v: Object): Object; BEGIN AnimationBehaviorFactory__clinit(); AnimationBehaviorFactory__sv_instance := v; RETURN v END AnimationBehaviorFactory__sset_instance;
+PROCEDURE AnimationBehaviorFactory__clinit*();
+BEGIN
+    IF AnimationBehaviorFactory__sinit THEN RETURN END;
+    AnimationBehaviorFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AnimationBehaviorFactory__sv_instance := AnimationBehaviorFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AnimationBehaviorFactory__clinit;
+PROCEDURE AnimationBehaviorFactory__initFields*(this: AnimationBehaviorFactory);
+BEGIN
+END AnimationBehaviorFactory__initFields;
+PROCEDURE AnimationBehaviorFactory__init_0__p*(this: AnimationBehaviorFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AnimationBehaviorFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AnimationBehaviorFactory__init_0__p;
+PROCEDURE AnimationBehaviorFactory__new_0__p*(): Object;
+  VAR this: AnimationBehaviorFactory;
+BEGIN
+    AnimationBehaviorFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AnimationBehaviorFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AnimationBehaviorFactory__new_0__p;
+PROCEDURE AnimationBehaviorFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    AnimationBehaviorFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AnimationBehaviorFactory__sget_instance();
+    RETURN NIL;
+END AnimationBehaviorFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: AnimationBehaviorFactoryDesc) m_getOrCreateInstance_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AnimationBehavior__s_getInstance_0__h();
+    RETURN NIL;
+END m_getOrCreateInstance_0__p_rO;
+

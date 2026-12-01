@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.destroy*)
+
+(*jinterface DestroyableInterface extends NamedInterface*)
+(*jabstract DestroyableInterface m_isDestroyed_0__p_rZ*)
+VAR
+  DestroyableInterface__sinit: BOOLEAN;
+PROCEDURE DestroyableInterface__clinit*();
+BEGIN
+    IF DestroyableInterface__sinit THEN RETURN END;
+    DestroyableInterface__sinit := TRUE;
+END DestroyableInterface__clinit;
+

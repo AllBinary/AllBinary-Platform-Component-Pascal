@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.displayable.canvas*)
+
+(*jinterface DemoPaintableInterface*)
+(*jabstract DemoPaintableInterface m_showGamePaintable_0__p_rV*)
+VAR
+  DemoPaintableInterface__sinit: BOOLEAN;
+PROCEDURE DemoPaintableInterface__clinit*();
+BEGIN
+    IF DemoPaintableInterface__sinit THEN RETURN END;
+    DemoPaintableInterface__sinit := TRUE;
+END DemoPaintableInterface__clinit;
+

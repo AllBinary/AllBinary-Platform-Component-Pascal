@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface FireWireInterface*)
+VAR
+  FireWireInterface__sinit: BOOLEAN;
+PROCEDURE FireWireInterface__clinit*();
+BEGIN
+    IF FireWireInterface__sinit THEN RETURN END;
+    FireWireInterface__sinit := TRUE;
+END FireWireInterface__clinit;
+

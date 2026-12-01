@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.media.image.capture*)
+
+(*jinterface CapturedImageWorkerResultsListener extends BasicEventListenerInterface*)
+(*jabstract CapturedImageWorkerResultsListener m_onCaptureEvent_1__pO_rV*)
+VAR
+  CapturedImageWorkerResultsListener__sinit: BOOLEAN;
+PROCEDURE CapturedImageWorkerResultsListener__clinit*();
+BEGIN
+    IF CapturedImageWorkerResultsListener__sinit THEN RETURN END;
+    CapturedImageWorkerResultsListener__sinit := TRUE;
+END CapturedImageWorkerResultsListener__clinit;
+

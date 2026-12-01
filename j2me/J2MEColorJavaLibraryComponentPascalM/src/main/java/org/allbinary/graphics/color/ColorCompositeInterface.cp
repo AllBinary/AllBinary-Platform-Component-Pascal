@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.color*)
+
+(*jinterface ColorCompositeInterface extends BasicColorCompositeSetterInterface*)
+(*jabstract ColorCompositeInterface m_getBasicColorP_0__p_rO*)
+VAR
+  ColorCompositeInterface__sinit: BOOLEAN;
+PROCEDURE ColorCompositeInterface__clinit*();
+BEGIN
+    IF ColorCompositeInterface__sinit THEN RETURN END;
+    ColorCompositeInterface__sinit := TRUE;
+END ColorCompositeInterface__clinit;
+

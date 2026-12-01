@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.identification*)
+
+(*jinterface GroupInterface*)
+(*jabstract GroupInterface m_getGroupName_0__p_rT*)
+(*jabstract GroupInterface m_getGroupId_0__p_rI*)
+VAR
+  GroupInterface__sinit: BOOLEAN;
+PROCEDURE GroupInterface__clinit*();
+BEGIN
+    IF GroupInterface__sinit THEN RETURN END;
+    GroupInterface__sinit := TRUE;
+END GroupInterface__clinit;
+

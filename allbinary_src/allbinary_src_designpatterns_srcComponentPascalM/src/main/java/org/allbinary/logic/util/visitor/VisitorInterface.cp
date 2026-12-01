@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.visitor*)
+
+(*jinterface VisitorInterface*)
+(*jabstract VisitorInterface m_visit_1__pO_rO*)
+VAR
+  VisitorInterface__sinit: BOOLEAN;
+PROCEDURE VisitorInterface__clinit*();
+BEGIN
+    IF VisitorInterface__sinit THEN RETURN END;
+    VisitorInterface__sinit := TRUE;
+END VisitorInterface__clinit;
+

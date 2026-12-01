@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.contraints.size*)
+
+(*jinterface SizeConstraintInterface extends MinMaxIntConstraintInterface*)
+VAR
+  SizeConstraintInterface__sinit: BOOLEAN;
+PROCEDURE SizeConstraintInterface__clinit*();
+BEGIN
+    IF SizeConstraintInterface__sinit THEN RETURN END;
+    SizeConstraintInterface__sinit := TRUE;
+END SizeConstraintInterface__clinit;
+

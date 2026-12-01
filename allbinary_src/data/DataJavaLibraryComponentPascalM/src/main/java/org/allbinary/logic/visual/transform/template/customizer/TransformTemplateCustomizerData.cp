@@ -1,0 +1,43 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.template.customizer*)
+
+(*jclass TransformTemplateCustomizerData extends Object*)
+TYPE
+  TransformTemplateCustomizerData* = POINTER TO TransformTemplateCustomizerDataDesc;
+  TransformTemplateCustomizerDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TransformTemplateCustomizerData__sinit: BOOLEAN;
+  TransformTemplateCustomizerData__sv_NAME*: Object;
+PROCEDURE TransformTemplateCustomizerData__sget_NAME*(): Object; BEGIN TransformTemplateCustomizerData__clinit(); RETURN TransformTemplateCustomizerData__sv_NAME END TransformTemplateCustomizerData__sget_NAME;
+PROCEDURE TransformTemplateCustomizerData__sset_NAME*(v: Object): Object; BEGIN TransformTemplateCustomizerData__clinit(); TransformTemplateCustomizerData__sv_NAME := v; RETURN v END TransformTemplateCustomizerData__sset_NAME;
+PROCEDURE TransformTemplateCustomizerData__clinit*();
+BEGIN
+    IF TransformTemplateCustomizerData__sinit THEN RETURN END;
+    TransformTemplateCustomizerData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TransformTemplateCustomizerData__sv_NAME := jr_str("TEMPLATE_CUSTOMIZER_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+END TransformTemplateCustomizerData__clinit;
+PROCEDURE TransformTemplateCustomizerData__initFields*(this: TransformTemplateCustomizerData);
+BEGIN
+END TransformTemplateCustomizerData__initFields;
+PROCEDURE TransformTemplateCustomizerData__init_0__p*(this: TransformTemplateCustomizerData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TransformTemplateCustomizerData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TransformTemplateCustomizerData__init_0__p;
+PROCEDURE TransformTemplateCustomizerData__new_0__p*(): Object;
+  VAR this: TransformTemplateCustomizerData;
+BEGIN
+    TransformTemplateCustomizerData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformTemplateCustomizerData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformTemplateCustomizerData__new_0__p;
+

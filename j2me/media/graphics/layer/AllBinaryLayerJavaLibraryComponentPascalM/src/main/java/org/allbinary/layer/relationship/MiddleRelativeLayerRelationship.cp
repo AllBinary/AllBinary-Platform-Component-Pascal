@@ -1,0 +1,38 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.layer.relationship*)
+
+(*jclass MiddleRelativeLayerRelationship extends RelativeLayerRelationship*)
+TYPE
+  MiddleRelativeLayerRelationship* = POINTER TO MiddleRelativeLayerRelationshipDesc;
+  MiddleRelativeLayerRelationshipDesc* = EXTENSIBLE RECORD (RelativeLayerRelationshipDesc)
+  END;
+VAR
+  MiddleRelativeLayerRelationship__sinit: BOOLEAN;
+PROCEDURE MiddleRelativeLayerRelationship__clinit*();
+BEGIN
+    IF MiddleRelativeLayerRelationship__sinit THEN RETURN END;
+    MiddleRelativeLayerRelationship__sinit := TRUE;
+    RelativeLayerRelationship__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END MiddleRelativeLayerRelationship__clinit;
+PROCEDURE MiddleRelativeLayerRelationship__initFields*(this: MiddleRelativeLayerRelationship);
+BEGIN
+END MiddleRelativeLayerRelationship__initFields;
+PROCEDURE MiddleRelativeLayerRelationship__init_1__pO*(this: MiddleRelativeLayerRelationship; l_layer: Object);
+BEGIN
+        RelativeLayerRelationship__init_3__hOOO(this, l_layer, jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), jm_getHalfWidth_0__h__cAllBinaryLayer(l_layer), jm_getHalfHeight_0__h__cAllBinaryLayer(l_layer)), jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        MiddleRelativeLayerRelationship__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END MiddleRelativeLayerRelationship__init_1__pO;
+PROCEDURE MiddleRelativeLayerRelationship__new_1__pO*(l_layer: Object): Object;
+  VAR this: MiddleRelativeLayerRelationship;
+BEGIN
+    MiddleRelativeLayerRelationship__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MiddleRelativeLayerRelationship__init_1__pO(this, l_layer);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MiddleRelativeLayerRelationship__new_1__pO;
+

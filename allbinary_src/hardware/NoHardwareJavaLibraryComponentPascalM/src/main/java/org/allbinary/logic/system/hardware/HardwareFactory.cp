@@ -1,0 +1,85 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware*)
+
+(*jclass HardwareFactory extends Object*)
+TYPE
+  HardwareFactory* = POINTER TO HardwareFactoryDesc;
+  HardwareFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_SINGLETON*: Object;
+  END;
+VAR
+  HardwareFactory__sinit: BOOLEAN;
+  HardwareFactory__sv_instance*: Object;
+PROCEDURE HardwareFactory__sget_instance*(): Object; BEGIN HardwareFactory__clinit(); RETURN HardwareFactory__sv_instance END HardwareFactory__sget_instance;
+PROCEDURE HardwareFactory__sset_instance*(v: Object): Object; BEGIN HardwareFactory__clinit(); HardwareFactory__sv_instance := v; RETURN v END HardwareFactory__sset_instance;
+PROCEDURE HardwareFactory__clinit*();
+BEGIN
+    IF HardwareFactory__sinit THEN RETURN END;
+    HardwareFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    HardwareFactory__sv_instance := HardwareFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HardwareFactory__clinit;
+PROCEDURE HardwareFactory__initFields*(this: HardwareFactory);
+BEGIN
+    this.f_SINGLETON := NoHardware__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END HardwareFactory__initFields;
+PROCEDURE HardwareFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    HardwareFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HardwareFactory__sget_instance();
+    RETURN NIL;
+END HardwareFactory__s_getInstance_0__p;
+PROCEDURE HardwareFactory__init_0__p*(this: HardwareFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    HardwareFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END HardwareFactory__init_0__p;
+PROCEDURE HardwareFactory__new_0__p*(): Object;
+  VAR this: HardwareFactory;
+BEGIN
+    HardwareFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    HardwareFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END HardwareFactory__new_0__p;
+PROCEDURE (VAR this: HardwareFactoryDesc) m_getInstance_1__pO_rO*(l_os: Object): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N67171: Object;
+    jexc_N67171: Object;
+    jtbrk_N67171: BOOLEAN;
+    jtcont_N67171: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N67171();
+  BEGIN
+            jretv := this.f_SINGLETON; jret := TRUE; RETURN;
+  END jtry_N67171;
+BEGIN
+        jtbrk_N67171 := FALSE; jtcont_N67171 := FALSE;
+        jtry_N67171(); jres_N67171 := jr_takeExc();
+        IF jres_N67171 # NIL THEN
+            jexc_N67171 := jr_excObj(jres_N67171);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N67171) THEN
+                l_e := jexc_N67171;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N67171);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getInstance_1__pO_rO;
+

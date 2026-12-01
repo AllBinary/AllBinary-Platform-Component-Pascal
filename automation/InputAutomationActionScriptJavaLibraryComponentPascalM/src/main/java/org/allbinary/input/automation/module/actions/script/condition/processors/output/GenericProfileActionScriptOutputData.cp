@@ -1,0 +1,48 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output*)
+
+(*jclass GenericProfileActionScriptOutputData extends Object*)
+TYPE
+  GenericProfileActionScriptOutputData* = POINTER TO GenericProfileActionScriptOutputDataDesc;
+  GenericProfileActionScriptOutputDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  GenericProfileActionScriptOutputData__sinit: BOOLEAN;
+  GenericProfileActionScriptOutputData__sv_NAME*: Object;
+  GenericProfileActionScriptOutputData__sv_TYPE*: Object;
+PROCEDURE GenericProfileActionScriptOutputData__sget_NAME*(): Object; BEGIN GenericProfileActionScriptOutputData__clinit(); RETURN GenericProfileActionScriptOutputData__sv_NAME END GenericProfileActionScriptOutputData__sget_NAME;
+PROCEDURE GenericProfileActionScriptOutputData__sset_NAME*(v: Object): Object; BEGIN GenericProfileActionScriptOutputData__clinit(); GenericProfileActionScriptOutputData__sv_NAME := v; RETURN v END GenericProfileActionScriptOutputData__sset_NAME;
+PROCEDURE GenericProfileActionScriptOutputData__sget_TYPE*(): Object; BEGIN GenericProfileActionScriptOutputData__clinit(); RETURN GenericProfileActionScriptOutputData__sv_TYPE END GenericProfileActionScriptOutputData__sget_TYPE;
+PROCEDURE GenericProfileActionScriptOutputData__sset_TYPE*(v: Object): Object; BEGIN GenericProfileActionScriptOutputData__clinit(); GenericProfileActionScriptOutputData__sv_TYPE := v; RETURN v END GenericProfileActionScriptOutputData__sset_TYPE;
+PROCEDURE GenericProfileActionScriptOutputData__clinit*();
+BEGIN
+    IF GenericProfileActionScriptOutputData__sinit THEN RETURN END;
+    GenericProfileActionScriptOutputData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfileActionScriptOutputData__sv_NAME := jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfileActionScriptOutputData__sv_TYPE := jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_TYPE");
+    IF jr_exc # NIL THEN RETURN END;
+END GenericProfileActionScriptOutputData__clinit;
+PROCEDURE GenericProfileActionScriptOutputData__initFields*(this: GenericProfileActionScriptOutputData);
+BEGIN
+END GenericProfileActionScriptOutputData__initFields;
+PROCEDURE GenericProfileActionScriptOutputData__init_0__p*(this: GenericProfileActionScriptOutputData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    GenericProfileActionScriptOutputData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END GenericProfileActionScriptOutputData__init_0__p;
+PROCEDURE GenericProfileActionScriptOutputData__new_0__p*(): Object;
+  VAR this: GenericProfileActionScriptOutputData;
+BEGIN
+    GenericProfileActionScriptOutputData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GenericProfileActionScriptOutputData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GenericProfileActionScriptOutputData__new_0__p;
+

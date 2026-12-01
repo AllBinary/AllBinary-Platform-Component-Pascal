@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.combat.destroy.event*)
+
+(*jinterface DestroyedEventListenerInterface extends EventListenerInterface*)
+(*jabstract DestroyedEventListenerInterface m_onDestroyed_1__pO_rV*)
+VAR
+  DestroyedEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE DestroyedEventListenerInterface__clinit*();
+BEGIN
+    IF DestroyedEventListenerInterface__sinit THEN RETURN END;
+    DestroyedEventListenerInterface__sinit := TRUE;
+END DestroyedEventListenerInterface__clinit;
+

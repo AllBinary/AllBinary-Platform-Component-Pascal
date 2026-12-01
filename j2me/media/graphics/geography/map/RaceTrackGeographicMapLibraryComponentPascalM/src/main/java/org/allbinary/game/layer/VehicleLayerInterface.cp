@@ -1,0 +1,24 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer*)
+
+(*jinterface VehicleLayerInterface extends LayerInterface VehiclePropertiesCompositeInterface*)
+(*jabstract VehicleLayerInterface m_getGameKeyEventList_0__p_rO*)
+(*jabstract VehicleLayerInterface m_getSpeedBasicDecimal_0__p_rO*)
+(*jabstract VehicleLayerInterface m_isReadyForExplosion_0__p_rZ*)
+(*jabstract VehicleLayerInterface m_getRotationAnimationInterface_0__p_rO*)
+(*jabstract VehicleLayerInterface m_setRotationAnimationInterface_1__pO_rV*)
+(*jabstract VehicleLayerInterface m_isDestroyed_0__p_rZ*)
+(*jabstract VehicleLayerInterface m_isFinish_0__p_rZ*)
+(*jabstract VehicleLayerInterface m_getFinalPosition_0__p_rI*)
+(*jabstract VehicleLayerInterface m_handleFinish_0__p_rV*)
+(*jabstract VehicleLayerInterface m_getGeographicMapCellPositionTracking_0__p_rO*)
+(*jabstract VehicleLayerInterface m_getGeographicMapCellHistoryArray_0__p_rAO*)
+(*jabstract VehicleLayerInterface m_setGeographicMapCellHistoryArray_1__pAO_rV*)
+VAR
+  VehicleLayerInterface__sinit: BOOLEAN;
+PROCEDURE VehicleLayerInterface__clinit*();
+BEGIN
+    IF VehicleLayerInterface__sinit THEN RETURN END;
+    VehicleLayerInterface__sinit := TRUE;
+END VehicleLayerInterface__clinit;
+

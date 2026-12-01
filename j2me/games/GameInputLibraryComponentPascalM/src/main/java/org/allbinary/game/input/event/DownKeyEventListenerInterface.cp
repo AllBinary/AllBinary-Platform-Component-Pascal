@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.event*)
+
+(*jinterface DownKeyEventListenerInterface extends EventListenerInterface*)
+(*jabstract DownKeyEventListenerInterface m_onDownKeyEvent_1__pO_rV*)
+(*jabstract DownKeyEventListenerInterface m_onDownKey_1__pO_rV*)
+VAR
+  DownKeyEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE DownKeyEventListenerInterface__clinit*();
+BEGIN
+    IF DownKeyEventListenerInterface__sinit THEN RETURN END;
+    DownKeyEventListenerInterface__sinit := TRUE;
+END DownKeyEventListenerInterface__clinit;
+

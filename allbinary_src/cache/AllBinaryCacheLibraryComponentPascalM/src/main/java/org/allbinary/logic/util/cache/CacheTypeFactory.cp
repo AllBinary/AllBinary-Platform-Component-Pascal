@@ -1,0 +1,62 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jclass CacheTypeFactory extends Object*)
+TYPE
+  CacheTypeFactory* = POINTER TO CacheTypeFactoryDesc;
+  CacheTypeFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NO_CACHE*: Object;
+    f_CACHE*: Object;
+    f_SET*: Object;
+    f_CACHE_VECTOR*: Object;
+  END;
+VAR
+  CacheTypeFactory__sinit: BOOLEAN;
+  CacheTypeFactory__sv_instance*: Object;
+PROCEDURE CacheTypeFactory__sget_instance*(): Object; BEGIN CacheTypeFactory__clinit(); RETURN CacheTypeFactory__sv_instance END CacheTypeFactory__sget_instance;
+PROCEDURE CacheTypeFactory__sset_instance*(v: Object): Object; BEGIN CacheTypeFactory__clinit(); CacheTypeFactory__sv_instance := v; RETURN v END CacheTypeFactory__sset_instance;
+PROCEDURE CacheTypeFactory__clinit*();
+BEGIN
+    IF CacheTypeFactory__sinit THEN RETURN END;
+    CacheTypeFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CacheTypeFactory__sv_instance := CacheTypeFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CacheTypeFactory__clinit;
+PROCEDURE CacheTypeFactory__initFields*(this: CacheTypeFactory);
+BEGIN
+    this.f_NO_CACHE := CacheType__new_2__hTT(jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CACHE := CacheType__new_2__hTT(jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_SET := CacheType__new_2__hTT(jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), jr_str("Set"));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_CACHE_VECTOR := CacheType__new_2__hTT(jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END CacheTypeFactory__initFields;
+PROCEDURE CacheTypeFactory__init_0__p*(this: CacheTypeFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CacheTypeFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CacheTypeFactory__init_0__p;
+PROCEDURE CacheTypeFactory__new_0__p*(): Object;
+  VAR this: CacheTypeFactory;
+BEGIN
+    CacheTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CacheTypeFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CacheTypeFactory__new_0__p;
+PROCEDURE CacheTypeFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    CacheTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CacheTypeFactory__sget_instance();
+    RETURN NIL;
+END CacheTypeFactory__s_getInstance_0__p;
+

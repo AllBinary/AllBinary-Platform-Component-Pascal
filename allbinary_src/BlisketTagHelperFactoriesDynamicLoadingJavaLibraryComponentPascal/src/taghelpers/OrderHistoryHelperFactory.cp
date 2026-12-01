@@ -1,0 +1,55 @@
+(* Generated Code Do Not Modify *)
+(*jpackage taghelpers*)
+
+(*jclass OrderHistoryHelperFactory extends Object*)
+TYPE
+  OrderHistoryHelperFactory* = POINTER TO OrderHistoryHelperFactoryDesc;
+  OrderHistoryHelperFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  OrderHistoryHelperFactory__sinit: BOOLEAN;
+  OrderHistoryHelperFactory__sv_CLASSNAME*: Object;
+  OrderHistoryHelperFactory__sv_FACTORYNAME*: Object;
+PROCEDURE OrderHistoryHelperFactory__sget_CLASSNAME*(): Object; BEGIN OrderHistoryHelperFactory__clinit(); RETURN OrderHistoryHelperFactory__sv_CLASSNAME END OrderHistoryHelperFactory__sget_CLASSNAME;
+PROCEDURE OrderHistoryHelperFactory__sset_CLASSNAME*(v: Object): Object; BEGIN OrderHistoryHelperFactory__clinit(); OrderHistoryHelperFactory__sv_CLASSNAME := v; RETURN v END OrderHistoryHelperFactory__sset_CLASSNAME;
+PROCEDURE OrderHistoryHelperFactory__sget_FACTORYNAME*(): Object; BEGIN OrderHistoryHelperFactory__clinit(); RETURN OrderHistoryHelperFactory__sv_FACTORYNAME END OrderHistoryHelperFactory__sget_FACTORYNAME;
+PROCEDURE OrderHistoryHelperFactory__sset_FACTORYNAME*(v: Object): Object; BEGIN OrderHistoryHelperFactory__clinit(); OrderHistoryHelperFactory__sv_FACTORYNAME := v; RETURN v END OrderHistoryHelperFactory__sset_FACTORYNAME;
+PROCEDURE OrderHistoryHelperFactory__clinit*();
+BEGIN
+    IF OrderHistoryHelperFactory__sinit THEN RETURN END;
+    OrderHistoryHelperFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OrderHistoryHelperFactory__sv_CLASSNAME := jr_str("taghelpers.OrderHistoryHelper");
+    IF jr_exc # NIL THEN RETURN END;
+    OrderHistoryHelperFactory__sv_FACTORYNAME := jr_str("taghelpers.OrderHistoryHelperFactory");
+    IF jr_exc # NIL THEN RETURN END;
+END OrderHistoryHelperFactory__clinit;
+PROCEDURE OrderHistoryHelperFactory__initFields*(this: OrderHistoryHelperFactory);
+BEGIN
+END OrderHistoryHelperFactory__initFields;
+PROCEDURE OrderHistoryHelperFactory__init_0__p*(this: OrderHistoryHelperFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OrderHistoryHelperFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OrderHistoryHelperFactory__init_0__p;
+PROCEDURE OrderHistoryHelperFactory__new_0__p*(): Object;
+  VAR this: OrderHistoryHelperFactory;
+BEGIN
+    OrderHistoryHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OrderHistoryHelperFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OrderHistoryHelperFactory__new_0__p;
+PROCEDURE OrderHistoryHelperFactory__s_getInstance_2__pOO*(l_hashMap: Object; l_pageContext: Object): Object;
+BEGIN
+    OrderHistoryHelperFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN HelperFactory__s_getInstance_4__hTTOO(OrderHistoryHelperFactory__uget_FACTORYNAME(NIL), OrderHistoryHelperFactory__uget_CLASSNAME(NIL), l_hashMap, l_pageContext);
+    RETURN NIL;
+END OrderHistoryHelperFactory__s_getInstance_2__pOO;
+

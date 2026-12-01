@@ -1,0 +1,101 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.configuration.user.event*)
+
+(*jclass UserEmailEventConfiguration extends Object implements UserEmailEventConfigurationInterface*)
+TYPE
+  UserEmailEventConfiguration* = POINTER TO UserEmailEventConfigurationDesc;
+  UserEmailEventConfigurationDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_name*: Object;
+    f_eventListenerClassPath*: Object;
+  END;
+VAR
+  UserEmailEventConfiguration__sinit: BOOLEAN;
+PROCEDURE UserEmailEventConfiguration__clinit*();
+BEGIN
+    IF UserEmailEventConfiguration__sinit THEN RETURN END;
+    UserEmailEventConfiguration__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END UserEmailEventConfiguration__clinit;
+PROCEDURE UserEmailEventConfiguration__initFields*(this: UserEmailEventConfiguration);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END UserEmailEventConfiguration__initFields;
+PROCEDURE UserEmailEventConfiguration__init_0__p*(this: UserEmailEventConfiguration);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventConfiguration__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        UserEmailEventConfiguration__u_setName_1__hT(this, jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        UserEmailEventConfiguration__u_setEventListenerClassPath_1__hT(this, jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("New"), this, jr_str(" Constructor"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END UserEmailEventConfiguration__init_0__p;
+PROCEDURE UserEmailEventConfiguration__new_0__p*(): Object;
+  VAR this: UserEmailEventConfiguration;
+BEGIN
+    UserEmailEventConfiguration__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserEmailEventConfiguration__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserEmailEventConfiguration__new_0__p;
+PROCEDURE UserEmailEventConfiguration__init_1__pO*(this: UserEmailEventConfiguration; l_hashMap: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    UserEmailEventConfiguration__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        UserEmailEventConfiguration__u_setName_1__hT(this, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, UserEmailEventConfigurationData__sget_NAME())));
+        IF jr_exc # NIL THEN RETURN END;
+        UserEmailEventConfiguration__u_setEventListenerClassPath_1__hT(this, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH())));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Log: "), jr_strO(UserEmailEventConfiguration__u_log_0__h(this))), this, jr_str(" Constructor"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END UserEmailEventConfiguration__init_1__pO;
+PROCEDURE UserEmailEventConfiguration__new_1__pO*(l_hashMap: Object): Object;
+  VAR this: UserEmailEventConfiguration;
+BEGIN
+    UserEmailEventConfiguration__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserEmailEventConfiguration__init_1__pO(this, l_hashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserEmailEventConfiguration__new_1__pO;
+PROCEDURE (VAR this: UserEmailEventConfigurationDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_name;
+    RETURN NIL;
+END m_getName_0__p_rT;
+PROCEDURE (VAR this: UserEmailEventConfigurationDesc) m_setName_1__pT_rV*(l_name: Object), EXTENSIBLE;
+BEGIN
+        this.f_name := l_name;
+END m_setName_1__pT_rV;
+PROCEDURE (VAR this: UserEmailEventConfigurationDesc) m_getEventListenerClassPath_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_eventListenerClassPath;
+    RETURN NIL;
+END m_getEventListenerClassPath_0__p_rT;
+PROCEDURE (VAR this: UserEmailEventConfigurationDesc) m_setEventListenerClassPath_1__pT_rV*(l_eventListenerClassPath: Object), EXTENSIBLE;
+BEGIN
+        this.f_eventListenerClassPath := l_eventListenerClassPath;
+END m_setEventListenerClassPath_1__pT_rV;
+PROCEDURE (VAR this: UserEmailEventConfigurationDesc) m_log_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jr_concat(jr_concat(jr_concat(jr_concat(jr_strx("\nUser Email Event Log Info:"), jr_strx("\nName: ")), UserEmailEventConfiguration__u_getName_0__h(this.jself)), jr_strx("\nEventListenerClassPath: ")), jr_strO(UserEmailEventConfiguration__u_getEventListenerClassPath_0__h(this.jself)));
+    RETURN NIL;
+END m_log_0__p_rT;
+

@@ -1,0 +1,22 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user*)
+
+(*jinterface UserEntityInterface extends BasicDataTableInterface*)
+(*jabstract UserEntityInterface m_getAdministrators_0__p_rO*)
+(*jabstract UserEntityInterface m_getStoreManagers_1__pO_rO*)
+(*jabstract UserEntityInterface m_getCustomers_0__p_rO*)
+(*jabstract UserEntityInterface m_getUsersWithRole_1__pO_rO*)
+(*jabstract UserEntityInterface m_getUsers_1__pO_rO*)
+(*jabstract UserEntityInterface m_getUser_1__pT_rO*)
+(*jabstract UserEntityInterface m_login_2__pTT_rT*)
+(*jabstract UserEntityInterface m_deleteWhere_2__pTT_rV*)
+(*jabstract UserEntityInterface m_insert_1__pO_rV*)
+(*jabstract UserEntityInterface m_update_2__pTO_rV*)
+VAR
+  UserEntityInterface__sinit: BOOLEAN;
+PROCEDURE UserEntityInterface__clinit*();
+BEGIN
+    IF UserEntityInterface__sinit THEN RETURN END;
+    UserEntityInterface__sinit := TRUE;
+END UserEntityInterface__clinit;
+

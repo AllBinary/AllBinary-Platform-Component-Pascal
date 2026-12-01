@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.vector*)
+
+(*jinterface VectorInterface*)
+(*jabstract VectorInterface m_getPoints_1__pI_rAI2*)
+(*jabstract VectorInterface m_setPoints_1__pAI3_rV*)
+VAR
+  VectorInterface__sinit: BOOLEAN;
+PROCEDURE VectorInterface__clinit*();
+BEGIN
+    IF VectorInterface__sinit THEN RETURN END;
+    VectorInterface__sinit := TRUE;
+END VectorInterface__clinit;
+

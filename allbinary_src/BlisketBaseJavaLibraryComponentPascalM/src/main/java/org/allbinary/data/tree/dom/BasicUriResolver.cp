@@ -1,0 +1,168 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom*)
+
+(*jclass BasicUriResolver extends Object implements URIResolver*)
+TYPE
+  BasicUriResolver* = POINTER TO BasicUriResolverDesc;
+  BasicUriResolverDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_uriResolverStrings*: Object;
+    f_extension*: Object;
+  END;
+VAR
+  BasicUriResolver__sinit: BOOLEAN;
+PROCEDURE BasicUriResolver__clinit*();
+BEGIN
+    IF BasicUriResolver__sinit THEN RETURN END;
+    BasicUriResolver__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicUriResolver__clinit;
+PROCEDURE BasicUriResolver__initFields*(this: BasicUriResolver);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_uriResolverStrings := URIResolverStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END BasicUriResolver__initFields;
+PROCEDURE BasicUriResolver__init_1__pT*(this: BasicUriResolver; l_extension: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    BasicUriResolver__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_extension := l_extension;
+END BasicUriResolver__init_1__pT;
+PROCEDURE BasicUriResolver__new_1__pT*(l_extension: Object): Object;
+  VAR this: BasicUriResolver;
+BEGIN
+    BasicUriResolver__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    BasicUriResolver__init_1__pT(this, l_extension);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END BasicUriResolver__new_1__pT;
+PROCEDURE (VAR this: BasicUriResolverDesc) m_getExtension_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_extension;
+    RETURN NIL;
+END m_getExtension_0__p_rT;
+PROCEDURE (VAR this: BasicUriResolverDesc) m_resolve_2__pTT_rO*(l_href: Object; l_base: Object): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_abPath: Object;
+    l_e: Object;
+    jres_N69787: Object;
+    jexc_N69787: Object;
+    jtbrk_N69787: BOOLEAN;
+    jtcont_N69787: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N69787();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, URLGLOBALS__s_getMainPath_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, l_href);
+            IF jr_exc # NIL THEN RETURN END;
+            l_abPath := jcast_AbPath(AbFilePath__new_1__hT(jm_toString_0__h__cStringMaker(l_stringBuffer)));
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_delete_2__hII__cStringMaker(l_stringBuffer, 0, jm_length_0__h__cStringMaker(l_stringBuffer));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_ATTEMPT__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, l_href);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_BASE__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, l_base);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_NEW_PATH__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cAbPath(l_abPath));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_NOTE__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_URL_GLOBAL__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_REQUIRED_EXTENSION__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+                jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_extension);
+                IF jr_exc # NIL THEN RETURN END;
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(l_stringBuffer), this.jself, jgetf_RESOLVE__cURIResolverStrings(this.f_uriResolverStrings));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := StreamSource__new_1__hO(jm_getInputStream_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()), jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h())), l_abPath)); jret := TRUE; RETURN;
+  END jtry_N69787;
+BEGIN
+        jtbrk_N69787 := FALSE; jtcont_N69787 := FALSE;
+        jtry_N69787(); jres_N69787 := jr_takeExc();
+        IF jres_N69787 # NIL THEN
+            jexc_N69787 := jr_excObj(jres_N69787);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_TransformerException(jexc_N69787) THEN
+                l_e := jexc_N69787;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSIF jisa_Exception(jexc_N69787) THEN
+                l_e := jexc_N69787;
+            jr_throw(TransformerException__new_1__hU(l_e));
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N69787);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_resolve_2__pTT_rO;
+PROCEDURE (VAR this: BasicUriResolverDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N70918: Object;
+    jexc_N70918: Object;
+    jtbrk_N70918: BOOLEAN;
+    jtcont_N70918: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N70918();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, URLGLOBALS__s_getMainPath_0__h());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_IMPORT_URL__cURIResolverStrings(this.f_uriResolverStrings));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N70918;
+BEGIN
+        jtbrk_N70918 := FALSE; jtcont_N70918 := FALSE;
+        jtry_N70918(); jres_N70918 := jr_takeExc();
+        IF jres_N70918 # NIL THEN
+            jexc_N70918 := jr_excObj(jres_N70918);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N70918) THEN
+                l_e := jexc_N70918;
+            RETURN jr_str("BasicUriResolver - Does not work without webapp path should be changed");
+            ELSE
+                jr_throw(jres_N70918);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_toString_0__p_rT;
+

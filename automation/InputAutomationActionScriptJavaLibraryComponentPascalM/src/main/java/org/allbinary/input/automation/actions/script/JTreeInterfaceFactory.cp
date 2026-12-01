@@ -1,0 +1,60 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script*)
+
+(*jclass JTreeInterfaceFactory extends Object*)
+TYPE
+  JTreeInterfaceFactory* = POINTER TO JTreeInterfaceFactoryDesc;
+  JTreeInterfaceFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_jTreeInterface*: Object;
+  END;
+VAR
+  JTreeInterfaceFactory__sinit: BOOLEAN;
+  JTreeInterfaceFactory__sv_instance*: Object;
+PROCEDURE JTreeInterfaceFactory__sget_instance*(): Object; BEGIN JTreeInterfaceFactory__clinit(); RETURN JTreeInterfaceFactory__sv_instance END JTreeInterfaceFactory__sget_instance;
+PROCEDURE JTreeInterfaceFactory__sset_instance*(v: Object): Object; BEGIN JTreeInterfaceFactory__clinit(); JTreeInterfaceFactory__sv_instance := v; RETURN v END JTreeInterfaceFactory__sset_instance;
+PROCEDURE JTreeInterfaceFactory__clinit*();
+BEGIN
+    IF JTreeInterfaceFactory__sinit THEN RETURN END;
+    JTreeInterfaceFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    JTreeInterfaceFactory__sv_instance := JTreeInterfaceFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END JTreeInterfaceFactory__clinit;
+PROCEDURE JTreeInterfaceFactory__initFields*(this: JTreeInterfaceFactory);
+BEGIN
+END JTreeInterfaceFactory__initFields;
+PROCEDURE JTreeInterfaceFactory__init_0__p*(this: JTreeInterfaceFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    JTreeInterfaceFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END JTreeInterfaceFactory__init_0__p;
+PROCEDURE JTreeInterfaceFactory__new_0__p*(): Object;
+  VAR this: JTreeInterfaceFactory;
+BEGIN
+    JTreeInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    JTreeInterfaceFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END JTreeInterfaceFactory__new_0__p;
+PROCEDURE JTreeInterfaceFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    JTreeInterfaceFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN JTreeInterfaceFactory__sget_instance();
+    RETURN NIL;
+END JTreeInterfaceFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: JTreeInterfaceFactoryDesc) m_set_1__pO_rV*(l_jTreeInterface: Object), EXTENSIBLE;
+BEGIN
+        this.f_jTreeInterface := l_jTreeInterface;
+END m_set_1__pO_rV;
+PROCEDURE (VAR this: JTreeInterfaceFactoryDesc) m_getJTreeInterface_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_jTreeInterface;
+    RETURN NIL;
+END m_getJTreeInterface_0__p_rO;
+

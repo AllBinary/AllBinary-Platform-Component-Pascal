@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form.item*)
+
+(*jinterface ABCustomItemStateListener*)
+VAR
+  ABCustomItemStateListener__sinit: BOOLEAN;
+PROCEDURE ABCustomItemStateListener__clinit*();
+BEGIN
+    IF ABCustomItemStateListener__sinit THEN RETURN END;
+    ABCustomItemStateListener__sinit := TRUE;
+END ABCustomItemStateListener__clinit;
+

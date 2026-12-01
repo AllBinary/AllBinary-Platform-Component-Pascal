@@ -1,0 +1,232 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jclass TransformInfoHttp extends TransformInfo implements TransformInfoHttpInterface*)
+TYPE
+  TransformInfoHttp* = POINTER TO TransformInfoHttpDesc;
+  TransformInfoHttpDesc* = EXTENSIBLE RECORD (TransformInfoDesc)
+    f_logUtil*: Object;
+    f_abContext*: Object;
+  END;
+VAR
+  TransformInfoHttp__sinit: BOOLEAN;
+PROCEDURE TransformInfoHttp__clinit*();
+BEGIN
+    IF TransformInfoHttp__sinit THEN RETURN END;
+    TransformInfoHttp__sinit := TRUE;
+    TransformInfo__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__clinit;
+PROCEDURE TransformInfoHttp__initFields*(this: TransformInfoHttp);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__initFields;
+PROCEDURE TransformInfoHttp__init_3__pOOZ*(this: TransformInfoHttp; l_propertiesHashMap: Object; l_pageContext: Object; l_crud: BOOLEAN);
+BEGIN
+        TransformInfo__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_abContext := AbContext__new_2__hOO(l_propertiesHashMap, l_pageContext);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Properties HashMap: "), jm_toString_0__h__cHashMap(l_propertiesHashMap)), this, jr_str("Constructor(HashMap, PageContext, boolean)"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_override_1__hO(this, l_propertiesHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__init_3__pOOZ;
+PROCEDURE TransformInfoHttp__new_3__pOOZ*(l_propertiesHashMap: Object; l_pageContext: Object; l_crud: BOOLEAN): Object;
+  VAR this: TransformInfoHttp;
+BEGIN
+    TransformInfoHttp__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttp__init_3__pOOZ(this, l_propertiesHashMap, l_pageContext, l_crud);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttp__new_3__pOOZ;
+PROCEDURE TransformInfoHttp__init_3__pOOO*(this: TransformInfoHttp; l_request: Object; l_propertiesHashMap: Object; l_pageContext: Object);
+BEGIN
+        TransformInfo__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_abContext := AbContext__new_2__hOO(l_propertiesHashMap, l_pageContext);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Properties HashMap: "), jm_toString_0__h__cHashMap(l_propertiesHashMap)), this, jr_str("Constructor(HttpServletRequest, HashMap, PageContext)"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_set_1__hO(this, jm_toHashMap_0__h__cRequestParams(RequestParams__new_1__hO(jcast_HttpServletRequest(l_request))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_override_1__hO(this, l_propertiesHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__init_3__pOOO;
+PROCEDURE TransformInfoHttp__new_3__pOOO*(l_request: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object;
+  VAR this: TransformInfoHttp;
+BEGIN
+    TransformInfoHttp__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttp__init_3__pOOO(this, l_request, l_propertiesHashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttp__new_3__pOOO;
+PROCEDURE TransformInfoHttp__init_3__pOOO*(this: TransformInfoHttp; l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object);
+BEGIN
+        TransformInfo__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_abContext := AbContext__new_2__hOO(l_propertiesHashMap, l_pageContext);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Properties HashMap: "), jm_toString_0__h__cHashMap(l_propertiesHashMap)), this, jr_str("Constructor(HashMap, HashMap, PageContext)"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_set_1__hO(this, l_databaseHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__init_3__pOOO;
+PROCEDURE TransformInfoHttp__new_3__pOOO*(l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object;
+  VAR this: TransformInfoHttp;
+BEGIN
+    TransformInfoHttp__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttp__init_3__pOOO(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttp__new_3__pOOO;
+PROCEDURE TransformInfoHttp__init_2__pOO*(this: TransformInfoHttp; l_propertiesHashMap: Object; l_pageContext: Object);
+BEGIN
+        TransformInfo__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_abContext := AbContext__new_2__hOO(l_propertiesHashMap, l_pageContext);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Properties HashMap: "), jm_toString_0__h__cHashMap(l_propertiesHashMap)), this, jr_str("Constructor(HashMap, PageContext)"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_set_1__hO(this, l_propertiesHashMap);
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__init_2__pOO;
+PROCEDURE TransformInfoHttp__new_2__pOO*(l_propertiesHashMap: Object; l_pageContext: Object): Object;
+  VAR this: TransformInfoHttp;
+BEGIN
+    TransformInfoHttp__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttp__init_2__pOO(this, l_propertiesHashMap, l_pageContext);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttp__new_2__pOO;
+PROCEDURE TransformInfoHttp__init_1__pO*(this: TransformInfoHttp; l_parentViewOfThisTransformInfoInterface: Object);
+BEGIN
+        TransformInfo__init_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_abContext := AbContext__new_2__hOO(jm_getPropertiesHashMap_0__h__cTransformInfoHttp(l_parentViewOfThisTransformInfoInterface), jm_getPageContext_0__h__cTransformInfoHttp(l_parentViewOfThisTransformInfoInterface));
+        IF jr_exc # NIL THEN RETURN END;
+END TransformInfoHttp__init_1__pO;
+PROCEDURE TransformInfoHttp__new_1__pO*(l_parentViewOfThisTransformInfoInterface: Object): Object;
+  VAR this: TransformInfoHttp;
+BEGIN
+    TransformInfoHttp__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TransformInfoHttp__init_1__pO(this, l_parentViewOfThisTransformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TransformInfoHttp__new_1__pO;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_set_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
+  VAR
+    l_transformInfoData: Object;
+    l_stringValidationUtil: Object;
+    l_objectConfigString: Object;
+BEGIN
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Properties HashMap: "), jm_toString_0__h__cHashMap(l_hashMap)), this.jself, jr_str("set()"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        l_transformInfoData := TransformInfoData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setName_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_NAME__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setStoreName_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setObjectFile_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_OBJECTFILENAME__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setObject_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_OBJECT__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_objectConfigString := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_OBJECTCONFIG__cTransformInfoData(l_transformInfoData)));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_isValidRequired_3__hTII__cStringValidationUtil(l_stringValidationUtil, l_objectConfigString, 10, AbSqlData__sget_MAXBLOB()) THEN
+            TransformInfoHttp__u_setObjectConfig_1__hT(this.jself, l_objectConfigString);
+            IF jr_exc # NIL THEN RETURN END;
+        ELSE
+            TransformInfoHttp__u_setObjectConfig_1__hT(this.jself, jm_toString_0__h__cTransformInfoObjectConfig(TransformInfoObjectConfig__new_1__hO(this.jself)));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        IF (~jm_isEmpty_1__hT__cStringValidationUtil(l_stringValidationUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_OBJECTCONFIGFILENAME__cTransformInfoData(l_transformInfoData))))) THEN
+            TransformInfoHttp__u_setObjectConfigFile_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_OBJECTCONFIGFILENAME__cTransformInfoData(l_transformInfoData))));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setTemplateFile_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_TEMPLATEFILENAME__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setTemplate_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_TEMPLATE__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setDataFile_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_DATAFILENAME__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        TransformInfoHttp__u_setData_1__hT(this.jself, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_DATA__cTransformInfoData(l_transformInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, TransformInfoHttp__u_log_0__h(this.jself), this.jself, jr_str("set()"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_set_1__pO_rV;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_getWeblisketSession_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getWeblisketSession_0__h__cAbContext(this.f_abContext);
+    RETURN NIL;
+END m_getWeblisketSession_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_getPageContext_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getPageContext_0__h__cAbContext(this.f_abContext);
+    RETURN NIL;
+END m_getPageContext_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_getPropertiesHashMap_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_getPropertiesHashMap_0__h__cAbContext(this.f_abContext);
+    RETURN NIL;
+END m_getPropertiesHashMap_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_getTemplateFilePath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h())), TransformInfoHttp__u_getTemplateFile_0__h(this.jself));
+    RETURN NIL;
+END m_getTemplateFilePath_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_getObjectConfigFilePath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h())), TransformInfoHttp__u_getObjectConfigFile_0__h(this.jself));
+    RETURN NIL;
+END m_getObjectConfigFilePath_0__p_rO;
+PROCEDURE (VAR this: TransformInfoHttpDesc) m_getDataFilePath_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN AbPath__new_2__hTT(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h())), TransformInfoHttp__u_getDataFile_0__h(this.jself));
+    RETURN NIL;
+END m_getDataFilePath_0__p_rO;
+

@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tables.user.commerce.inventory.item.permissions*)
+
+(*jinterface PermissionItemsEntityInterface extends BasicDataTableInterface*)
+(*jabstract PermissionItemsEntityInterface m_delete_1__pT_rV*)
+(*jabstract PermissionItemsEntityInterface m_insert_1__pO_rV*)
+(*jabstract PermissionItemsEntityInterface m_update_1__pO_rV*)
+VAR
+  PermissionItemsEntityInterface__sinit: BOOLEAN;
+PROCEDURE PermissionItemsEntityInterface__clinit*();
+BEGIN
+    IF PermissionItemsEntityInterface__sinit THEN RETURN END;
+    PermissionItemsEntityInterface__sinit := TRUE;
+END PermissionItemsEntityInterface__clinit;
+

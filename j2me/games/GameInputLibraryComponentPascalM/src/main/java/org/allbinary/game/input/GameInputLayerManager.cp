@@ -1,0 +1,38 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input*)
+
+(*jclass GameInputLayerManager extends LayerManager*)
+TYPE
+  GameInputLayerManager* = POINTER TO GameInputLayerManagerDesc;
+  GameInputLayerManagerDesc* = EXTENSIBLE RECORD (LayerManagerDesc)
+  END;
+VAR
+  GameInputLayerManager__sinit: BOOLEAN;
+PROCEDURE GameInputLayerManager__clinit*();
+BEGIN
+    IF GameInputLayerManager__sinit THEN RETURN END;
+    GameInputLayerManager__sinit := TRUE;
+    LayerManager__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END GameInputLayerManager__clinit;
+PROCEDURE GameInputLayerManager__initFields*(this: GameInputLayerManager);
+BEGIN
+END GameInputLayerManager__initFields;
+PROCEDURE GameInputLayerManager__init_0__p*(this: GameInputLayerManager);
+BEGIN
+        LayerManager__init_1__hO(this, LayerManagerNoDebug__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN END;
+        GameInputLayerManager__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GameInputLayerManager__init_0__p;
+PROCEDURE GameInputLayerManager__new_0__p*(): Object;
+  VAR this: GameInputLayerManager;
+BEGIN
+    GameInputLayerManager__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameInputLayerManager__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameInputLayerManager__new_0__p;
+

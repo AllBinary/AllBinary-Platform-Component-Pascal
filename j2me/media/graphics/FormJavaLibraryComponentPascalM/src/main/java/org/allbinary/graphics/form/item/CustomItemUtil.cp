@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form.item*)
+
+(*jclass CustomItemUtil extends Object*)
+TYPE
+  CustomItemUtil* = POINTER TO CustomItemUtilDesc;
+  CustomItemUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_CUSTOM_ITEM_ARRAY*: JObjArray;
+  END;
+VAR
+  CustomItemUtil__sinit: BOOLEAN;
+  CustomItemUtil__sv_instance*: Object;
+PROCEDURE CustomItemUtil__sget_instance*(): Object; BEGIN CustomItemUtil__clinit(); RETURN CustomItemUtil__sv_instance END CustomItemUtil__sget_instance;
+PROCEDURE CustomItemUtil__sset_instance*(v: Object): Object; BEGIN CustomItemUtil__clinit(); CustomItemUtil__sv_instance := v; RETURN v END CustomItemUtil__sset_instance;
+PROCEDURE CustomItemUtil__clinit*();
+BEGIN
+    IF CustomItemUtil__sinit THEN RETURN END;
+    CustomItemUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    CustomItemUtil__sv_instance := CustomItemUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END CustomItemUtil__clinit;
+PROCEDURE CustomItemUtil__initFields*(this: CustomItemUtil);
+BEGIN
+    this.f_CUSTOM_ITEM_ARRAY := jr_newObjArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+END CustomItemUtil__initFields;
+PROCEDURE CustomItemUtil__init_0__p*(this: CustomItemUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CustomItemUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CustomItemUtil__init_0__p;
+PROCEDURE CustomItemUtil__new_0__p*(): Object;
+  VAR this: CustomItemUtil;
+BEGIN
+    CustomItemUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CustomItemUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CustomItemUtil__new_0__p;
+PROCEDURE CustomItemUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    CustomItemUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN CustomItemUtil__sget_instance();
+    RETURN NIL;
+END CustomItemUtil__s_getInstance_0__p;
+

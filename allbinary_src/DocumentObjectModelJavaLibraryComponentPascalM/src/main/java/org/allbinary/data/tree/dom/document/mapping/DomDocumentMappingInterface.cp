@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.dom.document.mapping*)
+
+(*jinterface DomDocumentMappingInterface*)
+(*jabstract DomDocumentMappingInterface m_toXmlDoc_0__p_rO*)
+VAR
+  DomDocumentMappingInterface__sinit: BOOLEAN;
+PROCEDURE DomDocumentMappingInterface__clinit*();
+BEGIN
+    IF DomDocumentMappingInterface__sinit THEN RETURN END;
+    DomDocumentMappingInterface__sinit := TRUE;
+END DomDocumentMappingInterface__clinit;
+

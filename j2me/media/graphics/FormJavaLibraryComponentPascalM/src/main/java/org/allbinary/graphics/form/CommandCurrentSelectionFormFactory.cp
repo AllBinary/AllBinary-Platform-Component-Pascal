@@ -1,0 +1,56 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form*)
+
+(*jclass CommandCurrentSelectionFormFactory extends Object*)
+TYPE
+  CommandCurrentSelectionFormFactory* = POINTER TO CommandCurrentSelectionFormFactoryDesc;
+  CommandCurrentSelectionFormFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  CommandCurrentSelectionFormFactory__sinit: BOOLEAN;
+PROCEDURE CommandCurrentSelectionFormFactory__clinit*();
+BEGIN
+    IF CommandCurrentSelectionFormFactory__sinit THEN RETURN END;
+    CommandCurrentSelectionFormFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CommandCurrentSelectionFormFactory__clinit;
+PROCEDURE CommandCurrentSelectionFormFactory__initFields*(this: CommandCurrentSelectionFormFactory);
+BEGIN
+END CommandCurrentSelectionFormFactory__initFields;
+PROCEDURE CommandCurrentSelectionFormFactory__init_0__p*(this: CommandCurrentSelectionFormFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CommandCurrentSelectionFormFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END CommandCurrentSelectionFormFactory__init_0__p;
+PROCEDURE CommandCurrentSelectionFormFactory__new_0__p*(): Object;
+  VAR this: CommandCurrentSelectionFormFactory;
+BEGIN
+    CommandCurrentSelectionFormFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CommandCurrentSelectionFormFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CommandCurrentSelectionFormFactory__new_0__p;
+PROCEDURE CommandCurrentSelectionFormFactory__s_getInstance_8__pTAOOOIZOO*(l_title: Object; l_items: JObjArray; l_rectangle: Object; l_formType: Object; l_border: INTEGER; l_moveForSmallScreen: BOOLEAN; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object): Object;
+  VAR
+    l_scrollSelectionForm: Object;
+BEGIN
+    CommandCurrentSelectionFormFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        IF jm_isFeature_1__hO__cFeatures(Features__s_getInstance_0__h(), jgetf_TOUCH_ENABLED__cTouchFeatureFactory(TouchFeatureFactory__s_getInstance_0__h())) THEN
+            l_scrollSelectionForm := CommandCurrentSelectionForm__new_6__hTAOIZOO(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jm_init_2__hOO__cScrollSelectionForm(l_scrollSelectionForm, l_rectangle, l_formType);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN l_scrollSelectionForm;
+        ELSE
+            RETURN ScrollSelectionFormNoneFactory__s_getInstance_0__h();
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END CommandCurrentSelectionFormFactory__s_getInstance_8__pTAOOOIZOO;
+

@@ -1,0 +1,69 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.util.cache*)
+
+(*jclass CacheType extends Object*)
+TYPE
+  CacheType* = POINTER TO CacheTypeDesc;
+  CacheTypeDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_vendor*: Object;
+    f_type*: Object;
+  END;
+VAR
+  CacheType__sinit: BOOLEAN;
+PROCEDURE CacheType__clinit*();
+BEGIN
+    IF CacheType__sinit THEN RETURN END;
+    CacheType__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END CacheType__clinit;
+PROCEDURE CacheType__initFields*(this: CacheType);
+BEGIN
+END CacheType__initFields;
+PROCEDURE CacheType__init_2__pTT*(this: CacheType; l_vendor: Object; l_type: Object);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    CacheType__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_vendor := l_vendor;
+        this.f_type := l_type;
+END CacheType__init_2__pTT;
+PROCEDURE CacheType__new_2__pTT*(l_vendor: Object; l_type: Object): Object;
+  VAR this: CacheType;
+BEGIN
+    CacheType__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CacheType__init_2__pTT(this, l_vendor, l_type);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CacheType__new_2__pTT;
+PROCEDURE (VAR this: CacheTypeDesc) m_getVendor_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_vendor;
+    RETURN NIL;
+END m_getVendor_0__p_rT;
+PROCEDURE (VAR this: CacheTypeDesc) m_getType_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_type;
+    RETURN NIL;
+END m_getType_0__p_rT;
+PROCEDURE (VAR this: CacheTypeDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+BEGIN
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("CacheType: Vendor: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hO__cStringMaker(l_stringBuffer, CacheType__u_getVendor_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Type: "));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hO__cStringMaker(l_stringBuffer, CacheType__u_getType_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_toString_0__p_rT;
+

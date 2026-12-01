@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface RotationAnimationInterface extends IndexedAnimationInterface DirectionalInterface*)
+(*jabstract RotationAnimationInterface m_getAngleInfoP_0__p_rO*)
+(*jabstract RotationAnimationInterface m_nextRotation_0__p_rV*)
+(*jabstract RotationAnimationInterface m_previousRotation_0__p_rV*)
+VAR
+  RotationAnimationInterface__sinit: BOOLEAN;
+PROCEDURE RotationAnimationInterface__clinit*();
+BEGIN
+    IF RotationAnimationInterface__sinit THEN RETURN END;
+    RotationAnimationInterface__sinit := TRUE;
+END RotationAnimationInterface__clinit;
+

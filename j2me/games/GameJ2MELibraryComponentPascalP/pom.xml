@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMComponentPascal</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMComponentPascal</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryComponentPascalM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryComponentPascalM</module>
+        <!--
+        <module>../../../../working_thirdpartycomponentpascal/security/BouncyCastleDESJavaLibraryComponentPascalM</module>
+        <module>../../../../working_thirdpartycomponentpascal/communication/XmlRpc/XmlRpcJavaLibraryComponentPascalM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryComponentPascalM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryComponentPascalM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryComponentPascalM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryComponentPascalM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryComponentPascalM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryComponentPascalM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryComponentPascalM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryComponentPascalM</module>
+
+        <module>../../DebugJavaLibraryComponentPascalM</module>             
+        <module>../../ResourceLibraryComponentPascalM</module>
+        <module>../../ResourceJ2MEJavaLibraryComponentPascalM</module>
+        <!--<module>../../AndroidResourceLibraryComponentPascalM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryComponentPascalM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryComponentPascalM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryComponentPascalM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryComponentPascalM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryComponentPascalM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryComponentPascalM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryComponentPascalM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryComponentPascalM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryComponentPascalM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryComponentPascalM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryComponentPascalM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryComponentPascalM</module>
+
+        <module>../../games/GameInputLibraryComponentPascalM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryComponentPascalM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryComponentPascalM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryComponentPascalM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryComponentPascalM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryComponentPascalM</module>   
+        <module>../../games/GameConfigurationJavaLibraryComponentPascalM</module>
+
+        <module>../../games/GameIntermissionLibraryComponentPascalM</module>
+
+        <module>../../GroupLibraryComponentPascalM</module>
+
+        <module>../../input/NoSensorJavaLibraryComponentPascalM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryComponentPascalM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryComponentPascalM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryComponentPascalM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryComponentPascalM</module>
+        <module>../../input/MotionGestureJavaLibraryComponentPascalM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryComponentPascalM</module>
+
+        <module>../../games/GameInputPersistanceLibraryComponentPascalM</module>
+        <module>../../games/GameInputNoPersistanceLibraryComponentPascalM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryComponentPascalM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryComponentPascalM</module>
+        <module>../../input/NoGyroSensorJavaLibraryComponentPascalM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryComponentPascalM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryComponentPascalM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryComponentPascalM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryComponentPascalM</module>
+        <module>../../media/sound/SoundJ2MELibraryComponentPascalM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryComponentPascalM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryComponentPascalM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryComponentPascalM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryComponentPascalM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryComponentPascalM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryComponentPascalM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryComponentPascalM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryComponentPascalM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryComponentPascalM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryComponentPascalM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryComponentPascalM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryComponentPascalM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryComponentPascalM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryComponentPascalM</module>
+        <module>../../games/GameResourceJavaLibraryComponentPascalM</module>
+        <module>../../games/GameSoundsJavaLibraryComponentPascalM</module>
+
+        <module>../../input/TouchInputLibraryComponentPascalP</module>
+
+        <module>../../media/MediaDataComponentPascalM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryComponentPascalM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryComponentPascalM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryComponentPascalM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryComponentPascalM</module>
+
+        <module>../../FullScreenNoneJavaLibraryComponentPascalM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryComponentPascalM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryComponentPascalM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryComponentPascalM</module>
+
+        <module>../../lib/TrigJ2MELibraryComponentPascalM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryComponentPascalM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryComponentPascalM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryComponentPascalM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryComponentPascalM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryComponentPascalM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryComponentPascalM</module>
+
+        <module>../GameNotificationJavaLibraryComponentPascalM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryComponentPascalM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryComponentPascalM</module>
+        <module>../SWTJavaLibraryComponentPascalM</module>
+        <module>../GameJ2MELibraryComponentPascalM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOComponentPascalM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,53 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.io*)
+
+(*jclass OutputTypeData extends Object*)
+TYPE
+  OutputTypeData* = POINTER TO OutputTypeDataDesc;
+  OutputTypeDataDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+  END;
+VAR
+  OutputTypeData__sinit: BOOLEAN;
+  OutputTypeData__sv_instance*: Object;
+PROCEDURE OutputTypeData__sget_instance*(): Object; BEGIN OutputTypeData__clinit(); RETURN OutputTypeData__sv_instance END OutputTypeData__sget_instance;
+PROCEDURE OutputTypeData__sset_instance*(v: Object): Object; BEGIN OutputTypeData__clinit(); OutputTypeData__sv_instance := v; RETURN v END OutputTypeData__sset_instance;
+PROCEDURE OutputTypeData__clinit*();
+BEGIN
+    IF OutputTypeData__sinit THEN RETURN END;
+    OutputTypeData__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    OutputTypeData__sv_instance := OutputTypeData__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END OutputTypeData__clinit;
+PROCEDURE OutputTypeData__initFields*(this: OutputTypeData);
+BEGIN
+    this.f_NAME := jr_str("OUTPUT_TYPE_NAME");
+    IF jr_exc # NIL THEN RETURN END;
+END OutputTypeData__initFields;
+PROCEDURE OutputTypeData__init_0__p*(this: OutputTypeData);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    OutputTypeData__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END OutputTypeData__init_0__p;
+PROCEDURE OutputTypeData__new_0__p*(): Object;
+  VAR this: OutputTypeData;
+BEGIN
+    OutputTypeData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OutputTypeData__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OutputTypeData__new_0__p;
+PROCEDURE OutputTypeData__s_getInstance_0__p*(): Object;
+BEGIN
+    OutputTypeData__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN OutputTypeData__sget_instance();
+    RETURN NIL;
+END OutputTypeData__s_getInstance_0__p;
+

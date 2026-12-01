@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.data.tree.category*)
+
+(*jinterface CategoryModifierTreeInterface*)
+(*jabstract CategoryModifierTreeInterface m_insert_2__pOO_rV*)
+(*jabstract CategoryModifierTreeInterface m_delete_2__pOO_rV*)
+VAR
+  CategoryModifierTreeInterface__sinit: BOOLEAN;
+PROCEDURE CategoryModifierTreeInterface__clinit*();
+BEGIN
+    IF CategoryModifierTreeInterface__sinit THEN RETURN END;
+    CategoryModifierTreeInterface__sinit := TRUE;
+END CategoryModifierTreeInterface__clinit;
+

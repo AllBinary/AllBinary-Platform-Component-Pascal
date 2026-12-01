@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai.scroller*)
+
+(*jclass PacePatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface*)
+TYPE
+  PacePatrolAIFactory* = POINTER TO PacePatrolAIFactoryDesc;
+  PacePatrolAIFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  PacePatrolAIFactory__sinit: BOOLEAN;
+PROCEDURE PacePatrolAIFactory__clinit*();
+BEGIN
+    IF PacePatrolAIFactory__sinit THEN RETURN END;
+    PacePatrolAIFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END PacePatrolAIFactory__clinit;
+PROCEDURE PacePatrolAIFactory__initFields*(this: PacePatrolAIFactory);
+BEGIN
+END PacePatrolAIFactory__initFields;
+PROCEDURE PacePatrolAIFactory__init_0__p*(this: PacePatrolAIFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    PacePatrolAIFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END PacePatrolAIFactory__init_0__p;
+PROCEDURE PacePatrolAIFactory__new_0__p*(): Object;
+  VAR this: PacePatrolAIFactory;
+BEGIN
+    PacePatrolAIFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PacePatrolAIFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PacePatrolAIFactory__new_0__p;
+PROCEDURE (VAR this: PacePatrolAIFactoryDesc) m_getInstance_3__pOOO_rO*(l_hashtable: Object; l_ownerLayerInterface: Object; l_gameInput: Object): Object, EXTENSIBLE;
+BEGIN
+        jm_put_2__hOO__cABHashtable(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), 220));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN PacePatrolAI__new_3__hOOO(l_hashtable, l_ownerLayerInterface, l_gameInput);
+    RETURN NIL;
+END m_getInstance_3__pOOO_rO;
+

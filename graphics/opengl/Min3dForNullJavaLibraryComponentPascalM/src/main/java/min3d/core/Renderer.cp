@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage min3d.core*)
+
+(*jinterface Renderer*)
+(*jabstract Renderer m_onSurfaceCreated_2__pOO_rV*)
+(*jabstract Renderer m_onSurfaceChanged_3__pOII_rV*)
+(*jabstract Renderer m_onDrawFrame_1__pO_rV*)
+VAR
+  Renderer__sinit: BOOLEAN;
+PROCEDURE Renderer__clinit*();
+BEGIN
+    IF Renderer__sinit THEN RETURN END;
+    Renderer__sinit := TRUE;
+END Renderer__clinit;
+

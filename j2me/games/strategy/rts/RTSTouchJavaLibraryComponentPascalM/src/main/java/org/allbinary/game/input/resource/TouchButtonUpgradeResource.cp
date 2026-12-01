@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.input.resource*)
+
+(*jclass TouchButtonUpgradeResource extends TouchButtonResource*)
+TYPE
+  TouchButtonUpgradeResource* = POINTER TO TouchButtonUpgradeResourceDesc;
+  TouchButtonUpgradeResourceDesc* = EXTENSIBLE RECORD (TouchButtonResourceDesc)
+  END;
+VAR
+  TouchButtonUpgradeResource__sinit: BOOLEAN;
+  TouchButtonUpgradeResource__sv_instance*: Object;
+PROCEDURE TouchButtonUpgradeResource__sget_instance*(): Object; BEGIN TouchButtonUpgradeResource__clinit(); RETURN TouchButtonUpgradeResource__sv_instance END TouchButtonUpgradeResource__sget_instance;
+PROCEDURE TouchButtonUpgradeResource__sset_instance*(v: Object): Object; BEGIN TouchButtonUpgradeResource__clinit(); TouchButtonUpgradeResource__sv_instance := v; RETURN v END TouchButtonUpgradeResource__sset_instance;
+PROCEDURE TouchButtonUpgradeResource__clinit*();
+BEGIN
+    IF TouchButtonUpgradeResource__sinit THEN RETURN END;
+    TouchButtonUpgradeResource__sinit := TRUE;
+    TouchButtonResource__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonUpgradeResource__sv_instance := TouchButtonUpgradeResource__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonUpgradeResource__clinit;
+PROCEDURE TouchButtonUpgradeResource__initFields*(this: TouchButtonUpgradeResource);
+BEGIN
+END TouchButtonUpgradeResource__initFields;
+PROCEDURE TouchButtonUpgradeResource__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchButtonUpgradeResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchButtonUpgradeResource__sget_instance();
+    RETURN NIL;
+END TouchButtonUpgradeResource__s_getInstance_0__p;
+PROCEDURE TouchButtonUpgradeResource__init_0__p*(this: TouchButtonUpgradeResource);
+BEGIN
+        TouchButtonResource__init_2__hTT(this, jr_str("/touch_button_upgrade_64_by_64.png"), jr_str("/touch_button_upgrade_hint_64_by_64.png"));
+        IF jr_exc # NIL THEN RETURN END;
+        TouchButtonUpgradeResource__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TouchButtonUpgradeResource__init_0__p;
+PROCEDURE TouchButtonUpgradeResource__new_0__p*(): Object;
+  VAR this: TouchButtonUpgradeResource;
+BEGIN
+    TouchButtonUpgradeResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonUpgradeResource__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonUpgradeResource__new_0__p;
+

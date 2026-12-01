@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.audio*)
+
+(*jclass GameBeginSound extends CompositeSound*)
+TYPE
+  GameBeginSound* = POINTER TO GameBeginSoundDesc;
+  GameBeginSoundDesc* = EXTENSIBLE RECORD (CompositeSoundDesc)
+  END;
+VAR
+  GameBeginSound__sinit: BOOLEAN;
+  GameBeginSound__sv_soundInterface*: Object;
+PROCEDURE GameBeginSound__sget_soundInterface*(): Object; BEGIN GameBeginSound__clinit(); RETURN GameBeginSound__sv_soundInterface END GameBeginSound__sget_soundInterface;
+PROCEDURE GameBeginSound__sset_soundInterface*(v: Object): Object; BEGIN GameBeginSound__clinit(); GameBeginSound__sv_soundInterface := v; RETURN v END GameBeginSound__sset_soundInterface;
+PROCEDURE GameBeginSound__clinit*();
+BEGIN
+    IF GameBeginSound__sinit THEN RETURN END;
+    GameBeginSound__sinit := TRUE;
+    CompositeSound__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    GameBeginSound__sv_soundInterface := GameBeginSound__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END GameBeginSound__clinit;
+PROCEDURE GameBeginSound__initFields*(this: GameBeginSound);
+BEGIN
+END GameBeginSound__initFields;
+PROCEDURE GameBeginSound__init_0__p*(this: GameBeginSound);
+BEGIN
+        CompositeSound__init_1__hT(this, jr_str("resource:/wav/begin.wav"));
+        IF jr_exc # NIL THEN RETURN END;
+        GameBeginSound__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END GameBeginSound__init_0__p;
+PROCEDURE GameBeginSound__new_0__p*(): Object;
+  VAR this: GameBeginSound;
+BEGIN
+    GameBeginSound__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    GameBeginSound__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END GameBeginSound__new_0__p;
+PROCEDURE GameBeginSound__s_getInstance_0__p*(): Object;
+BEGIN
+    GameBeginSound__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN GameBeginSound__sget_soundInterface();
+    RETURN NIL;
+END GameBeginSound__s_getInstance_0__p;
+

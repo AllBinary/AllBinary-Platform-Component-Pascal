@@ -1,0 +1,191 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image.opengles*)
+
+(*jclass OpenGLESGL11VBOImage extends OpenGLESImage*)
+TYPE
+  OpenGLESGL11VBOImage* = POINTER TO OpenGLESGL11VBOImageDesc;
+  OpenGLESGL11VBOImageDesc* = EXTENSIBLE RECORD (OpenGLESImageDesc)
+    f_glUtil*: Object;
+    f_textureVertexFloatBuffer*: Object;
+    f_regionRectangleFloatArray*: JFloatArray;
+    f_regionRectangleVertexFloatBuffer*: Object;
+    f_regionTextureRectangleFloatArray*: JFloatArray;
+    f_regionTextureVertexFloatBuffer*: Object;
+  END;
+VAR
+  OpenGLESGL11VBOImage__sinit: BOOLEAN;
+PROCEDURE OpenGLESGL11VBOImage__clinit*();
+BEGIN
+    IF OpenGLESGL11VBOImage__sinit THEN RETURN END;
+    OpenGLESGL11VBOImage__sinit := TRUE;
+    OpenGLESImage__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESGL11VBOImage__clinit;
+PROCEDURE OpenGLESGL11VBOImage__initFields*(this: OpenGLESGL11VBOImage);
+BEGIN
+    this.f_glUtil := GLUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_textureVertexFloatBuffer := jm_asFloatBuffer_0__h(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_regionRectangleFloatArray := jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_newFloatArray(12), 0, 0.0E0), 1, 0.0E0), 2, 0.0E0), 3, 0.0E0), 4, 0.0E0), 5, 0.0E0), 6, 0.0E0), 7, 0.0E0), 8, 0.0E0), 9, 0.0E0), 10, 0.0E0), 11, 0.0E0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_regionRectangleVertexFloatBuffer := jm_asFloatBuffer_0__h(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_regionTextureRectangleFloatArray := jr_newFloatArray(8);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_regionTextureVertexFloatBuffer := jm_asFloatBuffer_0__h(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END OpenGLESGL11VBOImage__initFields;
+PROCEDURE OpenGLESGL11VBOImage__init_3__pOOO*(this: OpenGLESGL11VBOImage; l_image: Object; l_bitmapFactory: Object; l_textureFactory: Object);
+BEGIN
+        OpenGLESImage__init_3__hOOO(this, l_image, l_bitmapFactory, l_textureFactory);
+        IF jr_exc # NIL THEN RETURN END;
+        OpenGLESGL11VBOImage__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        OpenGLESGL11VBOImage__u_initVertices_0__h(this);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hU__cFloatBuffer(this.f_regionRectangleVertexFloatBuffer, FloatBuffer__s_wrap_1__hAF(this.f_regionRectangleFloatArray));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hU__cFloatBuffer(this.f_regionTextureVertexFloatBuffer, FloatBuffer__s_wrap_1__hAF(this.f_regionTextureRectangleFloatArray));
+        IF jr_exc # NIL THEN RETURN END;
+END OpenGLESGL11VBOImage__init_3__pOOO;
+PROCEDURE OpenGLESGL11VBOImage__new_3__pOOO*(l_image: Object; l_bitmapFactory: Object; l_textureFactory: Object): Object;
+  VAR this: OpenGLESGL11VBOImage;
+BEGIN
+    OpenGLESGL11VBOImage__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLESGL11VBOImage__init_3__pOOO(this, l_image, l_bitmapFactory, l_textureFactory);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLESGL11VBOImage__new_3__pOOO;
+PROCEDURE (VAR this: OpenGLESGL11VBOImageDesc) m_initVertices_0__p_rV*(), EXTENSIBLE;
+BEGIN
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 0.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 1.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 1.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 1.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 0.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 0.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 1.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_put_1__hF__cFloatBuffer(this.f_textureVertexFloatBuffer, 0.0E0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_rewind_0__h__cFloatBuffer(this.f_textureVertexFloatBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+END m_initVertices_0__p_rV;
+PROCEDURE (VAR this: OpenGLESGL11VBOImageDesc) m_set_1__pO_rV*(l_gl: Object), EXTENSIBLE;
+  VAR
+    l_gl10: Object;
+BEGIN
+        l_gl10 := jcast_GL10(l_gl);
+        IF jr_exc # NIL THEN RETURN END;
+        IF OpenGLESGL11VBOImage__super_initTexture_1__hO(this.jself, l_gl10) THEN
+            jm_load_6__hOIIOIZ__cPlatformTextureBaseFactory(this.f_textureFactory, l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this.jself, 0, TRUE);
+            IF jr_exc # NIL THEN RETURN END;
+            jm_glDisable_1__hI__cGL10(l_gl10, GL10__sget_GL_TEXTURE_2D());
+            IF jr_exc # NIL THEN RETURN END;
+            jm_logError_2__hOO__cOpenGLLogUtil(OpenGLLogUtil__s_getInstance_0__h(), l_gl10, this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END m_set_1__pO_rV;
+PROCEDURE (VAR this: OpenGLESGL11VBOImageDesc) m_drawRegion_9__pOIFFFFIII_rV*(l_gl: Object; l_viewHeight: INTEGER; l_x_src: SHORTREAL; l_y_src: SHORTREAL; l_width: SHORTREAL; l_height: SHORTREAL; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_regionRectangleFloatArray.a[0] := jr_d2f(l_x);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[7] := jr_d2f((l_viewHeight - l_y));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[1] := (this.f_regionRectangleFloatArray.a[7] - l_height);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[3] := (jr_d2f(l_x) + l_width);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[4] := this.f_regionRectangleFloatArray.a[1];
+        this.f_regionRectangleFloatArray.a[6] := jr_d2f(l_x);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[9] := this.f_regionRectangleFloatArray.a[3];
+        this.f_regionRectangleFloatArray.a[10] := this.f_regionRectangleFloatArray.a[7];
+        this.f_regionTextureRectangleFloatArray.a[0] := (l_x_src / jr_d2f(OpenGLESGL11VBOImage__u_getWidth_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionTextureRectangleFloatArray.a[1] := (((l_y_src + l_height)) / jr_d2f(OpenGLESGL11VBOImage__u_getHeight_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionTextureRectangleFloatArray.a[2] := (((l_x_src + l_width)) / jr_d2f(OpenGLESGL11VBOImage__u_getWidth_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionTextureRectangleFloatArray.a[3] := this.f_regionTextureRectangleFloatArray.a[1];
+        this.f_regionTextureRectangleFloatArray.a[4] := this.f_regionTextureRectangleFloatArray.a[0];
+        this.f_regionTextureRectangleFloatArray.a[5] := (l_y_src / jr_d2f(OpenGLESGL11VBOImage__u_getHeight_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionTextureRectangleFloatArray.a[6] := this.f_regionTextureRectangleFloatArray.a[2];
+        this.f_regionTextureRectangleFloatArray.a[7] := this.f_regionTextureRectangleFloatArray.a[5];
+        jm_position_2__hOI__cGLUtil(this.f_glUtil, this.f_regionRectangleVertexFloatBuffer, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glVertexPointer_4__hIIIO__cGL10(l_gl, 3, GL10__sget_GL_FLOAT(), 0, this.f_regionRectangleVertexFloatBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glEnableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glEnable_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glBindTexture_2__hII__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glEnableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_position_2__hOI__cGLUtil(this.f_glUtil, this.f_regionTextureVertexFloatBuffer, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glTexCoordPointer_4__hIIIO__cGL10(l_gl, 2, GL10__sget_GL_FLOAT(), 0, this.f_regionTextureVertexFloatBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDrawArrays_3__hIII__cGL10(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDisableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDisableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDisable_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D());
+        IF jr_exc # NIL THEN RETURN END;
+END m_drawRegion_9__pOIFFFFIII_rV;
+PROCEDURE (VAR this: OpenGLESGL11VBOImageDesc) m_draw_4__pOIII_rV*(l_gl: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+BEGIN
+        this.f_regionRectangleFloatArray.a[0] := jr_d2f(l_x);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[7] := jr_d2f(((jm_getLastHeight_0__h__cDisplayInfoSingleton(DisplayInfoSingleton__s_getInstance_0__h()) - l_y)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[1] := (this.f_regionRectangleFloatArray.a[7] - jr_d2f(OpenGLESGL11VBOImage__u_getHeight_0__h(this.jself)));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[3] := jr_d2f(((l_x + OpenGLESGL11VBOImage__u_getWidth_0__h(this.jself))));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[4] := this.f_regionRectangleFloatArray.a[1];
+        this.f_regionRectangleFloatArray.a[6] := jr_d2f(l_x);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_regionRectangleFloatArray.a[9] := this.f_regionRectangleFloatArray.a[3];
+        this.f_regionRectangleFloatArray.a[10] := this.f_regionRectangleFloatArray.a[7];
+        jm_position_2__hOI__cGLUtil(this.f_glUtil, this.f_regionRectangleVertexFloatBuffer, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glVertexPointer_4__hIIIO__cGL10(l_gl, 3, GL10__sget_GL_FLOAT(), 0, this.f_regionRectangleVertexFloatBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glEnableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glEnable_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glBindTexture_2__hII__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glEnableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_position_2__hOI__cGLUtil(this.f_glUtil, this.f_textureVertexFloatBuffer, 0);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glTexCoordPointer_4__hIIIO__cGL10(l_gl, 2, GL10__sget_GL_FLOAT(), 0, this.f_textureVertexFloatBuffer);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDrawArrays_3__hIII__cGL10(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4);
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDisableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDisableClientState_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+        IF jr_exc # NIL THEN RETURN END;
+        jm_glDisable_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D());
+        IF jr_exc # NIL THEN RETURN END;
+END m_draw_4__pOIII_rV;
+

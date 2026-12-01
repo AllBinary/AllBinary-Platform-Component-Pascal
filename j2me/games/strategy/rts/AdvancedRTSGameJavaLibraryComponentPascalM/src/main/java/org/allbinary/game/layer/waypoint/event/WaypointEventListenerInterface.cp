@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.waypoint.event*)
+
+(*jinterface WaypointEventListenerInterface extends EventListenerInterface*)
+(*jabstract WaypointEventListenerInterface m_onWaypointEvent_1__pO_rV*)
+VAR
+  WaypointEventListenerInterface__sinit: BOOLEAN;
+PROCEDURE WaypointEventListenerInterface__clinit*();
+BEGIN
+    IF WaypointEventListenerInterface__sinit THEN RETURN END;
+    WaypointEventListenerInterface__sinit := TRUE;
+END WaypointEventListenerInterface__clinit;
+

@@ -1,0 +1,75 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.math*)
+
+(*jclass AngleIncrementInfoFactory extends Object*)
+TYPE
+  AngleIncrementInfoFactory* = POINTER TO AngleIncrementInfoFactoryDesc;
+  AngleIncrementInfoFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_angleIncrementInfo*: JObjArray;
+  END;
+VAR
+  AngleIncrementInfoFactory__sinit: BOOLEAN;
+  AngleIncrementInfoFactory__sv_instance*: Object;
+PROCEDURE AngleIncrementInfoFactory__sget_instance*(): Object; BEGIN AngleIncrementInfoFactory__clinit(); RETURN AngleIncrementInfoFactory__sv_instance END AngleIncrementInfoFactory__sget_instance;
+PROCEDURE AngleIncrementInfoFactory__sset_instance*(v: Object): Object; BEGIN AngleIncrementInfoFactory__clinit(); AngleIncrementInfoFactory__sv_instance := v; RETURN v END AngleIncrementInfoFactory__sset_instance;
+PROCEDURE AngleIncrementInfoFactory__clinit*();
+BEGIN
+    IF AngleIncrementInfoFactory__sinit THEN RETURN END;
+    AngleIncrementInfoFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AngleIncrementInfoFactory__sv_instance := AngleIncrementInfoFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AngleIncrementInfoFactory__clinit;
+PROCEDURE AngleIncrementInfoFactory__initFields*(this: AngleIncrementInfoFactory);
+BEGIN
+    this.f_angleIncrementInfo := jr_newObjArray(jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+END AngleIncrementInfoFactory__initFields;
+PROCEDURE AngleIncrementInfoFactory__init_0__p*(this: AngleIncrementInfoFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AngleIncrementInfoFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AngleIncrementInfoFactory__init_0__p;
+PROCEDURE AngleIncrementInfoFactory__new_0__p*(): Object;
+  VAR this: AngleIncrementInfoFactory;
+BEGIN
+    AngleIncrementInfoFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AngleIncrementInfoFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AngleIncrementInfoFactory__new_0__p;
+PROCEDURE AngleIncrementInfoFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    AngleIncrementInfoFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AngleIncrementInfoFactory__sget_instance();
+    RETURN NIL;
+END AngleIncrementInfoFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: AngleIncrementInfoFactoryDesc) m_getAt_1__pI_rO*(l_angleIncrement: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_halfAngleIncrement: INTEGER;
+    l_angleIncrementInfo: Object;
+    l_angleIncrementInfoCanBeNull: Object;
+BEGIN
+        l_halfAngleIncrement := (jr_ishr(l_angleIncrement, 1));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        
+        l_angleIncrementInfoCanBeNull := this.f_angleIncrementInfo.a[l_halfAngleIncrement];
+        IF (l_angleIncrementInfoCanBeNull = NIL) THEN
+            l_angleIncrementInfo := AngleIncrementInfo__new_1__hI(l_angleIncrement);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            this.f_angleIncrementInfo.a[l_halfAngleIncrement] := l_angleIncrementInfo;
+            RETURN l_angleIncrementInfo;
+        ELSE
+            l_angleIncrementInfo := l_angleIncrementInfoCanBeNull;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_angleIncrementInfo;
+    RETURN NIL;
+END m_getAt_1__pI_rO;
+

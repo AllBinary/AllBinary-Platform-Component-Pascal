@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.queue*)
+
+(*jinterface EmailQueueInterface*)
+(*jabstract EmailQueueInterface m_offer_1__pO_rZ*)
+(*jabstract EmailQueueInterface m_remove_0__p_rO*)
+VAR
+  EmailQueueInterface__sinit: BOOLEAN;
+PROCEDURE EmailQueueInterface__clinit*();
+BEGIN
+    IF EmailQueueInterface__sinit THEN RETURN END;
+    EmailQueueInterface__sinit := TRUE;
+END EmailQueueInterface__clinit;
+

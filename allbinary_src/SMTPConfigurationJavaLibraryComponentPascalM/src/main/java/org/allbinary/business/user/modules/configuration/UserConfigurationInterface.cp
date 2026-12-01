@@ -1,0 +1,18 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.modules.configuration*)
+
+(*jinterface UserConfigurationInterface*)
+(*jabstract UserConfigurationInterface m_getUserEmailConfigurationInterface_0__p_rO*)
+(*jabstract UserConfigurationInterface m_setUserEmailConfigurationInterface_1__pO_rV*)
+(*jabstract UserConfigurationInterface m_getTimeCreated_0__p_rO*)
+(*jabstract UserConfigurationInterface m_getTimeLastModified_0__p_rO*)
+(*jabstract UserConfigurationInterface m_setTimeCreated_1__pO_rV*)
+(*jabstract UserConfigurationInterface m_setTimeLastModified_1__pO_rV*)
+VAR
+  UserConfigurationInterface__sinit: BOOLEAN;
+PROCEDURE UserConfigurationInterface__clinit*();
+BEGIN
+    IF UserConfigurationInterface__sinit THEN RETURN END;
+    UserConfigurationInterface__sinit := TRUE;
+END UserConfigurationInterface__clinit;
+

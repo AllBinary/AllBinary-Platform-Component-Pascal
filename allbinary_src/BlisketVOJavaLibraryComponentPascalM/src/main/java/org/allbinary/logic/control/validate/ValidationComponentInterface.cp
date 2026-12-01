@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.control.validate*)
+
+(*jinterface ValidationComponentInterface extends TransformInterface ValidationInterface*)
+VAR
+  ValidationComponentInterface__sinit: BOOLEAN;
+PROCEDURE ValidationComponentInterface__clinit*();
+BEGIN
+    IF ValidationComponentInterface__sinit THEN RETURN END;
+    ValidationComponentInterface__sinit := TRUE;
+END ValidationComponentInterface__clinit;
+

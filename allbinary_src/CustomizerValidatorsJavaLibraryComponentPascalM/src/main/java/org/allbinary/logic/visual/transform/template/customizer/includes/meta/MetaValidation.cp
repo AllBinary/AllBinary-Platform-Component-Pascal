@@ -1,0 +1,188 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.template.customizer.includes.meta*)
+
+(*jclass MetaValidation extends Validation implements DomNodeInterface*)
+TYPE
+  MetaValidation* = POINTER TO MetaValidationDesc;
+  MetaValidationDesc* = EXTENSIBLE RECORD (ValidationDesc)
+    f_logUtil*: Object;
+    f_label*: Object;
+    f_name*: Object;
+    f_httpEquiv*: Object;
+    f_content*: Object;
+  END;
+VAR
+  MetaValidation__sinit: BOOLEAN;
+PROCEDURE MetaValidation__clinit*();
+BEGIN
+    IF MetaValidation__sinit THEN RETURN END;
+    MetaValidation__sinit := TRUE;
+    Validation__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END MetaValidation__clinit;
+PROCEDURE MetaValidation__initFields*(this: MetaValidation);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END MetaValidation__initFields;
+PROCEDURE MetaValidation__init_4__pOTTT*(this: MetaValidation; l_htmlMetaAttributeData: Object; l_label: Object; l_attributeValue: Object; l_contentValue: Object);
+BEGIN
+    Validation__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MetaValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        this.f_label := l_label;
+        IF jm_equals_1__hO__cHtmlMetaAttributeData(l_htmlMetaAttributeData, jgetf_HTTP_EQUIV__cHtmlMetaAttributeDataFactory(HtmlMetaAttributeDataFactory__s_getInstance_0__h())) THEN
+            this.f_httpEquiv := l_attributeValue;
+        ELSIF jm_equals_1__hO__cHtmlMetaAttributeData(l_htmlMetaAttributeData, jgetf_NAME__cHtmlMetaAttributeDataFactory(HtmlMetaAttributeDataFactory__s_getInstance_0__h())) THEN
+            this.f_name := l_attributeValue;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_content := l_contentValue;
+END MetaValidation__init_4__pOTTT;
+PROCEDURE MetaValidation__new_4__pOTTT*(l_htmlMetaAttributeData: Object; l_label: Object; l_attributeValue: Object; l_contentValue: Object): Object;
+  VAR this: MetaValidation;
+BEGIN
+    MetaValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MetaValidation__init_4__pOTTT(this, l_htmlMetaAttributeData, l_label, l_attributeValue, l_contentValue);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MetaValidation__new_4__pOTTT;
+PROCEDURE MetaValidation__init_1__pO*(this: MetaValidation; l_document: Object);
+BEGIN
+    Validation__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    MetaValidation__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jr_throw(Exception__new_1__hT(jgetf_NOT_IMPLEMENTED__cCommonStrings(CommonStrings__s_getInstance_0__h())));
+        IF jr_exc # NIL THEN RETURN END;
+END MetaValidation__init_1__pO;
+PROCEDURE MetaValidation__new_1__pO*(l_document: Object): Object;
+  VAR this: MetaValidation;
+BEGIN
+    MetaValidation__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    MetaValidation__init_1__pO(this, l_document);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END MetaValidation__new_1__pO;
+PROCEDURE (VAR this: MetaValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_valid: Object;
+    l_e: Object;
+    jres_N72791: Object;
+    jexc_N72791: Object;
+    jtbrk_N72791: BOOLEAN;
+    jtcont_N72791: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N72791();
+  BEGIN
+            l_valid := TRUE;
+            jretv := l_valid; jret := TRUE; RETURN;
+  END jtry_N72791;
+BEGIN
+        jtbrk_N72791 := FALSE; jtcont_N72791 := FALSE;
+        jtry_N72791(); jres_N72791 := jr_takeExc();
+        IF jres_N72791 # NIL THEN
+            jexc_N72791 := jr_excObj(jres_N72791);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N72791) THEN
+                l_e := jexc_N72791;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate form"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN FALSE;
+            ELSE
+                jr_throw(jres_N72791);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_isValid_0__p_rO;
+PROCEDURE (VAR this: MetaValidationDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_stringBuffer: Object;
+    l_e: Object;
+    jres_N73068: Object;
+    jexc_N73068: Object;
+    jtbrk_N73068: BOOLEAN;
+    jtcont_N73068: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N73068();
+  BEGIN
+            l_stringBuffer := StringMaker__new_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
+  END jtry_N73068;
+BEGIN
+        jtbrk_N73068 := FALSE; jtcont_N73068 := FALSE;
+        jtry_N73068(); jres_N73068 := jr_takeExc();
+        IF jres_N73068 # NIL THEN
+            jexc_N73068 := jr_excObj(jres_N73068);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N73068) THEN
+                l_e := jexc_N73068;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jr_str("Error Validating Form");
+            ELSE
+                jr_throw(jres_N73068);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_validationInfo_0__p_rT;
+PROCEDURE (VAR this: MetaValidationDesc) m_toValidationInfoDoc_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoDoc_0__p_rO;
+PROCEDURE (VAR this: MetaValidationDesc) m_toValidationInfoNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NIL;
+    RETURN NIL;
+END m_toValidationInfoNode_1__pO_rO;
+PROCEDURE (VAR this: MetaValidationDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_htmlMetaAttributeDataFactory: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_htmlMetaAttributeDataFactory := HtmlMetaAttributeDataFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cString(jgetf_LABEL__cHtmlMetaData(HtmlMetaData__s_getInstance_0__h())), this.f_label);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cHtmlMetaAttributeData(jgetf_NAME__cHtmlMetaAttributeDataFactory(l_htmlMetaAttributeDataFactory)), this.f_name);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cHtmlMetaAttributeData(jgetf_HTTP_EQUIV__cHtmlMetaAttributeDataFactory(l_htmlMetaAttributeDataFactory)), this.f_httpEquiv);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jm_toString_0__h__cHtmlMetaAttributeData(jgetf_CONTENT__cHtmlMetaAttributeDataFactory(l_htmlMetaAttributeDataFactory)), this.f_content);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: MetaValidationDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_node: Object;
+BEGIN
+        l_node := ModDomHelper__s_createNameValueNodes_3__hOTO(l_document, jm_toString_0__h__cString(jgetf_NAME__cHtmlMetaData(HtmlMetaData__s_getInstance_0__h())), MetaValidation__u_toHashMap_0__h(this.jself));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

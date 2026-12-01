@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.button*)
+
+(*jclass TouchButtonStartResource extends TouchButtonResource*)
+TYPE
+  TouchButtonStartResource* = POINTER TO TouchButtonStartResourceDesc;
+  TouchButtonStartResourceDesc* = EXTENSIBLE RECORD (TouchButtonResourceDesc)
+  END;
+VAR
+  TouchButtonStartResource__sinit: BOOLEAN;
+  TouchButtonStartResource__sv_instance*: Object;
+PROCEDURE TouchButtonStartResource__sget_instance*(): Object; BEGIN TouchButtonStartResource__clinit(); RETURN TouchButtonStartResource__sv_instance END TouchButtonStartResource__sget_instance;
+PROCEDURE TouchButtonStartResource__sset_instance*(v: Object): Object; BEGIN TouchButtonStartResource__clinit(); TouchButtonStartResource__sv_instance := v; RETURN v END TouchButtonStartResource__sset_instance;
+PROCEDURE TouchButtonStartResource__clinit*();
+BEGIN
+    IF TouchButtonStartResource__sinit THEN RETURN END;
+    TouchButtonStartResource__sinit := TRUE;
+    TouchButtonResource__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonStartResource__sv_instance := TouchButtonStartResource__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonStartResource__clinit;
+PROCEDURE TouchButtonStartResource__initFields*(this: TouchButtonStartResource);
+BEGIN
+END TouchButtonStartResource__initFields;
+PROCEDURE TouchButtonStartResource__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchButtonStartResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchButtonStartResource__sget_instance();
+    RETURN NIL;
+END TouchButtonStartResource__s_getInstance_0__p;
+PROCEDURE TouchButtonStartResource__init_0__p*(this: TouchButtonStartResource);
+BEGIN
+        TouchButtonResource__init_2__hTT(this, jr_str("/touch_button_start_64_by_64.png"), jr_str("/touch_button_start_hint_64_by_64.png"));
+        IF jr_exc # NIL THEN RETURN END;
+        TouchButtonStartResource__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TouchButtonStartResource__init_0__p;
+PROCEDURE TouchButtonStartResource__new_0__p*(): Object;
+  VAR this: TouchButtonStartResource;
+BEGIN
+    TouchButtonStartResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonStartResource__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonStartResource__new_0__p;
+

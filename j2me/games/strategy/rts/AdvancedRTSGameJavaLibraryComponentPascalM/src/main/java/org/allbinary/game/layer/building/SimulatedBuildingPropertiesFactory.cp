@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.building*)
+
+(*jclass SimulatedBuildingPropertiesFactory extends BuildingPropertiesFactory*)
+TYPE
+  SimulatedBuildingPropertiesFactory* = POINTER TO SimulatedBuildingPropertiesFactoryDesc;
+  SimulatedBuildingPropertiesFactoryDesc* = EXTENSIBLE RECORD (BuildingPropertiesFactoryDesc)
+  END;
+VAR
+  SimulatedBuildingPropertiesFactory__sinit: BOOLEAN;
+  SimulatedBuildingPropertiesFactory__sv_instanceC*: Object;
+PROCEDURE SimulatedBuildingPropertiesFactory__sget_instanceC*(): Object; BEGIN SimulatedBuildingPropertiesFactory__clinit(); RETURN SimulatedBuildingPropertiesFactory__sv_instanceC END SimulatedBuildingPropertiesFactory__sget_instanceC;
+PROCEDURE SimulatedBuildingPropertiesFactory__sset_instanceC*(v: Object): Object; BEGIN SimulatedBuildingPropertiesFactory__clinit(); SimulatedBuildingPropertiesFactory__sv_instanceC := v; RETURN v END SimulatedBuildingPropertiesFactory__sset_instanceC;
+PROCEDURE SimulatedBuildingPropertiesFactory__clinit*();
+BEGIN
+    IF SimulatedBuildingPropertiesFactory__sinit THEN RETURN END;
+    SimulatedBuildingPropertiesFactory__sinit := TRUE;
+    BuildingPropertiesFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    SimulatedBuildingPropertiesFactory__sv_instanceC := SimulatedBuildingPropertiesFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END SimulatedBuildingPropertiesFactory__clinit;
+PROCEDURE SimulatedBuildingPropertiesFactory__initFields*(this: SimulatedBuildingPropertiesFactory);
+BEGIN
+END SimulatedBuildingPropertiesFactory__initFields;
+PROCEDURE SimulatedBuildingPropertiesFactory__init_0__p*(this: SimulatedBuildingPropertiesFactory);
+BEGIN
+    BuildingPropertiesFactory__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    SimulatedBuildingPropertiesFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END SimulatedBuildingPropertiesFactory__init_0__p;
+PROCEDURE SimulatedBuildingPropertiesFactory__new_0__p*(): Object;
+  VAR this: SimulatedBuildingPropertiesFactory;
+BEGIN
+    SimulatedBuildingPropertiesFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SimulatedBuildingPropertiesFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SimulatedBuildingPropertiesFactory__new_0__p;
+PROCEDURE SimulatedBuildingPropertiesFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    SimulatedBuildingPropertiesFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN SimulatedBuildingPropertiesFactory__sget_instanceC();
+    RETURN NIL;
+END SimulatedBuildingPropertiesFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: SimulatedBuildingPropertiesFactoryDesc) m_getEfficiencyPerLevel_1__pO_rI*(l_buildingLayer: Object): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN 0;
+    RETURN 0;
+END m_getEfficiencyPerLevel_1__pO_rI;
+PROCEDURE (VAR this: SimulatedBuildingPropertiesFactoryDesc) m_getDamageFloaters_1__pO_rO*(l_buildingLayer: Object): Object, EXTENSIBLE;
+  VAR
+    l_damageFloaters: Object;
+BEGIN
+        l_damageFloaters := DamageFloaters__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        this.f_damageFloatersPaintableInterface := l_damageFloaters;
+        RETURN l_damageFloaters;
+    RETURN NIL;
+END m_getDamageFloaters_1__pO_rO;
+PROCEDURE (VAR this: SimulatedBuildingPropertiesFactoryDesc) m_getHealthBar_1__pO_rO*(l_buildingLayer: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN NullPaintable__s_getInstance_0__h();
+    RETURN NIL;
+END m_getHealthBar_1__pO_rO;
+PROCEDURE (VAR this: SimulatedBuildingPropertiesFactoryDesc) m_getHashtable_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jgetf_NULL_TABLE__cStdUtil(StdUtil__s_getInstance_0__h());
+    RETURN NIL;
+END m_getHashtable_0__p_rO;
+PROCEDURE (VAR this: SimulatedBuildingPropertiesFactoryDesc) m_getTrackingEvent_1__pO_rO*(l_buildingLayer: Object): Object, EXTENSIBLE;
+BEGIN
+        RETURN TrackingEvent__new_1__hO(TrackingEventHandler__s_getInstance_0__h());
+    RETURN NIL;
+END m_getTrackingEvent_1__pO_rO;
+

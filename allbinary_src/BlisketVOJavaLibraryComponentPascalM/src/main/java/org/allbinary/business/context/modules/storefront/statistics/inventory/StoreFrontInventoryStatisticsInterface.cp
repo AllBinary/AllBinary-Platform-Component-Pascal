@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefront.statistics.inventory*)
+
+(*jinterface StoreFrontInventoryStatisticsInterface extends TableMappingInterface*)
+(*jabstract StoreFrontInventoryStatisticsInterface m_getNumber_0__p_rO*)
+(*jabstract StoreFrontInventoryStatisticsInterface m_getTotal_0__p_rO*)
+VAR
+  StoreFrontInventoryStatisticsInterface__sinit: BOOLEAN;
+PROCEDURE StoreFrontInventoryStatisticsInterface__clinit*();
+BEGIN
+    IF StoreFrontInventoryStatisticsInterface__sinit THEN RETURN END;
+    StoreFrontInventoryStatisticsInterface__sinit := TRUE;
+END StoreFrontInventoryStatisticsInterface__clinit;
+

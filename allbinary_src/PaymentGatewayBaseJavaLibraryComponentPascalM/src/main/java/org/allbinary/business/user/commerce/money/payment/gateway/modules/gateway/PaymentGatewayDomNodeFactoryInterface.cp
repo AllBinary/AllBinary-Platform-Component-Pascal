@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.gateway*)
+
+(*jinterface PaymentGatewayDomNodeFactoryInterface*)
+(*jabstract PaymentGatewayDomNodeFactoryInterface m_getInstance_1__pO_rO*)
+VAR
+  PaymentGatewayDomNodeFactoryInterface__sinit: BOOLEAN;
+PROCEDURE PaymentGatewayDomNodeFactoryInterface__clinit*();
+BEGIN
+    IF PaymentGatewayDomNodeFactoryInterface__sinit THEN RETURN END;
+    PaymentGatewayDomNodeFactoryInterface__sinit := TRUE;
+END PaymentGatewayDomNodeFactoryInterface__clinit;
+

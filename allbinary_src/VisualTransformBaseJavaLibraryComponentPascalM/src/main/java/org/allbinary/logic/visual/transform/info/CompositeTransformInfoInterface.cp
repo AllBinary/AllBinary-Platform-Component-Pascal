@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.visual.transform.info*)
+
+(*jinterface CompositeTransformInfoInterface*)
+(*jabstract CompositeTransformInfoInterface m_getTransformInfoInterface_0__p_rO*)
+VAR
+  CompositeTransformInfoInterface__sinit: BOOLEAN;
+PROCEDURE CompositeTransformInfoInterface__clinit*();
+BEGIN
+    IF CompositeTransformInfoInterface__sinit THEN RETURN END;
+    CompositeTransformInfoInterface__sinit := TRUE;
+END CompositeTransformInfoInterface__clinit;
+

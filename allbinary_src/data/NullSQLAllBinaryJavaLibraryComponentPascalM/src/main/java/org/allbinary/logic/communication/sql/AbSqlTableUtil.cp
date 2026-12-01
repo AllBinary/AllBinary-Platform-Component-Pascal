@@ -1,0 +1,92 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.sql*)
+
+(*jclass AbSqlTableUtil extends Object*)
+TYPE
+  AbSqlTableUtil* = POINTER TO AbSqlTableUtilDesc;
+  AbSqlTableUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_TABLE_LABEL*: Object;
+    f_stringUtil*: Object;
+    f_commonStrings*: Object;
+    f_commonSeps*: Object;
+    f_sqlStrings*: Object;
+  END;
+VAR
+  AbSqlTableUtil__sinit: BOOLEAN;
+  AbSqlTableUtil__sv_instance*: Object;
+PROCEDURE AbSqlTableUtil__sget_instance*(): Object; BEGIN AbSqlTableUtil__clinit(); RETURN AbSqlTableUtil__sv_instance END AbSqlTableUtil__sget_instance;
+PROCEDURE AbSqlTableUtil__sset_instance*(v: Object): Object; BEGIN AbSqlTableUtil__clinit(); AbSqlTableUtil__sv_instance := v; RETURN v END AbSqlTableUtil__sset_instance;
+PROCEDURE AbSqlTableUtil__clinit*();
+BEGIN
+    IF AbSqlTableUtil__sinit THEN RETURN END;
+    AbSqlTableUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AbSqlTableUtil__sv_instance := AbSqlTableUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbSqlTableUtil__clinit;
+PROCEDURE AbSqlTableUtil__initFields*(this: AbSqlTableUtil);
+BEGIN
+    this.f_TABLE_LABEL := jr_str("Table: ");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_stringUtil := StringUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonSeps := CommonSeps__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_sqlStrings := SqlStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbSqlTableUtil__initFields;
+PROCEDURE AbSqlTableUtil__init_0__p*(this: AbSqlTableUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbSqlTableUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END AbSqlTableUtil__init_0__p;
+PROCEDURE AbSqlTableUtil__new_0__p*(): Object;
+  VAR this: AbSqlTableUtil;
+BEGIN
+    AbSqlTableUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbSqlTableUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbSqlTableUtil__new_0__p;
+PROCEDURE AbSqlTableUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    AbSqlTableUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AbSqlTableUtil__sget_instance();
+    RETURN NIL;
+END AbSqlTableUtil__s_getInstance_0__p;
+PROCEDURE (VAR this: AbSqlTableUtilDesc) m_backupTable_1__pO_rT*(l_abSqlTable: Object): Object, EXTENSIBLE;
+  VAR
+    l_tableName: Object;
+BEGIN
+        l_tableName := jm_getTableName_0__h__cAbSqlTable(l_abSqlTable);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jr_concat(jr_concat(this.f_TABLE_LABEL, l_tableName), jr_str(" Backup Failed"));
+    RETURN NIL;
+END m_backupTable_1__pO_rT;
+PROCEDURE (VAR this: AbSqlTableUtilDesc) m_restoreTable_2__pOO_rT*(l_abSqlTable: Object; l_portion: Object): Object, EXTENSIBLE;
+  VAR
+    l_tableName: Object;
+    l_stringBuffer: Object;
+BEGIN
+        l_tableName := jm_getTableName_0__h__cAbSqlTable(l_abSqlTable);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_stringBuffer := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_TABLE_LABEL);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, l_tableName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Restoration Failed"));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
+    RETURN NIL;
+END m_restoreTable_2__pOO_rT;
+

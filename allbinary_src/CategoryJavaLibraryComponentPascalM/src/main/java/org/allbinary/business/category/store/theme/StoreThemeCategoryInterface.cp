@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.category.store.theme*)
+
+(*jinterface StoreThemeCategoryInterface extends CategoryInterface TableMappingInterface ValidationInterface CompositeTransformInfoInterface*)
+(*jabstract StoreThemeCategoryInterface m_addTheme_1__pO_rV*)
+(*jabstract StoreThemeCategoryInterface m_getThemes_0__p_rO*)
+VAR
+  StoreThemeCategoryInterface__sinit: BOOLEAN;
+PROCEDURE StoreThemeCategoryInterface__clinit*();
+BEGIN
+    IF StoreThemeCategoryInterface__sinit THEN RETURN END;
+    StoreThemeCategoryInterface__sinit := TRUE;
+END StoreThemeCategoryInterface__clinit;
+

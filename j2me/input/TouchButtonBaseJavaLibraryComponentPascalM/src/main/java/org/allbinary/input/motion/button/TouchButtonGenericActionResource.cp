@@ -1,0 +1,50 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.motion.button*)
+
+(*jclass TouchButtonGenericActionResource extends TouchButtonResource*)
+TYPE
+  TouchButtonGenericActionResource* = POINTER TO TouchButtonGenericActionResourceDesc;
+  TouchButtonGenericActionResourceDesc* = EXTENSIBLE RECORD (TouchButtonResourceDesc)
+  END;
+VAR
+  TouchButtonGenericActionResource__sinit: BOOLEAN;
+  TouchButtonGenericActionResource__sv_instance*: Object;
+PROCEDURE TouchButtonGenericActionResource__sget_instance*(): Object; BEGIN TouchButtonGenericActionResource__clinit(); RETURN TouchButtonGenericActionResource__sv_instance END TouchButtonGenericActionResource__sget_instance;
+PROCEDURE TouchButtonGenericActionResource__sset_instance*(v: Object): Object; BEGIN TouchButtonGenericActionResource__clinit(); TouchButtonGenericActionResource__sv_instance := v; RETURN v END TouchButtonGenericActionResource__sset_instance;
+PROCEDURE TouchButtonGenericActionResource__clinit*();
+BEGIN
+    IF TouchButtonGenericActionResource__sinit THEN RETURN END;
+    TouchButtonGenericActionResource__sinit := TRUE;
+    TouchButtonResource__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    TouchButtonGenericActionResource__sv_instance := TouchButtonGenericActionResource__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END TouchButtonGenericActionResource__clinit;
+PROCEDURE TouchButtonGenericActionResource__initFields*(this: TouchButtonGenericActionResource);
+BEGIN
+END TouchButtonGenericActionResource__initFields;
+PROCEDURE TouchButtonGenericActionResource__s_getInstance_0__p*(): Object;
+BEGIN
+    TouchButtonGenericActionResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TouchButtonGenericActionResource__sget_instance();
+    RETURN NIL;
+END TouchButtonGenericActionResource__s_getInstance_0__p;
+PROCEDURE TouchButtonGenericActionResource__init_0__p*(this: TouchButtonGenericActionResource);
+BEGIN
+        TouchButtonResource__init_2__hTT(this, jr_str("/touch_button_generic_action_64_by_64.png"), jr_str("/touch_button_generic_action_hint_64_by_64.png"));
+        IF jr_exc # NIL THEN RETURN END;
+        TouchButtonGenericActionResource__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END TouchButtonGenericActionResource__init_0__p;
+PROCEDURE TouchButtonGenericActionResource__new_0__p*(): Object;
+  VAR this: TouchButtonGenericActionResource;
+BEGIN
+    TouchButtonGenericActionResource__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TouchButtonGenericActionResource__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TouchButtonGenericActionResource__new_0__p;
+

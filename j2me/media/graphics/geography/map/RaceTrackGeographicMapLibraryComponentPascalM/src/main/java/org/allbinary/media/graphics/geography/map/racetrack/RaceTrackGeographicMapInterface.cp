@@ -1,0 +1,16 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jinterface RaceTrackGeographicMapInterface extends GeographicMapInterface*)
+(*jabstract RaceTrackGeographicMapInterface m_getRaceTrackInfo_0__p_rO*)
+(*jabstract RaceTrackGeographicMapInterface m_setRaceTrackInfo_1__pO_rV*)
+(*jabstract RaceTrackGeographicMapInterface m_getRaceTrackData_0__p_rO*)
+(*jabstract RaceTrackGeographicMapInterface m_setRaceTrackData_1__pO_rV*)
+VAR
+  RaceTrackGeographicMapInterface__sinit: BOOLEAN;
+PROCEDURE RaceTrackGeographicMapInterface__clinit*();
+BEGIN
+    IF RaceTrackGeographicMapInterface__sinit THEN RETURN END;
+    RaceTrackGeographicMapInterface__sinit := TRUE;
+END RaceTrackGeographicMapInterface__clinit;
+

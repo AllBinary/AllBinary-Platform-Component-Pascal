@@ -1,0 +1,47 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.layer.weapon*)
+
+(*jclass SimpleWeaponLayer extends WeaponLayer*)
+TYPE
+  SimpleWeaponLayer* = POINTER TO SimpleWeaponLayerDesc;
+  SimpleWeaponLayerDesc* = EXTENSIBLE RECORD (WeaponLayerDesc)
+  END;
+VAR
+  SimpleWeaponLayer__sinit: BOOLEAN;
+PROCEDURE SimpleWeaponLayer__clinit*();
+BEGIN
+    IF SimpleWeaponLayer__sinit THEN RETURN END;
+    SimpleWeaponLayer__sinit := TRUE;
+    WeaponLayer__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END SimpleWeaponLayer__clinit;
+PROCEDURE SimpleWeaponLayer__initFields*(this: SimpleWeaponLayer);
+BEGIN
+END SimpleWeaponLayer__initFields;
+PROCEDURE SimpleWeaponLayer__s_createDestroyed_0__p*(): Object;
+BEGIN
+    SimpleWeaponLayer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN jm_getInstanceAnimation_1__hU__cProceduralAnimationInterfaceFactoryInterface(jm_getProcedural_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_THIRD_EXPLOSION_RESOURCE__cExplosionResources(ExplosionResources__s_getInstance_0__h())), jm_getInstance_1__hI__cNullIndexedAnimationFactory(NullIndexedAnimationFactory__s_getFactoryInstance_0__h(), 0));
+    RETURN NIL;
+END SimpleWeaponLayer__s_createDestroyed_0__p;
+PROCEDURE SimpleWeaponLayer__init_8__pTOIOOOOO*(this: SimpleWeaponLayer; l_name: Object; l_remoteInfo: Object; l_multiPlayerType: INTEGER; l_movement: Object; l_animationInterface: Object; l_destroyedAnimationInterface: Object; l_rectangle: Object; l_viewPosition: Object);
+BEGIN
+        WeaponLayer__init_8__hTOIOOOOO(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
+        IF jr_exc # NIL THEN RETURN END;
+        SimpleWeaponLayer__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        SimpleWeaponLayer__u_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1__hZ(TRUE));
+        IF jr_exc # NIL THEN RETURN END;
+END SimpleWeaponLayer__init_8__pTOIOOOOO;
+PROCEDURE SimpleWeaponLayer__new_8__pTOIOOOOO*(l_name: Object; l_remoteInfo: Object; l_multiPlayerType: INTEGER; l_movement: Object; l_animationInterface: Object; l_destroyedAnimationInterface: Object; l_rectangle: Object; l_viewPosition: Object): Object;
+  VAR this: SimpleWeaponLayer;
+BEGIN
+    SimpleWeaponLayer__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SimpleWeaponLayer__init_8__pTOIOOOOO(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SimpleWeaponLayer__new_8__pTOIOOOOO;
+

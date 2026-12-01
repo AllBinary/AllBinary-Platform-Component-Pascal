@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation*)
+
+(*jinterface ProceduralAnimationInterfaceFactoryInterface extends BasicAnimationInterfaceFactoryInterface*)
+(*jabstract ProceduralAnimationInterfaceFactoryInterface m_getInstanceAnimation_1__pO_rO*)
+VAR
+  ProceduralAnimationInterfaceFactoryInterface__sinit: BOOLEAN;
+PROCEDURE ProceduralAnimationInterfaceFactoryInterface__clinit*();
+BEGIN
+    IF ProceduralAnimationInterfaceFactoryInterface__sinit THEN RETURN END;
+    ProceduralAnimationInterfaceFactoryInterface__sinit := TRUE;
+END ProceduralAnimationInterfaceFactoryInterface__clinit;
+

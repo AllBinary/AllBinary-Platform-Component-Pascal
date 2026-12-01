@@ -1,0 +1,83 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.view*)
+
+(*jclass ViewPosition extends ViewPositionBase*)
+TYPE
+  ViewPosition* = POINTER TO ViewPositionDesc;
+  ViewPositionDesc* = EXTENSIBLE RECORD (ViewPositionBaseDesc)
+    f_allbinaryLayer*: Object;
+  END;
+VAR
+  ViewPosition__sinit: BOOLEAN;
+PROCEDURE ViewPosition__clinit*();
+BEGIN
+    IF ViewPosition__sinit THEN RETURN END;
+    ViewPosition__sinit := TRUE;
+    ViewPositionBase__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END ViewPosition__clinit;
+PROCEDURE ViewPosition__initFields*(this: ViewPosition);
+BEGIN
+    this.f_allbinaryLayer := AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+    IF jr_exc # NIL THEN RETURN END;
+END ViewPosition__initFields;
+PROCEDURE ViewPosition__s_getInstanceD_0__p*(): Object;
+BEGIN
+    ViewPosition__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN ViewPosition__new_3__hIII(0, 0, 0);
+    RETURN NIL;
+END ViewPosition__s_getInstanceD_0__p;
+PROCEDURE ViewPosition__init_3__pIII*(this: ViewPosition; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER);
+BEGIN
+        ViewPositionBase__init_3__hIII(this, l_x, l_y, l_z);
+        IF jr_exc # NIL THEN RETURN END;
+        ViewPosition__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+END ViewPosition__init_3__pIII;
+PROCEDURE ViewPosition__new_3__pIII*(l_x: INTEGER; l_y: INTEGER; l_z: INTEGER): Object;
+  VAR this: ViewPosition;
+BEGIN
+    ViewPosition__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    ViewPosition__init_3__pIII(this, l_x, l_y, l_z);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END ViewPosition__new_3__pIII;
+PROCEDURE (VAR this: ViewPositionDesc) m_getX_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN jm_getXP_0__h__cAllBinaryLayer(this.f_allbinaryLayer);
+    RETURN 0;
+END m_getX_0__p_rI;
+PROCEDURE (VAR this: ViewPositionDesc) m_getY_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN jm_getYP_0__h__cAllBinaryLayer(this.f_allbinaryLayer);
+    RETURN 0;
+END m_getY_0__p_rI;
+PROCEDURE (VAR this: ViewPositionDesc) m_getZ_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN jm_getZP_0__h__cAllBinaryLayer(this.f_allbinaryLayer);
+    RETURN 0;
+END m_getZ_0__p_rI;
+PROCEDURE (VAR this: ViewPositionDesc) m_getX2_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN (ViewPosition__u_getX_0__h(this.jself) + jm_getWidth_0__h__cAllBinaryLayer(this.f_allbinaryLayer));
+    RETURN 0;
+END m_getX2_0__p_rI;
+PROCEDURE (VAR this: ViewPositionDesc) m_getY2_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN (ViewPosition__u_getY_0__h(this.jself) + jm_getHeight_0__h__cAllBinaryLayer(this.f_allbinaryLayer));
+    RETURN 0;
+END m_getY2_0__p_rI;
+PROCEDURE (VAR this: ViewPositionDesc) m_getZ2_0__p_rI*(): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN jr_l2i(((ViewPosition__u_getZ_0__h(this.jself) + jm_getDepth_0__h__cAllBinaryLayer(this.f_allbinaryLayer))));
+    RETURN 0;
+END m_getZ2_0__p_rI;
+PROCEDURE (VAR this: ViewPositionDesc) m_setAllbinaryLayer_1__pO_rV*(l_allbinaryLayer: Object), EXTENSIBLE;
+BEGIN
+        this.f_allbinaryLayer := jcast_AllBinaryLayer(l_allbinaryLayer);
+        IF jr_exc # NIL THEN RETURN END;
+END m_setAllbinaryLayer_1__pO_rV;
+

@@ -1,0 +1,45 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.ag.ai.scroller*)
+
+(*jclass TerrainPatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface*)
+TYPE
+  TerrainPatrolAIFactory* = POINTER TO TerrainPatrolAIFactoryDesc;
+  TerrainPatrolAIFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  TerrainPatrolAIFactory__sinit: BOOLEAN;
+PROCEDURE TerrainPatrolAIFactory__clinit*();
+BEGIN
+    IF TerrainPatrolAIFactory__sinit THEN RETURN END;
+    TerrainPatrolAIFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END TerrainPatrolAIFactory__clinit;
+PROCEDURE TerrainPatrolAIFactory__initFields*(this: TerrainPatrolAIFactory);
+BEGIN
+END TerrainPatrolAIFactory__initFields;
+PROCEDURE TerrainPatrolAIFactory__init_0__p*(this: TerrainPatrolAIFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    TerrainPatrolAIFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END TerrainPatrolAIFactory__init_0__p;
+PROCEDURE TerrainPatrolAIFactory__new_0__p*(): Object;
+  VAR this: TerrainPatrolAIFactory;
+BEGIN
+    TerrainPatrolAIFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    TerrainPatrolAIFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END TerrainPatrolAIFactory__new_0__p;
+PROCEDURE (VAR this: TerrainPatrolAIFactoryDesc) m_getInstance_3__pOOO_rO*(l_hashtable: Object; l_ownerLayerInterface: Object; l_gameInput: Object): Object, EXTENSIBLE;
+BEGIN
+        jm_put_2__hOO__cABHashtable(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), 220));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN TerrainPatrolAI__new_3__hOOO(l_hashtable, l_ownerLayerInterface, l_gameInput);
+    RETURN NIL;
+END m_getInstance_3__pOOO_rO;
+

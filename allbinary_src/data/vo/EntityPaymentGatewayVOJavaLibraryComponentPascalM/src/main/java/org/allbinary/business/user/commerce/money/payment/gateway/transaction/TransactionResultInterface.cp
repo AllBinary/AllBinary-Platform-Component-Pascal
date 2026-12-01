@@ -1,0 +1,35 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction*)
+
+(*jinterface TransactionResultInterface*)
+(*jabstract TransactionResultInterface m_toString_0__p_rT*)
+(*jabstract TransactionResultInterface m_getValues_0__p_rO*)
+(*jabstract TransactionResultInterface m_getResult_0__p_rT*)
+(*jabstract TransactionResultInterface m_getPnRef_0__p_rT*)
+(*jabstract TransactionResultInterface m_getRespMsg_0__p_rT*)
+(*jabstract TransactionResultInterface m_getAvsAddr_0__p_rT*)
+(*jabstract TransactionResultInterface m_getAvsZip_0__p_rT*)
+(*jabstract TransactionResultInterface m_getOrigResult_0__p_rT*)
+(*jabstract TransactionResultInterface m_getStatus_0__p_rT*)
+(*jabstract TransactionResultInterface m_getFraudCode_0__p_rT*)
+(*jabstract TransactionResultInterface m_getFraudMsg_0__p_rT*)
+(*jabstract TransactionResultInterface m_getErrCode_0__p_rT*)
+(*jabstract TransactionResultInterface m_getScore_0__p_rT*)
+(*jabstract TransactionResultInterface m_getReason1_0__p_rT*)
+(*jabstract TransactionResultInterface m_getReason2_0__p_rT*)
+(*jabstract TransactionResultInterface m_getReason3_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException1_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException2_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException3_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException4_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException5_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException6_0__p_rT*)
+(*jabstract TransactionResultInterface m_getException7_0__p_rT*)
+VAR
+  TransactionResultInterface__sinit: BOOLEAN;
+PROCEDURE TransactionResultInterface__clinit*();
+BEGIN
+    IF TransactionResultInterface__sinit THEN RETURN END;
+    TransactionResultInterface__sinit := TRUE;
+END TransactionResultInterface__clinit;
+

@@ -1,0 +1,80 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic*)
+
+(*jclass NullUtil extends Object*)
+TYPE
+  NullUtil* = POINTER TO NullUtilDesc;
+  NullUtilDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NULL_OBJECT*: Object;
+    f_NULL_CLASS*: Object;
+    f_NULL_OBJECT_ARRAY*: JObjArray;
+    f_NULL_CHAR_ARRAY*: JIntArray;
+    f_NULL_BYTE_ARRAY*: JIntArray;
+    f_NULL_SHORT_ARRAY_ARRAY*: JObjArray;
+    f_NULL_INT_ARRAY*: JIntArray;
+    f_NULL_INT_ARRAY_ARRAY*: JObjArray;
+    f_NULL_INT_ARRAY_ARRAY_ARRAY*: JObjArray;
+    f_NULL_FLOAT_ARRAY*: JFloatArray;
+  END;
+VAR
+  NullUtil__sinit: BOOLEAN;
+  NullUtil__sv_instance*: Object;
+PROCEDURE NullUtil__sget_instance*(): Object; BEGIN NullUtil__clinit(); RETURN NullUtil__sv_instance END NullUtil__sget_instance;
+PROCEDURE NullUtil__sset_instance*(v: Object): Object; BEGIN NullUtil__clinit(); NullUtil__sv_instance := v; RETURN v END NullUtil__sset_instance;
+PROCEDURE NullUtil__clinit*();
+BEGIN
+    IF NullUtil__sinit THEN RETURN END;
+    NullUtil__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    NullUtil__sv_instance := NullUtil__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END NullUtil__clinit;
+PROCEDURE NullUtil__initFields*(this: NullUtil);
+BEGIN
+    this.f_NULL_OBJECT := Object__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_CLASS := jr_classOf(this.f_NULL_OBJECT);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_OBJECT_ARRAY := jr_newObjArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_CHAR_ARRAY := jr_newIntArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_BYTE_ARRAY := jr_newIntArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_SHORT_ARRAY_ARRAY := jr_newIntArray2(0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_INT_ARRAY := jr_newIntArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_INT_ARRAY_ARRAY := jr_newIntArray2(0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_INT_ARRAY_ARRAY_ARRAY := jr_newIntArray3(0, 0, 0);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NULL_FLOAT_ARRAY := jr_newFloatArray(0);
+    IF jr_exc # NIL THEN RETURN END;
+END NullUtil__initFields;
+PROCEDURE NullUtil__init_0__p*(this: NullUtil);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    NullUtil__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END NullUtil__init_0__p;
+PROCEDURE NullUtil__new_0__p*(): Object;
+  VAR this: NullUtil;
+BEGIN
+    NullUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    NullUtil__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END NullUtil__new_0__p;
+PROCEDURE NullUtil__s_getInstance_0__p*(): Object;
+BEGIN
+    NullUtil__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN NullUtil__sget_instance();
+    RETURN NIL;
+END NullUtil__s_getInstance_0__p;
+

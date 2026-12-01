@@ -1,0 +1,14 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game*)
+
+(*jinterface IntermissionCompositeInterface*)
+(*jabstract IntermissionCompositeInterface m_getStartIntermissionInterface_0__p_rO*)
+(*jabstract IntermissionCompositeInterface m_getEndLevelIntermissionInterface_0__p_rO*)
+VAR
+  IntermissionCompositeInterface__sinit: BOOLEAN;
+PROCEDURE IntermissionCompositeInterface__clinit*();
+BEGIN
+    IF IntermissionCompositeInterface__sinit THEN RETURN END;
+    IntermissionCompositeInterface__sinit := TRUE;
+END IntermissionCompositeInterface__clinit;
+

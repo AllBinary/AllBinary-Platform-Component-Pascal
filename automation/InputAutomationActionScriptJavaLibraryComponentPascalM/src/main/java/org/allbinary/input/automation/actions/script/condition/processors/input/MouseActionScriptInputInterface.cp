@@ -1,0 +1,17 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation.actions.script.condition.processors.input*)
+
+(*jinterface MouseActionScriptInputInterface extends ProfileActionScriptInputInterface*)
+(*jabstract MouseActionScriptInputInterface m_setPoint_1__pO_rV*)
+(*jabstract MouseActionScriptInputInterface m_getPoint_0__p_rO*)
+(*jabstract MouseActionScriptInputInterface m_getButtonClicks_0__p_rI*)
+(*jabstract MouseActionScriptInputInterface m_setButtonClicks_1__pI_rV*)
+(*jabstract MouseActionScriptInputInterface m_log_0__p_rV*)
+VAR
+  MouseActionScriptInputInterface__sinit: BOOLEAN;
+PROCEDURE MouseActionScriptInputInterface__clinit*();
+BEGIN
+    IF MouseActionScriptInputInterface__sinit THEN RETURN END;
+    MouseActionScriptInputInterface__sinit := TRUE;
+END MouseActionScriptInputInterface__clinit;
+

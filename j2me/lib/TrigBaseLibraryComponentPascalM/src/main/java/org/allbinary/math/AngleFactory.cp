@@ -1,0 +1,178 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.math*)
+
+(*jclass AngleFactory extends Object*)
+TYPE
+  AngleFactory* = POINTER TO AngleFactoryDesc;
+  AngleFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_TOTAL_ANGLE*: INTEGER;
+    f_QUARTER_TOTAL_ANGLE*: INTEGER;
+    f_angleArray*: JObjArray;
+    f_NEGATIVE_ONE*: INTEGER;
+    f_NOT_ANGLE*: Object;
+    f_DOWN*: Object;
+    f_UP*: Object;
+    f_LEFT*: Object;
+    f_RIGHT*: Object;
+    f_frameUtil*: Object;
+  END;
+VAR
+  AngleFactory__sinit: BOOLEAN;
+  AngleFactory__sv_instance*: Object;
+PROCEDURE AngleFactory__sget_instance*(): Object; BEGIN AngleFactory__clinit(); RETURN AngleFactory__sv_instance END AngleFactory__sget_instance;
+PROCEDURE AngleFactory__sset_instance*(v: Object): Object; BEGIN AngleFactory__clinit(); AngleFactory__sv_instance := v; RETURN v END AngleFactory__sset_instance;
+PROCEDURE AngleFactory__clinit*();
+BEGIN
+    IF AngleFactory__sinit THEN RETURN END;
+    AngleFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    AngleFactory__sv_instance := AngleFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AngleFactory__clinit;
+PROCEDURE AngleFactory__initFields*(this: AngleFactory);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_TOTAL_ANGLE := 360;
+    this.f_QUARTER_TOTAL_ANGLE := 90;
+    this.f_angleArray := jr_newObjArray(this.f_TOTAL_ANGLE);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NEGATIVE_ONE := jr_i16((-1));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_NOT_ANGLE := NamedAngle__new_2__hIT(this.f_NEGATIVE_ONE, jgetf_EMPTY__cCommonStrings(CommonStrings__s_getInstance_0__h()));
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_frameUtil := FrameUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AngleFactory__initFields;
+PROCEDURE AngleFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    AngleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN AngleFactory__sget_instance();
+    RETURN NIL;
+END AngleFactory__s_getInstance_0__p;
+PROCEDURE AngleFactory__init_0__p*(this: AngleFactory);
+  VAR
+    l_commonPhoneStrings: Object;
+    l_total: INTEGER;
+    l_index: INTEGER;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AngleFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_commonPhoneStrings := CommonPhoneStrings__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_total := jr_i16(jr_alen(this.f_angleArray));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_UP := NamedAngle__new_2__hIT(jr_i16(0), jgetf_UP__cCommonPhoneStrings(l_commonPhoneStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_angleArray.a[0] := this.f_UP;
+        l_index := 1;
+        WHILE (l_index < 90) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_angleArray.a[l_index] := Angle__new_1__hI(jr_i16(l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_RIGHT := NamedAngle__new_2__hIT(jr_i16(90), jgetf_RIGHT__cCommonPhoneStrings(l_commonPhoneStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_angleArray.a[90] := this.f_RIGHT;
+        l_index := 91;
+        WHILE (l_index < 180) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_angleArray.a[l_index] := Angle__new_1__hI(jr_i16(l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_DOWN := NamedAngle__new_2__hIT(jr_i16(180), jgetf_DOWN__cCommonPhoneStrings(l_commonPhoneStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_angleArray.a[180] := this.f_DOWN;
+        l_index := 181;
+        WHILE (l_index < 270) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_angleArray.a[l_index] := Angle__new_1__hI(jr_i16(l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_LEFT := NamedAngle__new_2__hIT(jr_i16(270), jgetf_LEFT__cCommonPhoneStrings(l_commonPhoneStrings));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_angleArray.a[270] := this.f_LEFT;
+        l_index := 271;
+        WHILE (l_index < l_total) DO
+            IF jr_exc # NIL THEN RETURN END;
+            this.f_angleArray.a[l_index] := Angle__new_1__hI(jr_i16(l_index));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END AngleFactory__init_0__p;
+PROCEDURE AngleFactory__new_0__p*(): Object;
+  VAR this: AngleFactory;
+BEGIN
+    AngleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AngleFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AngleFactory__new_0__p;
+PROCEDURE (VAR this: AngleFactoryDesc) m_getAt_1__pI_rO*(l_index: INTEGER): Object, EXTENSIBLE;
+  VAR
+    l_adjustedIndex: INTEGER;
+BEGIN
+        l_adjustedIndex := jm_adjustAngleToFrameAngle_1__hI__cFrameUtil(this.f_frameUtil, l_index);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN this.f_angleArray.a[l_adjustedIndex];
+    RETURN NIL;
+END m_getAt_1__pI_rO;
+PROCEDURE (VAR this: AngleFactoryDesc) m_getClosestDirection_1__pI_rO*(l_angle: INTEGER): Object, EXTENSIBLE;
+BEGIN
+        IF ((((l_angle >= 315) & (l_angle < 360))) OR (((l_angle >= 0) & (l_angle < 45)))) THEN
+            RETURN this.f_UP;
+        ELSIF ((l_angle >= 45) & (l_angle < 135)) THEN
+            RETURN this.f_RIGHT;
+        ELSIF ((l_angle >= 135) & (l_angle < 225)) THEN
+            RETURN this.f_DOWN;
+        ELSIF ((l_angle >= 225) & (l_angle < 315)) THEN
+            RETURN this.f_LEFT;
+        END;
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jr_throw(RuntimeException__new_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END m_getClosestDirection_1__pI_rO;
+PROCEDURE (VAR this: AngleFactoryDesc) m_getGeneralDirection_0__p_rO*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN this.f_NOT_ANGLE;
+    RETURN NIL;
+END m_getGeneralDirection_0__p_rO;
+PROCEDURE AngleFactory__s_main_1__pAT*(l_args: JObjArray);
+  VAR
+    l_stringMaker: Object;
+    l_angleFactory: Object;
+    l_index: INTEGER;
+BEGIN
+    AngleFactory__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+        l_stringMaker := StringMaker__new_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_angleFactory := AngleFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        l_index := 0;
+        WHILE (l_index < 360) DO
+            IF jr_exc # NIL THEN RETURN END;
+            jm_append_1__hT__cStringMaker(jm_appendshort_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(l_stringMaker, l_index), jgetf_FORWARD_SLASH__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_getValue_0__h__cAngle(jm_getClosestDirection_1__hI__cAngleFactory(l_angleFactory, l_index))), jgetf_NEW_LINE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
+            IF jr_exc # NIL THEN RETURN END;
+            l_index := l_index + 1;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        jm_putF_3__hTTT__cLogUtil(LogUtil__s_getInstance_0__h(), jm_toString_0__h__cStringMaker(l_stringMaker), jr_str("main"), jr_str("main"));
+        IF jr_exc # NIL THEN RETURN END;
+END AngleFactory__s_main_1__pAT;
+

@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.form.item*)
+
+(*jinterface ABCustomItemCommandListener*)
+VAR
+  ABCustomItemCommandListener__sinit: BOOLEAN;
+PROCEDURE ABCustomItemCommandListener__clinit*();
+BEGIN
+    IF ABCustomItemCommandListener__sinit THEN RETURN END;
+    ABCustomItemCommandListener__sinit := TRUE;
+END ABCustomItemCommandListener__clinit;
+

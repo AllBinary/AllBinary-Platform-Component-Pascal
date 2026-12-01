@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.input.automation*)
+
+(*jinterface RemoteFramework*)
+(*jabstract RemoteFramework m_connect_1__pT_rO*)
+(*jabstract RemoteFramework m_disconnect_1__pO_rV*)
+(*jabstract RemoteFramework m_getSystemProperties_1__pO_rO*)
+VAR
+  RemoteFramework__sinit: BOOLEAN;
+PROCEDURE RemoteFramework__clinit*();
+BEGIN
+    IF RemoteFramework__sinit THEN RETURN END;
+    RemoteFramework__sinit := TRUE;
+END RemoteFramework__clinit;
+

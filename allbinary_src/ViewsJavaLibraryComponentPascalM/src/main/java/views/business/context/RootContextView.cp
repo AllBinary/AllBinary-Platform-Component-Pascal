@@ -1,0 +1,163 @@
+(* Generated Code Do Not Modify *)
+(*jpackage views.business.context*)
+
+(*jclass RootContextView extends HttpStoreComponentView implements TransformTemplateInterface*)
+TYPE
+  RootContextView* = POINTER TO RootContextViewDesc;
+  RootContextViewDesc* = EXTENSIBLE RECORD (HttpStoreComponentViewDesc)
+    f_logUtil*: Object;
+  END;
+VAR
+  RootContextView__sinit: BOOLEAN;
+PROCEDURE RootContextView__clinit*();
+BEGIN
+    IF RootContextView__sinit THEN RETURN END;
+    RootContextView__sinit := TRUE;
+    HttpStoreComponentView__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END RootContextView__clinit;
+PROCEDURE RootContextView__initFields*(this: RootContextView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END RootContextView__initFields;
+PROCEDURE RootContextView__init_1__pO*(this: RootContextView; l_transformInfoInterface: Object);
+BEGIN
+        HttpStoreComponentView__init_1__hO(this, l_transformInfoInterface);
+        IF jr_exc # NIL THEN RETURN END;
+        RootContextView__initFields(this);
+        IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("View Name: "), jm_getName_0__h__cTransformInfoInterface(l_transformInfoInterface)), this, jr_str("RootContextView()"));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+END RootContextView__init_1__pO;
+PROCEDURE RootContextView__new_1__pO*(l_transformInfoInterface: Object): Object;
+  VAR this: RootContextView;
+BEGIN
+    RootContextView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    RootContextView__init_1__pO(this, l_transformInfoInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END RootContextView__new_1__pO;
+PROCEDURE (VAR this: RootContextViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_viewName: Object;
+    l_componentInterface: Object;
+    l_e: Object;
+    jres_N71214: Object;
+    jexc_N71214: Object;
+    jtbrk_N71214: BOOLEAN;
+    jtcont_N71214: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71214();
+  BEGIN
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("View Name: "), jm_getName_0__h__cTransformInfoInterface(RootContextView__u_getTransformInfoInterface_0__h(this.jself))), this.jself, jr_str("view()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_viewName := RootContextView__u_getName_0__h(this.jself);
+            IF jr_exc # NIL THEN RETURN END;
+            l_componentInterface := jm_getInstance_3__hUTO__cTransformFactory(TransformFactory__s_getInstance_0__h(), this.f_abeClientInformation, l_viewName, RootContextView__u_getTransformInfoInterface_0__h(this.jself));
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := jm_view_0__h__cTransformInterface(l_componentInterface); jret := TRUE; RETURN;
+  END jtry_N71214;
+BEGIN
+        jtbrk_N71214 := FALSE; jtcont_N71214 := FALSE;
+        jtry_N71214(); jres_N71214 := jr_takeExc();
+        IF jres_N71214 # NIL THEN
+            jexc_N71214 := jr_excObj(jres_N71214);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71214) THEN
+                l_e := jexc_N71214;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N71214);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_view_0__p_rT;
+PROCEDURE (VAR this: RootContextViewDesc) m_getName_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_objectConfig: Object;
+    l_componentsVector: Object;
+    l_transformInfoInterface: Object;
+    l_viewName: Object;
+    l_e: Object;
+    jres_N71700: Object;
+    jexc_N71700: Object;
+    jtbrk_N71700: BOOLEAN;
+    jtcont_N71700: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N71700();
+  BEGIN
+            l_objectConfig := NoTemplateTransformInfoObjectConfig__new_2__hOU(RootContextView__u_getTransformInfoInterface_0__h(this.jself), jm_toXmlDoc_0__h__cTransformInfoObjectConfigInterface(jm_getObjectConfigInterface_0__h__cTransformInfoInterface(RootContextView__u_getTransformInfoInterface_0__h(this.jself))));
+            IF jr_exc # NIL THEN RETURN END;
+            l_componentsVector := jm_getTransforms_0__h__cNoTemplateTransformInfoObjectConfig(l_objectConfig);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_size_0__h__cBasicArrayList(l_componentsVector) = 0) THEN
+                jr_throw(Exception__new_1__hT(jr_str("Template View Not Set - No Components")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_size_0__h__cBasicArrayList(l_componentsVector) > 1) THEN
+                jr_throw(Exception__new_1__hT(jr_concat(jr_str("To Many Root Template Views: "), jr_strI(jm_size_0__h__cBasicArrayList(l_componentsVector)))));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            l_transformInfoInterface := jcast_TransformInfo(jm_get_1__hI__cBasicArrayList(l_componentsVector, 0));
+            IF jr_exc # NIL THEN RETURN END;
+            l_viewName := jm_getName_0__h__cTransformInfo(l_transformInfoInterface);
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Root Template With View Name: "), l_viewName), this.jself, jr_str("getName()"));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            IF jm_isEmpty_1__hT__cStringValidationUtil(StringValidationUtil__s_getInstance_0__h(), l_viewName) THEN
+                jr_throw(Exception__new_1__hT(jr_str("Template View Not Set - No View Name")));
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+            jretv := l_viewName; jret := TRUE; RETURN;
+  END jtry_N71700;
+BEGIN
+        jtbrk_N71700 := FALSE; jtcont_N71700 := FALSE;
+        jtry_N71700(); jres_N71700 := jr_takeExc();
+        IF jres_N71700 # NIL THEN
+            jexc_N71700 := jr_excObj(jres_N71700);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N71700) THEN
+                l_e := jexc_N71700;
+            IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+                jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getName()"), l_e);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+            jr_throw(l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            ELSE
+                jr_throw(jres_N71700);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getName_0__p_rT;
+

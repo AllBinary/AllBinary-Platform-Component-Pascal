@@ -1,0 +1,81 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.log.config.type*)
+
+(*jclass LogConfigTypeFactory extends Object*)
+TYPE
+  LogConfigTypeFactory* = POINTER TO LogConfigTypeFactoryDesc;
+  LogConfigTypeFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NO_DESCRIPTION*: Object;
+    f_OS*: Object;
+    f_FACTORYERROR*: Object;
+    f_FILE*: Object;
+    f_FILEERROR*: Object;
+    f_IDLOGGING*: Object;
+    f_REPLACE*: Object;
+    f_REPLACE_INFO*: Object;
+    f_REPLACEERROR*: Object;
+  END;
+VAR
+  LogConfigTypeFactory__sinit: BOOLEAN;
+  LogConfigTypeFactory__sv_instance*: Object;
+PROCEDURE LogConfigTypeFactory__sget_instance*(): Object; BEGIN LogConfigTypeFactory__clinit(); RETURN LogConfigTypeFactory__sv_instance END LogConfigTypeFactory__sget_instance;
+PROCEDURE LogConfigTypeFactory__sset_instance*(v: Object): Object; BEGIN LogConfigTypeFactory__clinit(); LogConfigTypeFactory__sv_instance := v; RETURN v END LogConfigTypeFactory__sset_instance;
+PROCEDURE LogConfigTypeFactory__clinit*();
+BEGIN
+    IF LogConfigTypeFactory__sinit THEN RETURN END;
+    LogConfigTypeFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    LogConfigTypeFactory__sv_instance := LogConfigTypeFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END LogConfigTypeFactory__clinit;
+PROCEDURE LogConfigTypeFactory__initFields*(this: LogConfigTypeFactory);
+BEGIN
+    this.f_NO_DESCRIPTION := jr_str("No Description");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_OS := LogConfigType__new_2__hTT(jr_str("Operating System"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FACTORYERROR := LogConfigType__new_2__hTT(jr_str("Factory Error"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FILE := LogConfigType__new_2__hTT(jr_str("File"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_FILEERROR := LogConfigType__new_2__hTT(jr_str("File Error"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_IDLOGGING := LogConfigType__new_2__hTT(jr_str("ID Logging"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REPLACE := LogConfigType__new_2__hTT(jr_str("Replace"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REPLACE_INFO := LogConfigType__new_2__hTT(jr_str("Replace Info"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_REPLACEERROR := LogConfigType__new_2__hTT(jr_str("Replace Error"), this.f_NO_DESCRIPTION);
+    IF jr_exc # NIL THEN RETURN END;
+END LogConfigTypeFactory__initFields;
+PROCEDURE LogConfigTypeFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    LogConfigTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN LogConfigTypeFactory__sget_instance();
+    RETURN NIL;
+END LogConfigTypeFactory__s_getInstance_0__p;
+PROCEDURE LogConfigTypeFactory__init_0__p*(this: LogConfigTypeFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    LogConfigTypeFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
+        IF jr_exc # NIL THEN RETURN END;
+        jm_add_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), this.f_FACTORYERROR);
+        IF jr_exc # NIL THEN RETURN END;
+END LogConfigTypeFactory__init_0__p;
+PROCEDURE LogConfigTypeFactory__new_0__p*(): Object;
+  VAR this: LogConfigTypeFactory;
+BEGIN
+    LogConfigTypeFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogConfigTypeFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogConfigTypeFactory__new_0__p;
+

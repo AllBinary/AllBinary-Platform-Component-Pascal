@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.physics.acceleration*)
+
+(*jinterface AccelerateableInterface*)
+(*jabstract AccelerateableInterface m_accelerate_1__pO_rV*)
+VAR
+  AccelerateableInterface__sinit: BOOLEAN;
+PROCEDURE AccelerateableInterface__clinit*();
+BEGIN
+    IF AccelerateableInterface__sinit THEN RETURN END;
+    AccelerateableInterface__sinit := TRUE;
+END AccelerateableInterface__clinit;
+

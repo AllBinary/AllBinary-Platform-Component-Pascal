@@ -1,0 +1,167 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.http.request*)
+
+(*jclass AbeHttpRequestInfo extends Object*)
+TYPE
+  AbeHttpRequestInfo* = POINTER TO AbeHttpRequestInfoDesc;
+  AbeHttpRequestInfoDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_NAME*: Object;
+    f_abeHttpRequestInfoData*: Object;
+    f_commonSeps*: Object;
+    f_httpUserAgent*: Object;
+    f_remoteAddress*: Object;
+    f_remoteHost*: Object;
+    f_remoteHostByAddr*: Object;
+    f_remotePort*: Object;
+    f_requestedFilePath*: Object;
+  END;
+VAR
+  AbeHttpRequestInfo__sinit: BOOLEAN;
+PROCEDURE AbeHttpRequestInfo__clinit*();
+BEGIN
+    IF AbeHttpRequestInfo__sinit THEN RETURN END;
+    AbeHttpRequestInfo__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfo__clinit;
+PROCEDURE AbeHttpRequestInfo__initFields*(this: AbeHttpRequestInfo);
+BEGIN
+    this.f_NAME := jr_str("AbeHttpRequestInfo");
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_abeHttpRequestInfoData := AbeHttpRequestInfoData__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+    this.f_commonSeps := CommonSeps__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfo__initFields;
+PROCEDURE AbeHttpRequestInfo__init_1__pO*(this: AbeHttpRequestInfo; l_hashMap: Object);
+  VAR
+    l_stringUtil: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbeHttpRequestInfo__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_stringUtil := StringUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_httpUserAgent := jm_getNonNull_1__hT__cStringUtil(l_stringUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_HTTP_USER_AGENT__cAbeHttpRequestInfoData(this.f_abeHttpRequestInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remoteAddress := jm_getNonNull_1__hT__cStringUtil(l_stringUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_REMOTE_ADDRESS__cAbeHttpRequestInfoData(this.f_abeHttpRequestInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remoteHost := jm_getNonNull_1__hT__cStringUtil(l_stringUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_REMOTE_HOST__cAbeHttpRequestInfoData(this.f_abeHttpRequestInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remoteHostByAddr := jm_getNonNull_1__hT__cStringUtil(l_stringUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS__cAbeHttpRequestInfoData(this.f_abeHttpRequestInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remotePort := jm_getNonNull_1__hT__cStringUtil(l_stringUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_REMOTE_PORT__cAbeHttpRequestInfoData(this.f_abeHttpRequestInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_requestedFilePath := jm_getNonNull_1__hT__cStringUtil(l_stringUtil, jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_REQUEST_FILE_PATH__cAbeHttpRequestInfoData(this.f_abeHttpRequestInfoData))));
+        IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfo__init_1__pO;
+PROCEDURE AbeHttpRequestInfo__new_1__pO*(l_hashMap: Object): Object;
+  VAR this: AbeHttpRequestInfo;
+BEGIN
+    AbeHttpRequestInfo__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbeHttpRequestInfo__init_1__pO(this, l_hashMap);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbeHttpRequestInfo__new_1__pO;
+PROCEDURE AbeHttpRequestInfo__init_1__pO*(this: AbeHttpRequestInfo; l_httpServletRequest: Object);
+  VAR
+    l_stringUtil: Object;
+    l_enumuration: Object;
+    l_key: Object;
+    l_value: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    AbeHttpRequestInfo__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        l_stringUtil := StringUtil__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_httpUserAgent := jgetf_EMPTY_STRING__cStringUtil(l_stringUtil);
+        IF jr_exc # NIL THEN RETURN END;
+        l_enumuration := jm_getHeaderNames_0__h__cHttpServletRequest(l_httpServletRequest);
+        IF jr_exc # NIL THEN RETURN END;
+        WHILE jm_hasMoreElements_0__h__cEnumeration(l_enumuration) DO
+            IF jr_exc # NIL THEN RETURN END;
+            l_key := jcast_String(jm_nextElement_0__h__cEnumeration(l_enumuration));
+            IF jr_exc # NIL THEN RETURN END;
+            l_value := jm_getHeader_1__hT__cHttpServletRequest(l_httpServletRequest, l_key);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (jm_indexOf_1__hT__cString(l_key, jr_str("user")) >= 0) THEN
+                this.f_httpUserAgent := jr_concat(jr_concat(jr_concat(jr_str("key: "), l_key), jr_str(" value: ")), l_value);
+                IF jr_exc # NIL THEN RETURN END;
+            END;
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remoteHostByAddr := jgetf_EMPTY_STRING__cStringUtil(l_stringUtil);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remoteAddress := jm_getRemoteAddr_0__h__cHttpServletRequest(l_httpServletRequest);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remoteHost := jm_getRemoteHost_0__h__cHttpServletRequest(l_httpServletRequest);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_requestedFilePath := jm_getServletPath_0__h__cHttpServletRequest(l_httpServletRequest);
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_remotePort := Integer__s_toString_1__hU(jm_getRemotePort_0__h__cHttpServletRequest(l_httpServletRequest));
+        IF jr_exc # NIL THEN RETURN END;
+END AbeHttpRequestInfo__init_1__pO;
+PROCEDURE AbeHttpRequestInfo__new_1__pO*(l_httpServletRequest: Object): Object;
+  VAR this: AbeHttpRequestInfo;
+BEGIN
+    AbeHttpRequestInfo__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AbeHttpRequestInfo__init_1__pO(this, l_httpServletRequest);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AbeHttpRequestInfo__new_1__pO;
+PROCEDURE (VAR this: AbeHttpRequestInfoDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+BEGIN
+        l_hashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_HTTP_USER_AGENT__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself)), this.f_httpUserAgent);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_REMOTE_ADDRESS__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself)), this.f_remoteAddress);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_REMOTE_HOST__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself)), this.f_remoteHost);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself)), this.f_remoteHostByAddr);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_REMOTE_PORT__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself)), this.f_remotePort);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_REQUEST_FILE_PATH__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself)), this.f_requestedFilePath);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_hashMap;
+    RETURN NIL;
+END m_toHashMap_0__p_rO;
+PROCEDURE (VAR this: AbeHttpRequestInfoDesc) m_toVector_0__p_rO*(): Object, EXTENSIBLE;
+  VAR
+    l_vector: Object;
+BEGIN
+        l_vector := BasicArrayListD__new_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_httpUserAgent);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_remoteAddress);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_remoteHost);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_remoteHostByAddr);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_remotePort);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_add_1__hT__cBasicArrayList(l_vector, this.f_requestedFilePath);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_vector;
+    RETURN NIL;
+END m_toVector_0__p_rO;
+PROCEDURE (VAR this: AbeHttpRequestInfoDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
+BEGIN
+        RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), this.f_NAME), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), jgetf_HTTP_USER_AGENT__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself))), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), this.f_httpUserAgent), jgetf_SPACE__cCommonSeps(this.f_commonSeps)), jgetf_REMOTE_ADDRESS__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself))), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), this.f_remoteAddress), jgetf_SPACE__cCommonSeps(this.f_commonSeps)), jgetf_REMOTE_HOST__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself))), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), this.f_remoteHost), jgetf_SPACE__cCommonSeps(this.f_commonSeps)), jgetf_REMOTE_HOST_BY_ADDRESS__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself))), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), this.f_remoteHostByAddr), jgetf_SPACE__cCommonSeps(this.f_commonSeps)), jgetf_REMOTE_PORT__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself))), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), this.f_remotePort), jgetf_SPACE__cCommonSeps(this.f_commonSeps)), jgetf_REQUEST_FILE_PATH__cAbeHttpRequestInfoData(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.jself))), jgetf_COLON_SEP__cCommonSeps(this.f_commonSeps)), this.f_requestedFilePath));
+    RETURN NIL;
+END m_toString_0__p_rT;
+

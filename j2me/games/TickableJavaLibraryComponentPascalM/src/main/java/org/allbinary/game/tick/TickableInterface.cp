@@ -1,0 +1,13 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.game.tick*)
+
+(*jinterface TickableInterface extends NamedInterface*)
+(*jabstract TickableInterface m_processTick_1__pO_rV*)
+VAR
+  TickableInterface__sinit: BOOLEAN;
+PROCEDURE TickableInterface__clinit*();
+BEGIN
+    IF TickableInterface__sinit THEN RETURN END;
+    TickableInterface__sinit := TRUE;
+END TickableInterface__clinit;
+

@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.context.modules.storefront*)
+
+(*jclass StoreFrontView extends Object implements DomNodeInterface*)
+TYPE
+  StoreFrontView* = POINTER TO StoreFrontViewDesc;
+  StoreFrontViewDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_logUtil*: Object;
+    f_storeFrontInterface*: Object;
+  END;
+VAR
+  StoreFrontView__sinit: BOOLEAN;
+PROCEDURE StoreFrontView__clinit*();
+BEGIN
+    IF StoreFrontView__sinit THEN RETURN END;
+    StoreFrontView__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontView__clinit;
+PROCEDURE StoreFrontView__initFields*(this: StoreFrontView);
+BEGIN
+    this.f_logUtil := LogUtil__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END StoreFrontView__initFields;
+PROCEDURE StoreFrontView__init_1__pO*(this: StoreFrontView; l_storeFrontInterface: Object);
+  VAR
+    l_commonStrings: Object;
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    StoreFrontView__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+        IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
+            l_commonStrings := CommonStrings__s_getInstance_0__h();
+            IF jr_exc # NIL THEN RETURN END;
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Constructing: StoreFrontView for: "), jm_getName_0__h__cStoreFrontInterface(l_storeFrontInterface)), this, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings));
+            IF jr_exc # NIL THEN RETURN END;
+        END;
+        IF jr_exc # NIL THEN RETURN END;
+        this.f_storeFrontInterface := l_storeFrontInterface;
+END StoreFrontView__init_1__pO;
+PROCEDURE StoreFrontView__new_1__pO*(l_storeFrontInterface: Object): Object;
+  VAR this: StoreFrontView;
+BEGIN
+    StoreFrontView__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    StoreFrontView__init_1__pO(this, l_storeFrontInterface);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END StoreFrontView__new_1__pO;
+PROCEDURE (VAR this: StoreFrontViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
+  VAR
+    l_hashMap: Object;
+    l_storeFrontData: Object;
+    l_node: Object;
+BEGIN
+        l_hashMap := jm_toHashMap_0__h__cStoreFrontInterface(this.f_storeFrontInterface);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_storeFrontData := StoreFrontData__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_CURRENTHOMEHOSTNAME__cStoreFrontData(l_storeFrontData), jm_getCurrentHomeHostName_0__h__cStoreFrontInterface(this.f_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_CURRENTHOMEHOSTNAMEPATH__cStoreFrontData(l_storeFrontData), jm_getCurrentHomeHostNamePath_0__h__cStoreFrontInterface(this.f_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_CURRENTHOSTNAME__cStoreFrontData(l_storeFrontData), jm_getCurrentHostName_0__h__cStoreFrontInterface(this.f_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, jgetf_CURRENTHOSTNAMEPATH__cStoreFrontData(l_storeFrontData), jm_getCurrentHostNamePath_0__h__cStoreFrontInterface(this.f_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        jm_put_2__hTT__cHashMap(l_hashMap, BasketData__sget_NAME(), jm_getBasketName_0__h__cStoreFrontInterface(this.f_storeFrontInterface));
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_node := ModDomHelper__s_createNameValueNodes_3__hOTO(l_document, jgetf_NAME__cStoreFrontData(l_storeFrontData), l_hashMap);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_node;
+    RETURN NIL;
+END m_toXmlNode_1__pO_rO;
+

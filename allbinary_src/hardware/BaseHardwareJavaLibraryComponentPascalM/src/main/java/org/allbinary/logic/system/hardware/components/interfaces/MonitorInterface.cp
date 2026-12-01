@@ -1,0 +1,12 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.hardware.components.interfaces*)
+
+(*jinterface MonitorInterface*)
+VAR
+  MonitorInterface__sinit: BOOLEAN;
+PROCEDURE MonitorInterface__clinit*();
+BEGIN
+    IF MonitorInterface__sinit THEN RETURN END;
+    MonitorInterface__sinit := TRUE;
+END MonitorInterface__clinit;
+

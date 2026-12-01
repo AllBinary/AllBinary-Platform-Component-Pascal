@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.io*)
+
+(*jclass DataOutputStreamFactory extends Object*)
+TYPE
+  DataOutputStreamFactory* = POINTER TO DataOutputStreamFactoryDesc;
+  DataOutputStreamFactoryDesc* = EXTENSIBLE RECORD (ObjectDesc)
+  END;
+VAR
+  DataOutputStreamFactory__sinit: BOOLEAN;
+  DataOutputStreamFactory__sv_instance*: Object;
+PROCEDURE DataOutputStreamFactory__sget_instance*(): Object; BEGIN DataOutputStreamFactory__clinit(); RETURN DataOutputStreamFactory__sv_instance END DataOutputStreamFactory__sget_instance;
+PROCEDURE DataOutputStreamFactory__sset_instance*(v: Object): Object; BEGIN DataOutputStreamFactory__clinit(); DataOutputStreamFactory__sv_instance := v; RETURN v END DataOutputStreamFactory__sset_instance;
+PROCEDURE DataOutputStreamFactory__clinit*();
+BEGIN
+    IF DataOutputStreamFactory__sinit THEN RETURN END;
+    DataOutputStreamFactory__sinit := TRUE;
+    Object__clinit();
+    IF jr_exc # NIL THEN RETURN END;
+    DataOutputStreamFactory__sv_instance := DataOutputStreamFactory__new_0__h();
+    IF jr_exc # NIL THEN RETURN END;
+END DataOutputStreamFactory__clinit;
+PROCEDURE DataOutputStreamFactory__initFields*(this: DataOutputStreamFactory);
+BEGIN
+END DataOutputStreamFactory__initFields;
+PROCEDURE DataOutputStreamFactory__init_0__p*(this: DataOutputStreamFactory);
+BEGIN
+    Object__init_0__h(this);
+    IF jr_exc # NIL THEN RETURN END;
+    DataOutputStreamFactory__initFields(this);
+    IF jr_exc # NIL THEN RETURN END;
+END DataOutputStreamFactory__init_0__p;
+PROCEDURE DataOutputStreamFactory__new_0__p*(): Object;
+  VAR this: DataOutputStreamFactory;
+BEGIN
+    DataOutputStreamFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DataOutputStreamFactory__init_0__p(this);
+    IF jr_exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DataOutputStreamFactory__new_0__p;
+PROCEDURE DataOutputStreamFactory__s_getInstance_0__p*(): Object;
+BEGIN
+    DataOutputStreamFactory__clinit();
+    IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN DataOutputStreamFactory__sget_instance();
+    RETURN NIL;
+END DataOutputStreamFactory__s_getInstance_0__p;
+PROCEDURE (VAR this: DataOutputStreamFactoryDesc) m_getInstanceForAbFile_1__pO_rO*(l_file: Object): Object, EXTENSIBLE;
+  VAR
+    l_idFileOutputStream: Object;
+    l_idOutData: Object;
+BEGIN
+        l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_idOutData := AbDataOutputStream__new_1__hO(l_idFileOutputStream);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_idOutData;
+    RETURN NIL;
+END m_getInstanceForAbFile_1__pO_rO;
+PROCEDURE (VAR this: DataOutputStreamFactoryDesc) m_getInstance_2__pTT_rO*(l_filePath: Object; l_fileName: Object): Object, EXTENSIBLE;
+  VAR
+    l_fileStreamFactory: Object;
+    l_fileOutputStream: Object;
+    l_idOutData: Object;
+BEGIN
+        l_fileStreamFactory := FileStreamFactory__s_getInstance_0__h();
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_fileOutputStream := jm_getFileOutputStreamInstance_2__hTT__cFileStreamFactory(l_fileStreamFactory, l_filePath, l_fileName);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        l_idOutData := AbDataOutputStream__new_1__hO(l_fileOutputStream);
+        IF jr_exc # NIL THEN RETURN NIL END;
+        RETURN l_idOutData;
+    RETURN NIL;
+END m_getInstance_2__pTT_rO;
+
