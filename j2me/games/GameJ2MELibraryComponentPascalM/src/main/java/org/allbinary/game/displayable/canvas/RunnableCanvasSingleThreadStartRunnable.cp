@@ -54,7 +54,7 @@ PROCEDURE (VAR this: RunnableCanvasSingleThreadStartRunnableDesc) m_run_0__p_rV*
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77250;
 BEGIN
-        jtbrk_N77250 := FALSE; jtcont_N77250 := FALSE;
+        jtbrk_N77250 := FALSE; jtcont_N77250 := FALSE; jres_N77250 := NIL;
         jtry_N77250(); jres_N77250 := jr_takeExc();
         IF jres_N77250 # NIL THEN
             jexc_N77250 := jr_excObj(jres_N77250);

@@ -74,7 +74,7 @@ PROCEDURE (VAR this: PartnerIdentifierFileUtilDesc) m_get_0__p_rT*(): Object, EX
             jretv := l_partnerString; jret := TRUE; RETURN;
   END jtry_N68907;
 BEGIN
-        jtbrk_N68907 := FALSE; jtcont_N68907 := FALSE;
+        jtbrk_N68907 := FALSE; jtcont_N68907 := FALSE; jres_N68907 := NIL;
         jtry_N68907(); jres_N68907 := jr_takeExc();
         IF jres_N68907 # NIL THEN
             jexc_N68907 := jr_excObj(jres_N68907);

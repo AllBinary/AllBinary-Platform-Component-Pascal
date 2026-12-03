@@ -91,7 +91,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N68228 := FALSE; jtcont_N68228 := FALSE;
+                jtbrk_N68228 := FALSE; jtcont_N68228 := FALSE; jres_N68228 := NIL;
                 jtry_N68228(); jres_N68228 := jr_takeExc();
                 IF jres_N68228 # NIL THEN
                     jexc_N68228 := jr_excObj(jres_N68228);

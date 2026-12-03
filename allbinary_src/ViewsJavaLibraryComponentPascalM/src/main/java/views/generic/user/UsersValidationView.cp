@@ -59,7 +59,7 @@ PROCEDURE (VAR this: UsersValidationViewDesc) m_isValid_0__p_rO*(): Object, EXTE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72720;
 BEGIN
-        jtbrk_N72720 := FALSE; jtcont_N72720 := FALSE;
+        jtbrk_N72720 := FALSE; jtcont_N72720 := FALSE; jres_N72720 := NIL;
         jtry_N72720(); jres_N72720 := jr_takeExc();
         IF jres_N72720 # NIL THEN
             jexc_N72720 := jr_excObj(jres_N72720);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: UsersValidationViewDesc) m_validationInfo_0__p_rT*(): Objec
             jretv := jr_str("No Users"); jret := TRUE; RETURN;
   END jtry_N73020;
 BEGIN
-        jtbrk_N73020 := FALSE; jtcont_N73020 := FALSE;
+        jtbrk_N73020 := FALSE; jtcont_N73020 := FALSE; jres_N73020 := NIL;
         jtry_N73020(); jres_N73020 := jr_takeExc();
         IF jres_N73020 # NIL THEN
             jexc_N73020 := jr_excObj(jres_N73020);

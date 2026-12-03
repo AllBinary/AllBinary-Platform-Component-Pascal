@@ -119,7 +119,7 @@ PROCEDURE (VAR this: CheatGameInputProcessorDesc) m_update_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84488;
 BEGIN
-        jtbrk_N84488 := FALSE; jtcont_N84488 := FALSE;
+        jtbrk_N84488 := FALSE; jtcont_N84488 := FALSE; jres_N84488 := NIL;
         jtry_N84488(); jres_N84488 := jr_takeExc();
         IF jres_N84488 # NIL THEN
             jexc_N84488 := jr_excObj(jres_N84488);

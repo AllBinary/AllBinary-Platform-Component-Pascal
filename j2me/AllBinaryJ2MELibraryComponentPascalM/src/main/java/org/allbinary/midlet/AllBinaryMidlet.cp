@@ -147,7 +147,7 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional
 BEGIN
         l_METHOD_NAME := jr_str("AllBinaryMidlet::destroyApp");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N89638 := FALSE; jtcont_N89638 := FALSE;
+        jtbrk_N89638 := FALSE; jtcont_N89638 := FALSE; jres_N89638 := NIL;
         jtry_N89638(); jres_N89638 := jr_takeExc();
         IF jres_N89638 # NIL THEN
             jexc_N89638 := jr_excObj(jres_N89638);

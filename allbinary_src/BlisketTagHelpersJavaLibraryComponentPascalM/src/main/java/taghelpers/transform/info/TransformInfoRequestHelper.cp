@@ -69,7 +69,7 @@ PROCEDURE (VAR this: TransformInfoRequestHelperDesc) m_update_0__p_rT*(): Object
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N71271;
 BEGIN
-        jtbrk_N71271 := FALSE; jtcont_N71271 := FALSE;
+        jtbrk_N71271 := FALSE; jtcont_N71271 := FALSE; jres_N71271 := NIL;
         jtry_N71271(); jres_N71271 := jr_takeExc();
         IF jres_N71271 # NIL THEN
             jexc_N71271 := jr_excObj(jres_N71271);
@@ -121,7 +121,7 @@ PROCEDURE (VAR this: TransformInfoRequestHelperDesc) m_insert_0__p_rT*(): Object
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N71739;
 BEGIN
-        jtbrk_N71739 := FALSE; jtcont_N71739 := FALSE;
+        jtbrk_N71739 := FALSE; jtcont_N71739 := FALSE; jres_N71739 := NIL;
         jtry_N71739(); jres_N71739 := jr_takeExc();
         IF jres_N71739 # NIL THEN
             jexc_N71739 := jr_excObj(jres_N71739);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: TransformInfoRequestHelperDesc) m_delete_0__p_rT*(): Object
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72207;
 BEGIN
-        jtbrk_N72207 := FALSE; jtcont_N72207 := FALSE;
+        jtbrk_N72207 := FALSE; jtcont_N72207 := FALSE; jres_N72207 := NIL;
         jtry_N72207(); jres_N72207 := jr_takeExc();
         IF jres_N72207 # NIL THEN
             jexc_N72207 := jr_excObj(jres_N72207);

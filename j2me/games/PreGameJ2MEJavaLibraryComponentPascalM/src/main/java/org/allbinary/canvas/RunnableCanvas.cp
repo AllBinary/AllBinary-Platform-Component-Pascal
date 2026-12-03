@@ -211,7 +211,7 @@ PROCEDURE (VAR this: RunnableCanvasDesc) m_showNotify_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81161;
 BEGIN
-        jtbrk_N81161 := FALSE; jtcont_N81161 := FALSE;
+        jtbrk_N81161 := FALSE; jtcont_N81161 := FALSE; jres_N81161 := NIL;
         jtry_N81161(); jres_N81161 := jr_takeExc();
         IF jres_N81161 # NIL THEN
             jexc_N81161 := jr_excObj(jres_N81161);

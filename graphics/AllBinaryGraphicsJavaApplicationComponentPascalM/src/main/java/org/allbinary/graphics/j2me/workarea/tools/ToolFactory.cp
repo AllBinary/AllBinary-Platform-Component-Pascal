@@ -74,7 +74,7 @@ PROCEDURE (VAR this: ToolFactoryDesc) m_setSelectedTool_1__pT_rV*(l_tool: Object
             this.f_tool := l_tool;
   END jtry_N68251;
 BEGIN
-        jtbrk_N68251 := FALSE; jtcont_N68251 := FALSE;
+        jtbrk_N68251 := FALSE; jtcont_N68251 := FALSE; jres_N68251 := NIL;
         jtry_N68251(); jres_N68251 := jr_takeExc();
         IF jres_N68251 # NIL THEN
             jexc_N68251 := jr_excObj(jres_N68251);

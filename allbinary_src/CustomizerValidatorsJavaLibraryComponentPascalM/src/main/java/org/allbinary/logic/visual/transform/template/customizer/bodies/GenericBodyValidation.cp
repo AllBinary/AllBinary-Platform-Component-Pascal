@@ -77,7 +77,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GenericBodyValidation__new_1__pO;
-PROCEDURE GenericBodyValidation__init_1__pO*(this: GenericBodyValidation; l_hashMap: Object);
+PROCEDURE GenericBodyValidation__init_b_1__pO*(this: GenericBodyValidation; l_hashMap: Object);
 BEGIN
     Validation__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -85,17 +85,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         GenericBodyValidation__u_getFormData_1__hO(this, l_hashMap);
         IF jr_exc # NIL THEN RETURN END;
-END GenericBodyValidation__init_1__pO;
-PROCEDURE GenericBodyValidation__new_1__pO*(l_hashMap: Object): Object;
+END GenericBodyValidation__init_b_1__pO;
+PROCEDURE GenericBodyValidation__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: GenericBodyValidation;
 BEGIN
     GenericBodyValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GenericBodyValidation__init_1__pO(this, l_hashMap);
+    GenericBodyValidation__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END GenericBodyValidation__new_1__pO;
+END GenericBodyValidation__new_b_1__pO;
 PROCEDURE (VAR this: GenericBodyValidationDesc) m_getFormData_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
 BEGIN
         this.f_body := jcast_String(jm_get_1__hT__cHashMap(l_hashMap, jgetf_NAME__cBodyData(BodyData__s_getInstance_0__h())));
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: GenericBodyValidationDesc) m_isValid_0__p_rO*(): Object, EX
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72499;
 BEGIN
-        jtbrk_N72499 := FALSE; jtcont_N72499 := FALSE;
+        jtbrk_N72499 := FALSE; jtcont_N72499 := FALSE; jres_N72499 := NIL;
         jtry_N72499(); jres_N72499 := jr_takeExc();
         IF jres_N72499 # NIL THEN
             jexc_N72499 := jr_excObj(jres_N72499);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: GenericBodyValidationDesc) m_validationInfo_0__p_rT*(): Obj
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73151;
 BEGIN
-        jtbrk_N73151 := FALSE; jtcont_N73151 := FALSE;
+        jtbrk_N73151 := FALSE; jtcont_N73151 := FALSE; jres_N73151 := NIL;
         jtry_N73151(); jres_N73151 := jr_takeExc();
         IF jres_N73151 # NIL THEN
             jexc_N73151 := jr_excObj(jres_N73151);

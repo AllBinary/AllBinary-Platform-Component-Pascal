@@ -65,7 +65,7 @@ PROCEDURE (VAR this: GameOptionsFormFactoryDesc) m_init_4__pOTOO_rO*(l_commandLi
             jretv := GameOptionsForm__new_4__hOTOO(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor); jret := TRUE; RETURN;
   END jtry_N76317;
 BEGIN
-        jtbrk_N76317 := FALSE; jtcont_N76317 := FALSE;
+        jtbrk_N76317 := FALSE; jtcont_N76317 := FALSE; jres_N76317 := NIL;
         jtry_N76317(); jres_N76317 := jr_takeExc();
         IF jres_N76317 # NIL THEN
             jexc_N76317 := jr_excObj(jres_N76317);

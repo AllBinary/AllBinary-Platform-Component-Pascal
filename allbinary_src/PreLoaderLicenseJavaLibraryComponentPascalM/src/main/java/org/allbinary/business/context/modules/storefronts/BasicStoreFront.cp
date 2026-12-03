@@ -299,7 +299,7 @@ PROCEDURE (VAR this: BasicStoreFrontDesc) m_getSubStores_0__p_rO*(): Object, EXT
             jretv := l_subStoreVector; jret := TRUE; RETURN;
   END jtry_N72877;
 BEGIN
-        jtbrk_N72877 := FALSE; jtcont_N72877 := FALSE;
+        jtbrk_N72877 := FALSE; jtcont_N72877 := FALSE; jres_N72877 := NIL;
         jtry_N72877(); jres_N72877 := jr_takeExc();
         IF jres_N72877 # NIL THEN
             jexc_N72877 := jr_excObj(jres_N72877);

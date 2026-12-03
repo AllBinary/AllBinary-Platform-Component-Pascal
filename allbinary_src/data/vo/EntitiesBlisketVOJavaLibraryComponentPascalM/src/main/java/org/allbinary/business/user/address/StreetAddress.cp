@@ -97,7 +97,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StreetAddress__new_1__pO;
-PROCEDURE StreetAddress__init_1__pO*(this: StreetAddress; l_streetAddress: Object);
+PROCEDURE StreetAddress__init_b_1__pO*(this: StreetAddress; l_streetAddress: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -121,18 +121,18 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         StreetAddress__u_log_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
-END StreetAddress__init_1__pO;
-PROCEDURE StreetAddress__new_1__pO*(l_streetAddress: Object): Object;
+END StreetAddress__init_b_1__pO;
+PROCEDURE StreetAddress__new_b_1__pO*(l_streetAddress: Object): Object;
   VAR this: StreetAddress;
 BEGIN
     StreetAddress__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StreetAddress__init_1__pO(this, l_streetAddress);
+    StreetAddress__init_b_1__pO(this, l_streetAddress);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StreetAddress__new_1__pO;
-PROCEDURE StreetAddress__init_1__pO*(this: StreetAddress; l_request: Object);
+END StreetAddress__new_b_1__pO;
+PROCEDURE StreetAddress__init_c_1__pO*(this: StreetAddress; l_request: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -154,17 +154,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         StreetAddress__u_log_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
-END StreetAddress__init_1__pO;
-PROCEDURE StreetAddress__new_1__pO*(l_request: Object): Object;
+END StreetAddress__init_c_1__pO;
+PROCEDURE StreetAddress__new_c_1__pO*(l_request: Object): Object;
   VAR this: StreetAddress;
 BEGIN
     StreetAddress__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StreetAddress__init_1__pO(this, l_request);
+    StreetAddress__init_c_1__pO(this, l_request);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StreetAddress__new_1__pO;
+END StreetAddress__new_c_1__pO;
 PROCEDURE StreetAddress__init_6__pTTTTTT*(this: StreetAddress; l_name: Object; l_street: Object; l_city: Object; l_state: Object; l_code: Object; l_country: Object);
 BEGIN
     Object__init_0__h(this);
@@ -190,7 +190,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StreetAddress__new_6__pTTTTTT;
-PROCEDURE StreetAddress__init_1__pO*(this: StreetAddress; l_address: Object);
+PROCEDURE StreetAddress__init_d_1__pO*(this: StreetAddress; l_address: Object);
   VAR
     l_def: Object;
 BEGIN
@@ -222,17 +222,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         StreetAddress__u_log_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
-END StreetAddress__init_1__pO;
-PROCEDURE StreetAddress__new_1__pO*(l_address: Object): Object;
+END StreetAddress__init_d_1__pO;
+PROCEDURE StreetAddress__new_d_1__pO*(l_address: Object): Object;
   VAR this: StreetAddress;
 BEGIN
     StreetAddress__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StreetAddress__init_1__pO(this, l_address);
+    StreetAddress__init_d_1__pO(this, l_address);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StreetAddress__new_1__pO;
+END StreetAddress__new_d_1__pO;
 PROCEDURE (VAR this: StreetAddressDesc) m_log_0__p_rV*(), EXTENSIBLE;
 BEGIN
         IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -416,7 +416,7 @@ PROCEDURE (VAR this: StreetAddressDesc) m_toValidationInfoNode_1__pO_rO*(l_docum
             jretv := l_node; jret := TRUE; RETURN;
   END jtry_N78809;
 BEGIN
-        jtbrk_N78809 := FALSE; jtcont_N78809 := FALSE;
+        jtbrk_N78809 := FALSE; jtcont_N78809 := FALSE; jres_N78809 := NIL;
         jtry_N78809(); jres_N78809 := jr_takeExc();
         IF jres_N78809 # NIL THEN
             jexc_N78809 := jr_excObj(jres_N78809);

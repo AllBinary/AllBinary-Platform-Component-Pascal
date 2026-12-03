@@ -145,7 +145,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N77441 := FALSE; jtcont_N77441 := FALSE;
+            jtbrk_N77441 := FALSE; jtcont_N77441 := FALSE; jres_N77441 := NIL;
             jtry_N77441(); jres_N77441 := jr_takeExc();
             IF jres_N77441 # NIL THEN
                 jexc_N77441 := jr_excObj(jres_N77441);

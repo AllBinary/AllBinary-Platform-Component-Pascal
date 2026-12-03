@@ -78,11 +78,11 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m_write_1__pO_rV*(l_initData: Obje
     l_licenseServerCrypted: JIntArray;
     l_index: INTEGER;
     l_e: Object;
-    jres_N71268: Object;
-    jexc_N71268: Object;
-    jtbrk_N71268: BOOLEAN;
-    jtcont_N71268: BOOLEAN;
-  PROCEDURE jtry_N71268();
+    jres_N71300: Object;
+    jexc_N71300: Object;
+    jtbrk_N71300: BOOLEAN;
+    jtcont_N71300: BOOLEAN;
+  PROCEDURE jtry_N71300();
   BEGIN
             l_tsUtil := TsUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -107,20 +107,20 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m_write_1__pO_rV*(l_initData: Obje
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71268;
+  END jtry_N71300;
 BEGIN
         IF (this.f_filePath = jgetf_EMPTY_STRING__cStringUtil(this.f_stringUtil)) THEN
             this.f_filePath := jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_INIT_PATH__cPATH_GLOBALS(PATH_GLOBALS__s_getInstance_0__h()));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71268 := FALSE; jtcont_N71268 := FALSE;
-        jtry_N71268(); jres_N71268 := jr_takeExc();
-        IF jres_N71268 # NIL THEN
-            jexc_N71268 := jr_excObj(jres_N71268);
+        jtbrk_N71300 := FALSE; jtcont_N71300 := FALSE; jres_N71300 := NIL;
+        jtry_N71300(); jres_N71300 := jr_takeExc();
+        IF jres_N71300 # NIL THEN
+            jexc_N71300 := jr_excObj(jres_N71300);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71268) THEN
-                l_e := jexc_N71268;
+            IF jisa_Exception(jexc_N71300) THEN
+                l_e := jexc_N71300;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Command Failed: "), this.f_INITFILENAME), this.jself, jr_str("write"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             jm_delete_2__hTT__cFileStreamFactory(FileStreamFactory__s_getInstance_0__h(), this.f_filePath, this.f_INITFILENAME);
@@ -128,7 +128,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71268);
+                jr_throw(jres_N71300);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -154,19 +154,19 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m_readAgain_1__pI_rO*(l_initialize
     l_index: INTEGER;
     l_e2: Object;
     l_e: Object;
-    jres_N72325: Object;
-    jexc_N72325: Object;
-    jtbrk_N72325: BOOLEAN;
-    jtcont_N72325: BOOLEAN;
-    jres_N73390: Object;
-    jexc_N73390: Object;
-    jtbrk_N73390: BOOLEAN;
-    jtcont_N73390: BOOLEAN;
+    jres_N72357: Object;
+    jexc_N72357: Object;
+    jtbrk_N72357: BOOLEAN;
+    jtcont_N72357: BOOLEAN;
+    jres_N73422: Object;
+    jexc_N73422: Object;
+    jtbrk_N73422: BOOLEAN;
+    jtcont_N73422: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE ^ jtry_N72325();
-  PROCEDURE ^ jtry_N73390();
-  PROCEDURE jtry_N72325();
+  PROCEDURE ^ jtry_N72357();
+  PROCEDURE ^ jtry_N73422();
+  PROCEDURE jtry_N72357();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("LicenseInitInfo File: "), this.f_INITFILENAME), this.jself, l_METHOD_NAME);
             IF jr_exc # NIL THEN RETURN END;
@@ -210,12 +210,12 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m_readAgain_1__pI_rO*(l_initialize
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72325;
-  PROCEDURE jtry_N73390();
+  END jtry_N72357;
+  PROCEDURE jtry_N73422();
   BEGIN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Command Failed: "), this.f_INITFILENAME), this.jself, l_METHOD_NAME, l_e);
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73390;
+  END jtry_N73422;
 BEGIN
         l_METHOD_NAME := jr_str("readAgain");
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -224,24 +224,24 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72325 := FALSE; jtcont_N72325 := FALSE;
-        jtry_N72325(); jres_N72325 := jr_takeExc();
-        IF jres_N72325 # NIL THEN
-            jexc_N72325 := jr_excObj(jres_N72325);
+        jtbrk_N72357 := FALSE; jtcont_N72357 := FALSE; jres_N72357 := NIL;
+        jtry_N72357(); jres_N72357 := jr_takeExc();
+        IF jres_N72357 # NIL THEN
+            jexc_N72357 := jr_excObj(jres_N72357);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72325) THEN
-                l_e := jexc_N72325;
-            jtbrk_N73390 := FALSE; jtcont_N73390 := FALSE;
-            jtry_N73390(); jres_N73390 := jr_takeExc();
-            IF jres_N73390 # NIL THEN
-                jexc_N73390 := jr_excObj(jres_N73390);
+            IF jisa_Exception(jexc_N72357) THEN
+                l_e := jexc_N72357;
+            jtbrk_N73422 := FALSE; jtcont_N73422 := FALSE; jres_N73422 := NIL;
+            jtry_N73422(); jres_N73422 := jr_takeExc();
+            IF jres_N73422 # NIL THEN
+                jexc_N73422 := jr_excObj(jres_N73422);
                 IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N73390) THEN
-                    l_e2 := jexc_N73390;
+            IF jisa_Exception(jexc_N73422) THEN
+                    l_e2 := jexc_N73422;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("LicenseInitInfo Read Retry: "), this.f_INITFILENAME), this.jself, jr_str("readAgain()"), l_e2);
                 IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                    jr_throw(jres_N73390);
+                    jr_throw(jres_N73422);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -249,7 +249,7 @@ BEGIN
             jr_throw(Exception__new_1__hT(jr_concat(jr_str("LicenseInitInfo Read Error: "), this.f_INITFILENAME)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N72325);
+                jr_throw(jres_N72357);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

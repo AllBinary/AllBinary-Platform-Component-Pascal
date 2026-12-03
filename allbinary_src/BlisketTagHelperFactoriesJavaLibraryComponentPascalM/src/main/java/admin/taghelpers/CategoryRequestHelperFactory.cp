@@ -52,7 +52,7 @@ PROCEDURE (VAR this: CategoryRequestHelperFactoryDesc) m_getInstance_2__pOO_rO*(
             jretv := CategoryRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69478;
 BEGIN
-        jtbrk_N69478 := FALSE; jtcont_N69478 := FALSE;
+        jtbrk_N69478 := FALSE; jtcont_N69478 := FALSE; jres_N69478 := NIL;
         jtry_N69478(); jres_N69478 := jr_takeExc();
         IF jres_N69478 # NIL THEN
             jexc_N69478 := jr_excObj(jres_N69478);

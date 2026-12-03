@@ -85,7 +85,7 @@ PROCEDURE (VAR this: ShippingAddressesViewDesc) m_toXmlNode_1__pO_rO*(l_document
             jretv := l_billingAddressesNode; jret := TRUE; RETURN;
   END jtry_N73152;
 BEGIN
-        jtbrk_N73152 := FALSE; jtcont_N73152 := FALSE;
+        jtbrk_N73152 := FALSE; jtcont_N73152 := FALSE; jres_N73152 := NIL;
         jtry_N73152(); jres_N73152 := jr_takeExc();
         IF jres_N73152 # NIL THEN
             jexc_N73152 := jr_excObj(jres_N73152);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: ShippingAddressesViewDesc) m_view_0__p_rT*(): Object, EXTEN
             jretv := ShippingAddressesView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N73861;
 BEGIN
-        jtbrk_N73861 := FALSE; jtcont_N73861 := FALSE;
+        jtbrk_N73861 := FALSE; jtcont_N73861 := FALSE; jres_N73861 := NIL;
         jtry_N73861(); jres_N73861 := jr_takeExc();
         IF jres_N73861 # NIL THEN
             jexc_N73861 := jr_excObj(jres_N73861);

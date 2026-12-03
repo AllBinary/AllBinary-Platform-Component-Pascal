@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StaticPagesEntityFactoryDesc) m_getStaticPagesEntityInstanc
             jretv := StaticPagesEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71638;
 BEGIN
-        jtbrk_N71638 := FALSE; jtcont_N71638 := FALSE;
+        jtbrk_N71638 := FALSE; jtcont_N71638 := FALSE; jres_N71638 := NIL;
         jtry_N71638(); jres_N71638 := jr_takeExc();
         IF jres_N71638 # NIL THEN
             jexc_N71638 := jr_excObj(jres_N71638);

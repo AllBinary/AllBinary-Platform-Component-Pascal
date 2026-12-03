@@ -96,7 +96,7 @@ PROCEDURE (VAR this: AssignWaypointsUtilDesc) m_set_2__pOO_rV*(l_unitLayer: Obje
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79378;
 BEGIN
-        jtbrk_N79378 := FALSE; jtcont_N79378 := FALSE;
+        jtbrk_N79378 := FALSE; jtcont_N79378 := FALSE; jres_N79378 := NIL;
         jtry_N79378(); jres_N79378 := jr_takeExc();
         IF jres_N79378 # NIL THEN
             jexc_N79378 := jr_excObj(jres_N79378);

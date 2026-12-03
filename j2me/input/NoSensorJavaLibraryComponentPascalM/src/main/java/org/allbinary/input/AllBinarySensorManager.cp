@@ -69,7 +69,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     AllBinarySensorManager__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68999 := FALSE; jtcont_N68999 := FALSE;
+        jtbrk_N68999 := FALSE; jtcont_N68999 := FALSE; jres_N68999 := NIL;
         jtry_N68999(); jres_N68999 := jr_takeExc();
         IF jres_N68999 # NIL THEN
             jexc_N68999 := jr_excObj(jres_N68999);

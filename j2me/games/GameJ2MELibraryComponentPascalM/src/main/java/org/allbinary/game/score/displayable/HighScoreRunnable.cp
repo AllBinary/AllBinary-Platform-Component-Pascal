@@ -94,7 +94,7 @@ BEGIN
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
         l_highScoresCanvas := this.f_highScoresCanvas;
-        jtbrk_N79977 := FALSE; jtcont_N79977 := FALSE;
+        jtbrk_N79977 := FALSE; jtcont_N79977 := FALSE; jres_N79977 := NIL;
         jtry_N79977(); jres_N79977 := jr_takeExc();
         IF jres_N79977 # NIL THEN
             jexc_N79977 := jr_excObj(jres_N79977);

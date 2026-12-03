@@ -74,7 +74,7 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0_
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68255 := FALSE; jtcont_N68255 := FALSE;
+        jtbrk_N68255 := FALSE; jtcont_N68255 := FALSE; jres_N68255 := NIL;
         jtry_N68255(); jres_N68255 := jr_takeExc();
         IF jres_N68255 # NIL THEN
             jexc_N68255 := jr_excObj(jres_N68255);

@@ -75,7 +75,7 @@ PROCEDURE (VAR this: PaymentViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object):
             jretv := l_paymentNode; jret := TRUE; RETURN;
   END jtry_N73395;
 BEGIN
-        jtbrk_N73395 := FALSE; jtcont_N73395 := FALSE;
+        jtbrk_N73395 := FALSE; jtcont_N73395 := FALSE; jres_N73395 := NIL;
         jtry_N73395(); jres_N73395 := jr_takeExc();
         IF jres_N73395 # NIL THEN
             jexc_N73395 := jr_excObj(jres_N73395);
@@ -120,7 +120,7 @@ PROCEDURE (VAR this: PaymentViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := PaymentView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N74105;
 BEGIN
-        jtbrk_N74105 := FALSE; jtcont_N74105 := FALSE;
+        jtbrk_N74105 := FALSE; jtcont_N74105 := FALSE; jres_N74105 := NIL;
         jtry_N74105(); jres_N74105 := jr_takeExc();
         IF jres_N74105 # NIL THEN
             jexc_N74105 := jr_excObj(jres_N74105);

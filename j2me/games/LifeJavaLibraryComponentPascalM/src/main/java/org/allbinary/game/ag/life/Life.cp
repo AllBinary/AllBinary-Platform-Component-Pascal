@@ -42,7 +42,7 @@ PROCEDURE Life__s_createLife_0__p*(): Object;
 BEGIN
     Life__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N66183 := FALSE; jtcont_N66183 := FALSE;
+        jtbrk_N66183 := FALSE; jtcont_N66183 := FALSE; jres_N66183 := NIL;
         jtry_N66183(); jres_N66183 := jr_takeExc();
         IF jres_N66183 # NIL THEN
             jexc_N66183 := jr_excObj(jres_N66183);

@@ -69,7 +69,7 @@ PROCEDURE LicenseRegistrationUtil__s_process_2__pOT*(l_abeClientInformation: Obj
 BEGIN
     LicenseRegistrationUtil__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68632 := FALSE; jtcont_N68632 := FALSE;
+        jtbrk_N68632 := FALSE; jtcont_N68632 := FALSE; jres_N68632 := NIL;
         jtry_N68632(); jres_N68632 := jr_takeExc();
         IF jres_N68632 # NIL THEN
             jexc_N68632 := jr_excObj(jres_N68632);

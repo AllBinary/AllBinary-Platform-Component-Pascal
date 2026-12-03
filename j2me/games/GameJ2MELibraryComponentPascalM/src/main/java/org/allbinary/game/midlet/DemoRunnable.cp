@@ -73,7 +73,7 @@ PROCEDURE (VAR this: DemoRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77555;
 BEGIN
-        jtbrk_N77555 := FALSE; jtcont_N77555 := FALSE;
+        jtbrk_N77555 := FALSE; jtcont_N77555 := FALSE; jres_N77555 := NIL;
         jtry_N77555(); jres_N77555 := jr_takeExc();
         IF jres_N77555 # NIL THEN
             jexc_N77555 := jr_excObj(jres_N77555);

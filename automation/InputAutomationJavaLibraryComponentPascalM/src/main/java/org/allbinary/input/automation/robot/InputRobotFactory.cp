@@ -78,7 +78,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     InputRobotFactory__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72097 := FALSE; jtcont_N72097 := FALSE;
+        jtbrk_N72097 := FALSE; jtcont_N72097 := FALSE; jres_N72097 := NIL;
         jtry_N72097(); jres_N72097 := jr_takeExc();
         IF jres_N72097 # NIL THEN
             jexc_N72097 := jr_excObj(jres_N72097);

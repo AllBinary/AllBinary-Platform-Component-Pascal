@@ -77,7 +77,7 @@ PROCEDURE (VAR this: BasicHighScoresFactoryDesc) m_fetchHighScoresPreload_3__pOO
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69960;
 BEGIN
-        jtbrk_N69960 := FALSE; jtcont_N69960 := FALSE;
+        jtbrk_N69960 := FALSE; jtcont_N69960 := FALSE; jres_N69960 := NIL;
         jtry_N69960(); jres_N69960 := jr_takeExc();
         IF jres_N69960 # NIL THEN
             jexc_N69960 := jr_excObj(jres_N69960);

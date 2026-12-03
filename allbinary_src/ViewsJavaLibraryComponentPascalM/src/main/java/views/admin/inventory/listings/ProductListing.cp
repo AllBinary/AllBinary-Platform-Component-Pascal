@@ -270,13 +270,13 @@ PROCEDURE (VAR this: ProductListingDesc) m_generateAll_0__p_rT*(): Object, EXTEN
     l_keywordData: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N84951: Object;
-    jexc_N84951: Object;
-    jtbrk_N84951: BOOLEAN;
-    jtcont_N84951: BOOLEAN;
+    jres_N85082: Object;
+    jexc_N85082: Object;
+    jtbrk_N85082: BOOLEAN;
+    jtcont_N85082: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N84951();
+  PROCEDURE jtry_N85082();
   BEGIN
             l_storeFront := jm_getStoreFront_0__h__cSearchRequest(this.f_searchRequest);
             IF jr_exc # NIL THEN RETURN END;
@@ -349,19 +349,19 @@ PROCEDURE (VAR this: ProductListingDesc) m_generateAll_0__p_rT*(): Object, EXTEN
             jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_INVENTORY);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N84951;
+  END jtry_N85082;
 BEGIN
-        jtbrk_N84951 := FALSE; jtcont_N84951 := FALSE;
-        jtry_N84951(); jres_N84951 := jr_takeExc();
-        IF jres_N84951 # NIL THEN
-            jexc_N84951 := jr_excObj(jres_N84951);
+        jtbrk_N85082 := FALSE; jtcont_N85082 := FALSE; jres_N85082 := NIL;
+        jtry_N85082(); jres_N85082 := jr_takeExc();
+        IF jres_N85082 # NIL THEN
+            jexc_N85082 := jr_excObj(jres_N85082);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N84951) THEN
-                l_e := jexc_N84951;
+            IF jisa_Exception(jexc_N85082) THEN
+                l_e := jexc_N85082;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N84951);
+                jr_throw(jres_N85082);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -376,13 +376,13 @@ PROCEDURE (VAR this: ProductListingDesc) m_generateAll_1__pT_rT*(l_storeName: Ob
     l_size: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N86510: Object;
-    jexc_N86510: Object;
-    jtbrk_N86510: BOOLEAN;
-    jtcont_N86510: BOOLEAN;
+    jres_N86641: Object;
+    jexc_N86641: Object;
+    jtbrk_N86641: BOOLEAN;
+    jtcont_N86641: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N86510();
+  PROCEDURE jtry_N86641();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -422,19 +422,19 @@ PROCEDURE (VAR this: ProductListingDesc) m_generateAll_1__pT_rT*(l_storeName: Ob
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("All Static Pages Generated<br/>"));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N86510;
+  END jtry_N86641;
 BEGIN
-        jtbrk_N86510 := FALSE; jtcont_N86510 := FALSE;
-        jtry_N86510(); jres_N86510 := jr_takeExc();
-        IF jres_N86510 # NIL THEN
-            jexc_N86510 := jr_excObj(jres_N86510);
+        jtbrk_N86641 := FALSE; jtcont_N86641 := FALSE; jres_N86641 := NIL;
+        jtry_N86641(); jres_N86641 := jr_takeExc();
+        IF jres_N86641 # NIL THEN
+            jexc_N86641 := jr_excObj(jres_N86641);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N86510) THEN
-                l_e := jexc_N86510;
+            IF jisa_Exception(jexc_N86641) THEN
+                l_e := jexc_N86641;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N86510);
+                jr_throw(jres_N86641);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

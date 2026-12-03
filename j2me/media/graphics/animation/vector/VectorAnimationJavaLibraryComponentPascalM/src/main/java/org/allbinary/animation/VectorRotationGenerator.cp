@@ -115,7 +115,7 @@ PROCEDURE (VAR this: VectorRotationGeneratorDesc) m_getInstanceFrames_4__pIIAI2I
             jretv := l_newPoints; jret := TRUE; RETURN;
   END jtry_N69142;
 BEGIN
-        jtbrk_N69142 := FALSE; jtcont_N69142 := FALSE;
+        jtbrk_N69142 := FALSE; jtcont_N69142 := FALSE; jres_N69142 := NIL;
         jtry_N69142(); jres_N69142 := jr_takeExc();
         IF jres_N69142 # NIL THEN
             jexc_N69142 := jr_excObj(jres_N69142);

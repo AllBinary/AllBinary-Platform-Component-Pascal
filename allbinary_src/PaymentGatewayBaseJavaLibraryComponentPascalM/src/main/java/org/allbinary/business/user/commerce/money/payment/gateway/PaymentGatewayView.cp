@@ -84,7 +84,7 @@ PROCEDURE (VAR this: PaymentGatewayViewDesc) m_toXmlNode_1__pO_rO*(l_document: O
             jretv := l_paymentGatewayNode; jret := TRUE; RETURN;
   END jtry_N72714;
 BEGIN
-        jtbrk_N72714 := FALSE; jtcont_N72714 := FALSE;
+        jtbrk_N72714 := FALSE; jtcont_N72714 := FALSE; jres_N72714 := NIL;
         jtry_N72714(); jres_N72714 := jr_takeExc();
         IF jres_N72714 # NIL THEN
             jexc_N72714 := jr_excObj(jres_N72714);

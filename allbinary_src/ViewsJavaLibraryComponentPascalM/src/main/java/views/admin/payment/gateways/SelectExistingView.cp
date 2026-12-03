@@ -58,7 +58,7 @@ PROCEDURE (VAR this: SelectExistingViewDesc) m_view_0__p_rT*(): Object, EXTENSIB
             jretv := jm_view_0__h__cPaymentGatewaysView(PaymentGatewaysView__new_2__hOO(SelectExistingView__u_getTransformInfoInterface_0__h(this.jself), l_existingGateways)); jret := TRUE; RETURN;
   END jtry_N71312;
 BEGIN
-        jtbrk_N71312 := FALSE; jtcont_N71312 := FALSE;
+        jtbrk_N71312 := FALSE; jtcont_N71312 := FALSE; jres_N71312 := NIL;
         jtry_N71312(); jres_N71312 := jr_takeExc();
         IF jres_N71312 # NIL THEN
             jexc_N71312 := jr_excObj(jres_N71312);

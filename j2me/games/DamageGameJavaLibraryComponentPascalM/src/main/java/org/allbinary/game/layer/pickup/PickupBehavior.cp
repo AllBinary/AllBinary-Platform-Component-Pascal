@@ -79,7 +79,7 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m_doPickup_1__pO_rV*(l_pickupProcessorI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73135;
 BEGIN
-        jtbrk_N73135 := FALSE; jtcont_N73135 := FALSE;
+        jtbrk_N73135 := FALSE; jtcont_N73135 := FALSE; jres_N73135 := NIL;
         jtry_N73135(); jres_N73135 := jr_takeExc();
         IF jres_N73135 # NIL THEN
             jexc_N73135 := jr_excObj(jres_N73135);
@@ -138,7 +138,7 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m_doPickupLayer_1__pO_rV*(l_pickupLayer
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73485;
 BEGIN
-        jtbrk_N73485 := FALSE; jtcont_N73485 := FALSE;
+        jtbrk_N73485 := FALSE; jtcont_N73485 := FALSE; jres_N73485 := NIL;
         jtry_N73485(); jres_N73485 := jr_takeExc();
         IF jres_N73485 # NIL THEN
             jexc_N73485 := jr_excObj(jres_N73485);

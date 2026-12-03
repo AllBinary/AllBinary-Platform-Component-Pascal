@@ -76,7 +76,7 @@ PROCEDURE (VAR this: GlobalsValidationDesc) m_isValid_0__p_rO*(): Object, EXTENS
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N72479;
 BEGIN
-        jtbrk_N72479 := FALSE; jtcont_N72479 := FALSE;
+        jtbrk_N72479 := FALSE; jtcont_N72479 := FALSE; jres_N72479 := NIL;
         jtry_N72479(); jres_N72479 := jr_takeExc();
         IF jres_N72479 # NIL THEN
             jexc_N72479 := jr_excObj(jres_N72479);
@@ -115,7 +115,7 @@ PROCEDURE (VAR this: GlobalsValidationDesc) m_validationInfo_0__p_rT*(): Object,
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N72756;
 BEGIN
-        jtbrk_N72756 := FALSE; jtcont_N72756 := FALSE;
+        jtbrk_N72756 := FALSE; jtcont_N72756 := FALSE; jres_N72756 := NIL;
         jtry_N72756(); jres_N72756 := jr_takeExc();
         IF jres_N72756 # NIL THEN
             jexc_N72756 := jr_excObj(jres_N72756);

@@ -75,7 +75,7 @@ PROCEDURE (VAR this: InsertCssValidationViewDesc) m_isValid_0__p_rO*(): Object, 
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72830;
 BEGIN
-        jtbrk_N72830 := FALSE; jtcont_N72830 := FALSE;
+        jtbrk_N72830 := FALSE; jtcont_N72830 := FALSE; jres_N72830 := NIL;
         jtry_N72830(); jres_N72830 := jr_takeExc();
         IF jres_N72830 # NIL THEN
             jexc_N72830 := jr_excObj(jres_N72830);
@@ -114,7 +114,7 @@ PROCEDURE (VAR this: InsertCssValidationViewDesc) m_validationInfo_0__p_rT*(): O
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73326;
 BEGIN
-        jtbrk_N73326 := FALSE; jtcont_N73326 := FALSE;
+        jtbrk_N73326 := FALSE; jtcont_N73326 := FALSE; jres_N73326 := NIL;
         jtry_N73326(); jres_N73326 := jr_takeExc();
         IF jres_N73326 # NIL THEN
             jexc_N73326 := jr_excObj(jres_N73326);
@@ -160,7 +160,7 @@ PROCEDURE (VAR this: InsertCssValidationViewDesc) m_view_0__p_rT*(): Object, EXT
             jretv := jm_generate_2__hUO__cStoreCustomizerComponentUtil(StoreCustomizerComponentUtil__s_getInstance_0__h(), this.f_abeClientInformation, InsertCssValidationView__u_getTransformInfoInterface_0__h(this.jself)); jret := TRUE; RETURN;
   END jtry_N73670;
 BEGIN
-        jtbrk_N73670 := FALSE; jtcont_N73670 := FALSE;
+        jtbrk_N73670 := FALSE; jtcont_N73670 := FALSE; jres_N73670 := NIL;
         jtry_N73670(); jres_N73670 := jr_takeExc();
         IF jres_N73670 # NIL THEN
             jexc_N73670 := jr_excObj(jres_N73670);

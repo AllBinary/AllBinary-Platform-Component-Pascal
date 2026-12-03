@@ -99,7 +99,7 @@ PROCEDURE (VAR this: StoreUriResolverDesc) m_resolve_2__pTT_rO*(l_href: Object; 
             jretv := StreamSource__new_1__hO(jm_getInputStream_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()), jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h())), l_fileAbPath)); jret := TRUE; RETURN;
   END jtry_N70934;
 BEGIN
-        jtbrk_N70934 := FALSE; jtcont_N70934 := FALSE;
+        jtbrk_N70934 := FALSE; jtcont_N70934 := FALSE; jres_N70934 := NIL;
         jtry_N70934(); jres_N70934 := jr_takeExc();
         IF jres_N70934 # NIL THEN
             jexc_N70934 := jr_excObj(jres_N70934);
@@ -135,7 +135,7 @@ PROCEDURE (VAR this: StoreUriResolverDesc) m_toString_0__p_rT*(): Object, EXTENS
             jretv := jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_XSLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h())), jr_str("{Store Name if Any}/{import url}")); jret := TRUE; RETURN;
   END jtry_N72168;
 BEGIN
-        jtbrk_N72168 := FALSE; jtcont_N72168 := FALSE;
+        jtbrk_N72168 := FALSE; jtcont_N72168 := FALSE; jres_N72168 := NIL;
         jtry_N72168(); jres_N72168 := jr_takeExc();
         IF jres_N72168 # NIL THEN
             jexc_N72168 := jr_excObj(jres_N72168);

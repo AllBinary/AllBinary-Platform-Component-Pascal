@@ -151,7 +151,7 @@ PROCEDURE (VAR this: BasketViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): 
             jretv := l_basketNode; jret := TRUE; RETURN;
   END jtry_N76973;
 BEGIN
-        jtbrk_N76973 := FALSE; jtcont_N76973 := FALSE;
+        jtbrk_N76973 := FALSE; jtcont_N76973 := FALSE; jres_N76973 := NIL;
         jtry_N76973(); jres_N76973 := jr_takeExc();
         IF jres_N76973 # NIL THEN
             jexc_N76973 := jr_excObj(jres_N76973);
@@ -195,7 +195,7 @@ PROCEDURE (VAR this: BasketViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := BasketView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N79066;
 BEGIN
-        jtbrk_N79066 := FALSE; jtcont_N79066 := FALSE;
+        jtbrk_N79066 := FALSE; jtcont_N79066 := FALSE; jres_N79066 := NIL;
         jtry_N79066(); jres_N79066 := jr_takeExc();
         IF jres_N79066 # NIL THEN
             jexc_N79066 := jr_excObj(jres_N79066);

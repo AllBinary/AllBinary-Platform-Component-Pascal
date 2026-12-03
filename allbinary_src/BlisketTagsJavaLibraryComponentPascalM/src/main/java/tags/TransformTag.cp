@@ -82,7 +82,7 @@ PROCEDURE (VAR this: TransformTagDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N69557;
 BEGIN
-        jtbrk_N69557 := FALSE; jtcont_N69557 := FALSE;
+        jtbrk_N69557 := FALSE; jtcont_N69557 := FALSE; jres_N69557 := NIL;
         jtry_N69557(); jres_N69557 := jr_takeExc();
         IF jres_N69557 # NIL THEN
             jexc_N69557 := jr_excObj(jres_N69557);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: TransformTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSI
             jretv := TransformTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N69887;
 BEGIN
-        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE;
+        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE; jres_N69887 := NIL;
         jtry_N69887(); jres_N69887 := jr_takeExc();
         IF jres_N69887 # NIL THEN
             jexc_N69887 := jr_excObj(jres_N69887);

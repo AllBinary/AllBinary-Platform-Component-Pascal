@@ -87,7 +87,7 @@ PROCEDURE (VAR this: SolarisOperatingSystemFactoryDesc) m_getOperatingSystemInst
             jretv := l_operatingSystemInterface; jret := TRUE; RETURN;
   END jtry_N69305;
 BEGIN
-        jtbrk_N69305 := FALSE; jtcont_N69305 := FALSE;
+        jtbrk_N69305 := FALSE; jtcont_N69305 := FALSE; jres_N69305 := NIL;
         jtry_N69305(); jres_N69305 := jr_takeExc();
         IF jres_N69305 # NIL THEN
             jexc_N69305 := jr_excObj(jres_N69305);

@@ -191,7 +191,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_copy_4__pAOIOO_rV*(l_imageArray: J
             l_imageArray.a[l_index] := l_image2;
   END jtry_N83028;
 BEGIN
-        jtbrk_N83028 := FALSE; jtcont_N83028 := FALSE;
+        jtbrk_N83028 := FALSE; jtcont_N83028 := FALSE; jres_N83028 := NIL;
         jtry_N83028(); jres_N83028 := jr_takeExc();
         IF jres_N83028 # NIL THEN
             jexc_N83028 := jr_excObj(jres_N83028);

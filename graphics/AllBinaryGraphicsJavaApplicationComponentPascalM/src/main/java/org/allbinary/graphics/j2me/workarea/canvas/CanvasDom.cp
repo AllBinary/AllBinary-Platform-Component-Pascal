@@ -207,7 +207,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CanvasDom__new_1__pO;
-PROCEDURE CanvasDom__init_1__pO*(this: CanvasDom; l_canvasJPanel: Object);
+PROCEDURE CanvasDom__init_b_1__pO*(this: CanvasDom; l_canvasJPanel: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -223,17 +223,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_angle := jm_getAngle_0__h__cCanvasJPanel(l_canvasJPanel);
         IF jr_exc # NIL THEN RETURN END;
-END CanvasDom__init_1__pO;
-PROCEDURE CanvasDom__new_1__pO*(l_canvasJPanel: Object): Object;
+END CanvasDom__init_b_1__pO;
+PROCEDURE CanvasDom__new_b_1__pO*(l_canvasJPanel: Object): Object;
   VAR this: CanvasDom;
 BEGIN
     CanvasDom__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CanvasDom__init_1__pO(this, l_canvasJPanel);
+    CanvasDom__init_b_1__pO(this, l_canvasJPanel);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CanvasDom__new_1__pO;
+END CanvasDom__new_b_1__pO;
 PROCEDURE (VAR this: CanvasDomDesc) m_getAngle_0__p_rD*(): REAL, EXTENSIBLE;
 BEGIN
         RETURN this.f_angle;

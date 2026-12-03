@@ -50,7 +50,7 @@ PROCEDURE (VAR this: OverlayPaintableDesc) m_update_0__p_rV*(), EXTENSIBLE;
   BEGIN
   END jtry_N68710;
 BEGIN
-        jtbrk_N68710 := FALSE; jtcont_N68710 := FALSE;
+        jtbrk_N68710 := FALSE; jtcont_N68710 := FALSE; jres_N68710 := NIL;
         jtry_N68710(); jres_N68710 := jr_takeExc();
         IF jres_N68710 # NIL THEN
             jexc_N68710 := jr_excObj(jres_N68710);

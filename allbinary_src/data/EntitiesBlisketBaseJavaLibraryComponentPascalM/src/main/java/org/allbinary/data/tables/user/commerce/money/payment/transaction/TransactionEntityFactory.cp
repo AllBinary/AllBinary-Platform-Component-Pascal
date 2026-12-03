@@ -65,7 +65,7 @@ PROCEDURE (VAR this: TransactionEntityFactoryDesc) m_getTransactionEntityInstanc
             jretv := TransactionEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71465;
 BEGIN
-        jtbrk_N71465 := FALSE; jtcont_N71465 := FALSE;
+        jtbrk_N71465 := FALSE; jtcont_N71465 := FALSE; jres_N71465 := NIL;
         jtry_N71465(); jres_N71465 := jr_takeExc();
         IF jres_N71465 # NIL THEN
             jexc_N71465 := jr_excObj(jres_N71465);

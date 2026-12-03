@@ -69,7 +69,7 @@ PROCEDURE (VAR this: DrawStringUtilDesc) m_drawCenterString_6__pOTIIII_rV*(l_gra
 BEGIN
         l_width := (jr_ishr(jm_substringWidth_3__hTII__cFont(jm_getFont_0__h__cGraphics(l_graphics), l_string, l_offset, l_length), 1));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68941 := FALSE; jtcont_N68941 := FALSE;
+        jtbrk_N68941 := FALSE; jtcont_N68941 := FALSE; jres_N68941 := NIL;
         jtry_N68941(); jres_N68941 := jr_takeExc();
         IF jres_N68941 # NIL THEN
             jexc_N68941 := jr_excObj(jres_N68941);

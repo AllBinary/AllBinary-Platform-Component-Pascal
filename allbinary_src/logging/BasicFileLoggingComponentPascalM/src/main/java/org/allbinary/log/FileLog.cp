@@ -92,13 +92,13 @@ PROCEDURE FileLog__s_createLogFile_0__p*(): BOOLEAN;
     l_raFile: Object;
     l_canWrite: BOOLEAN;
     l_e: Object;
-    jres_N70289: Object;
-    jexc_N70289: Object;
-    jtbrk_N70289: BOOLEAN;
-    jtcont_N70289: BOOLEAN;
+    jres_N71032: Object;
+    jexc_N71032: Object;
+    jtbrk_N71032: BOOLEAN;
+    jtcont_N71032: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N70289();
+  PROCEDURE jtry_N71032();
   BEGIN
             jr_setget(FileLog__sget_logFile(), File__new_2__hTT(FileLog__uget_logPath(NIL), FileLog__uget_fileName(NIL)));
             IF jr_exc # NIL THEN RETURN END;
@@ -119,22 +119,22 @@ PROCEDURE FileLog__s_createLogFile_0__p*(): BOOLEAN;
             l_canWrite := jm_canWrite_0__h__cFile(FileLog__sget_logFile());
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_canWrite; jret := TRUE; RETURN;
-  END jtry_N70289;
+  END jtry_N71032;
 BEGIN
     FileLog__clinit();
     IF jr_exc # NIL THEN RETURN FALSE END;
-        jtbrk_N70289 := FALSE; jtcont_N70289 := FALSE;
-        jtry_N70289(); jres_N70289 := jr_takeExc();
-        IF jres_N70289 # NIL THEN
-            jexc_N70289 := jr_excObj(jres_N70289);
+        jtbrk_N71032 := FALSE; jtcont_N71032 := FALSE; jres_N71032 := NIL;
+        jtry_N71032(); jres_N71032 := jr_takeExc();
+        IF jres_N71032 # NIL THEN
+            jexc_N71032 := jr_excObj(jres_N71032);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N70289) THEN
-                l_e := jexc_N70289;
+            IF jisa_Exception(jexc_N71032) THEN
+                l_e := jexc_N71032;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_str("Error Creating Log: "), jr_strO(l_e)));
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N70289);
+                jr_throw(jres_N71032);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -149,13 +149,13 @@ PROCEDURE FileLog__s_createLogFileBackup_0__p*(): BOOLEAN;
     l_tmpOut: Object;
     l_tmpIn: Object;
     l_e: Object;
-    jres_N70831: Object;
-    jexc_N70831: Object;
-    jtbrk_N70831: BOOLEAN;
-    jtcont_N70831: BOOLEAN;
+    jres_N71574: Object;
+    jexc_N71574: Object;
+    jtbrk_N71574: BOOLEAN;
+    jtcont_N71574: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N70831();
+  PROCEDURE jtry_N71574();
   BEGIN
             l_stringMaker := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -196,22 +196,22 @@ PROCEDURE FileLog__s_createLogFileBackup_0__p*(): BOOLEAN;
             jm_delete_0__h__cFile(FileLog__sget_logFile());
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N70831;
+  END jtry_N71574;
 BEGIN
     FileLog__clinit();
     IF jr_exc # NIL THEN RETURN FALSE END;
-        jtbrk_N70831 := FALSE; jtcont_N70831 := FALSE;
-        jtry_N70831(); jres_N70831 := jr_takeExc();
-        IF jres_N70831 # NIL THEN
-            jexc_N70831 := jr_excObj(jres_N70831);
+        jtbrk_N71574 := FALSE; jtcont_N71574 := FALSE; jres_N71574 := NIL;
+        jtry_N71574(); jres_N71574 := jr_takeExc();
+        IF jres_N71574 # NIL THEN
+            jexc_N71574 := jr_excObj(jres_N71574);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N70831) THEN
-                l_e := jexc_N70831;
+            IF jisa_Exception(jexc_N71574) THEN
+                l_e := jexc_N71574;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_str("Error Creating Backup: "), jr_strO(l_e)));
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N70831);
+                jr_throw(jres_N71574);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -232,13 +232,13 @@ PROCEDURE FileLog__s_put_4__pTOTO*(l_specialMessage: Object; l_anyType: Object; 
     l_className: Object;
     l_message: Object;
     l_e: Object;
-    jres_N71936: Object;
-    jexc_N71936: Object;
-    jtbrk_N71936: BOOLEAN;
-    jtcont_N71936: BOOLEAN;
+    jres_N72679: Object;
+    jexc_N72679: Object;
+    jtbrk_N72679: BOOLEAN;
+    jtcont_N72679: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71936();
+  PROCEDURE jtry_N72679();
   BEGIN
             IF (FileLog__sget_firstTime() = TRUE) THEN
                 FileLog__s_createLogFileBackup_0__h();
@@ -284,20 +284,20 @@ PROCEDURE FileLog__s_put_4__pTOTO*(l_specialMessage: Object; l_anyType: Object; 
             jm_flush_0__h__cBufferedWriter(FileLog__sget_fileOut());
             IF jr_exc # NIL THEN RETURN END;
             jretv := String__new_1__hT(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)); jret := TRUE; RETURN;
-  END jtry_N71936;
+  END jtry_N72679;
 BEGIN
     FileLog__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71936 := FALSE; jtcont_N71936 := FALSE;
-        jtry_N71936(); jres_N71936 := jr_takeExc();
-        IF jres_N71936 # NIL THEN
-            jexc_N71936 := jr_excObj(jres_N71936);
+        jtbrk_N72679 := FALSE; jtcont_N72679 := FALSE; jres_N72679 := NIL;
+        jtry_N72679(); jres_N72679 := jr_takeExc();
+        IF jres_N72679 # NIL THEN
+            jexc_N72679 := jr_excObj(jres_N72679);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71936) THEN
-                l_e := jexc_N71936;
+            IF jisa_Exception(jexc_N72679) THEN
+                l_e := jexc_N72679;
             RETURN String__new_1__hT(jr_concat(jr_str("Error: "), jr_strO(l_e)));
             ELSE
-                jr_throw(jres_N71936);
+                jr_throw(jres_N72679);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -317,13 +317,13 @@ PROCEDURE FileLog__s_put_4__pTTTO*(l_specialMessage: Object; l_className: Object
     l_length: LONGINT;
     l_message: Object;
     l_e: Object;
-    jres_N73111: Object;
-    jexc_N73111: Object;
-    jtbrk_N73111: BOOLEAN;
-    jtcont_N73111: BOOLEAN;
+    jres_N73854: Object;
+    jexc_N73854: Object;
+    jtbrk_N73854: BOOLEAN;
+    jtcont_N73854: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N73111();
+  PROCEDURE jtry_N73854();
   BEGIN
             IF (FileLog__sget_firstTime() = TRUE) THEN
                 FileLog__s_createLogFileBackup_0__h();
@@ -362,20 +362,20 @@ PROCEDURE FileLog__s_put_4__pTTTO*(l_specialMessage: Object; l_className: Object
             jm_flush_0__h__cBufferedWriter(FileLog__sget_fileOut());
             IF jr_exc # NIL THEN RETURN END;
             jretv := String__new_1__hT(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)); jret := TRUE; RETURN;
-  END jtry_N73111;
+  END jtry_N73854;
 BEGIN
     FileLog__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N73111 := FALSE; jtcont_N73111 := FALSE;
-        jtry_N73111(); jres_N73111 := jr_takeExc();
-        IF jres_N73111 # NIL THEN
-            jexc_N73111 := jr_excObj(jres_N73111);
+        jtbrk_N73854 := FALSE; jtcont_N73854 := FALSE; jres_N73854 := NIL;
+        jtry_N73854(); jres_N73854 := jr_takeExc();
+        IF jres_N73854 # NIL THEN
+            jexc_N73854 := jr_excObj(jres_N73854);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N73111) THEN
-                l_e := jexc_N73111;
+            IF jisa_Exception(jexc_N73854) THEN
+                l_e := jexc_N73854;
             RETURN String__new_1__hT(jr_concat(jr_str("Error: "), jr_strO(l_e)));
             ELSE
-                jr_throw(jres_N73111);
+                jr_throw(jres_N73854);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

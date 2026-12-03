@@ -88,7 +88,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreCategoryProperties__new_2__pOO;
-PROCEDURE RootStoreCategoryProperties__init_2__pOO*(this: RootStoreCategoryProperties; l_transformInfoInterface: Object; l_node: Object);
+PROCEDURE RootStoreCategoryProperties__init_b_2__pOO*(this: RootStoreCategoryProperties; l_transformInfoInterface: Object; l_node: Object);
   VAR
     l_categoryPath: Object;
 BEGIN
@@ -113,18 +113,18 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         RootStoreCategoryProperties__u_log_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreCategoryProperties__init_2__pOO;
-PROCEDURE RootStoreCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
+END RootStoreCategoryProperties__init_b_2__pOO;
+PROCEDURE RootStoreCategoryProperties__new_b_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
   VAR this: RootStoreCategoryProperties;
 BEGIN
     RootStoreCategoryProperties__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_node);
+    RootStoreCategoryProperties__init_b_2__pOO(this, l_transformInfoInterface, l_node);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreCategoryProperties__new_2__pOO;
-PROCEDURE RootStoreCategoryProperties__init_2__pOO*(this: RootStoreCategoryProperties; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
+END RootStoreCategoryProperties__new_b_2__pOO;
+PROCEDURE RootStoreCategoryProperties__init_c_2__pOO*(this: RootStoreCategoryProperties; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
   VAR
     l_categoryPath: Object;
 BEGIN
@@ -149,17 +149,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         RootStoreCategoryProperties__u_log_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreCategoryProperties__init_2__pOO;
-PROCEDURE RootStoreCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
+END RootStoreCategoryProperties__init_c_2__pOO;
+PROCEDURE RootStoreCategoryProperties__new_c_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreCategoryProperties;
 BEGIN
     RootStoreCategoryProperties__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+    RootStoreCategoryProperties__init_c_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreCategoryProperties__new_2__pOO;
+END RootStoreCategoryProperties__new_c_2__pOO;
 PROCEDURE (VAR this: RootStoreCategoryPropertiesDesc) m_initPath_0__p_rV*(), EXTENSIBLE;
   VAR
     l_transformInfoHttpStoreInterface: Object;

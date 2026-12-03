@@ -77,7 +77,7 @@ PROCEDURE (VAR this: InventoryTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSI
             jretv := InventoryTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N70593;
 BEGIN
-        jtbrk_N70593 := FALSE; jtcont_N70593 := FALSE;
+        jtbrk_N70593 := FALSE; jtcont_N70593 := FALSE; jres_N70593 := NIL;
         jtry_N70593(); jres_N70593 := jr_takeExc();
         IF jres_N70593 # NIL THEN
             jexc_N70593 := jr_excObj(jres_N70593);

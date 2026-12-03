@@ -137,7 +137,7 @@ PROCEDURE (VAR this: AbstractInputAutomationWorkerDesc) m_run_0__p_rV*(), EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71687;
 BEGIN
-        jtbrk_N71687 := FALSE; jtcont_N71687 := FALSE;
+        jtbrk_N71687 := FALSE; jtcont_N71687 := FALSE; jres_N71687 := NIL;
         jtry_N71687(); jres_N71687 := jr_takeExc();
         IF jres_N71687 # NIL THEN
             jexc_N71687 := jr_excObj(jres_N71687);

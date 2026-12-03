@@ -97,7 +97,7 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m_keyPressedByDevice_2__pII_r
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N85333;
 BEGIN
-        jtbrk_N85333 := FALSE; jtcont_N85333 := FALSE;
+        jtbrk_N85333 := FALSE; jtcont_N85333 := FALSE; jres_N85333 := NIL;
         jtry_N85333(); jres_N85333 := jr_takeExc();
         IF jres_N85333 # NIL THEN
             jexc_N85333 := jr_excObj(jres_N85333);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m_removeGameKeyEvent_4__pOIIZ
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N86222;
 BEGIN
-        jtbrk_N86222 := FALSE; jtcont_N86222 := FALSE;
+        jtbrk_N86222 := FALSE; jtcont_N86222 := FALSE; jres_N86222 := NIL;
         jtry_N86222(); jres_N86222 := jr_takeExc();
         IF jres_N86222 # NIL THEN
             jexc_N86222 := jr_excObj(jres_N86222);

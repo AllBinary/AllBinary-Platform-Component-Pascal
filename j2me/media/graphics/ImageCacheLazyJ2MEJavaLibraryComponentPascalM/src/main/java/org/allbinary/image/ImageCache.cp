@@ -122,7 +122,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             this.f_endProcessor := NotHTMLEndProcessor__new_1__hO(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N94727 := FALSE; jtcont_N94727 := FALSE;
+            jtbrk_N94727 := FALSE; jtcont_N94727 := FALSE; jres_N94727 := NIL;
             jtry_N94727(); jres_N94727 := jr_takeExc();
             IF jres_N94727 # NIL THEN
                 jexc_N94727 := jr_excObj(jres_N94727);
@@ -439,7 +439,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         IF (l_image = NullImage__sget_NULL_IMAGE()) THEN
             l_inputStream := NIL;
-            jtbrk_N99310 := FALSE; jtcont_N99310 := FALSE;
+            jtbrk_N99310 := FALSE; jtcont_N99310 := FALSE; jres_N99310 := NIL;
             jtry_N99310(); jres_N99310 := jr_takeExc();
             IF jres_N99310 # NIL THEN
                 jexc_N99310 := jr_excObj(jres_N99310);

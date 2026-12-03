@@ -60,7 +60,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CssStyleValidation__new_1__pO;
-PROCEDURE CssStyleValidation__init_1__pO*(this: CssStyleValidation; l_hashMap: Object);
+PROCEDURE CssStyleValidation__init_b_1__pO*(this: CssStyleValidation; l_hashMap: Object);
 BEGIN
     Validation__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -68,17 +68,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_cssStyleElementVector := StylesValidationFactory__s_getInstance_1__hO(l_hashMap);
         IF jr_exc # NIL THEN RETURN END;
-END CssStyleValidation__init_1__pO;
-PROCEDURE CssStyleValidation__new_1__pO*(l_hashMap: Object): Object;
+END CssStyleValidation__init_b_1__pO;
+PROCEDURE CssStyleValidation__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: CssStyleValidation;
 BEGIN
     CssStyleValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CssStyleValidation__init_1__pO(this, l_hashMap);
+    CssStyleValidation__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CssStyleValidation__new_1__pO;
+END CssStyleValidation__new_b_1__pO;
 PROCEDURE (VAR this: CssStyleValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_isValid: Object;
@@ -122,7 +122,7 @@ PROCEDURE (VAR this: CssStyleValidationDesc) m_isValid_0__p_rO*(): Object, EXTEN
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72576;
 BEGIN
-        jtbrk_N72576 := FALSE; jtcont_N72576 := FALSE;
+        jtbrk_N72576 := FALSE; jtcont_N72576 := FALSE; jres_N72576 := NIL;
         jtry_N72576(); jres_N72576 := jr_takeExc();
         IF jres_N72576 # NIL THEN
             jexc_N72576 := jr_excObj(jres_N72576);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: CssStyleValidationDesc) m_validationInfo_0__p_rT*(): Object
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73359;
 BEGIN
-        jtbrk_N73359 := FALSE; jtcont_N73359 := FALSE;
+        jtbrk_N73359 := FALSE; jtcont_N73359 := FALSE; jres_N73359 := NIL;
         jtry_N73359(); jres_N73359 := jr_takeExc();
         IF jres_N73359 # NIL THEN
             jexc_N73359 := jr_excObj(jres_N73359);

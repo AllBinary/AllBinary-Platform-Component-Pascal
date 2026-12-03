@@ -52,7 +52,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     TouchScreenFactory__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67848 := FALSE; jtcont_N67848 := FALSE;
+        jtbrk_N67848 := FALSE; jtcont_N67848 := FALSE; jres_N67848 := NIL;
         jtry_N67848(); jres_N67848 := jr_takeExc();
         IF jres_N67848 # NIL THEN
             jexc_N67848 := jr_excObj(jres_N67848);

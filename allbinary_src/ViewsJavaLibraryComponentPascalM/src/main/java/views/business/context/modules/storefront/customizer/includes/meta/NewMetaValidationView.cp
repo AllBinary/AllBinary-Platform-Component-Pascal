@@ -61,7 +61,7 @@ PROCEDURE (VAR this: NewMetaValidationViewDesc) m_isValid_0__p_rO*(): Object, EX
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N72319;
 BEGIN
-        jtbrk_N72319 := FALSE; jtcont_N72319 := FALSE;
+        jtbrk_N72319 := FALSE; jtcont_N72319 := FALSE; jres_N72319 := NIL;
         jtry_N72319(); jres_N72319 := jr_takeExc();
         IF jres_N72319 # NIL THEN
             jexc_N72319 := jr_excObj(jres_N72319);
@@ -100,7 +100,7 @@ PROCEDURE (VAR this: NewMetaValidationViewDesc) m_validationInfo_0__p_rT*(): Obj
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N72629;
 BEGIN
-        jtbrk_N72629 := FALSE; jtcont_N72629 := FALSE;
+        jtbrk_N72629 := FALSE; jtcont_N72629 := FALSE; jres_N72629 := NIL;
         jtry_N72629(); jres_N72629 := jr_takeExc();
         IF jres_N72629 # NIL THEN
             jexc_N72629 := jr_excObj(jres_N72629);

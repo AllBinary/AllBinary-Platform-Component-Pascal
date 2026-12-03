@@ -98,7 +98,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_changePassword_0__p_rZ*(): BOOLEAN
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N74192;
 BEGIN
-        jtbrk_N74192 := FALSE; jtcont_N74192 := FALSE;
+        jtbrk_N74192 := FALSE; jtcont_N74192 := FALSE; jres_N74192 := NIL;
         jtry_N74192(); jres_N74192 := jr_takeExc();
         IF jres_N74192 # NIL THEN
             jexc_N74192 := jr_excObj(jres_N74192);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_newPassword_0__p_rZ*(): BOOLEAN, E
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N74698;
 BEGIN
-        jtbrk_N74698 := FALSE; jtcont_N74698 := FALSE;
+        jtbrk_N74698 := FALSE; jtcont_N74698 := FALSE; jres_N74698 := NIL;
         jtry_N74698(); jres_N74698 := jr_takeExc();
         IF jres_N74698 # NIL THEN
             jexc_N74698 := jr_excObj(jres_N74698);
@@ -202,7 +202,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_invalidateSession_0__p_rI*(): INTE
             jretv := jm_intValue_0__h__cInteger(l_resultInteger); jret := TRUE; RETURN;
   END jtry_N75204;
 BEGIN
-        jtbrk_N75204 := FALSE; jtcont_N75204 := FALSE;
+        jtbrk_N75204 := FALSE; jtcont_N75204 := FALSE; jres_N75204 := NIL;
         jtry_N75204(); jres_N75204 := jr_takeExc();
         IF jres_N75204 # NIL THEN
             jexc_N75204 := jr_excObj(jres_N75204);
@@ -254,7 +254,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_isSessionOld_0__p_rZ*(): BOOLEAN, 
             jretv := jm_booleanValue_0__h__cBoolean(l_resultBoolean); jret := TRUE; RETURN;
   END jtry_N75722;
 BEGIN
-        jtbrk_N75722 := FALSE; jtcont_N75722 := FALSE;
+        jtbrk_N75722 := FALSE; jtcont_N75722 := FALSE; jres_N75722 := NIL;
         jtry_N75722(); jres_N75722 := jr_takeExc();
         IF jres_N75722 # NIL THEN
             jexc_N75722 := jr_excObj(jres_N75722);
@@ -312,7 +312,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_isRoleValid_0__p_rZ*(): BOOLEAN, E
             jretv := jm_booleanValue_0__h__cBoolean(l_resultBoolean); jret := TRUE; RETURN;
   END jtry_N76228;
 BEGIN
-        jtbrk_N76228 := FALSE; jtcont_N76228 := FALSE;
+        jtbrk_N76228 := FALSE; jtcont_N76228 := FALSE; jres_N76228 := NIL;
         jtry_N76228(); jres_N76228 := jr_takeExc();
         IF jres_N76228 # NIL THEN
             jexc_N76228 := jr_excObj(jres_N76228);
@@ -365,7 +365,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_validRole_0__p_rT*(): Object, EXTE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N76912;
 BEGIN
-        jtbrk_N76912 := FALSE; jtcont_N76912 := FALSE;
+        jtbrk_N76912 := FALSE; jtcont_N76912 := FALSE; jres_N76912 := NIL;
         jtry_N76912(); jres_N76912 := jr_takeExc();
         IF jres_N76912 # NIL THEN
             jexc_N76912 := jr_excObj(jres_N76912);
@@ -420,7 +420,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_invalidRole_0__p_rT*(): Object, EX
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N77449;
 BEGIN
-        jtbrk_N77449 := FALSE; jtcont_N77449 := FALSE;
+        jtbrk_N77449 := FALSE; jtcont_N77449 := FALSE; jres_N77449 := NIL;
         jtry_N77449(); jres_N77449 := jr_takeExc();
         IF jres_N77449 # NIL THEN
             jexc_N77449 := jr_excObj(jres_N77449);
@@ -480,7 +480,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_isAuthenticationSessionValid_0__p_
             jretv := jm_booleanValue_0__h__cBoolean(l_resultBoolean); jret := TRUE; RETURN;
   END jtry_N77986;
 BEGIN
-        jtbrk_N77986 := FALSE; jtcont_N77986 := FALSE;
+        jtbrk_N77986 := FALSE; jtcont_N77986 := FALSE; jres_N77986 := NIL;
         jtry_N77986(); jres_N77986 := jr_takeExc();
         IF jres_N77986 # NIL THEN
             jexc_N77986 := jr_excObj(jres_N77986);
@@ -538,7 +538,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_processIfNewLogin_0__p_rZ*(): BOOL
             jretv := jm_booleanValue_0__h__cBoolean(l_resultBoolean); jret := TRUE; RETURN;
   END jtry_N78610;
 BEGIN
-        jtbrk_N78610 := FALSE; jtcont_N78610 := FALSE;
+        jtbrk_N78610 := FALSE; jtcont_N78610 := FALSE; jres_N78610 := NIL;
         jtry_N78610(); jres_N78610 := jr_takeExc();
         IF jres_N78610 # NIL THEN
             jexc_N78610 := jr_excObj(jres_N78610);
@@ -590,7 +590,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_processInvalidation_0__p_rZ*(): BO
             jretv := jm_booleanValue_0__h__cBoolean(l_resultBoolean); jret := TRUE; RETURN;
   END jtry_N79264;
 BEGIN
-        jtbrk_N79264 := FALSE; jtcont_N79264 := FALSE;
+        jtbrk_N79264 := FALSE; jtcont_N79264 := FALSE; jres_N79264 := NIL;
         jtry_N79264(); jres_N79264 := jr_takeExc();
         IF jres_N79264 # NIL THEN
             jexc_N79264 := jr_excObj(jres_N79264);
@@ -800,7 +800,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EX
             jretv := AuthenticationTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N79770;
 BEGIN
-        jtbrk_N79770 := FALSE; jtcont_N79770 := FALSE;
+        jtbrk_N79770 := FALSE; jtcont_N79770 := FALSE; jres_N79770 := NIL;
         jtry_N79770(); jres_N79770 := jr_takeExc();
         IF jres_N79770 # NIL THEN
             jexc_N79770 := jr_excObj(jres_N79770);

@@ -110,30 +110,30 @@ END m_getAllOrNone_1__pO_rO;
 PROCEDURE (VAR this: FileLockUtilDesc) m_getLock_1__pO_rO*(l_file: Object): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N72351: Object;
-    jexc_N72351: Object;
-    jtbrk_N72351: BOOLEAN;
-    jtcont_N72351: BOOLEAN;
+    jres_N72502: Object;
+    jexc_N72502: Object;
+    jtbrk_N72502: BOOLEAN;
+    jtcont_N72502: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72351();
+  PROCEDURE jtry_N72502();
   BEGIN
             jretv := FileLockUtil__u_getLock_1__hO(this.jself, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, TRUE)); jret := TRUE; RETURN;
-  END jtry_N72351;
+  END jtry_N72502;
 BEGIN
-        jtbrk_N72351 := FALSE; jtcont_N72351 := FALSE;
-        jtry_N72351(); jres_N72351 := jr_takeExc();
-        IF jres_N72351 # NIL THEN
-            jexc_N72351 := jr_excObj(jres_N72351);
+        jtbrk_N72502 := FALSE; jtcont_N72502 := FALSE; jres_N72502 := NIL;
+        jtry_N72502(); jres_N72502 := jr_takeExc();
+        IF jres_N72502 # NIL THEN
+            jexc_N72502 := jr_excObj(jres_N72502);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72351) THEN
-                l_e := jexc_N72351;
+            IF jisa_Exception(jexc_N72502) THEN
+                l_e := jexc_N72502;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Exception returns null"), this.jself, jr_str("getLock"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jretv := NIL;
             RETURN jretv;
             ELSE
-                jr_throw(jres_N72351);
+                jr_throw(jres_N72502);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -145,26 +145,26 @@ PROCEDURE (VAR this: FileLockUtilDesc) m_getLock_1__pO_rO*(l_fileOutputStream: O
   VAR
     l_fileLock: Object;
     l_e: Object;
-    jres_N72558: Object;
-    jexc_N72558: Object;
-    jtbrk_N72558: BOOLEAN;
-    jtcont_N72558: BOOLEAN;
+    jres_N72709: Object;
+    jexc_N72709: Object;
+    jtbrk_N72709: BOOLEAN;
+    jtcont_N72709: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72558();
+  PROCEDURE jtry_N72709();
   BEGIN
             l_fileLock := FileLockUtil__u_getLock_1__hO(this.jself, jm_getChannel_0__h__cAbFileOutputStream(l_fileOutputStream));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_fileLock; jret := TRUE; RETURN;
-  END jtry_N72558;
+  END jtry_N72709;
 BEGIN
-        jtbrk_N72558 := FALSE; jtcont_N72558 := FALSE;
-        jtry_N72558(); jres_N72558 := jr_takeExc();
-        IF jres_N72558 # NIL THEN
-            jexc_N72558 := jr_excObj(jres_N72558);
+        jtbrk_N72709 := FALSE; jtcont_N72709 := FALSE; jres_N72709 := NIL;
+        jtry_N72709(); jres_N72709 := jr_takeExc();
+        IF jres_N72709 # NIL THEN
+            jexc_N72709 := jr_excObj(jres_N72709);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72558) THEN
-                l_e := jexc_N72558;
+            IF jisa_Exception(jexc_N72709) THEN
+                l_e := jexc_N72709;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Exception returns null"), this.jself, jr_str("getLock"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jretv := NIL;
@@ -178,7 +178,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_fileOutputStream);
             IF jr_exc # NIL THEN RETURN NIL END;
-                jr_throw(jres_N72558);
+                jr_throw(jres_N72709);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -194,26 +194,26 @@ PROCEDURE (VAR this: FileLockUtilDesc) m_getLock_1__pO_rO*(l_fileChannel: Object
   VAR
     l_fileLock: Object;
     l_e: Object;
-    jres_N72865: Object;
-    jexc_N72865: Object;
-    jtbrk_N72865: BOOLEAN;
-    jtcont_N72865: BOOLEAN;
+    jres_N73016: Object;
+    jexc_N73016: Object;
+    jtbrk_N73016: BOOLEAN;
+    jtcont_N73016: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72865();
+  PROCEDURE jtry_N73016();
   BEGIN
             l_fileLock := jm_tryLock_0__h__cFileChannel(l_fileChannel);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_fileLock; jret := TRUE; RETURN;
-  END jtry_N72865;
+  END jtry_N73016;
 BEGIN
-        jtbrk_N72865 := FALSE; jtcont_N72865 := FALSE;
-        jtry_N72865(); jres_N72865 := jr_takeExc();
-        IF jres_N72865 # NIL THEN
-            jexc_N72865 := jr_excObj(jres_N72865);
+        jtbrk_N73016 := FALSE; jtcont_N73016 := FALSE; jres_N73016 := NIL;
+        jtry_N73016(); jres_N73016 := jr_takeExc();
+        IF jres_N73016 # NIL THEN
+            jexc_N73016 := jr_excObj(jres_N73016);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72865) THEN
-                l_e := jexc_N72865;
+            IF jisa_Exception(jexc_N73016) THEN
+                l_e := jexc_N73016;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Exception returns null"), this.jself, jr_str("getLock"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jretv := NIL;
@@ -227,7 +227,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_close_0__h__cFileChannel(l_fileChannel);
             IF jr_exc # NIL THEN RETURN NIL END;
-                jr_throw(jres_N72865);
+                jr_throw(jres_N73016);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

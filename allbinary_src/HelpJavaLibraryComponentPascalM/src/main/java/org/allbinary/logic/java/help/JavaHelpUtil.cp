@@ -67,33 +67,33 @@ PROCEDURE (VAR this: JavaHelpUtilDesc) m_getHelpSet_1__pT_rO*(l_filePath: Object
     l_helpSetURI: Object;
     l_helpSetURL: Object;
     l_e: Object;
-    jres_N70764: Object;
-    jexc_N70764: Object;
-    jtbrk_N70764: BOOLEAN;
-    jtcont_N70764: BOOLEAN;
+    jres_N70918: Object;
+    jexc_N70918: Object;
+    jtbrk_N70918: BOOLEAN;
+    jtcont_N70918: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70764();
+  PROCEDURE jtry_N70918();
   BEGIN
             l_helpSetURI := jm_toURI_0__h__cFile(File__new_1__hT(l_filePath));
             IF jr_exc # NIL THEN RETURN END;
             l_helpSetURL := jm_toURL_0__h__cURI(l_helpSetURI);
             IF jr_exc # NIL THEN RETURN END;
             jretv := JavaHelpUtil__u_getHelpSet_1__hO(this.jself, l_helpSetURL); jret := TRUE; RETURN;
-  END jtry_N70764;
+  END jtry_N70918;
 BEGIN
-        jtbrk_N70764 := FALSE; jtcont_N70764 := FALSE;
-        jtry_N70764(); jres_N70764 := jr_takeExc();
-        IF jres_N70764 # NIL THEN
-            jexc_N70764 := jr_excObj(jres_N70764);
+        jtbrk_N70918 := FALSE; jtcont_N70918 := FALSE; jres_N70918 := NIL;
+        jtry_N70918(); jres_N70918 := jr_takeExc();
+        IF jres_N70918 # NIL THEN
+            jexc_N70918 := jr_excObj(jres_N70918);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70764) THEN
-                l_e := jexc_N70764;
+            IF jisa_Exception(jexc_N70918) THEN
+                l_e := jexc_N70918;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), JavaHelpUtil__u_getInstance_0__h(this.jself), jr_str("set"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N70764);
+                jr_throw(jres_N70918);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -104,29 +104,29 @@ END m_getHelpSet_1__pT_rO;
 PROCEDURE (VAR this: JavaHelpUtilDesc) m_getHelpSet_1__pO_rO*(l_url: Object): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N71055: Object;
-    jexc_N71055: Object;
-    jtbrk_N71055: BOOLEAN;
-    jtcont_N71055: BOOLEAN;
+    jres_N71209: Object;
+    jexc_N71209: Object;
+    jtbrk_N71209: BOOLEAN;
+    jtcont_N71209: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71055();
+  PROCEDURE jtry_N71209();
   BEGIN
             jretv := HelpSet__new_2__hNO(NIL, l_url); jret := TRUE; RETURN;
-  END jtry_N71055;
+  END jtry_N71209;
 BEGIN
-        jtbrk_N71055 := FALSE; jtcont_N71055 := FALSE;
-        jtry_N71055(); jres_N71055 := jr_takeExc();
-        IF jres_N71055 # NIL THEN
-            jexc_N71055 := jr_excObj(jres_N71055);
+        jtbrk_N71209 := FALSE; jtcont_N71209 := FALSE; jres_N71209 := NIL;
+        jtry_N71209(); jres_N71209 := jr_takeExc();
+        IF jres_N71209 # NIL THEN
+            jexc_N71209 := jr_excObj(jres_N71209);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71055) THEN
-                l_e := jexc_N71055;
+            IF jisa_Exception(jexc_N71209) THEN
+                l_e := jexc_N71209;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), JavaHelpUtil__u_getInstance_0__h(this.jself), jr_str("set"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N71055);
+                jr_throw(jres_N71209);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -138,11 +138,11 @@ PROCEDURE (VAR this: JavaHelpUtilDesc) m_show_1__pO_rV*(l_helpSet: Object), EXTE
   VAR
     l_helpBroker: Object;
     l_e: Object;
-    jres_N71249: Object;
-    jexc_N71249: Object;
-    jtbrk_N71249: BOOLEAN;
-    jtcont_N71249: BOOLEAN;
-  PROCEDURE jtry_N71249();
+    jres_N71403: Object;
+    jexc_N71403: Object;
+    jtbrk_N71403: BOOLEAN;
+    jtcont_N71403: BOOLEAN;
+  PROCEDURE jtry_N71403();
   BEGIN
             l_helpBroker := jm_createHelpBroker_0__h__cHelpSet(l_helpSet);
             IF jr_exc # NIL THEN RETURN END;
@@ -154,19 +154,19 @@ PROCEDURE (VAR this: JavaHelpUtilDesc) m_show_1__pO_rV*(l_helpSet: Object), EXTE
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("CSH Action"), JavaHelpUtil__u_getInstance_0__h(this.jself), jr_str("show"));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71249;
+  END jtry_N71403;
 BEGIN
-        jtbrk_N71249 := FALSE; jtcont_N71249 := FALSE;
-        jtry_N71249(); jres_N71249 := jr_takeExc();
-        IF jres_N71249 # NIL THEN
-            jexc_N71249 := jr_excObj(jres_N71249);
+        jtbrk_N71403 := FALSE; jtcont_N71403 := FALSE; jres_N71403 := NIL;
+        jtry_N71403(); jres_N71403 := jr_takeExc();
+        IF jres_N71403 # NIL THEN
+            jexc_N71403 := jr_excObj(jres_N71403);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71249) THEN
-                l_e := jexc_N71249;
+            IF jisa_Exception(jexc_N71403) THEN
+                l_e := jexc_N71403;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), JavaHelpUtil__u_getInstance_0__h(this.jself), jr_str("show"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71249);
+                jr_throw(jres_N71403);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -176,29 +176,29 @@ PROCEDURE JavaHelpUtil__s_main_1__pAT*(l_args: JObjArray);
   VAR
     l_javaHelpUtil: Object;
     l_e: Object;
-    jres_N71611: Object;
-    jexc_N71611: Object;
-    jtbrk_N71611: BOOLEAN;
-    jtcont_N71611: BOOLEAN;
-  PROCEDURE jtry_N71611();
+    jres_N71765: Object;
+    jexc_N71765: Object;
+    jtbrk_N71765: BOOLEAN;
+    jtcont_N71765: BOOLEAN;
+  PROCEDURE jtry_N71765();
   BEGIN
             l_javaHelpUtil := JavaHelpUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_show_1__hO__cJavaHelpUtil(l_javaHelpUtil, jm_getHelpSet_1__hT__cJavaHelpUtil(l_javaHelpUtil, jr_str("G:/mnt/bc/mydev/working/automation/InputAutomationJavaApplication/AllBinaryInputAutomationHelp/AllBinaryInputAutomation.hs")));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71611;
+  END jtry_N71765;
 BEGIN
     JavaHelpUtil__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71611 := FALSE; jtcont_N71611 := FALSE;
-        jtry_N71611(); jres_N71611 := jr_takeExc();
-        IF jres_N71611 # NIL THEN
-            jexc_N71611 := jr_excObj(jres_N71611);
+        jtbrk_N71765 := FALSE; jtcont_N71765 := FALSE; jres_N71765 := NIL;
+        jtry_N71765(); jres_N71765 := jr_takeExc();
+        IF jres_N71765 # NIL THEN
+            jexc_N71765 := jr_excObj(jres_N71765);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71611) THEN
-                l_e := jexc_N71611;
+            IF jisa_Exception(jexc_N71765) THEN
+                l_e := jexc_N71765;
             ELSE
-                jr_throw(jres_N71611);
+                jr_throw(jres_N71765);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

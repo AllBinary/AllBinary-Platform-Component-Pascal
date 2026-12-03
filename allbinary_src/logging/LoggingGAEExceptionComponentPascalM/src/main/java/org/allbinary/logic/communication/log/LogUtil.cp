@@ -100,7 +100,7 @@ PROCEDURE (VAR this: LogUtilDesc) m_putL_1__pO_rV*(l_log: Object), EXTENSIBLE;
 BEGIN
         l_exception := jm_getThrowable_0__h__cLog(l_log);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69915 := FALSE; jtcont_N69915 := FALSE;
+        jtbrk_N69915 := FALSE; jtcont_N69915 := FALSE; jres_N69915 := NIL;
         jtry_N69915(); jres_N69915 := jr_takeExc();
         IF jres_N69915 # NIL THEN
             jexc_N69915 := jr_excObj(jres_N69915);
@@ -147,7 +147,7 @@ PROCEDURE (VAR this: LogUtilDesc) m_put_4__pTOTO_rV*(l_specialMessage: Object; l
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70462;
 BEGIN
-        jtbrk_N70462 := FALSE; jtcont_N70462 := FALSE;
+        jtbrk_N70462 := FALSE; jtcont_N70462 := FALSE; jres_N70462 := NIL;
         jtry_N70462(); jres_N70462 := jr_takeExc();
         IF jres_N70462 # NIL THEN
             jexc_N70462 := jr_excObj(jres_N70462);

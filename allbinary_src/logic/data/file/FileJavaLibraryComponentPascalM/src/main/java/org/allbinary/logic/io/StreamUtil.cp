@@ -89,7 +89,7 @@ PROCEDURE (VAR this: StreamUtilDesc) m_getByteArray_3__pOOAB_rAB*(l_inputStream:
   END jtry_N69357;
 BEGIN
         l_outputStream := l_outputStream2;
-        jtbrk_N69357 := FALSE; jtcont_N69357 := FALSE;
+        jtbrk_N69357 := FALSE; jtcont_N69357 := FALSE; jres_N69357 := NIL;
         jtry_N69357(); jres_N69357 := jr_takeExc();
         IF jres_N69357 # NIL THEN
             jexc_N69357 := jr_excObj(jres_N69357);
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: StreamUtilDesc) m_close_1__pO_rZ*(l_closeable: Object): BOO
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N69628;
 BEGIN
-        jtbrk_N69628 := FALSE; jtcont_N69628 := FALSE;
+        jtbrk_N69628 := FALSE; jtcont_N69628 := FALSE; jres_N69628 := NIL;
         jtry_N69628(); jres_N69628 := jr_takeExc();
         IF jres_N69628 # NIL THEN
             jexc_N69628 := jr_excObj(jres_N69628);

@@ -64,7 +64,7 @@ PROCEDURE (VAR this: PermissionItemsEntityDesc) m_insert_1__pO_rV*(l_values: Obj
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72674;
 BEGIN
-        jtbrk_N72674 := FALSE; jtcont_N72674 := FALSE;
+        jtbrk_N72674 := FALSE; jtcont_N72674 := FALSE; jres_N72674 := NIL;
         jtry_N72674(); jres_N72674 := jr_takeExc();
         IF jres_N72674 # NIL THEN
             jexc_N72674 := jr_excObj(jres_N72674);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: PermissionItemsEntityDesc) m_delete_1__pT_rV*(l_value: Obje
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73031;
 BEGIN
-        jtbrk_N73031 := FALSE; jtcont_N73031 := FALSE;
+        jtbrk_N73031 := FALSE; jtcont_N73031 := FALSE; jres_N73031 := NIL;
         jtry_N73031(); jres_N73031 := jr_takeExc();
         IF jres_N73031 # NIL THEN
             jexc_N73031 := jr_excObj(jres_N73031);

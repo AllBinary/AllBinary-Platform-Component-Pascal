@@ -87,7 +87,7 @@ PROCEDURE (VAR this: CategoryModifierTreeDesc) m_insert_2__pOO_rV*(l_parentCateg
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70126;
 BEGIN
-        jtbrk_N70126 := FALSE; jtcont_N70126 := FALSE;
+        jtbrk_N70126 := FALSE; jtcont_N70126 := FALSE; jres_N70126 := NIL;
         jtry_N70126(); jres_N70126 := jr_takeExc();
         IF jres_N70126 # NIL THEN
             jexc_N70126 := jr_excObj(jres_N70126);
@@ -136,7 +136,7 @@ PROCEDURE (VAR this: CategoryModifierTreeDesc) m_delete_2__pOO_rV*(l_parentCateg
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70856;
 BEGIN
-        jtbrk_N70856 := FALSE; jtcont_N70856 := FALSE;
+        jtbrk_N70856 := FALSE; jtcont_N70856 := FALSE; jres_N70856 := NIL;
         jtry_N70856(); jres_N70856 := jr_takeExc();
         IF jres_N70856 # NIL THEN
             jexc_N70856 := jr_excObj(jres_N70856);

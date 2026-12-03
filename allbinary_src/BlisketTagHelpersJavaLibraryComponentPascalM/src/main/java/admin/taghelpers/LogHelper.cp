@@ -56,7 +56,7 @@ PROCEDURE (VAR this: LogHelperDesc) m_drop_0__p_rT*(): Object, EXTENSIBLE;
             jretv := jm_dropTable_0__h__cLogTableEntity(jm_getLogTableEntityInstance_0__h__cLogTableEntityFactory(LogTableEntityFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
   END jtry_N72521;
 BEGIN
-        jtbrk_N72521 := FALSE; jtcont_N72521 := FALSE;
+        jtbrk_N72521 := FALSE; jtcont_N72521 := FALSE; jres_N72521 := NIL;
         jtry_N72521(); jres_N72521 := jr_takeExc();
         IF jres_N72521 # NIL THEN
             jexc_N72521 := jr_excObj(jres_N72521);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: LogHelperDesc) m_create_0__p_rT*(): Object, EXTENSIBLE;
             jretv := jm_createTable_0__h__cLogTableEntity(jm_getLogTableEntityInstance_0__h__cLogTableEntityFactory(LogTableEntityFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
   END jtry_N72809;
 BEGIN
-        jtbrk_N72809 := FALSE; jtcont_N72809 := FALSE;
+        jtbrk_N72809 := FALSE; jtcont_N72809 := FALSE; jres_N72809 := NIL;
         jtry_N72809(); jres_N72809 := jr_takeExc();
         IF jres_N72809 # NIL THEN
             jexc_N72809 := jr_excObj(jres_N72809);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: LogHelperDesc) m_restore_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73082;
 BEGIN
-        jtbrk_N73082 := FALSE; jtcont_N73082 := FALSE;
+        jtbrk_N73082 := FALSE; jtcont_N73082 := FALSE; jres_N73082 := NIL;
         jtry_N73082(); jres_N73082 := jr_takeExc();
         IF jres_N73082 # NIL THEN
             jexc_N73082 := jr_excObj(jres_N73082);
@@ -198,7 +198,7 @@ PROCEDURE (VAR this: LogHelperDesc) m_backup_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73610;
 BEGIN
-        jtbrk_N73610 := FALSE; jtcont_N73610 := FALSE;
+        jtbrk_N73610 := FALSE; jtcont_N73610 := FALSE; jres_N73610 := NIL;
         jtry_N73610(); jres_N73610 := jr_takeExc();
         IF jres_N73610 # NIL THEN
             jexc_N73610 := jr_excObj(jres_N73610);

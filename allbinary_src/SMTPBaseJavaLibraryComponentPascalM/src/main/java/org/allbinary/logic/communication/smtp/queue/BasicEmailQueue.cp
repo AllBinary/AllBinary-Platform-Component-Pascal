@@ -137,7 +137,7 @@ PROCEDURE (VAR this: BasicEmailQueueDesc) m_send_1__pO_rZ*(l_emailInterface: Obj
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N69491;
 BEGIN
-        jtbrk_N69491 := FALSE; jtcont_N69491 := FALSE;
+        jtbrk_N69491 := FALSE; jtcont_N69491 := FALSE; jres_N69491 := NIL;
         jtry_N69491(); jres_N69491 := jr_takeExc();
         IF jres_N69491 # NIL THEN
             jexc_N69491 := jr_excObj(jres_N69491);

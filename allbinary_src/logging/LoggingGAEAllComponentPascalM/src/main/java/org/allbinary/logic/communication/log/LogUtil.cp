@@ -114,7 +114,7 @@ PROCEDURE (VAR this: LogUtilDesc) m_put_4__pTOTO_rV*(l_specialMessage: Object; l
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70395;
 BEGIN
-        jtbrk_N70395 := FALSE; jtcont_N70395 := FALSE;
+        jtbrk_N70395 := FALSE; jtcont_N70395 := FALSE; jres_N70395 := NIL;
         jtry_N70395(); jres_N70395 := jr_takeExc();
         IF jres_N70395 # NIL THEN
             jexc_N70395 := jr_excObj(jres_N70395);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: LogUtilDesc) m_putS_4__pTTTO_rV*(l_specialMessage: Object; 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70964;
 BEGIN
-        jtbrk_N70964 := FALSE; jtcont_N70964 := FALSE;
+        jtbrk_N70964 := FALSE; jtcont_N70964 := FALSE; jres_N70964 := NIL;
         jtry_N70964(); jres_N70964 := jr_takeExc();
         IF jres_N70964 # NIL THEN
             jexc_N70964 := jr_excObj(jres_N70964);

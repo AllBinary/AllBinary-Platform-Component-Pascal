@@ -64,7 +64,7 @@ PROCEDURE (VAR this: BasicOptionItemsEntityDesc) m_insert_1__pO_rV*(l_values: Ob
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72749;
 BEGIN
-        jtbrk_N72749 := FALSE; jtcont_N72749 := FALSE;
+        jtbrk_N72749 := FALSE; jtcont_N72749 := FALSE; jres_N72749 := NIL;
         jtry_N72749(); jres_N72749 := jr_takeExc();
         IF jres_N72749 # NIL THEN
             jexc_N72749 := jr_excObj(jres_N72749);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: BasicOptionItemsEntityDesc) m_delete_1__pT_rV*(l_value: Obj
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73106;
 BEGIN
-        jtbrk_N73106 := FALSE; jtcont_N73106 := FALSE;
+        jtbrk_N73106 := FALSE; jtcont_N73106 := FALSE; jres_N73106 := NIL;
         jtry_N73106(); jres_N73106 := jr_takeExc();
         IF jres_N73106 # NIL THEN
             jexc_N73106 := jr_excObj(jres_N73106);

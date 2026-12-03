@@ -72,7 +72,7 @@ PROCEDURE (VAR this: ValidationOnlyTempUtilDesc) m_view_1__pO_rT*(l_validationCo
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N69146 := FALSE; jtcont_N69146 := FALSE;
+        jtbrk_N69146 := FALSE; jtcont_N69146 := FALSE; jres_N69146 := NIL;
         jtry_N69146(); jres_N69146 := jr_takeExc();
         IF jres_N69146 # NIL THEN
             jexc_N69146 := jr_excObj(jres_N69146);

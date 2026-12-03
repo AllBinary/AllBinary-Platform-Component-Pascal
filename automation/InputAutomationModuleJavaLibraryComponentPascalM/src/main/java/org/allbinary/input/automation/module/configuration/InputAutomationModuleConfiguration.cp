@@ -150,7 +150,7 @@ PROCEDURE (VAR this: InputAutomationModuleConfigurationDesc) m_init_1__pO_rV*(l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72439;
 BEGIN
-        jtbrk_N72439 := FALSE; jtcont_N72439 := FALSE;
+        jtbrk_N72439 := FALSE; jtcont_N72439 := FALSE; jres_N72439 := NIL;
         jtry_N72439(); jres_N72439 := jr_takeExc();
         IF jres_N72439 # NIL THEN
             jexc_N72439 := jr_excObj(jres_N72439);

@@ -83,7 +83,7 @@ PROCEDURE (VAR this: LicenseRegistrationTextBoxDesc) m_open_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N86248;
 BEGIN
-        jtbrk_N86248 := FALSE; jtcont_N86248 := FALSE;
+        jtbrk_N86248 := FALSE; jtcont_N86248 := FALSE; jres_N86248 := NIL;
         jtry_N86248(); jres_N86248 := jr_takeExc();
         IF jres_N86248 # NIL THEN
             jexc_N86248 := jr_excObj(jres_N86248);
@@ -121,7 +121,7 @@ PROCEDURE (VAR this: LicenseRegistrationTextBoxDesc) m_close_0__p_rV*(), EXTENSI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N86520;
 BEGIN
-        jtbrk_N86520 := FALSE; jtcont_N86520 := FALSE;
+        jtbrk_N86520 := FALSE; jtcont_N86520 := FALSE; jres_N86520 := NIL;
         jtry_N86520(); jres_N86520 := jr_takeExc();
         IF jres_N86520 # NIL THEN
             jexc_N86520 := jr_excObj(jres_N86520);

@@ -159,7 +159,7 @@ PROCEDURE (VAR this: OpenGLImageCacheDesc) m_init_1__pO_rV*(l_image: Object), EX
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79303;
 BEGIN
-        jtbrk_N79303 := FALSE; jtcont_N79303 := FALSE;
+        jtbrk_N79303 := FALSE; jtcont_N79303 := FALSE; jres_N79303 := NIL;
         jtry_N79303(); jres_N79303 := jr_takeExc();
         IF jres_N79303 # NIL THEN
             jexc_N79303 := jr_excObj(jres_N79303);

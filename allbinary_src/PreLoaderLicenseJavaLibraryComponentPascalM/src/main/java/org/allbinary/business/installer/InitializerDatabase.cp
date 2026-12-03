@@ -106,7 +106,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InitializerDatabase__new_2__pOO;
-PROCEDURE InitializerDatabase__init_2__pOO*(this: InitializerDatabase; l_abeClientInformation: Object; l_initHashMap: Object);
+PROCEDURE InitializerDatabase__init_b_2__pOO*(this: InitializerDatabase; l_abeClientInformation: Object; l_initHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -114,17 +114,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         InitializerDatabase__u_getFormData_2__hOO(this, l_abeClientInformation, l_initHashMap);
         IF jr_exc # NIL THEN RETURN END;
-END InitializerDatabase__init_2__pOO;
-PROCEDURE InitializerDatabase__new_2__pOO*(l_abeClientInformation: Object; l_initHashMap: Object): Object;
+END InitializerDatabase__init_b_2__pOO;
+PROCEDURE InitializerDatabase__new_b_2__pOO*(l_abeClientInformation: Object; l_initHashMap: Object): Object;
   VAR this: InitializerDatabase;
 BEGIN
     InitializerDatabase__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    InitializerDatabase__init_2__pOO(this, l_abeClientInformation, l_initHashMap);
+    InitializerDatabase__init_b_2__pOO(this, l_abeClientInformation, l_initHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END InitializerDatabase__new_2__pOO;
+END InitializerDatabase__new_b_2__pOO;
 PROCEDURE (VAR this: InitializerDatabaseDesc) m_getFormData_2__pOO_rV*(l_abeClientInformation: Object; l_hashMap: Object), EXTENSIBLE;
   VAR
     l_initializerData: Object;
@@ -173,7 +173,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m_getFormData_2__pOO_rV*(l_abeClie
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74347;
 BEGIN
-        jtbrk_N74347 := FALSE; jtcont_N74347 := FALSE;
+        jtbrk_N74347 := FALSE; jtcont_N74347 := FALSE; jres_N74347 := NIL;
         jtry_N74347(); jres_N74347 := jr_takeExc();
         IF jres_N74347 # NIL THEN
             jexc_N74347 := jr_excObj(jres_N74347);
@@ -206,7 +206,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m_isJdbcDriverValid_1__pT_rZ*(l_jd
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N75313;
 BEGIN
-        jtbrk_N75313 := FALSE; jtcont_N75313 := FALSE;
+        jtbrk_N75313 := FALSE; jtcont_N75313 := FALSE; jres_N75313 := NIL;
         jtry_N75313(); jres_N75313 := jr_takeExc();
         IF jres_N75313 # NIL THEN
             jexc_N75313 := jr_excObj(jres_N75313);
@@ -321,7 +321,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m_createUsers_0__p_rZ*(): BOOLEAN,
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N76896;
 BEGIN
-        jtbrk_N76896 := FALSE; jtcont_N76896 := FALSE;
+        jtbrk_N76896 := FALSE; jtcont_N76896 := FALSE; jres_N76896 := NIL;
         jtry_N76896(); jres_N76896 := jr_takeExc();
         IF jres_N76896 # NIL THEN
             jexc_N76896 := jr_excObj(jres_N76896);
@@ -356,7 +356,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m_createDatabases_0__p_rZ*(): BOOL
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N77052;
 BEGIN
-        jtbrk_N77052 := FALSE; jtcont_N77052 := FALSE;
+        jtbrk_N77052 := FALSE; jtcont_N77052 := FALSE; jres_N77052 := NIL;
         jtry_N77052(); jres_N77052 := jr_takeExc();
         IF jres_N77052 # NIL THEN
             jexc_N77052 := jr_excObj(jres_N77052);
@@ -391,7 +391,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m_createTables_0__p_rZ*(): BOOLEAN
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N77204;
 BEGIN
-        jtbrk_N77204 := FALSE; jtcont_N77204 := FALSE;
+        jtbrk_N77204 := FALSE; jtcont_N77204 := FALSE; jres_N77204 := NIL;
         jtry_N77204(); jres_N77204 := jr_takeExc();
         IF jres_N77204 # NIL THEN
             jexc_N77204 := jr_excObj(jres_N77204);

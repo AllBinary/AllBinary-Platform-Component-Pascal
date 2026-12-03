@@ -161,7 +161,7 @@ PROCEDURE (VAR this: TransformInfoTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXT
             jretv := TransformInfoTag__super_doStartTag_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N71620;
 BEGIN
-        jtbrk_N71620 := FALSE; jtcont_N71620 := FALSE;
+        jtbrk_N71620 := FALSE; jtcont_N71620 := FALSE; jres_N71620 := NIL;
         jtry_N71620(); jres_N71620 := jr_takeExc();
         IF jres_N71620 # NIL THEN
             jexc_N71620 := jr_excObj(jres_N71620);

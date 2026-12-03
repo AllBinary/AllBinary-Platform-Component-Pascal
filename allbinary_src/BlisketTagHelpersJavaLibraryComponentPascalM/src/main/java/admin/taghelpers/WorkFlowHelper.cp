@@ -60,7 +60,7 @@ PROCEDURE (VAR this: WorkFlowHelperDesc) m_drop_0__p_rT*(): Object, EXTENSIBLE;
             jretv := jm_dropTable_0__h__cWorkFlowEntity(jm_create2_0__h__cWorkFlowEntityFactory(WorkFlowEntityFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
   END jtry_N70731;
 BEGIN
-        jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE;
+        jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE; jres_N70731 := NIL;
         jtry_N70731(); jres_N70731 := jr_takeExc();
         IF jres_N70731 # NIL THEN
             jexc_N70731 := jr_excObj(jres_N70731);
@@ -99,7 +99,7 @@ PROCEDURE (VAR this: WorkFlowHelperDesc) m_create_0__p_rT*(): Object, EXTENSIBLE
             jretv := jm_createTable_0__h__cWorkFlowEntity(jm_create2_0__h__cWorkFlowEntityFactory(WorkFlowEntityFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
   END jtry_N71019;
 BEGIN
-        jtbrk_N71019 := FALSE; jtcont_N71019 := FALSE;
+        jtbrk_N71019 := FALSE; jtcont_N71019 := FALSE; jres_N71019 := NIL;
         jtry_N71019(); jres_N71019 := jr_takeExc();
         IF jres_N71019 # NIL THEN
             jexc_N71019 := jr_excObj(jres_N71019);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: WorkFlowHelperDesc) m_restore_0__p_rT*(): Object, EXTENSIBL
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71292;
 BEGIN
-        jtbrk_N71292 := FALSE; jtcont_N71292 := FALSE;
+        jtbrk_N71292 := FALSE; jtcont_N71292 := FALSE; jres_N71292 := NIL;
         jtry_N71292(); jres_N71292 := jr_takeExc();
         IF jres_N71292 # NIL THEN
             jexc_N71292 := jr_excObj(jres_N71292);
@@ -199,7 +199,7 @@ PROCEDURE (VAR this: WorkFlowHelperDesc) m_backup_0__p_rT*(): Object, EXTENSIBLE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71778;
 BEGIN
-        jtbrk_N71778 := FALSE; jtcont_N71778 := FALSE;
+        jtbrk_N71778 := FALSE; jtcont_N71778 := FALSE; jres_N71778 := NIL;
         jtry_N71778(); jres_N71778 := jr_takeExc();
         IF jres_N71778 # NIL THEN
             jexc_N71778 := jr_excObj(jres_N71778);

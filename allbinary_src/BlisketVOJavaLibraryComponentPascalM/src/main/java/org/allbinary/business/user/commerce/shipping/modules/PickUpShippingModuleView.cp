@@ -79,7 +79,7 @@ PROCEDURE (VAR this: PickUpShippingModuleViewDesc) m_toXmlNode_1__pO_rO*(l_docum
             jretv := l_shippingMethodNode; jret := TRUE; RETURN;
   END jtry_N71093;
 BEGIN
-        jtbrk_N71093 := FALSE; jtcont_N71093 := FALSE;
+        jtbrk_N71093 := FALSE; jtcont_N71093 := FALSE; jres_N71093 := NIL;
         jtry_N71093(); jres_N71093 := jr_takeExc();
         IF jres_N71093 # NIL THEN
             jexc_N71093 := jr_excObj(jres_N71093);

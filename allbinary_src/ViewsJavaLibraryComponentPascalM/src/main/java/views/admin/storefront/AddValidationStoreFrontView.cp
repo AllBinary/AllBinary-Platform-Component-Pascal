@@ -50,13 +50,13 @@ PROCEDURE (VAR this: AddValidationStoreFrontViewDesc) m_isValid_0__p_rO*(): Obje
   VAR
     l_valid: Object;
     l_e: Object;
-    jres_N75173: Object;
-    jexc_N75173: Object;
-    jtbrk_N75173: BOOLEAN;
-    jtcont_N75173: BOOLEAN;
+    jres_N75298: Object;
+    jexc_N75298: Object;
+    jtbrk_N75298: BOOLEAN;
+    jtcont_N75298: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75173();
+  PROCEDURE jtry_N75298();
   BEGIN
             l_valid := TRUE;
             IF (jm_isValid_0__h__cStoreFrontInterface(this.f_newStoreFrontInterface) = FALSE) THEN
@@ -72,15 +72,15 @@ PROCEDURE (VAR this: AddValidationStoreFrontViewDesc) m_isValid_0__p_rO*(): Obje
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_valid; jret := TRUE; RETURN;
-  END jtry_N75173;
+  END jtry_N75298;
 BEGIN
-        jtbrk_N75173 := FALSE; jtcont_N75173 := FALSE;
-        jtry_N75173(); jres_N75173 := jr_takeExc();
-        IF jres_N75173 # NIL THEN
-            jexc_N75173 := jr_excObj(jres_N75173);
+        jtbrk_N75298 := FALSE; jtcont_N75298 := FALSE; jres_N75298 := NIL;
+        jtry_N75298(); jres_N75298 := jr_takeExc();
+        IF jres_N75298 # NIL THEN
+            jexc_N75298 := jr_excObj(jres_N75298);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75173) THEN
-                l_e := jexc_N75173;
+            IF jisa_Exception(jexc_N75298) THEN
+                l_e := jexc_N75298;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to validate form"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -88,7 +88,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N75173);
+                jr_throw(jres_N75298);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -115,13 +115,13 @@ PROCEDURE (VAR this: AddValidationStoreFrontViewDesc) m_validationInfo_0__p_rT*(
   VAR
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N75965: Object;
-    jexc_N75965: Object;
-    jtbrk_N75965: BOOLEAN;
-    jtcont_N75965: BOOLEAN;
+    jres_N76090: Object;
+    jexc_N76090: Object;
+    jtbrk_N76090: BOOLEAN;
+    jtcont_N76090: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75965();
+  PROCEDURE jtry_N76090();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -141,15 +141,15 @@ PROCEDURE (VAR this: AddValidationStoreFrontViewDesc) m_validationInfo_0__p_rT*(
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N75965;
+  END jtry_N76090;
 BEGIN
-        jtbrk_N75965 := FALSE; jtcont_N75965 := FALSE;
-        jtry_N75965(); jres_N75965 := jr_takeExc();
-        IF jres_N75965 # NIL THEN
-            jexc_N75965 := jr_excObj(jres_N75965);
+        jtbrk_N76090 := FALSE; jtcont_N76090 := FALSE; jres_N76090 := NIL;
+        jtry_N76090(); jres_N76090 := jr_takeExc();
+        IF jres_N76090 # NIL THEN
+            jexc_N76090 := jr_excObj(jres_N76090);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75965) THEN
-                l_e := jexc_N75965;
+            IF jisa_Exception(jexc_N76090) THEN
+                l_e := jexc_N76090;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -157,7 +157,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jr_str("Error Validating Form");
             ELSE
-                jr_throw(jres_N75965);
+                jr_throw(jres_N76090);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

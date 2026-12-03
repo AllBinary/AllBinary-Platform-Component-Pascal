@@ -76,7 +76,7 @@ PROCEDURE (VAR this: InsertTitleBodyValidationViewDesc) m_isValid_0__p_rO*(): Ob
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72803;
 BEGIN
-        jtbrk_N72803 := FALSE; jtcont_N72803 := FALSE;
+        jtbrk_N72803 := FALSE; jtcont_N72803 := FALSE; jres_N72803 := NIL;
         jtry_N72803(); jres_N72803 := jr_takeExc();
         IF jres_N72803 # NIL THEN
             jexc_N72803 := jr_excObj(jres_N72803);
@@ -117,7 +117,7 @@ PROCEDURE (VAR this: InsertTitleBodyValidationViewDesc) m_validationInfo_0__p_rT
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73298;
 BEGIN
-        jtbrk_N73298 := FALSE; jtcont_N73298 := FALSE;
+        jtbrk_N73298 := FALSE; jtcont_N73298 := FALSE; jres_N73298 := NIL;
         jtry_N73298(); jres_N73298 := jr_takeExc();
         IF jres_N73298 # NIL THEN
             jexc_N73298 := jr_excObj(jres_N73298);
@@ -163,7 +163,7 @@ PROCEDURE (VAR this: InsertTitleBodyValidationViewDesc) m_view_0__p_rT*(): Objec
             jretv := jm_generate_2__hUO__cStoreCustomizerComponentUtil(StoreCustomizerComponentUtil__s_getInstance_0__h(), this.f_abeClientInformation, InsertTitleBodyValidationView__u_getTransformInfoInterface_0__h(this.jself)); jret := TRUE; RETURN;
   END jtry_N73680;
 BEGIN
-        jtbrk_N73680 := FALSE; jtcont_N73680 := FALSE;
+        jtbrk_N73680 := FALSE; jtcont_N73680 := FALSE; jres_N73680 := NIL;
         jtry_N73680(); jres_N73680 := jr_takeExc();
         IF jres_N73680 # NIL THEN
             jexc_N73680 := jr_excObj(jres_N73680);

@@ -79,7 +79,7 @@ PROCEDURE (VAR this: BasicWeightShippingModuleViewDesc) m_toXmlNode_1__pO_rO*(l_
             jretv := l_shippingMethodNode; jret := TRUE; RETURN;
   END jtry_N71168;
 BEGIN
-        jtbrk_N71168 := FALSE; jtcont_N71168 := FALSE;
+        jtbrk_N71168 := FALSE; jtcont_N71168 := FALSE; jres_N71168 := NIL;
         jtry_N71168(); jres_N71168 := jr_takeExc();
         IF jres_N71168 # NIL THEN
             jexc_N71168 := jr_excObj(jres_N71168);
@@ -118,7 +118,7 @@ PROCEDURE (VAR this: BasicWeightShippingModuleViewDesc) m_toXmlDoc_0__p_rO*(): O
             jretv := l_document; jret := TRUE; RETURN;
   END jtry_N71621;
 BEGIN
-        jtbrk_N71621 := FALSE; jtcont_N71621 := FALSE;
+        jtbrk_N71621 := FALSE; jtcont_N71621 := FALSE; jres_N71621 := NIL;
         jtry_N71621(); jres_N71621 := jr_takeExc();
         IF jres_N71621 # NIL THEN
             jexc_N71621 := jr_excObj(jres_N71621);
@@ -154,7 +154,7 @@ PROCEDURE (VAR this: BasicWeightShippingModuleViewDesc) m_view_0__p_rT*(): Objec
             jretv := jgetf_NOT_IMPLEMENTED__cCommonStrings(BasicWeightShippingModuleView__uget_commonStrings(this.jself)); jret := TRUE; RETURN;
   END jtry_N71885;
 BEGIN
-        jtbrk_N71885 := FALSE; jtcont_N71885 := FALSE;
+        jtbrk_N71885 := FALSE; jtcont_N71885 := FALSE; jres_N71885 := NIL;
         jtry_N71885(); jres_N71885 := jr_takeExc();
         IF jres_N71885 # NIL THEN
             jexc_N71885 := jr_excObj(jres_N71885);

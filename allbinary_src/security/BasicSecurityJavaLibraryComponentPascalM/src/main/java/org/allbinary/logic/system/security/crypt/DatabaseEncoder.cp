@@ -71,7 +71,7 @@ PROCEDURE DatabaseEncoder__s_encode_1__pAB*(l_value: JIntArray): Object;
 BEGIN
     DatabaseEncoder__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68231 := FALSE; jtcont_N68231 := FALSE;
+        jtbrk_N68231 := FALSE; jtcont_N68231 := FALSE; jres_N68231 := NIL;
         jtry_N68231(); jres_N68231 := jr_takeExc();
         IF jres_N68231 # NIL THEN
             jexc_N68231 := jr_excObj(jres_N68231);
@@ -134,7 +134,7 @@ PROCEDURE DatabaseEncoder__s_decode_1__pT*(l_value: Object): JIntArray;
 BEGIN
     DatabaseEncoder__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68815 := FALSE; jtcont_N68815 := FALSE;
+        jtbrk_N68815 := FALSE; jtcont_N68815 := FALSE; jres_N68815 := NIL;
         jtry_N68815(); jres_N68815 := jr_takeExc();
         IF jres_N68815 # NIL THEN
             jexc_N68815 := jr_excObj(jres_N68815);

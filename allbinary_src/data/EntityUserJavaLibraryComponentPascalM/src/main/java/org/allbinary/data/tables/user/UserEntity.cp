@@ -82,7 +82,7 @@ PROCEDURE (VAR this: UserEntityDesc) m_insert_1__pO_rV*(l_values: Object), EXTEN
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79285;
 BEGIN
-        jtbrk_N79285 := FALSE; jtcont_N79285 := FALSE;
+        jtbrk_N79285 := FALSE; jtcont_N79285 := FALSE; jres_N79285 := NIL;
         jtry_N79285(); jres_N79285 := jr_takeExc();
         IF jres_N79285 # NIL THEN
             jexc_N79285 := jr_excObj(jres_N79285);
@@ -255,7 +255,7 @@ PROCEDURE (VAR this: UserEntityDesc) m_deleteWhere_2__pTT_rV*(l_key: Object; l_v
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81733;
 BEGIN
-        jtbrk_N81733 := FALSE; jtcont_N81733 := FALSE;
+        jtbrk_N81733 := FALSE; jtcont_N81733 := FALSE; jres_N81733 := NIL;
         jtry_N81733(); jres_N81733 := jr_takeExc();
         IF jres_N81733 # NIL THEN
             jexc_N81733 := jr_excObj(jres_N81733);
@@ -354,7 +354,7 @@ PROCEDURE (VAR this: UserEntityDesc) m_login_2__pTT_rT*(l_userName: Object; l_pa
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N82107;
 BEGIN
-        jtbrk_N82107 := FALSE; jtcont_N82107 := FALSE;
+        jtbrk_N82107 := FALSE; jtcont_N82107 := FALSE; jres_N82107 := NIL;
         jtry_N82107(); jres_N82107 := jr_takeExc();
         IF jres_N82107 # NIL THEN
             jexc_N82107 := jr_excObj(jres_N82107);

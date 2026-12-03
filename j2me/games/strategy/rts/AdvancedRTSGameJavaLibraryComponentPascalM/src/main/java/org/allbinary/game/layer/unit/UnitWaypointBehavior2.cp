@@ -802,7 +802,7 @@ PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m_visit_1__pO_rO*(l_anyType: O
 BEGIN
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N95173 := FALSE; jtcont_N95173 := FALSE;
+            jtbrk_N95173 := FALSE; jtcont_N95173 := FALSE; jres_N95173 := NIL;
             jtry_N95173(); jres_N95173 := jr_takeExc();
             IF jres_N95173 # NIL THEN
                 jexc_N95173 := jr_excObj(jres_N95173);

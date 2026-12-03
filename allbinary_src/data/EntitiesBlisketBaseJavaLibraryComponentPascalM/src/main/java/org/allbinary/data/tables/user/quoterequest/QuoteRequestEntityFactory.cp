@@ -65,7 +65,7 @@ PROCEDURE (VAR this: QuoteRequestEntityFactoryDesc) m_getQuoteRequestEntityInsta
             jretv := QuoteRequestEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71641;
 BEGIN
-        jtbrk_N71641 := FALSE; jtcont_N71641 := FALSE;
+        jtbrk_N71641 := FALSE; jtcont_N71641 := FALSE; jres_N71641 := NIL;
         jtry_N71641(); jres_N71641 := jr_takeExc();
         IF jres_N71641 # NIL THEN
             jexc_N71641 := jr_excObj(jres_N71641);

@@ -69,13 +69,13 @@ PROCEDURE (VAR this: FileItemUtilDesc) m_getBytes_1__pO_rAB*(l_fileItem: Object)
     l_inputStream: Object;
     l_outputStream: Object;
     l_stringBuffer: Object;
-    jres_N72082: Object;
-    jexc_N72082: Object;
-    jtbrk_N72082: BOOLEAN;
-    jtcont_N72082: BOOLEAN;
+    jres_N72207: Object;
+    jexc_N72207: Object;
+    jtbrk_N72207: BOOLEAN;
+    jtcont_N72207: BOOLEAN;
     jret: BOOLEAN;
     jretv: JIntArray;
-  PROCEDURE jtry_N72082();
+  PROCEDURE jtry_N72207();
   BEGIN
             l_inputStream := jm_openStream_0__h__cFileItemStream(l_fileItem);
             IF jr_exc # NIL THEN RETURN END;
@@ -102,23 +102,23 @@ PROCEDURE (VAR this: FileItemUtilDesc) m_getBytes_1__pO_rAB*(l_fileItem: Object)
             l_outputStream := jcast_ByteArrayOutputStream(jm_get_3__hOOAI__cStreamUtil(l_streamUtil, l_inputStream, l_outputStream, jr_newIntArray(16384)));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toByteArray_0__h__cByteArrayOutputStream(l_outputStream); jret := TRUE; RETURN;
-  END jtry_N72082;
+  END jtry_N72207;
 BEGIN
         l_streamUtil := StreamUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
         l_inputStream := NIL;
         l_outputStream := NIL;
-        jtbrk_N72082 := FALSE; jtcont_N72082 := FALSE;
-        jtry_N72082(); jres_N72082 := jr_takeExc();
-        IF jres_N72082 # NIL THEN
-            jexc_N72082 := jr_excObj(jres_N72082);
+        jtbrk_N72207 := FALSE; jtcont_N72207 := FALSE; jres_N72207 := NIL;
+        jtry_N72207(); jres_N72207 := jr_takeExc();
+        IF jres_N72207 # NIL THEN
+            jexc_N72207 := jr_excObj(jres_N72207);
             IF jr_exc # NIL THEN RETURN NIL END;
             IF TRUE THEN
             jm_close_1__hO__cStreamUtil(l_streamUtil, l_outputStream);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_close_1__hO__cStreamUtil(l_streamUtil, l_inputStream);
             IF jr_exc # NIL THEN RETURN NIL END;
-                jr_throw(jres_N72082);
+                jr_throw(jres_N72207);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
         END;

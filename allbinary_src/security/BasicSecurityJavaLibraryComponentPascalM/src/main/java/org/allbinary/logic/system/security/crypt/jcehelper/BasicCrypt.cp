@@ -43,7 +43,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_key := jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67173 := FALSE; jtcont_N67173 := FALSE;
+        jtbrk_N67173 := FALSE; jtcont_N67173 := FALSE; jres_N67173 := NIL;
         jtry_N67173(); jres_N67173 := jr_takeExc();
         IF jres_N67173 # NIL THEN
             jexc_N67173 := jr_excObj(jres_N67173);
@@ -86,7 +86,7 @@ PROCEDURE (VAR this: BasicCryptDesc) m_encrypt_1__pAB_rAB*(l_array: JIntArray): 
             jretv := BasicCrypt__u_mutilate_1__hAB(this.jself, l_array); jret := TRUE; RETURN;
   END jtry_N67445;
 BEGIN
-        jtbrk_N67445 := FALSE; jtcont_N67445 := FALSE;
+        jtbrk_N67445 := FALSE; jtcont_N67445 := FALSE; jres_N67445 := NIL;
         jtry_N67445(); jres_N67445 := jr_takeExc();
         IF jres_N67445 # NIL THEN
             jexc_N67445 := jr_excObj(jres_N67445);
@@ -119,7 +119,7 @@ PROCEDURE (VAR this: BasicCryptDesc) m_decrypt_1__pAB_rAB*(l_array: JIntArray): 
             jretv := BasicCrypt__u_mutilate_1__hAB(this.jself, l_array); jret := TRUE; RETURN;
   END jtry_N67661;
 BEGIN
-        jtbrk_N67661 := FALSE; jtcont_N67661 := FALSE;
+        jtbrk_N67661 := FALSE; jtcont_N67661 := FALSE; jres_N67661 := NIL;
         jtry_N67661(); jres_N67661 := jr_takeExc();
         IF jres_N67661 # NIL THEN
             jexc_N67661 := jr_excObj(jres_N67661);

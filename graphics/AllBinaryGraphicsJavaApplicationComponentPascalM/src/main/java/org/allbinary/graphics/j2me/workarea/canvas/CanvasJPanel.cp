@@ -77,7 +77,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_grid := Grid__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N81402 := FALSE; jtcont_N81402 := FALSE;
+        jtbrk_N81402 := FALSE; jtcont_N81402 := FALSE; jres_N81402 := NIL;
         jtry_N81402(); jres_N81402 := jr_takeExc();
         IF jres_N81402 # NIL THEN
             jexc_N81402 := jr_excObj(jres_N81402);
@@ -162,7 +162,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_grid := Grid__new_1__hO(jm_getGrid_0__h__cCanvasDom(l_canvasDom));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N81789 := FALSE; jtcont_N81789 := FALSE;
+        jtbrk_N81789 := FALSE; jtcont_N81789 := FALSE; jres_N81789 := NIL;
         jtry_N81789(); jres_N81789 := jr_takeExc();
         IF jres_N81789 # NIL THEN
             jexc_N81789 := jr_excObj(jres_N81789);
@@ -290,7 +290,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m_setGrid_2__pII_rV*(l_xSize: INTEGER; l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N83803;
 BEGIN
-        jtbrk_N83803 := FALSE; jtcont_N83803 := FALSE;
+        jtbrk_N83803 := FALSE; jtcont_N83803 := FALSE; jres_N83803 := NIL;
         jtry_N83803(); jres_N83803 := jr_takeExc();
         IF jres_N83803 # NIL THEN
             jexc_N83803 := jr_excObj(jres_N83803);
@@ -510,7 +510,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m_setNewTool_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N87170;
 BEGIN
-        jtbrk_N87170 := FALSE; jtcont_N87170 := FALSE;
+        jtbrk_N87170 := FALSE; jtcont_N87170 := FALSE; jres_N87170 := NIL;
         jtry_N87170(); jres_N87170 := jr_takeExc();
         IF jres_N87170 # NIL THEN
             jexc_N87170 := jr_excObj(jres_N87170);
@@ -695,7 +695,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m_paint_1__pO_rV*(l_graphics: Object), EX
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N89719;
 BEGIN
-        jtbrk_N89719 := FALSE; jtcont_N89719 := FALSE;
+        jtbrk_N89719 := FALSE; jtcont_N89719 := FALSE; jres_N89719 := NIL;
         jtry_N89719(); jres_N89719 := jr_takeExc();
         IF jres_N89719 # NIL THEN
             jexc_N89719 := jr_excObj(jres_N89719);
@@ -923,7 +923,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m_keyPressed_1__pO_rV*(l_keyEvent: Object
 BEGIN
         jm_setStatus_1__hT__cStatusFactory(StatusFactory__s_getInstance_0__h(), jr_str("Key Pressed"));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N92850 := FALSE; jtcont_N92850 := FALSE;
+        jtbrk_N92850 := FALSE; jtcont_N92850 := FALSE; jres_N92850 := NIL;
         jtry_N92850(); jres_N92850 := jr_takeExc();
         IF jres_N92850 # NIL THEN
             jexc_N92850 := jr_excObj(jres_N92850);

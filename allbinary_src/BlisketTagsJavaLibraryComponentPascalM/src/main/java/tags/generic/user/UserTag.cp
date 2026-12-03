@@ -115,7 +115,7 @@ PROCEDURE (VAR this: UserTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68315;
 BEGIN
-        jtbrk_N68315 := FALSE; jtcont_N68315 := FALSE;
+        jtbrk_N68315 := FALSE; jtcont_N68315 := FALSE; jres_N68315 := NIL;
         jtry_N68315(); jres_N68315 := jr_takeExc();
         IF jres_N68315 # NIL THEN
             jexc_N68315 := jr_excObj(jres_N68315);

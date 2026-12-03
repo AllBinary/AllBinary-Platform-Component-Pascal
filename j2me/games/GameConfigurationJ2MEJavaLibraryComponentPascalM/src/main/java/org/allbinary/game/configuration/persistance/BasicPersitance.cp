@@ -101,7 +101,7 @@ PROCEDURE (VAR this: BasicPersitanceDesc) m_delete_2__pOI_rV*(l_abeClientInforma
 BEGIN
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70169 := FALSE; jtcont_N70169 := FALSE;
+        jtbrk_N70169 := FALSE; jtcont_N70169 := FALSE; jres_N70169 := NIL;
         jtry_N70169(); jres_N70169 := jr_takeExc();
         IF jres_N70169 # NIL THEN
             jexc_N70169 := jr_excObj(jres_N70169);

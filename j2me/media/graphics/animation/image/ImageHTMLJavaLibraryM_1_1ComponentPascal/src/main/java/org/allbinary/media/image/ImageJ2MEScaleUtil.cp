@@ -90,7 +90,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_scaledImage := Image__s_createImage_2__hII(l_width, l_height);
+        l_scaledImage := Image__s_createImageWH_2__hII(l_width, l_height);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_htmlImage := jcast_PlaynMutableImage(l_scaledImage);
         IF jr_exc # NIL THEN RETURN NIL END;

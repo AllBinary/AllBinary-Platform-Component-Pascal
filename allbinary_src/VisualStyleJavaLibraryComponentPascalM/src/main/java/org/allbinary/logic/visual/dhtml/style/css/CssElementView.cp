@@ -129,7 +129,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     CssElementView__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72925 := FALSE; jtcont_N72925 := FALSE;
+        jtbrk_N72925 := FALSE; jtcont_N72925 := FALSE; jres_N72925 := NIL;
         jtry_N72925(); jres_N72925 := jr_takeExc();
         IF jres_N72925 # NIL THEN
             jexc_N72925 := jr_excObj(jres_N72925);

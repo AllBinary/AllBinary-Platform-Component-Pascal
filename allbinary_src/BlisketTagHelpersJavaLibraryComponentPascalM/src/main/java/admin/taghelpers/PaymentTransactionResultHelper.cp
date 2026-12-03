@@ -64,7 +64,7 @@ PROCEDURE (VAR this: PaymentTransactionResultHelperDesc) m_drop_0__p_rT*(): Obje
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72632;
 BEGIN
-        jtbrk_N72632 := FALSE; jtcont_N72632 := FALSE;
+        jtbrk_N72632 := FALSE; jtcont_N72632 := FALSE; jres_N72632 := NIL;
         jtry_N72632(); jres_N72632 := jr_takeExc();
         IF jres_N72632 # NIL THEN
             jexc_N72632 := jr_excObj(jres_N72632);
@@ -111,7 +111,7 @@ PROCEDURE (VAR this: PaymentTransactionResultHelperDesc) m_create_0__p_rT*(): Ob
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N73061;
 BEGIN
-        jtbrk_N73061 := FALSE; jtcont_N73061 := FALSE;
+        jtbrk_N73061 := FALSE; jtcont_N73061 := FALSE; jres_N73061 := NIL;
         jtry_N73061(); jres_N73061 := jr_takeExc();
         IF jres_N73061 # NIL THEN
             jexc_N73061 := jr_excObj(jres_N73061);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: PaymentTransactionResultHelperDesc) m_restore_0__p_rT*(): O
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73460;
 BEGIN
-        jtbrk_N73460 := FALSE; jtcont_N73460 := FALSE;
+        jtbrk_N73460 := FALSE; jtcont_N73460 := FALSE; jres_N73460 := NIL;
         jtry_N73460(); jres_N73460 := jr_takeExc();
         IF jres_N73460 # NIL THEN
             jexc_N73460 := jr_excObj(jres_N73460);
@@ -211,7 +211,7 @@ PROCEDURE (VAR this: PaymentTransactionResultHelperDesc) m_backup_0__p_rT*(): Ob
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73934;
 BEGIN
-        jtbrk_N73934 := FALSE; jtcont_N73934 := FALSE;
+        jtbrk_N73934 := FALSE; jtcont_N73934 := FALSE; jres_N73934 := NIL;
         jtry_N73934(); jres_N73934 := jr_takeExc();
         IF jres_N73934 # NIL THEN
             jexc_N73934 := jr_excObj(jres_N73934);

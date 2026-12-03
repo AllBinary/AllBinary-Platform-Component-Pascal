@@ -109,7 +109,7 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_updateMeasurement_1__pO_rV
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74349;
 BEGIN
-        jtbrk_N74349 := FALSE; jtcont_N74349 := FALSE;
+        jtbrk_N74349 := FALSE; jtcont_N74349 := FALSE; jres_N74349 := NIL;
         jtry_N74349(); jres_N74349 := jr_takeExc();
         IF jres_N74349 # NIL THEN
             jexc_N74349 := jr_excObj(jres_N74349);

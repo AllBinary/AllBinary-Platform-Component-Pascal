@@ -148,7 +148,7 @@ PROCEDURE (VAR this: GameInputMappingCanvasDesc) m_addGameKey_2__pIZ_rV*(l_keyCo
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N86695;
 BEGIN
-        jtbrk_N86695 := FALSE; jtcont_N86695 := FALSE;
+        jtbrk_N86695 := FALSE; jtcont_N86695 := FALSE; jres_N86695 := NIL;
         jtry_N86695(); jres_N86695 := jr_takeExc();
         IF jres_N86695 # NIL THEN
             jexc_N86695 := jr_excObj(jres_N86695);

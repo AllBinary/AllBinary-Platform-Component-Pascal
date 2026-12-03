@@ -127,7 +127,7 @@ PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m_paintXY_3__pOII_rV*(l_gr
 BEGIN
         jm_setBasicColorP_2__hOU__cBasicColorSetUtil(this.f_basicSetColorUtil, l_graphics, this.f_basicColor);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69734 := FALSE; jtcont_N69734 := FALSE;
+        jtbrk_N69734 := FALSE; jtcont_N69734 := FALSE; jres_N69734 := NIL;
         jtry_N69734(); jres_N69734 := jr_takeExc();
         IF jres_N69734 # NIL THEN
             jexc_N69734 := jr_excObj(jres_N69734);

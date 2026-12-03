@@ -165,7 +165,7 @@ PROCEDURE (VAR this: UniqueTokensDesc) m_getWhithoutDashesAndSkipNumberOnlyToken
             jretv := l_hashSet; jret := TRUE; RETURN;
   END jtry_N70731;
 BEGIN
-        jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE;
+        jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE; jres_N70731 := NIL;
         jtry_N70731(); jres_N70731 := jr_takeExc();
         IF jres_N70731 # NIL THEN
             jexc_N70731 := jr_excObj(jres_N70731);
@@ -199,7 +199,7 @@ PROCEDURE (VAR this: UniqueTokensDesc) m_numberOnly_1__pT_rZ*(l_subCleaningStrin
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N71953;
 BEGIN
-        jtbrk_N71953 := FALSE; jtcont_N71953 := FALSE;
+        jtbrk_N71953 := FALSE; jtcont_N71953 := FALSE; jres_N71953 := NIL;
         jtry_N71953(); jres_N71953 := jr_takeExc();
         IF jres_N71953 # NIL THEN
             jexc_N71953 := jr_excObj(jres_N71953);

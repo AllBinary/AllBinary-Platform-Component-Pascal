@@ -62,7 +62,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     ApplicationConfiguration__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68996 := FALSE; jtcont_N68996 := FALSE;
+        jtbrk_N68996 := FALSE; jtcont_N68996 := FALSE; jres_N68996 := NIL;
         jtry_N68996(); jres_N68996 := jr_takeExc();
         IF jres_N68996 # NIL THEN
             jexc_N68996 := jr_excObj(jres_N68996);

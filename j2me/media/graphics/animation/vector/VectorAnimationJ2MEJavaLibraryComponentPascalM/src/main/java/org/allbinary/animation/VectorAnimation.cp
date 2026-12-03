@@ -200,7 +200,7 @@ PROCEDURE (VAR this: VectorAnimationDesc) m_paintVectors_3__pOII_rV*(l_graphics:
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71195;
 BEGIN
-        jtbrk_N71195 := FALSE; jtcont_N71195 := FALSE;
+        jtbrk_N71195 := FALSE; jtcont_N71195 := FALSE; jres_N71195 := NIL;
         jtry_N71195(); jres_N71195 := jr_takeExc();
         IF jres_N71195 # NIL THEN
             jexc_N71195 := jr_excObj(jres_N71195);

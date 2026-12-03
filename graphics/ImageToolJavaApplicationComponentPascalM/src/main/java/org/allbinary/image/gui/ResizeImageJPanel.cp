@@ -236,11 +236,11 @@ PROCEDURE (VAR this: ResizeImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIBLE;
     l_imagePersistanceUtil: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N74183: Object;
-    jexc_N74183: Object;
-    jtbrk_N74183: BOOLEAN;
-    jtcont_N74183: BOOLEAN;
-  PROCEDURE jtry_N74183();
+    jres_N74195: Object;
+    jexc_N74195: Object;
+    jtbrk_N74195: BOOLEAN;
+    jtcont_N74195: BOOLEAN;
+  PROCEDURE jtry_N74195();
   BEGIN
                     l_imageUtil := ImageUtil__s_getInstance_0__h();
                     IF jr_exc # NIL THEN RETURN END;
@@ -290,21 +290,21 @@ PROCEDURE (VAR this: ResizeImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                     jm_repaint_0__h(jm_getParent_0__h(this.f_jouter_ResizeImageJPanel_1));
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74183;
+  END jtry_N74195;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N74183 := FALSE; jtcont_N74183 := FALSE;
-                jtry_N74183(); jres_N74183 := jr_takeExc();
-                IF jres_N74183 # NIL THEN
-                    jexc_N74183 := jr_excObj(jres_N74183);
+                jtbrk_N74195 := FALSE; jtcont_N74195 := FALSE; jres_N74195 := NIL;
+                jtry_N74195(); jres_N74195 := jr_takeExc();
+                IF jres_N74195 # NIL THEN
+                    jexc_N74195 := jr_excObj(jres_N74195);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N74183) THEN
-                        l_e := jexc_N74183;
+                    IF jisa_Exception(jexc_N74195) THEN
+                        l_e := jexc_N74195;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(ResizeImageJPanel_1__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(ResizeImageJPanel_1__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N74183);
+                        jr_throw(jres_N74195);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;
@@ -344,11 +344,11 @@ PROCEDURE (VAR this: ResizeImageJPanel_2Desc) m_run_0__p_rV*(), EXTENSIBLE;
     l_bufferedImage: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N75656: Object;
-    jexc_N75656: Object;
-    jtbrk_N75656: BOOLEAN;
-    jtcont_N75656: BOOLEAN;
-  PROCEDURE jtry_N75656();
+    jres_N75668: Object;
+    jexc_N75668: Object;
+    jtbrk_N75668: BOOLEAN;
+    jtcont_N75668: BOOLEAN;
+  PROCEDURE jtry_N75668();
   BEGIN
                     l_imageProcessorInput := jm_getImageProcessorInput_0__h(this.f_jouter_ResizeImageJPanel_2);
                     IF jr_exc # NIL THEN RETURN END;
@@ -370,21 +370,21 @@ PROCEDURE (VAR this: ResizeImageJPanel_2Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                     jm_repaint_0__h(jm_getParent_0__h(this.f_jouter_ResizeImageJPanel_2));
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75656;
+  END jtry_N75668;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N75656 := FALSE; jtcont_N75656 := FALSE;
-                jtry_N75656(); jres_N75656 := jr_takeExc();
-                IF jres_N75656 # NIL THEN
-                    jexc_N75656 := jr_excObj(jres_N75656);
+                jtbrk_N75668 := FALSE; jtcont_N75668 := FALSE; jres_N75668 := NIL;
+                jtry_N75668(); jres_N75668 := jr_takeExc();
+                IF jres_N75668 # NIL THEN
+                    jexc_N75668 := jr_excObj(jres_N75668);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N75656) THEN
-                        l_e := jexc_N75656;
+                    IF jisa_Exception(jexc_N75668) THEN
+                        l_e := jexc_N75668;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(ResizeImageJPanel_2__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(ResizeImageJPanel_2__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N75656);
+                        jr_throw(jres_N75668);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;
@@ -424,11 +424,11 @@ PROCEDURE (VAR this: ResizeImageJPanel_3Desc) m_run_0__p_rV*(), EXTENSIBLE;
     l_bufferedImage: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N76355: Object;
-    jexc_N76355: Object;
-    jtbrk_N76355: BOOLEAN;
-    jtcont_N76355: BOOLEAN;
-  PROCEDURE jtry_N76355();
+    jres_N76367: Object;
+    jexc_N76367: Object;
+    jtbrk_N76367: BOOLEAN;
+    jtcont_N76367: BOOLEAN;
+  PROCEDURE jtry_N76367();
   BEGIN
                     l_imageProcessorInput := jm_getImageProcessorInput_0__h(this.f_jouter_ResizeImageJPanel_3);
                     IF jr_exc # NIL THEN RETURN END;
@@ -450,21 +450,21 @@ PROCEDURE (VAR this: ResizeImageJPanel_3Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                     jm_repaint_0__h(jm_getParent_0__h(this.f_jouter_ResizeImageJPanel_3));
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76355;
+  END jtry_N76367;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N76355 := FALSE; jtcont_N76355 := FALSE;
-                jtry_N76355(); jres_N76355 := jr_takeExc();
-                IF jres_N76355 # NIL THEN
-                    jexc_N76355 := jr_excObj(jres_N76355);
+                jtbrk_N76367 := FALSE; jtcont_N76367 := FALSE; jres_N76367 := NIL;
+                jtry_N76367(); jres_N76367 := jr_takeExc();
+                IF jres_N76367 # NIL THEN
+                    jexc_N76367 := jr_excObj(jres_N76367);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N76355) THEN
-                        l_e := jexc_N76355;
+                    IF jisa_Exception(jexc_N76367) THEN
+                        l_e := jexc_N76367;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(ResizeImageJPanel_3__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(ResizeImageJPanel_3__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N76355);
+                        jr_throw(jres_N76367);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;
@@ -504,11 +504,11 @@ PROCEDURE (VAR this: ResizeImageJPanel_4Desc) m_run_0__p_rV*(), EXTENSIBLE;
     l_bufferedImage: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N77090: Object;
-    jexc_N77090: Object;
-    jtbrk_N77090: BOOLEAN;
-    jtcont_N77090: BOOLEAN;
-  PROCEDURE jtry_N77090();
+    jres_N77102: Object;
+    jexc_N77102: Object;
+    jtbrk_N77102: BOOLEAN;
+    jtcont_N77102: BOOLEAN;
+  PROCEDURE jtry_N77102();
   BEGIN
                     l_imageProcessorInput := jm_getImageProcessorInput_0__h(this.f_jouter_ResizeImageJPanel_4);
                     IF jr_exc # NIL THEN RETURN END;
@@ -530,21 +530,21 @@ PROCEDURE (VAR this: ResizeImageJPanel_4Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                     jm_repaint_0__h(jm_getParent_0__h(this.f_jouter_ResizeImageJPanel_4));
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77090;
+  END jtry_N77102;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N77090 := FALSE; jtcont_N77090 := FALSE;
-                jtry_N77090(); jres_N77090 := jr_takeExc();
-                IF jres_N77090 # NIL THEN
-                    jexc_N77090 := jr_excObj(jres_N77090);
+                jtbrk_N77102 := FALSE; jtcont_N77102 := FALSE; jres_N77102 := NIL;
+                jtry_N77102(); jres_N77102 := jr_takeExc();
+                IF jres_N77102 # NIL THEN
+                    jexc_N77102 := jr_excObj(jres_N77102);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N77090) THEN
-                        l_e := jexc_N77090;
+                    IF jisa_Exception(jexc_N77102) THEN
+                        l_e := jexc_N77102;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(ResizeImageJPanel_4__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(ResizeImageJPanel_4__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N77090);
+                        jr_throw(jres_N77102);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;

@@ -70,7 +70,7 @@ PROCEDURE (VAR this: AbKeysDesc) m_getKey_2__pOT_rT*(l_abeClientInformation: Obj
             jretv := jm_getKey_1__hT__cAbeLicenseInterface(jm_getLicenseInstance_1__hO__cAbeLicenseInterfaceFactory(AbeLicenseInterfaceFactory__s_getInstance_0__h(), l_abeClientInformation), l_keyName); jret := TRUE; RETURN;
   END jtry_N68572;
 BEGIN
-        jtbrk_N68572 := FALSE; jtcont_N68572 := FALSE;
+        jtbrk_N68572 := FALSE; jtcont_N68572 := FALSE; jres_N68572 := NIL;
         jtry_N68572(); jres_N68572 := jr_takeExc();
         IF jres_N68572 # NIL THEN
             jexc_N68572 := jr_excObj(jres_N68572);

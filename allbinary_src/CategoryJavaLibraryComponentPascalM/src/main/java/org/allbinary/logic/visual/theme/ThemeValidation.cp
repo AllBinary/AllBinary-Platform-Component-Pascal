@@ -117,7 +117,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ThemeValidation__new_2__pOO;
-PROCEDURE ThemeValidation__init_2__pOO*(this: ThemeValidation; l_storeThemeCategoryInterface: Object; l_node: Object);
+PROCEDURE ThemeValidation__init_b_2__pOO*(this: ThemeValidation; l_storeThemeCategoryInterface: Object; l_node: Object);
   VAR
     l_themeNameNode: Object;
     l_valueNode: Object;
@@ -148,17 +148,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         ThemeValidation__u_init_1__hO(this, l_storeThemeCategoryInterface);
         IF jr_exc # NIL THEN RETURN END;
-END ThemeValidation__init_2__pOO;
-PROCEDURE ThemeValidation__new_2__pOO*(l_storeThemeCategoryInterface: Object; l_node: Object): Object;
+END ThemeValidation__init_b_2__pOO;
+PROCEDURE ThemeValidation__new_b_2__pOO*(l_storeThemeCategoryInterface: Object; l_node: Object): Object;
   VAR this: ThemeValidation;
 BEGIN
     ThemeValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    ThemeValidation__init_2__pOO(this, l_storeThemeCategoryInterface, l_node);
+    ThemeValidation__init_b_2__pOO(this, l_storeThemeCategoryInterface, l_node);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END ThemeValidation__new_2__pOO;
+END ThemeValidation__new_b_2__pOO;
 PROCEDURE (VAR this: ThemeValidationDesc) m_init_0__p_rV*(), EXTENSIBLE;
   VAR
     l_categoryFactoryInterface: Object;
@@ -264,7 +264,7 @@ PROCEDURE (VAR this: ThemeValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIB
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N78388;
 BEGIN
-        jtbrk_N78388 := FALSE; jtcont_N78388 := FALSE;
+        jtbrk_N78388 := FALSE; jtcont_N78388 := FALSE; jres_N78388 := NIL;
         jtry_N78388(); jres_N78388 := jr_takeExc();
         IF jres_N78388 # NIL THEN
             jexc_N78388 := jr_excObj(jres_N78388);
@@ -305,7 +305,7 @@ PROCEDURE (VAR this: ThemeValidationDesc) m_validationInfo_0__p_rT*(): Object, E
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N79235;
 BEGIN
-        jtbrk_N79235 := FALSE; jtcont_N79235 := FALSE;
+        jtbrk_N79235 := FALSE; jtcont_N79235 := FALSE; jres_N79235 := NIL;
         jtry_N79235(); jres_N79235 := jr_takeExc();
         IF jres_N79235 # NIL THEN
             jexc_N79235 := jr_excObj(jres_N79235);

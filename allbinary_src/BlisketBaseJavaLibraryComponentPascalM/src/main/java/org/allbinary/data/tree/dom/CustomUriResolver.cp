@@ -98,7 +98,7 @@ PROCEDURE (VAR this: CustomUriResolverDesc) m_resolve_2__pTT_rO*(l_href: Object;
             jretv := StreamSource__new_1__hO(jm_getInputStream_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()), jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h())), l_fileAbPath)); jret := TRUE; RETURN;
   END jtry_N69887;
 BEGIN
-        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE;
+        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE; jres_N69887 := NIL;
         jtry_N69887(); jres_N69887 := jr_takeExc();
         IF jres_N69887 # NIL THEN
             jexc_N69887 := jr_excObj(jres_N69887);

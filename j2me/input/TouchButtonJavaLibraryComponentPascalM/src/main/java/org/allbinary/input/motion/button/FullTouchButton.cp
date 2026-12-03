@@ -73,7 +73,7 @@ PROCEDURE (VAR this: FullTouchButtonDesc) m_updateRectangle_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68884;
 BEGIN
-        jtbrk_N68884 := FALSE; jtcont_N68884 := FALSE;
+        jtbrk_N68884 := FALSE; jtcont_N68884 := FALSE; jres_N68884 := NIL;
         jtry_N68884(); jres_N68884 := jr_takeExc();
         IF jres_N68884 # NIL THEN
             jexc_N68884 := jr_excObj(jres_N68884);

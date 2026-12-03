@@ -89,7 +89,7 @@ PROCEDURE (VAR this: TrackballGameInputMotionEventProcessorDesc) m_process_1__pO
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68767;
 BEGIN
-        jtbrk_N68767 := FALSE; jtcont_N68767 := FALSE;
+        jtbrk_N68767 := FALSE; jtcont_N68767 := FALSE; jres_N68767 := NIL;
         jtry_N68767(); jres_N68767 := jr_takeExc();
         IF jres_N68767 # NIL THEN
             jexc_N68767 := jr_excObj(jres_N68767);

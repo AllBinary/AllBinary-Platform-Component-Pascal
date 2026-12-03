@@ -61,7 +61,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68267 := FALSE; jtcont_N68267 := FALSE;
+        jtbrk_N68267 := FALSE; jtcont_N68267 := FALSE; jres_N68267 := NIL;
         jtry_N68267(); jres_N68267 := jr_takeExc();
         IF jres_N68267 # NIL THEN
             jexc_N68267 := jr_excObj(jres_N68267);
@@ -105,7 +105,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68731 := FALSE; jtcont_N68731 := FALSE;
+        jtbrk_N68731 := FALSE; jtcont_N68731 := FALSE; jres_N68731 := NIL;
         jtry_N68731(); jres_N68731 := jr_takeExc();
         IF jres_N68731 # NIL THEN
             jexc_N68731 := jr_excObj(jres_N68731);
@@ -149,7 +149,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69195 := FALSE; jtcont_N69195 := FALSE;
+        jtbrk_N69195 := FALSE; jtcont_N69195 := FALSE; jres_N69195 := NIL;
         jtry_N69195(); jres_N69195 := jr_takeExc();
         IF jres_N69195 # NIL THEN
             jexc_N69195 := jr_excObj(jres_N69195);
@@ -193,7 +193,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69659 := FALSE; jtcont_N69659 := FALSE;
+        jtbrk_N69659 := FALSE; jtcont_N69659 := FALSE; jres_N69659 := NIL;
         jtry_N69659(); jres_N69659 := jr_takeExc();
         IF jres_N69659 # NIL THEN
             jexc_N69659 := jr_excObj(jres_N69659);
@@ -242,7 +242,7 @@ BEGIN
             jm_sendRedirect_1__hT__cHttpServletResponse(l_response, l_page);
             IF jr_exc # NIL THEN RETURN END;
         ELSE
-            jtbrk_N70282 := FALSE; jtcont_N70282 := FALSE;
+            jtbrk_N70282 := FALSE; jtcont_N70282 := FALSE; jres_N70282 := NIL;
             jtry_N70282(); jres_N70282 := jr_takeExc();
             IF jres_N70282 # NIL THEN
                 jexc_N70282 := jr_excObj(jres_N70282);

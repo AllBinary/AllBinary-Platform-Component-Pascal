@@ -54,13 +54,13 @@ PROCEDURE (VAR this: CustomizersViewDesc) m_toXmlNode_1__pO_rO*(l_document: Obje
     l_objectArray: JObjArray;
     l_viewNameNode: Object;
     l_e: Object;
-    jres_N74835: Object;
-    jexc_N74835: Object;
-    jtbrk_N74835: BOOLEAN;
-    jtcont_N74835: BOOLEAN;
+    jres_N75044: Object;
+    jexc_N75044: Object;
+    jtbrk_N75044: BOOLEAN;
+    jtcont_N75044: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N74835();
+  PROCEDURE jtry_N75044();
   BEGIN
             l_node := jm_createElement_1__hT__cDocument(l_document, TransformTemplateCustomizersData__sget_NAME());
             IF jr_exc # NIL THEN RETURN END;
@@ -98,15 +98,15 @@ PROCEDURE (VAR this: CustomizersViewDesc) m_toXmlNode_1__pO_rO*(l_document: Obje
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_node; jret := TRUE; RETURN;
-  END jtry_N74835;
+  END jtry_N75044;
 BEGIN
-        jtbrk_N74835 := FALSE; jtcont_N74835 := FALSE;
-        jtry_N74835(); jres_N74835 := jr_takeExc();
-        IF jres_N74835 # NIL THEN
-            jexc_N74835 := jr_excObj(jres_N74835);
+        jtbrk_N75044 := FALSE; jtcont_N75044 := FALSE; jres_N75044 := NIL;
+        jtry_N75044(); jres_N75044 := jr_takeExc();
+        IF jres_N75044 # NIL THEN
+            jexc_N75044 := jr_excObj(jres_N75044);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N74835) THEN
-                l_e := jexc_N74835;
+            IF jisa_Exception(jexc_N75044) THEN
+                l_e := jexc_N75044;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -114,7 +114,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N74835);
+                jr_throw(jres_N75044);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -130,26 +130,26 @@ END m_addDomNodeInterfaces_0__p_rV;
 PROCEDURE (VAR this: CustomizersViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N76141: Object;
-    jexc_N76141: Object;
-    jtbrk_N76141: BOOLEAN;
-    jtcont_N76141: BOOLEAN;
+    jres_N76350: Object;
+    jexc_N76350: Object;
+    jtbrk_N76350: BOOLEAN;
+    jtcont_N76350: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N76141();
+  PROCEDURE jtry_N76350();
   BEGIN
             CustomizersView__u_addDomNodeInterfaces_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
             jretv := CustomizersView__super_view_0__h(this.jself); jret := TRUE; RETURN;
-  END jtry_N76141;
+  END jtry_N76350;
 BEGIN
-        jtbrk_N76141 := FALSE; jtcont_N76141 := FALSE;
-        jtry_N76141(); jres_N76141 := jr_takeExc();
-        IF jres_N76141 # NIL THEN
-            jexc_N76141 := jr_excObj(jres_N76141);
+        jtbrk_N76350 := FALSE; jtcont_N76350 := FALSE; jres_N76350 := NIL;
+        jtry_N76350(); jres_N76350 := jr_takeExc();
+        IF jres_N76350 # NIL THEN
+            jexc_N76350 := jr_excObj(jres_N76350);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N76141) THEN
-                l_e := jexc_N76141;
+            IF jisa_Exception(jexc_N76350) THEN
+                l_e := jexc_N76350;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -158,7 +158,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N76141);
+                jr_throw(jres_N76350);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

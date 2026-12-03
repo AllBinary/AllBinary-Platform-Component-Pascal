@@ -64,7 +64,7 @@ PROCEDURE (VAR this: StaticPagesEntityDesc) m_insert_1__pO_rV*(l_values: Object)
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75128;
 BEGIN
-        jtbrk_N75128 := FALSE; jtcont_N75128 := FALSE;
+        jtbrk_N75128 := FALSE; jtcont_N75128 := FALSE; jres_N75128 := NIL;
         jtry_N75128(); jres_N75128 := jr_takeExc();
         IF jres_N75128 # NIL THEN
             jexc_N75128 := jr_excObj(jres_N75128);

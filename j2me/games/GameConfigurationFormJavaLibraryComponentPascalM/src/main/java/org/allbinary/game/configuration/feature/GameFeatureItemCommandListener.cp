@@ -62,7 +62,7 @@ PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m_commandAction_2__pOO_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78567;
 BEGIN
-        jtbrk_N78567 := FALSE; jtcont_N78567 := FALSE;
+        jtbrk_N78567 := FALSE; jtcont_N78567 := FALSE; jres_N78567 := NIL;
         jtry_N78567(); jres_N78567 := jr_takeExc();
         IF jres_N78567 # NIL THEN
             jexc_N78567 := jr_excObj(jres_N78567);

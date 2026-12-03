@@ -74,7 +74,7 @@ PROCEDURE (VAR this: StaticPagesTagDesc) m_generateStaticPages_0__p_rT*(): Objec
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70664;
 BEGIN
-        jtbrk_N70664 := FALSE; jtcont_N70664 := FALSE;
+        jtbrk_N70664 := FALSE; jtcont_N70664 := FALSE; jres_N70664 := NIL;
         jtry_N70664(); jres_N70664 := jr_takeExc();
         IF jres_N70664 # NIL THEN
             jexc_N70664 := jr_excObj(jres_N70664);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: StaticPagesTagDesc) m_makePublic_0__p_rT*(): Object, EXTENS
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71205;
 BEGIN
-        jtbrk_N71205 := FALSE; jtcont_N71205 := FALSE;
+        jtbrk_N71205 := FALSE; jtcont_N71205 := FALSE; jres_N71205 := NIL;
         jtry_N71205(); jres_N71205 := jr_takeExc();
         IF jres_N71205 # NIL THEN
             jexc_N71205 := jr_excObj(jres_N71205);
@@ -200,7 +200,7 @@ PROCEDURE (VAR this: StaticPagesTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTEN
             jretv := StaticPagesTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N71742;
 BEGIN
-        jtbrk_N71742 := FALSE; jtcont_N71742 := FALSE;
+        jtbrk_N71742 := FALSE; jtcont_N71742 := FALSE; jres_N71742 := NIL;
         jtry_N71742(); jres_N71742 := jr_takeExc();
         IF jres_N71742 # NIL THEN
             jexc_N71742 := jr_excObj(jres_N71742);

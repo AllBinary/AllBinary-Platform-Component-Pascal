@@ -76,7 +76,7 @@ PROCEDURE (VAR this: SoundDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72009;
 BEGIN
-        jtbrk_N72009 := FALSE; jtcont_N72009 := FALSE;
+        jtbrk_N72009 := FALSE; jtcont_N72009 := FALSE; jres_N72009 := NIL;
         jtry_N72009(); jres_N72009 := jr_takeExc();
         IF jres_N72009 # NIL THEN
             jexc_N72009 := jr_excObj(jres_N72009);

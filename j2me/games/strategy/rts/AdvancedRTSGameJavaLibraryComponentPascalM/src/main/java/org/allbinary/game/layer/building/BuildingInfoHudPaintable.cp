@@ -94,7 +94,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_maxHealthHud := jgetf_NULL_NUMBER_STRING_HUD__cNumberStringHudFactory(l_numberStringHudFactory);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N80168 := FALSE; jtcont_N80168 := FALSE;
+        jtbrk_N80168 := FALSE; jtcont_N80168 := FALSE; jres_N80168 := NIL;
         jtry_N80168(); jres_N80168 := jr_takeExc();
         IF jres_N80168 # NIL THEN
             jexc_N80168 := jr_excObj(jres_N80168);

@@ -146,7 +146,7 @@ PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m_drawCenterString_6__pOTIIII_r
 BEGIN
         l_width := (jr_ishr(jm_substringWidth_3__hTII__cFont(jm_getFont_0__h__cGraphics(l_graphics), l_string, l_offset, l_length), 1));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70336 := FALSE; jtcont_N70336 := FALSE;
+        jtbrk_N70336 := FALSE; jtcont_N70336 := FALSE; jres_N70336 := NIL;
         jtry_N70336(); jres_N70336 := jr_takeExc();
         IF jres_N70336 # NIL THEN
             jexc_N70336 := jr_excObj(jres_N70336);

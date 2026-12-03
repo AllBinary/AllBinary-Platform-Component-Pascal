@@ -58,7 +58,7 @@ PROCEDURE (VAR this: ThrustAIVisitorDesc) m_visit_1__pO_rO*(l_anyType: Object): 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76746;
 BEGIN
-        jtbrk_N76746 := FALSE; jtcont_N76746 := FALSE;
+        jtbrk_N76746 := FALSE; jtcont_N76746 := FALSE; jres_N76746 := NIL;
         jtry_N76746(); jres_N76746 := jr_takeExc();
         IF jres_N76746 # NIL THEN
             jexc_N76746 := jr_excObj(jres_N76746);

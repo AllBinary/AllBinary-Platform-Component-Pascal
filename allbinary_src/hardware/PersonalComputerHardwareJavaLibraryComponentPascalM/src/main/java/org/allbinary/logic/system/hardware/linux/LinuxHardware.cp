@@ -109,24 +109,24 @@ PROCEDURE (VAR this: LinuxHardwareDesc) m_init_1__pT_rV*(l_filePath: Object), EX
   VAR
     l_lineNumberReader: Object;
     l_e: Object;
-    jres_N92883: Object;
-    jexc_N92883: Object;
-    jtbrk_N92883: BOOLEAN;
-    jtcont_N92883: BOOLEAN;
-  PROCEDURE jtry_N92883();
+    jres_N93480: Object;
+    jexc_N93480: Object;
+    jtbrk_N93480: BOOLEAN;
+    jtcont_N93480: BOOLEAN;
+  PROCEDURE jtry_N93480();
   BEGIN
             LinuxHardware__u_init_2__hOT(this.jself, l_lineNumberReader, l_filePath);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N92883;
+  END jtry_N93480;
 BEGIN
         l_lineNumberReader := NIL;
-        jtbrk_N92883 := FALSE; jtcont_N92883 := FALSE;
-        jtry_N92883(); jres_N92883 := jr_takeExc();
-        IF jres_N92883 # NIL THEN
-            jexc_N92883 := jr_excObj(jres_N92883);
+        jtbrk_N93480 := FALSE; jtcont_N93480 := FALSE; jres_N93480 := NIL;
+        jtry_N93480(); jres_N93480 := jr_takeExc();
+        IF jres_N93480 # NIL THEN
+            jexc_N93480 := jr_excObj(jres_N93480);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N92883) THEN
-                l_e := jexc_N92883;
+            IF jisa_Exception(jexc_N93480) THEN
+                l_e := jexc_N93480;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OS__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Hardware Data: "), LinuxHardware__u_toString_0__h(this.jself)), this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
@@ -135,7 +135,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N92883);
+                jr_throw(jres_N93480);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -150,11 +150,11 @@ PROCEDURE (VAR this: LinuxHardwareDesc) m_init_2__pOT_rV*(l_lineNumberReader: Ob
     l_componentData: Object;
     l_componentType: Object;
     l_componentInterface: Object;
-    jres_N93165: Object;
-    jexc_N93165: Object;
-    jtbrk_N93165: BOOLEAN;
-    jtcont_N93165: BOOLEAN;
-  PROCEDURE jtry_N93165();
+    jres_N93762: Object;
+    jexc_N93762: Object;
+    jtbrk_N93762: BOOLEAN;
+    jtcont_N93762: BOOLEAN;
+  PROCEDURE jtry_N93762();
   BEGIN
             this.f_componentInterfaceVector := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -269,12 +269,12 @@ PROCEDURE (VAR this: LinuxHardwareDesc) m_init_2__pOT_rV*(l_lineNumberReader: Ob
             IF jr_exc # NIL THEN RETURN END;
             jm_close_0__h__cLineNumberReader(l_lineNumberReader);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N93165;
+  END jtry_N93762;
 BEGIN
-        jtbrk_N93165 := FALSE; jtcont_N93165 := FALSE;
-        jtry_N93165(); jres_N93165 := jr_takeExc();
-        IF jres_N93165 # NIL THEN
-            jexc_N93165 := jr_excObj(jres_N93165);
+        jtbrk_N93762 := FALSE; jtcont_N93762 := FALSE; jres_N93762 := NIL;
+        jtry_N93762(); jres_N93762 := jr_takeExc();
+        IF jres_N93762 # NIL THEN
+            jexc_N93762 := jr_excObj(jres_N93762);
             IF jr_exc # NIL THEN RETURN END;
             IF TRUE THEN
             IF (l_lineNumberReader # NIL) THEN
@@ -282,7 +282,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N93165);
+                jr_throw(jres_N93762);
                 IF jr_exc # NIL THEN RETURN END;
             END;
         END;

@@ -60,7 +60,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71397 := FALSE; jtcont_N71397 := FALSE;
+        jtbrk_N71397 := FALSE; jtcont_N71397 := FALSE; jres_N71397 := NIL;
         jtry_N71397(); jres_N71397 := jr_takeExc();
         IF jres_N71397 # NIL THEN
             jexc_N71397 := jr_excObj(jres_N71397);

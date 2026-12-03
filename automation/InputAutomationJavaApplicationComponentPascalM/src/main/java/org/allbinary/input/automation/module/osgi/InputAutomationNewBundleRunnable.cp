@@ -306,11 +306,11 @@ PROCEDURE (VAR this: InputAutomationNewBundleRunnableDesc) m_run_0__p_rV*(), EXT
   VAR
     l_timeHelper: Object;
     l_e: Object;
-    jres_N78142: Object;
-    jexc_N78142: Object;
-    jtbrk_N78142: BOOLEAN;
-    jtcont_N78142: BOOLEAN;
-  PROCEDURE jtry_N78142();
+    jres_N79241: Object;
+    jexc_N79241: Object;
+    jtbrk_N79241: BOOLEAN;
+    jtcont_N79241: BOOLEAN;
+  PROCEDURE jtry_N79241();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
@@ -331,19 +331,19 @@ PROCEDURE (VAR this: InputAutomationNewBundleRunnableDesc) m_run_0__p_rV*(), EXT
             END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_END__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78142;
+  END jtry_N79241;
 BEGIN
-        jtbrk_N78142 := FALSE; jtcont_N78142 := FALSE;
-        jtry_N78142(); jres_N78142 := jr_takeExc();
-        IF jres_N78142 # NIL THEN
-            jexc_N78142 := jr_excObj(jres_N78142);
+        jtbrk_N79241 := FALSE; jtcont_N79241 := FALSE; jres_N79241 := NIL;
+        jtry_N79241(); jres_N79241 := jr_takeExc();
+        IF jres_N79241 # NIL THEN
+            jexc_N79241 := jr_excObj(jres_N79241);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78142) THEN
-                l_e := jexc_N78142;
+            IF jisa_Exception(jexc_N79241) THEN
+                l_e := jexc_N79241;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78142);
+                jr_throw(jres_N79241);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

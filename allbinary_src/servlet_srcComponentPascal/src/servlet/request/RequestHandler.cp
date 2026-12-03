@@ -74,7 +74,7 @@ PROCEDURE (VAR this: RequestHandlerDesc) m_processRequest_2__pOO_rV*(l_request: 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68622;
 BEGIN
-        jtbrk_N68622 := FALSE; jtcont_N68622 := FALSE;
+        jtbrk_N68622 := FALSE; jtcont_N68622 := FALSE; jres_N68622 := NIL;
         jtry_N68622(); jres_N68622 := jr_takeExc();
         IF jres_N68622 # NIL THEN
             jexc_N68622 := jr_excObj(jres_N68622);

@@ -75,7 +75,7 @@ PROCEDURE (VAR this: CommandUriActionDesc) m_process_1__pO_rV*(l_command: Object
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73419;
 BEGIN
-        jtbrk_N73419 := FALSE; jtcont_N73419 := FALSE;
+        jtbrk_N73419 := FALSE; jtcont_N73419 := FALSE; jres_N73419 := NIL;
         jtry_N73419(); jres_N73419 := jr_takeExc();
         IF jres_N73419 # NIL THEN
             jexc_N73419 := jr_excObj(jres_N73419);

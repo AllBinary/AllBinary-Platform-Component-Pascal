@@ -108,7 +108,7 @@ PROCEDURE (VAR this: AbTransformerDesc) m_translate_1__pT_rT*(l_xmlDocumentStr: 
             jretv := jm_process_1__hT__cTransformInfoObjectConfigGenerator(l_transformInfoObjectConfigGeneratorInterface, l_result); jret := TRUE; RETURN;
   END jtry_N71573;
 BEGIN
-        jtbrk_N71573 := FALSE; jtcont_N71573 := FALSE;
+        jtbrk_N71573 := FALSE; jtcont_N71573 := FALSE; jres_N71573 := NIL;
         jtry_N71573(); jres_N71573 := jr_takeExc();
         IF jres_N71573 # NIL THEN
             jexc_N71573 := jr_excObj(jres_N71573);

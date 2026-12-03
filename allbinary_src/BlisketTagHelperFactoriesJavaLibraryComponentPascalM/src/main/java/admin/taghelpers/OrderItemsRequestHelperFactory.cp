@@ -52,7 +52,7 @@ PROCEDURE (VAR this: OrderItemsRequestHelperFactoryDesc) m_getInstance_2__pOO_rO
             jretv := OrderItemsRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69021;
 BEGIN
-        jtbrk_N69021 := FALSE; jtcont_N69021 := FALSE;
+        jtbrk_N69021 := FALSE; jtcont_N69021 := FALSE; jres_N69021 := NIL;
         jtry_N69021(); jres_N69021 := jr_takeExc();
         IF jres_N69021 # NIL THEN
             jexc_N69021 := jr_excObj(jres_N69021);

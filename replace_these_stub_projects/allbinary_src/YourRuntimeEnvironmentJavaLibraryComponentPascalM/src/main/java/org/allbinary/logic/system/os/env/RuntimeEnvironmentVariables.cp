@@ -72,13 +72,13 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_get_0__p_rO*(): Object, 
     l_key: Object;
     l_value: Object;
     l_e: Object;
-    jres_N70048: Object;
-    jexc_N70048: Object;
-    jtbrk_N70048: BOOLEAN;
-    jtcont_N70048: BOOLEAN;
+    jres_N70397: Object;
+    jexc_N70397: Object;
+    jtbrk_N70397: BOOLEAN;
+    jtcont_N70397: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70048();
+  PROCEDURE jtry_N70397();
   BEGIN
             
             l_environmentVariables := Properties__new_0__h();
@@ -126,15 +126,15 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_get_0__p_rO*(): Object, 
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_environmentVariables; jret := TRUE; RETURN;
-  END jtry_N70048;
+  END jtry_N70397;
 BEGIN
-        jtbrk_N70048 := FALSE; jtcont_N70048 := FALSE;
-        jtry_N70048(); jres_N70048 := jr_takeExc();
-        IF jres_N70048 # NIL THEN
-            jexc_N70048 := jr_excObj(jres_N70048);
+        jtbrk_N70397 := FALSE; jtcont_N70397 := FALSE; jres_N70397 := NIL;
+        jtry_N70397(); jres_N70397 := jr_takeExc();
+        IF jres_N70397 # NIL THEN
+            jexc_N70397 := jr_excObj(jres_N70397);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70048) THEN
-                l_e := jexc_N70048;
+            IF jisa_Exception(jexc_N70397) THEN
+                l_e := jexc_N70397;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("get()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -142,7 +142,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N70048);
+                jr_throw(jres_N70397);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -153,24 +153,24 @@ END m_get_0__p_rO;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_getTempDir_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N71307: Object;
-    jexc_N71307: Object;
-    jtbrk_N71307: BOOLEAN;
-    jtcont_N71307: BOOLEAN;
+    jres_N71656: Object;
+    jexc_N71656: Object;
+    jtbrk_N71656: BOOLEAN;
+    jtcont_N71656: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71307();
+  PROCEDURE jtry_N71656();
   BEGIN
             jretv := System__s_getProperty_1__hT(jr_str("java.io.tmpdir")); jret := TRUE; RETURN;
-  END jtry_N71307;
+  END jtry_N71656;
 BEGIN
-        jtbrk_N71307 := FALSE; jtcont_N71307 := FALSE;
-        jtry_N71307(); jres_N71307 := jr_takeExc();
-        IF jres_N71307 # NIL THEN
-            jexc_N71307 := jr_excObj(jres_N71307);
+        jtbrk_N71656 := FALSE; jtcont_N71656 := FALSE; jres_N71656 := NIL;
+        jtry_N71656(); jres_N71656 := jr_takeExc();
+        IF jres_N71656 # NIL THEN
+            jexc_N71656 := jr_excObj(jres_N71656);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71307) THEN
-                l_e := jexc_N71307;
+            IF jisa_Exception(jexc_N71656) THEN
+                l_e := jexc_N71656;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getTempDir()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -178,7 +178,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N71307);
+                jr_throw(jres_N71656);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -189,24 +189,24 @@ END m_getTempDir_0__p_rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_getLibraryPath_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N71544: Object;
-    jexc_N71544: Object;
-    jtbrk_N71544: BOOLEAN;
-    jtcont_N71544: BOOLEAN;
+    jres_N71893: Object;
+    jexc_N71893: Object;
+    jtbrk_N71893: BOOLEAN;
+    jtcont_N71893: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71544();
+  PROCEDURE jtry_N71893();
   BEGIN
             jretv := System__s_getProperty_1__hT(jr_str("java.library.path")); jret := TRUE; RETURN;
-  END jtry_N71544;
+  END jtry_N71893;
 BEGIN
-        jtbrk_N71544 := FALSE; jtcont_N71544 := FALSE;
-        jtry_N71544(); jres_N71544 := jr_takeExc();
-        IF jres_N71544 # NIL THEN
-            jexc_N71544 := jr_excObj(jres_N71544);
+        jtbrk_N71893 := FALSE; jtcont_N71893 := FALSE; jres_N71893 := NIL;
+        jtry_N71893(); jres_N71893 := jr_takeExc();
+        IF jres_N71893 # NIL THEN
+            jexc_N71893 := jr_excObj(jres_N71893);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71544) THEN
-                l_e := jexc_N71544;
+            IF jisa_Exception(jexc_N71893) THEN
+                l_e := jexc_N71893;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getLibraryPath()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -214,7 +214,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N71544);
+                jr_throw(jres_N71893);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -225,24 +225,24 @@ END m_getLibraryPath_0__p_rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_getClassPath_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N71781: Object;
-    jexc_N71781: Object;
-    jtbrk_N71781: BOOLEAN;
-    jtcont_N71781: BOOLEAN;
+    jres_N72130: Object;
+    jexc_N72130: Object;
+    jtbrk_N72130: BOOLEAN;
+    jtcont_N72130: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71781();
+  PROCEDURE jtry_N72130();
   BEGIN
             jretv := System__s_getProperty_1__hT(jr_str("java.class.path")); jret := TRUE; RETURN;
-  END jtry_N71781;
+  END jtry_N72130;
 BEGIN
-        jtbrk_N71781 := FALSE; jtcont_N71781 := FALSE;
-        jtry_N71781(); jres_N71781 := jr_takeExc();
-        IF jres_N71781 # NIL THEN
-            jexc_N71781 := jr_excObj(jres_N71781);
+        jtbrk_N72130 := FALSE; jtcont_N72130 := FALSE; jres_N72130 := NIL;
+        jtry_N72130(); jres_N72130 := jr_takeExc();
+        IF jres_N72130 # NIL THEN
+            jexc_N72130 := jr_excObj(jres_N72130);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71781) THEN
-                l_e := jexc_N71781;
+            IF jisa_Exception(jexc_N72130) THEN
+                l_e := jexc_N72130;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getClassPath()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -250,7 +250,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N71781);
+                jr_throw(jres_N72130);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -262,32 +262,32 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_updateLibraryPath_1__pT_
   VAR
     l_existingPath: Object;
     l_e: Object;
-    jres_N72018: Object;
-    jexc_N72018: Object;
-    jtbrk_N72018: BOOLEAN;
-    jtcont_N72018: BOOLEAN;
-  PROCEDURE jtry_N72018();
+    jres_N72367: Object;
+    jexc_N72367: Object;
+    jtbrk_N72367: BOOLEAN;
+    jtcont_N72367: BOOLEAN;
+  PROCEDURE jtry_N72367();
   BEGIN
             l_existingPath := RuntimeEnvironmentVariables__u_getLibraryPath_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
             System__s_setProperty_2__hTT(jr_str("java.library.path"), jr_concat(jr_concat(l_libPath, jr_str(":")), l_existingPath));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72018;
+  END jtry_N72367;
 BEGIN
-        jtbrk_N72018 := FALSE; jtcont_N72018 := FALSE;
-        jtry_N72018(); jres_N72018 := jr_takeExc();
-        IF jres_N72018 # NIL THEN
-            jexc_N72018 := jr_excObj(jres_N72018);
+        jtbrk_N72367 := FALSE; jtcont_N72367 := FALSE; jres_N72367 := NIL;
+        jtry_N72367(); jres_N72367 := jr_takeExc();
+        IF jres_N72367 # NIL THEN
+            jexc_N72367 := jr_excObj(jres_N72367);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N72018) THEN
-                l_e := jexc_N72018;
+            IF jisa_Exception(jexc_N72367) THEN
+                l_e := jexc_N72367;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateLibraryPath()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N72018);
+                jr_throw(jres_N72367);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -296,24 +296,24 @@ END m_updateLibraryPath_1__pT_rV;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_getUserHome_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N72336: Object;
-    jexc_N72336: Object;
-    jtbrk_N72336: BOOLEAN;
-    jtcont_N72336: BOOLEAN;
+    jres_N72685: Object;
+    jexc_N72685: Object;
+    jtbrk_N72685: BOOLEAN;
+    jtcont_N72685: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72336();
+  PROCEDURE jtry_N72685();
   BEGIN
             jretv := System__s_getProperty_1__hT(jr_str("user.home")); jret := TRUE; RETURN;
-  END jtry_N72336;
+  END jtry_N72685;
 BEGIN
-        jtbrk_N72336 := FALSE; jtcont_N72336 := FALSE;
-        jtry_N72336(); jres_N72336 := jr_takeExc();
-        IF jres_N72336 # NIL THEN
-            jexc_N72336 := jr_excObj(jres_N72336);
+        jtbrk_N72685 := FALSE; jtcont_N72685 := FALSE; jres_N72685 := NIL;
+        jtry_N72685(); jres_N72685 := jr_takeExc();
+        IF jres_N72685 # NIL THEN
+            jexc_N72685 := jr_excObj(jres_N72685);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72336) THEN
-                l_e := jexc_N72336;
+            IF jisa_Exception(jexc_N72685) THEN
+                l_e := jexc_N72685;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getUserHome()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -321,7 +321,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N72336);
+                jr_throw(jres_N72685);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -332,24 +332,24 @@ END m_getUserHome_0__p_rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_getUserDir_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N72573: Object;
-    jexc_N72573: Object;
-    jtbrk_N72573: BOOLEAN;
-    jtcont_N72573: BOOLEAN;
+    jres_N72922: Object;
+    jexc_N72922: Object;
+    jtbrk_N72922: BOOLEAN;
+    jtcont_N72922: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72573();
+  PROCEDURE jtry_N72922();
   BEGIN
             jretv := System__s_getProperty_1__hT(jr_str("user.dir")); jret := TRUE; RETURN;
-  END jtry_N72573;
+  END jtry_N72922;
 BEGIN
-        jtbrk_N72573 := FALSE; jtcont_N72573 := FALSE;
-        jtry_N72573(); jres_N72573 := jr_takeExc();
-        IF jres_N72573 # NIL THEN
-            jexc_N72573 := jr_excObj(jres_N72573);
+        jtbrk_N72922 := FALSE; jtcont_N72922 := FALSE; jres_N72922 := NIL;
+        jtry_N72922(); jres_N72922 := jr_takeExc();
+        IF jres_N72922 # NIL THEN
+            jexc_N72922 := jr_excObj(jres_N72922);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72573) THEN
-                l_e := jexc_N72573;
+            IF jisa_Exception(jexc_N72922) THEN
+                l_e := jexc_N72922;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getUserDir()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -357,7 +357,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N72573);
+                jr_throw(jres_N72922);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -368,28 +368,28 @@ END m_getUserDir_0__p_rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_set_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N72810: Object;
-    jexc_N72810: Object;
-    jtbrk_N72810: BOOLEAN;
-    jtcont_N72810: BOOLEAN;
-  PROCEDURE jtry_N72810();
+    jres_N73159: Object;
+    jexc_N73159: Object;
+    jtbrk_N73159: BOOLEAN;
+    jtcont_N73159: BOOLEAN;
+  PROCEDURE jtry_N73159();
   BEGIN
-  END jtry_N72810;
+  END jtry_N73159;
 BEGIN
-        jtbrk_N72810 := FALSE; jtcont_N72810 := FALSE;
-        jtry_N72810(); jres_N72810 := jr_takeExc();
-        IF jres_N72810 # NIL THEN
-            jexc_N72810 := jr_excObj(jres_N72810);
+        jtbrk_N73159 := FALSE; jtcont_N73159 := FALSE; jres_N73159 := NIL;
+        jtry_N73159(); jres_N73159 := jr_takeExc();
+        IF jres_N73159 # NIL THEN
+            jexc_N73159 := jr_excObj(jres_N73159);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N72810) THEN
-                l_e := jexc_N72810;
+            IF jisa_Exception(jexc_N73159) THEN
+                l_e := jexc_N73159;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("get()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N72810);
+                jr_throw(jres_N73159);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -403,11 +403,11 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_setVariable_2__pTT_rV*(l
     l_osName: Object;
     l_windowsCommand: Object;
     l_e: Object;
-    jres_N73005: Object;
-    jexc_N73005: Object;
-    jtbrk_N73005: BOOLEAN;
-    jtcont_N73005: BOOLEAN;
-  PROCEDURE jtry_N73005();
+    jres_N73354: Object;
+    jexc_N73354: Object;
+    jtbrk_N73354: BOOLEAN;
+    jtcont_N73354: BOOLEAN;
+  PROCEDURE jtry_N73354();
   BEGIN
             
             l_operatingSystemInterface := jm_getOperatingSystemInstance_0__h__cOperatingSystemFactory(OperatingSystemFactory__s_getInstance_0__h());
@@ -432,22 +432,22 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m_setVariable_2__pTT_rV*(l
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73005;
+  END jtry_N73354;
 BEGIN
-        jtbrk_N73005 := FALSE; jtcont_N73005 := FALSE;
-        jtry_N73005(); jres_N73005 := jr_takeExc();
-        IF jres_N73005 # NIL THEN
-            jexc_N73005 := jr_excObj(jres_N73005);
+        jtbrk_N73354 := FALSE; jtcont_N73354 := FALSE; jres_N73354 := NIL;
+        jtry_N73354(); jres_N73354 := jr_takeExc();
+        IF jres_N73354 # NIL THEN
+            jexc_N73354 := jr_excObj(jres_N73354);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73005) THEN
-                l_e := jexc_N73005;
+            IF jisa_Exception(jexc_N73354) THEN
+                l_e := jexc_N73354;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("setVariable()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N73005);
+                jr_throw(jres_N73354);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

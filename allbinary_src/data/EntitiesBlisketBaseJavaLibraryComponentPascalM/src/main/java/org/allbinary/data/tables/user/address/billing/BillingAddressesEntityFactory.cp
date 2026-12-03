@@ -65,7 +65,7 @@ PROCEDURE (VAR this: BillingAddressesEntityFactoryDesc) m_getInstance_1__pT_rO*(
             jretv := BillingAddressesEntity__new_1__hT(l_userName); jret := TRUE; RETURN;
   END jtry_N71801;
 BEGIN
-        jtbrk_N71801 := FALSE; jtcont_N71801 := FALSE;
+        jtbrk_N71801 := FALSE; jtcont_N71801 := FALSE; jres_N71801 := NIL;
         jtry_N71801(); jres_N71801 := jr_takeExc();
         IF jres_N71801 # NIL THEN
             jexc_N71801 := jr_excObj(jres_N71801);

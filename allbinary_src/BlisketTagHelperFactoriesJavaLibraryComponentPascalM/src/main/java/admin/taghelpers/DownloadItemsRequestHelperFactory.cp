@@ -52,7 +52,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperFactoryDesc) m_getInstance_2__pOO
             jretv := DownloadItemsRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69228;
 BEGIN
-        jtbrk_N69228 := FALSE; jtcont_N69228 := FALSE;
+        jtbrk_N69228 := FALSE; jtcont_N69228 := FALSE; jres_N69228 := NIL;
         jtry_N69228(); jres_N69228 := jr_takeExc();
         IF jres_N69228 # NIL THEN
             jexc_N69228 := jr_excObj(jres_N69228);

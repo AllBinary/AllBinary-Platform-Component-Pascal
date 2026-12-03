@@ -70,7 +70,7 @@ PROCEDURE (VAR this: PlatformInputMappingFactoryDesc) m_getPersistentInputMappin
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68313;
 BEGIN
-        jtbrk_N68313 := FALSE; jtcont_N68313 := FALSE;
+        jtbrk_N68313 := FALSE; jtcont_N68313 := FALSE; jres_N68313 := NIL;
         jtry_N68313(); jres_N68313 := jr_takeExc();
         IF jres_N68313 # NIL THEN
             jexc_N68313 := jr_excObj(jres_N68313);

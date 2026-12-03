@@ -102,7 +102,7 @@ PROCEDURE (VAR this: AbeLicenseClientDesc) m_get_1__pO_rO*(l_abeClientInformatio
             jretv := l_abeLicenseInterface; jret := TRUE; RETURN;
   END jtry_N69593;
 BEGIN
-        jtbrk_N69593 := FALSE; jtcont_N69593 := FALSE;
+        jtbrk_N69593 := FALSE; jtcont_N69593 := FALSE; jres_N69593 := NIL;
         jtry_N69593(); jres_N69593 := jr_takeExc();
         IF jres_N69593 # NIL THEN
             jexc_N69593 := jr_excObj(jres_N69593);

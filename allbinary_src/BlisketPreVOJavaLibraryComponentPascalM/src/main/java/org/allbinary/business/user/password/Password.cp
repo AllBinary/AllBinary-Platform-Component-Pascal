@@ -82,7 +82,7 @@ PROCEDURE (VAR this: PasswordDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72708 := FALSE; jtcont_N72708 := FALSE;
+        jtbrk_N72708 := FALSE; jtcont_N72708 := FALSE; jres_N72708 := NIL;
         jtry_N72708(); jres_N72708 := jr_takeExc();
         IF jres_N72708 # NIL THEN
             jexc_N72708 := jr_excObj(jres_N72708);

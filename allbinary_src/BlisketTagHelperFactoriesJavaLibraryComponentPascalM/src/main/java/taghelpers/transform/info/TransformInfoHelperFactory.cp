@@ -52,7 +52,7 @@ PROCEDURE (VAR this: TransformInfoHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_
             jretv := TransformInfoHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69118;
 BEGIN
-        jtbrk_N69118 := FALSE; jtcont_N69118 := FALSE;
+        jtbrk_N69118 := FALSE; jtcont_N69118 := FALSE; jres_N69118 := NIL;
         jtry_N69118(); jres_N69118 := jr_takeExc();
         IF jres_N69118 # NIL THEN
             jexc_N69118 := jr_excObj(jres_N69118);

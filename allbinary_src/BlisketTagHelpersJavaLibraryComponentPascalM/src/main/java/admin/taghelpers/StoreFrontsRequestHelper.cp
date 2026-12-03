@@ -91,7 +91,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m_update_0__p_rT*(): Object, 
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N74657;
 BEGIN
-        jtbrk_N74657 := FALSE; jtcont_N74657 := FALSE;
+        jtbrk_N74657 := FALSE; jtcont_N74657 := FALSE; jres_N74657 := NIL;
         jtry_N74657(); jres_N74657 := jr_takeExc();
         IF jres_N74657 # NIL THEN
             jexc_N74657 := jr_excObj(jres_N74657);
@@ -215,7 +215,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m_install_0__p_rT*(): Object,
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N76309;
 BEGIN
-        jtbrk_N76309 := FALSE; jtcont_N76309 := FALSE;
+        jtbrk_N76309 := FALSE; jtcont_N76309 := FALSE; jres_N76309 := NIL;
         jtry_N76309(); jres_N76309 := jr_takeExc();
         IF jres_N76309 # NIL THEN
             jexc_N76309 := jr_excObj(jres_N76309);
@@ -267,7 +267,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m_insert_0__p_rT*(): Object, 
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N76981;
 BEGIN
-        jtbrk_N76981 := FALSE; jtcont_N76981 := FALSE;
+        jtbrk_N76981 := FALSE; jtcont_N76981 := FALSE; jres_N76981 := NIL;
         jtry_N76981(); jres_N76981 := jr_takeExc();
         IF jres_N76981 # NIL THEN
             jexc_N76981 := jr_excObj(jres_N76981);
@@ -316,7 +316,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m_delete_0__p_rT*(): Object, 
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N77461;
 BEGIN
-        jtbrk_N77461 := FALSE; jtcont_N77461 := FALSE;
+        jtbrk_N77461 := FALSE; jtcont_N77461 := FALSE; jres_N77461 := NIL;
         jtry_N77461(); jres_N77461 := jr_takeExc();
         IF jres_N77461 # NIL THEN
             jexc_N77461 := jr_excObj(jres_N77461);

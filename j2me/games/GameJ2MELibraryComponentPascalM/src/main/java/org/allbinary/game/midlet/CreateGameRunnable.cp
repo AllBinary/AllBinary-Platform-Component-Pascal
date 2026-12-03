@@ -78,7 +78,7 @@ PROCEDURE (VAR this: CreateGameRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N85284;
 BEGIN
-        jtbrk_N85284 := FALSE; jtcont_N85284 := FALSE;
+        jtbrk_N85284 := FALSE; jtcont_N85284 := FALSE; jres_N85284 := NIL;
         jtry_N85284(); jres_N85284 := jr_takeExc();
         IF jres_N85284 # NIL THEN
             jexc_N85284 := jr_excObj(jres_N85284);

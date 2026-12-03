@@ -308,27 +308,27 @@ END m_initComponents_0__p_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_subscriptionJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N91871: Object;
-    jexc_N91871: Object;
-    jtbrk_N91871: BOOLEAN;
-    jtcont_N91871: BOOLEAN;
-  PROCEDURE jtry_N91871();
+    jres_N92117: Object;
+    jexc_N92117: Object;
+    jtbrk_N92117: BOOLEAN;
+    jtcont_N92117: BOOLEAN;
+  PROCEDURE jtry_N92117();
   BEGIN
-            jm_browse_1__hO(Desktop__s_getDesktop_0__h(), this.f_uri);
+            jm_browse_1__hO__cDesktop(Desktop__s_getDesktop_0__h(), this.f_uri);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N91871;
+  END jtry_N92117;
 BEGIN
-        jtbrk_N91871 := FALSE; jtcont_N91871 := FALSE;
-        jtry_N91871(); jres_N91871 := jr_takeExc();
-        IF jres_N91871 # NIL THEN
-            jexc_N91871 := jr_excObj(jres_N91871);
+        jtbrk_N92117 := FALSE; jtcont_N92117 := FALSE; jres_N92117 := NIL;
+        jtry_N92117(); jres_N92117 := jr_takeExc();
+        IF jres_N92117 # NIL THEN
+            jexc_N92117 := jr_excObj(jres_N92117);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N91871) THEN
-                l_e := jexc_N91871;
+            IF jisa_Exception(jexc_N92117) THEN
+                l_e := jexc_N92117;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("subscriptionJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N91871);
+                jr_throw(jres_N92117);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -337,27 +337,27 @@ END m_subscriptionJMenuItemActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_updatesJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N92082: Object;
-    jexc_N92082: Object;
-    jtbrk_N92082: BOOLEAN;
-    jtcont_N92082: BOOLEAN;
-  PROCEDURE jtry_N92082();
+    jres_N92328: Object;
+    jexc_N92328: Object;
+    jtbrk_N92328: BOOLEAN;
+    jtcont_N92328: BOOLEAN;
+  PROCEDURE jtry_N92328();
   BEGIN
-            jm_browse_1__hO(Desktop__s_getDesktop_0__h(), this.f_uri);
+            jm_browse_1__hO__cDesktop(Desktop__s_getDesktop_0__h(), this.f_uri);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N92082;
+  END jtry_N92328;
 BEGIN
-        jtbrk_N92082 := FALSE; jtcont_N92082 := FALSE;
-        jtry_N92082(); jres_N92082 := jr_takeExc();
-        IF jres_N92082 # NIL THEN
-            jexc_N92082 := jr_excObj(jres_N92082);
+        jtbrk_N92328 := FALSE; jtcont_N92328 := FALSE; jres_N92328 := NIL;
+        jtry_N92328(); jres_N92328 := jr_takeExc();
+        IF jres_N92328 # NIL THEN
+            jexc_N92328 := jr_excObj(jres_N92328);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N92082) THEN
-                l_e := jexc_N92082;
+            IF jisa_Exception(jexc_N92328) THEN
+                l_e := jexc_N92328;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updatesJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N92082);
+                jr_throw(jres_N92328);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -377,27 +377,27 @@ END m_aboutJMenuItemActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_modulesJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N92459: Object;
-    jexc_N92459: Object;
-    jtbrk_N92459: BOOLEAN;
-    jtcont_N92459: BOOLEAN;
-  PROCEDURE jtry_N92459();
+    jres_N92705: Object;
+    jexc_N92705: Object;
+    jtbrk_N92705: BOOLEAN;
+    jtcont_N92705: BOOLEAN;
+  PROCEDURE jtry_N92705();
   BEGIN
             jm_start_0__h__cDesktopBundle(DesktopBundle__new_0__h());
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N92459;
+  END jtry_N92705;
 BEGIN
-        jtbrk_N92459 := FALSE; jtcont_N92459 := FALSE;
-        jtry_N92459(); jres_N92459 := jr_takeExc();
-        IF jres_N92459 # NIL THEN
-            jexc_N92459 := jr_excObj(jres_N92459);
+        jtbrk_N92705 := FALSE; jtcont_N92705 := FALSE; jres_N92705 := NIL;
+        jtry_N92705(); jres_N92705 := jr_takeExc();
+        IF jres_N92705 # NIL THEN
+            jexc_N92705 := jr_excObj(jres_N92705);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N92459) THEN
-                l_e := jexc_N92459;
+            IF jisa_Exception(jexc_N92705) THEN
+                l_e := jexc_N92705;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("modulesJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N92459);
+                jr_throw(jres_N92705);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -443,11 +443,11 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m_inputAutomationModuleJListValu
     l_gameAutomationRobotModuleNameString: Object;
     l_layout: Object;
     l_e: Object;
-    jres_N93295: Object;
-    jexc_N93295: Object;
-    jtbrk_N93295: BOOLEAN;
-    jtcont_N93295: BOOLEAN;
-  PROCEDURE jtry_N93295();
+    jres_N93541: Object;
+    jexc_N93541: Object;
+    jtbrk_N93541: BOOLEAN;
+    jtcont_N93541: BOOLEAN;
+  PROCEDURE jtry_N93541();
   BEGIN
             l_gameAutomationRobotModuleNameString := jcast_String(jm_getSelectedValue_0__h__cJList(this.f_inputAutomationModuleJList));
             IF jr_exc # NIL THEN RETURN END;
@@ -473,19 +473,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m_inputAutomationModuleJListValu
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N93295;
+  END jtry_N93541;
 BEGIN
-        jtbrk_N93295 := FALSE; jtcont_N93295 := FALSE;
-        jtry_N93295(); jres_N93295 := jr_takeExc();
-        IF jres_N93295 # NIL THEN
-            jexc_N93295 := jr_excObj(jres_N93295);
+        jtbrk_N93541 := FALSE; jtcont_N93541 := FALSE; jres_N93541 := NIL;
+        jtry_N93541(); jres_N93541 := jr_takeExc();
+        IF jres_N93541 # NIL THEN
+            jexc_N93541 := jr_excObj(jres_N93541);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N93295) THEN
-                l_e := jexc_N93295;
+            IF jisa_Exception(jexc_N93541) THEN
+                l_e := jexc_N93541;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("gameAutomationRobotModuleJListValueChanged"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N93295);
+                jr_throw(jres_N93541);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -507,11 +507,11 @@ END m_stopJMenuItemActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_startJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N94402: Object;
-    jexc_N94402: Object;
-    jtbrk_N94402: BOOLEAN;
-    jtcont_N94402: BOOLEAN;
-  PROCEDURE jtry_N94402();
+    jres_N94648: Object;
+    jexc_N94648: Object;
+    jtbrk_N94648: BOOLEAN;
+    jtcont_N94648: BOOLEAN;
+  PROCEDURE jtry_N94648();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("startJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -543,19 +543,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m_startJMenuItemActionPerformed_
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N94402;
+  END jtry_N94648;
 BEGIN
-        jtbrk_N94402 := FALSE; jtcont_N94402 := FALSE;
-        jtry_N94402(); jres_N94402 := jr_takeExc();
-        IF jres_N94402 # NIL THEN
-            jexc_N94402 := jr_excObj(jres_N94402);
+        jtbrk_N94648 := FALSE; jtcont_N94648 := FALSE; jres_N94648 := NIL;
+        jtry_N94648(); jres_N94648 := jr_takeExc();
+        IF jres_N94648 # NIL THEN
+            jexc_N94648 := jr_excObj(jres_N94648);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N94402) THEN
-                l_e := jexc_N94402;
+            IF jisa_Exception(jexc_N94648) THEN
+                l_e := jexc_N94648;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("startJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N94402);
+                jr_throw(jres_N94648);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -613,29 +613,29 @@ END m_setAutomationModuleConfigurationJPanel_1__pO_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_onAdd_1__pO_rV*(l_inputAutomationRobotChangeEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N96126: Object;
-    jexc_N96126: Object;
-    jtbrk_N96126: BOOLEAN;
-    jtcont_N96126: BOOLEAN;
-  PROCEDURE jtry_N96126();
+    jres_N96372: Object;
+    jexc_N96372: Object;
+    jtbrk_N96372: BOOLEAN;
+    jtcont_N96372: BOOLEAN;
+  PROCEDURE jtry_N96372();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onAdd"));
             IF jr_exc # NIL THEN RETURN END;
             jm_add_1__hU__cInputRobotFactory(InputRobotFactory__s_getInstance_0__h(), jm_getInputRobotInterface_0__h__cInputAutomationRobotInterfaceWrapper(jm_getInputAutomationRobotInterfaceWrapper_0__h__cInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeEvent)));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N96126;
+  END jtry_N96372;
 BEGIN
-        jtbrk_N96126 := FALSE; jtcont_N96126 := FALSE;
-        jtry_N96126(); jres_N96126 := jr_takeExc();
-        IF jres_N96126 # NIL THEN
-            jexc_N96126 := jr_excObj(jres_N96126);
+        jtbrk_N96372 := FALSE; jtcont_N96372 := FALSE; jres_N96372 := NIL;
+        jtry_N96372(); jres_N96372 := jr_takeExc();
+        IF jres_N96372 # NIL THEN
+            jexc_N96372 := jr_excObj(jres_N96372);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N96126) THEN
-                l_e := jexc_N96126;
+            IF jisa_Exception(jexc_N96372) THEN
+                l_e := jexc_N96372;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onAdd"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N96126);
+                jr_throw(jres_N96372);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -644,29 +644,29 @@ END m_onAdd_1__pO_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_onRemove_1__pO_rV*(l_inputAutomationRobotChangeEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N96387: Object;
-    jexc_N96387: Object;
-    jtbrk_N96387: BOOLEAN;
-    jtcont_N96387: BOOLEAN;
-  PROCEDURE jtry_N96387();
+    jres_N96633: Object;
+    jexc_N96633: Object;
+    jtbrk_N96633: BOOLEAN;
+    jtcont_N96633: BOOLEAN;
+  PROCEDURE jtry_N96633();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onRemove"));
             IF jr_exc # NIL THEN RETURN END;
             jm_add_1__hU__cInputRobotFactory(InputRobotFactory__s_getInstance_0__h(), jm_getInputRobotInterface_0__h__cInputAutomationRobotInterfaceWrapper(jm_getInputAutomationRobotInterfaceWrapper_0__h__cInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeEvent)));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N96387;
+  END jtry_N96633;
 BEGIN
-        jtbrk_N96387 := FALSE; jtcont_N96387 := FALSE;
-        jtry_N96387(); jres_N96387 := jr_takeExc();
-        IF jres_N96387 # NIL THEN
-            jexc_N96387 := jr_excObj(jres_N96387);
+        jtbrk_N96633 := FALSE; jtcont_N96633 := FALSE; jres_N96633 := NIL;
+        jtry_N96633(); jres_N96633 := jr_takeExc();
+        IF jres_N96633 # NIL THEN
+            jexc_N96633 := jr_excObj(jres_N96633);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N96387) THEN
-                l_e := jexc_N96387;
+            IF jisa_Exception(jexc_N96633) THEN
+                l_e := jexc_N96633;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onRemove"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N96387);
+                jr_throw(jres_N96633);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -675,11 +675,11 @@ END m_onRemove_1__pO_rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m_onAdd_1__pO_rV*(l_inputAutomationConfigurationChangeEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N96648: Object;
-    jexc_N96648: Object;
-    jtbrk_N96648: BOOLEAN;
-    jtcont_N96648: BOOLEAN;
-  PROCEDURE jtry_N96648();
+    jres_N96894: Object;
+    jexc_N96894: Object;
+    jtbrk_N96894: BOOLEAN;
+    jtcont_N96894: BOOLEAN;
+  PROCEDURE jtry_N96894();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onAdd"));
             IF jr_exc # NIL THEN RETURN END;
@@ -687,19 +687,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m_onAdd_1__pO_rV*(l_inputAutomat
             IF jr_exc # NIL THEN RETURN END;
             InputAutomationJFrame__u_init_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N96648;
+  END jtry_N96894;
 BEGIN
-        jtbrk_N96648 := FALSE; jtcont_N96648 := FALSE;
-        jtry_N96648(); jres_N96648 := jr_takeExc();
-        IF jres_N96648 # NIL THEN
-            jexc_N96648 := jr_excObj(jres_N96648);
+        jtbrk_N96894 := FALSE; jtcont_N96894 := FALSE; jres_N96894 := NIL;
+        jtry_N96894(); jres_N96894 := jr_takeExc();
+        IF jres_N96894 # NIL THEN
+            jexc_N96894 := jr_excObj(jres_N96894);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N96648) THEN
-                l_e := jexc_N96648;
+            IF jisa_Exception(jexc_N96894) THEN
+                l_e := jexc_N96894;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onAdd"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N96648);
+                jr_throw(jres_N96894);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -713,11 +713,11 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m_onRemove_1__pO_rV*(l_inputAuto
     l_commonStrings: Object;
     l_inputAutomationModuleConfigurations: Object;
     l_e: Object;
-    jres_N96915: Object;
-    jexc_N96915: Object;
-    jtbrk_N96915: BOOLEAN;
-    jtcont_N96915: BOOLEAN;
-  PROCEDURE jtry_N96915();
+    jres_N97161: Object;
+    jexc_N97161: Object;
+    jtbrk_N97161: BOOLEAN;
+    jtcont_N97161: BOOLEAN;
+  PROCEDURE jtry_N97161();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onRemove"));
             IF jr_exc # NIL THEN RETURN END;
@@ -742,19 +742,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m_onRemove_1__pO_rV*(l_inputAuto
             IF jr_exc # NIL THEN RETURN END;
             InputAutomationJFrame__u_init_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N96915;
+  END jtry_N97161;
 BEGIN
-        jtbrk_N96915 := FALSE; jtcont_N96915 := FALSE;
-        jtry_N96915(); jres_N96915 := jr_takeExc();
-        IF jres_N96915 # NIL THEN
-            jexc_N96915 := jr_excObj(jres_N96915);
+        jtbrk_N97161 := FALSE; jtcont_N97161 := FALSE; jres_N97161 := NIL;
+        jtry_N97161(); jres_N97161 := jr_takeExc();
+        IF jres_N97161 # NIL THEN
+            jexc_N97161 := jr_excObj(jres_N97161);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N96915) THEN
-                l_e := jexc_N96915;
+            IF jisa_Exception(jexc_N97161) THEN
+                l_e := jexc_N97161;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onRemove"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N96915);
+                jr_throw(jres_N97161);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -1162,11 +1162,11 @@ PROCEDURE (VAR this: InputAutomationJFrame_13Desc) m_run_0__p_rV*(), EXTENSIBLE;
     l_logUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N95501: Object;
-    jexc_N95501: Object;
-    jtbrk_N95501: BOOLEAN;
-    jtcont_N95501: BOOLEAN;
-  PROCEDURE jtry_N95501();
+    jres_N95747: Object;
+    jexc_N95747: Object;
+    jtbrk_N95747: BOOLEAN;
+    jtcont_N95747: BOOLEAN;
+  PROCEDURE jtry_N95747();
   BEGIN
                     jm_putF_3__hTOT__cLogUtil(l_logUtil, jr_str("Running"), this.jself, jgetf_RUN__cCommonStrings(l_commonStrings));
                     IF jr_exc # NIL THEN RETURN END;
@@ -1183,23 +1183,23 @@ PROCEDURE (VAR this: InputAutomationJFrame_13Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                     jm_setVisible_1__hZ__cInputAutomationJFrame(InputAutomationJFrame_13__uget_INPUTAUTOMATION_JFRAME(this.jself), TRUE);
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N95501;
+  END jtry_N95747;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N95501 := FALSE; jtcont_N95501 := FALSE;
-                jtry_N95501(); jres_N95501 := jr_takeExc();
-                IF jres_N95501 # NIL THEN
-                    jexc_N95501 := jr_excObj(jres_N95501);
+                jtbrk_N95747 := FALSE; jtcont_N95747 := FALSE; jres_N95747 := NIL;
+                jtry_N95747(); jres_N95747 := jr_takeExc();
+                IF jres_N95747 # NIL THEN
+                    jexc_N95747 := jr_excObj(jres_N95747);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N95501) THEN
-                        l_e := jexc_N95501;
+                    IF jisa_Exception(jexc_N95747) THEN
+                        l_e := jexc_N95747;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_RUN__cCommonStrings(l_commonStrings), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N95501);
+                        jr_throw(jres_N95747);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;

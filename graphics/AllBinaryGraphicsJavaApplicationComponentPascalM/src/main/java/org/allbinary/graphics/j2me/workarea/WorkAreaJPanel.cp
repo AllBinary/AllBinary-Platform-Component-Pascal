@@ -65,7 +65,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     WorkAreaJPanel__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N75623 := FALSE; jtcont_N75623 := FALSE;
+        jtbrk_N75623 := FALSE; jtcont_N75623 := FALSE; jres_N75623 := NIL;
         jtry_N75623(); jres_N75623 := jr_takeExc();
         IF jres_N75623 # NIL THEN
             jexc_N75623 := jr_excObj(jres_N75623);
@@ -138,7 +138,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     WorkAreaJPanel__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N76109 := FALSE; jtcont_N76109 := FALSE;
+        jtbrk_N76109 := FALSE; jtcont_N76109 := FALSE; jres_N76109 := NIL;
         jtry_N76109(); jres_N76109 := jr_takeExc();
         IF jres_N76109 # NIL THEN
             jexc_N76109 := jr_excObj(jres_N76109);
@@ -695,7 +695,7 @@ PROCEDURE (VAR this: WorkAreaJPanelDesc) m_run_0__p_rV*(), EXTENSIBLE;
             END;
   END jtry_N84421;
 BEGIN
-        jtbrk_N84421 := FALSE; jtcont_N84421 := FALSE;
+        jtbrk_N84421 := FALSE; jtcont_N84421 := FALSE; jres_N84421 := NIL;
         jtry_N84421(); jres_N84421 := jr_takeExc();
         IF jres_N84421 # NIL THEN
             jexc_N84421 := jr_excObj(jres_N84421);

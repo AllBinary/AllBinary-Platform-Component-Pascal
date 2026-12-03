@@ -90,7 +90,7 @@ PROCEDURE (VAR this: RemoteHighScoresSubmissionProcessorDesc) m_process_3__pOOO_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71461;
 BEGIN
-        jtbrk_N71461 := FALSE; jtcont_N71461 := FALSE;
+        jtbrk_N71461 := FALSE; jtcont_N71461 := FALSE; jres_N71461 := NIL;
         jtry_N71461(); jres_N71461 := jr_takeExc();
         IF jres_N71461 # NIL THEN
             jexc_N71461 := jr_excObj(jres_N71461);

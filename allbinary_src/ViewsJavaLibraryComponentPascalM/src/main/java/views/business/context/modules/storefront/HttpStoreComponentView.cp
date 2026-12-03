@@ -75,7 +75,7 @@ PROCEDURE (VAR this: HttpStoreComponentViewDesc) m_view_0__p_rT*(): Object, EXTE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70816;
 BEGIN
-        jtbrk_N70816 := FALSE; jtcont_N70816 := FALSE;
+        jtbrk_N70816 := FALSE; jtcont_N70816 := FALSE; jres_N70816 := NIL;
         jtry_N70816(); jres_N70816 := jr_takeExc();
         IF jres_N70816 # NIL THEN
             jexc_N70816 := jr_excObj(jres_N70816);

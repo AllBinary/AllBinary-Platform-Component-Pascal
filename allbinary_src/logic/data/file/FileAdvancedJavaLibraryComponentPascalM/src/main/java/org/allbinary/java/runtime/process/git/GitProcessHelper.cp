@@ -119,13 +119,13 @@ PROCEDURE (VAR this: GitProcessHelperDesc) m_isTracked_1__pO_rZ*(l_file: Object)
     l_parentFile: Object;
     l_process: Object;
     l_e: Object;
-    jres_N79171: Object;
-    jexc_N79171: Object;
-    jtbrk_N79171: BOOLEAN;
-    jtcont_N79171: BOOLEAN;
+    jres_N79296: Object;
+    jexc_N79296: Object;
+    jtbrk_N79296: BOOLEAN;
+    jtcont_N79296: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N79171();
+  PROCEDURE jtry_N79296();
   BEGIN
             l_nativeFile := AbFileNativeUtil__s_get_1__hO(l_file);
             IF jr_exc # NIL THEN RETURN END;
@@ -136,18 +136,18 @@ PROCEDURE (VAR this: GitProcessHelperDesc) m_isTracked_1__pO_rZ*(l_file: Object)
             jm_readAllBytes_0__h(jm_getInputStream_0__h__cProcess(l_process));
             IF jr_exc # NIL THEN RETURN END;
             jretv := (jm_waitFor_0__h__cProcess(l_process) = 0); jret := TRUE; RETURN;
-  END jtry_N79171;
+  END jtry_N79296;
 BEGIN
-        jtbrk_N79171 := FALSE; jtcont_N79171 := FALSE;
-        jtry_N79171(); jres_N79171 := jr_takeExc();
-        IF jres_N79171 # NIL THEN
-            jexc_N79171 := jr_excObj(jres_N79171);
+        jtbrk_N79296 := FALSE; jtcont_N79296 := FALSE; jres_N79296 := NIL;
+        jtry_N79296(); jres_N79296 := jr_takeExc();
+        IF jres_N79296 # NIL THEN
+            jexc_N79296 := jr_excObj(jres_N79296);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N79171) THEN
-                l_e := jexc_N79171;
+            IF jisa_Exception(jexc_N79296) THEN
+                l_e := jexc_N79296;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N79171);
+                jr_throw(jres_N79296);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

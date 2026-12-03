@@ -77,7 +77,7 @@ PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_open_0__p_rV*(), EXTENSI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69704;
 BEGIN
-        jtbrk_N69704 := FALSE; jtcont_N69704 := FALSE;
+        jtbrk_N69704 := FALSE; jtcont_N69704 := FALSE; jres_N69704 := NIL;
         jtry_N69704(); jres_N69704 := jr_takeExc();
         IF jres_N69704 # NIL THEN
             jexc_N69704 := jr_excObj(jres_N69704);
@@ -108,7 +108,7 @@ PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_close_0__p_rV*(), EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69887;
 BEGIN
-        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE;
+        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE; jres_N69887 := NIL;
         jtry_N69887(); jres_N69887 := jr_takeExc();
         IF jres_N69887 # NIL THEN
             jexc_N69887 := jr_excObj(jres_N69887);

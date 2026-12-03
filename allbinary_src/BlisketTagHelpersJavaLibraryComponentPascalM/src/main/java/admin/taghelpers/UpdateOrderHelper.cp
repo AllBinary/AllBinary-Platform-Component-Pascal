@@ -260,7 +260,7 @@ PROCEDURE (VAR this: UpdateOrderHelperDesc) m_update_0__p_rT*(): Object, EXTENSI
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N76779;
 BEGIN
-        jtbrk_N76779 := FALSE; jtcont_N76779 := FALSE;
+        jtbrk_N76779 := FALSE; jtcont_N76779 := FALSE; jres_N76779 := NIL;
         jtry_N76779(); jres_N76779 := jr_takeExc();
         IF jres_N76779 # NIL THEN
             jexc_N76779 := jr_excObj(jres_N76779);

@@ -65,7 +65,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NameSpaceRequestParams__new_1__pO;
-PROCEDURE NameSpaceRequestParams__init_1__pO*(this: NameSpaceRequestParams; l_pageContext: Object);
+PROCEDURE NameSpaceRequestParams__init_b_1__pO*(this: NameSpaceRequestParams; l_pageContext: Object);
 BEGIN
         RequestParams__init_1__hO(this, l_pageContext);
         IF jr_exc # NIL THEN RETURN END;
@@ -76,17 +76,17 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-END NameSpaceRequestParams__init_1__pO;
-PROCEDURE NameSpaceRequestParams__new_1__pO*(l_pageContext: Object): Object;
+END NameSpaceRequestParams__init_b_1__pO;
+PROCEDURE NameSpaceRequestParams__new_b_1__pO*(l_pageContext: Object): Object;
   VAR this: NameSpaceRequestParams;
 BEGIN
     NameSpaceRequestParams__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    NameSpaceRequestParams__init_1__pO(this, l_pageContext);
+    NameSpaceRequestParams__init_b_1__pO(this, l_pageContext);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END NameSpaceRequestParams__new_1__pO;
+END NameSpaceRequestParams__new_b_1__pO;
 PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m_createPackageNode_3__pOTO_rO*(l_document: Object; l_packageName: Object; l_packagePropertiesHashMap: Object): Object, EXTENSIBLE;
   VAR
     l_node: Object;

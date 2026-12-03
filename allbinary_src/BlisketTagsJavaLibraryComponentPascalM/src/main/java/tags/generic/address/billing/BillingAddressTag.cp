@@ -94,7 +94,7 @@ PROCEDURE (VAR this: BillingAddressTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EX
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68296;
 BEGIN
-        jtbrk_N68296 := FALSE; jtcont_N68296 := FALSE;
+        jtbrk_N68296 := FALSE; jtcont_N68296 := FALSE; jres_N68296 := NIL;
         jtry_N68296(); jres_N68296 := jr_takeExc();
         IF jres_N68296 # NIL THEN
             jexc_N68296 := jr_excObj(jres_N68296);

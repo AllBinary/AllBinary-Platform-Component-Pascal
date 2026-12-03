@@ -65,11 +65,11 @@ PROCEDURE (VAR this: PrintLicenseInitInfoDesc) m_printInitInfo_0__p_rV*(), EXTEN
     l_size: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N68621: Object;
-    jexc_N68621: Object;
-    jtbrk_N68621: BOOLEAN;
-    jtcont_N68621: BOOLEAN;
-  PROCEDURE jtry_N68621();
+    jres_N68633: Object;
+    jexc_N68633: Object;
+    jtbrk_N68633: BOOLEAN;
+    jtcont_N68633: BOOLEAN;
+  PROCEDURE jtry_N68633();
   BEGIN
             l_licenseInitInfo := PrintLicenseInitInfo__u_getLicenseInitInfo_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
@@ -87,21 +87,21 @@ PROCEDURE (VAR this: PrintLicenseInitInfoDesc) m_printInitInfo_0__p_rV*(), EXTEN
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68621;
+  END jtry_N68633;
 BEGIN
-        jtbrk_N68621 := FALSE; jtcont_N68621 := FALSE;
-        jtry_N68621(); jres_N68621 := jr_takeExc();
-        IF jres_N68621 # NIL THEN
-            jexc_N68621 := jr_excObj(jres_N68621);
+        jtbrk_N68633 := FALSE; jtcont_N68633 := FALSE; jres_N68633 := NIL;
+        jtry_N68633(); jres_N68633 := jr_takeExc();
+        IF jres_N68633 # NIL THEN
+            jexc_N68633 := jr_excObj(jres_N68633);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N68621) THEN
-                l_e := jexc_N68621;
+            IF jisa_Exception(jexc_N68633) THEN
+                l_e := jexc_N68633;
             jm_print_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_str("Error: "), jr_strO(l_e)));
             IF jr_exc # NIL THEN RETURN END;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N68621);
+                jr_throw(jres_N68633);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

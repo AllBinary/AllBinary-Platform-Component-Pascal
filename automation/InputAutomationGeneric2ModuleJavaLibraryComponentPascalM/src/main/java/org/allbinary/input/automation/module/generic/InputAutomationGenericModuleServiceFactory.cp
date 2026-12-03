@@ -48,7 +48,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     InputAutomationGenericModuleServiceFactory__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67744 := FALSE; jtcont_N67744 := FALSE;
+        jtbrk_N67744 := FALSE; jtcont_N67744 := FALSE; jres_N67744 := NIL;
         jtry_N67744(); jres_N67744 := jr_takeExc();
         IF jres_N67744 # NIL THEN
             jexc_N67744 := jr_excObj(jres_N67744);

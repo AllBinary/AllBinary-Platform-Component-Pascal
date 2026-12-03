@@ -52,7 +52,7 @@ PROCEDURE (VAR this: StoreTagWorkFlowHelperFactoryDesc) m_getInstance_2__pOO_rO*
             jretv := StoreTagWorkFlowHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69284;
 BEGIN
-        jtbrk_N69284 := FALSE; jtcont_N69284 := FALSE;
+        jtbrk_N69284 := FALSE; jtcont_N69284 := FALSE; jres_N69284 := NIL;
         jtry_N69284(); jres_N69284 := jr_takeExc();
         IF jres_N69284 # NIL THEN
             jexc_N69284 := jr_excObj(jres_N69284);

@@ -71,7 +71,7 @@ PROCEDURE (VAR this: UserTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
             jretv := UserTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N67976;
 BEGIN
-        jtbrk_N67976 := FALSE; jtcont_N67976 := FALSE;
+        jtbrk_N67976 := FALSE; jtcont_N67976 := FALSE; jres_N67976 := NIL;
         jtry_N67976(); jres_N67976 := jr_takeExc();
         IF jres_N67976 # NIL THEN
             jexc_N67976 := jr_excObj(jres_N67976);

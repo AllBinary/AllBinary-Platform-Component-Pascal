@@ -348,7 +348,7 @@ PROCEDURE (VAR this: BasicProfileActionScriptConditionDesc) m_actionPerformed_1_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78016;
 BEGIN
-        jtbrk_N78016 := FALSE; jtcont_N78016 := FALSE;
+        jtbrk_N78016 := FALSE; jtcont_N78016 := FALSE; jres_N78016 := NIL;
         jtry_N78016(); jres_N78016 := jr_takeExc();
         IF jres_N78016 # NIL THEN
             jexc_N78016 := jr_excObj(jres_N78016);

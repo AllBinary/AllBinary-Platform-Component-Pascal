@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getRootInstance_0__p_rO*()
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_3__hOOI(this.f_transformInfoInterface, l_categoryPropertiesFactoryInterface, 0)); jret := TRUE; RETURN;
   END jtry_N73108;
 BEGIN
-        jtbrk_N73108 := FALSE; jtcont_N73108 := FALSE;
+        jtbrk_N73108 := FALSE; jtcont_N73108 := FALSE; jres_N73108 := NIL;
         jtry_N73108(); jres_N73108 := jr_takeExc();
         IF jres_N73108 # NIL THEN
             jexc_N73108 := jr_excObj(jres_N73108);
@@ -107,7 +107,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getRootInstance_1__pO_rO*(
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_3__hOOI(this.f_transformInfoInterface, l_categoryPropertiesFactoryInterface, l_level)); jret := TRUE; RETURN;
   END jtry_N73432;
 BEGIN
-        jtbrk_N73432 := FALSE; jtcont_N73432 := FALSE;
+        jtbrk_N73432 := FALSE; jtcont_N73432 := FALSE; jres_N73432 := NIL;
         jtry_N73432(); jres_N73432 := jr_takeExc();
         IF jres_N73432 # NIL THEN
             jexc_N73432 := jr_excObj(jres_N73432);
@@ -152,7 +152,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getRootInstanceFromNode_1_
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_4__hOOOI(this.f_transformInfoInterface, l_node, l_categoryPropertiesFactoryInterface, l_level)); jret := TRUE; RETURN;
   END jtry_N73838;
 BEGIN
-        jtbrk_N73838 := FALSE; jtcont_N73838 := FALSE;
+        jtbrk_N73838 := FALSE; jtcont_N73838 := FALSE; jres_N73838 := NIL;
         jtry_N73838(); jres_N73838 := jr_takeExc();
         IF jres_N73838 # NIL THEN
             jexc_N73838 := jr_excObj(jres_N73838);
@@ -191,7 +191,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getInstance_2__pTI_rO*(l_c
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_3__hOOI(this.f_transformInfoInterface, l_categoryPropertiesFactoryInterface, l_level)); jret := TRUE; RETURN;
   END jtry_N74341;
 BEGIN
-        jtbrk_N74341 := FALSE; jtcont_N74341 := FALSE;
+        jtbrk_N74341 := FALSE; jtcont_N74341 := FALSE; jres_N74341 := NIL;
         jtry_N74341(); jres_N74341 := jr_takeExc();
         IF jres_N74341 # NIL THEN
             jexc_N74341 := jr_excObj(jres_N74341);
@@ -230,7 +230,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getInstance_3__pOOT_rO*(l_
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_4__hOOOO(this.f_transformInfoInterface, l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N74699;
 BEGIN
-        jtbrk_N74699 := FALSE; jtcont_N74699 := FALSE;
+        jtbrk_N74699 := FALSE; jtcont_N74699 := FALSE; jres_N74699 := NIL;
         jtry_N74699(); jres_N74699 := jr_takeExc();
         IF jres_N74699 # NIL THEN
             jexc_N74699 := jr_excObj(jres_N74699);
@@ -269,7 +269,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getInstance_2__pOI_rO*(l_n
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_3__hOOI(this.f_transformInfoInterface, l_categoryPropertiesFactoryInterface, l_level)); jret := TRUE; RETURN;
   END jtry_N75083;
 BEGIN
-        jtbrk_N75083 := FALSE; jtcont_N75083 := FALSE;
+        jtbrk_N75083 := FALSE; jtcont_N75083 := FALSE; jres_N75083 := NIL;
         jtry_N75083(); jres_N75083 := jr_takeExc();
         IF jres_N75083 # NIL THEN
             jexc_N75083 := jr_excObj(jres_N75083);
@@ -308,7 +308,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getInstance_3__pOOO_rO*(l_
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_4__hOOOO(this.f_transformInfoInterface, l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N75437;
 BEGIN
-        jtbrk_N75437 := FALSE; jtcont_N75437 := FALSE;
+        jtbrk_N75437 := FALSE; jtcont_N75437 := FALSE; jres_N75437 := NIL;
         jtry_N75437(); jres_N75437 := jr_takeExc();
         IF jres_N75437 # NIL THEN
             jexc_N75437 := jr_excObj(jres_N75437);
@@ -347,7 +347,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getInstance_2__pOI_rO*(l_c
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_3__hOOI(this.f_transformInfoInterface, l_categoryPropertiesFactoryInterface, l_level)); jret := TRUE; RETURN;
   END jtry_N75817;
 BEGIN
-        jtbrk_N75817 := FALSE; jtcont_N75817 := FALSE;
+        jtbrk_N75817 := FALSE; jtcont_N75817 := FALSE; jres_N75817 := NIL;
         jtry_N75817(); jres_N75817 := jr_takeExc();
         IF jres_N75817 # NIL THEN
             jexc_N75817 := jr_excObj(jres_N75817);
@@ -386,7 +386,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m_getInstance_3__pOOO_rO*(l_
             jretv := jcast_CategoryInterface(StoreThemeCategory__new_4__hOOOO(this.f_transformInfoInterface, l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N76175;
 BEGIN
-        jtbrk_N76175 := FALSE; jtcont_N76175 := FALSE;
+        jtbrk_N76175 := FALSE; jtcont_N76175 := FALSE; jres_N76175 := NIL;
         jtry_N76175(); jres_N76175 := jr_takeExc();
         IF jres_N76175 # NIL THEN
             jexc_N76175 := jr_excObj(jres_N76175);

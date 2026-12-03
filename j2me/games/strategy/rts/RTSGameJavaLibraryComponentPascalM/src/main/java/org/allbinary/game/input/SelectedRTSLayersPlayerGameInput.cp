@@ -255,7 +255,7 @@ PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m_processInput_1__pO_
             END;
   END jtry_N93961;
 BEGIN
-        jtbrk_N93961 := FALSE; jtcont_N93961 := FALSE;
+        jtbrk_N93961 := FALSE; jtcont_N93961 := FALSE; jres_N93961 := NIL;
         jtry_N93961(); jres_N93961 := jr_takeExc();
         IF jres_N93961 # NIL THEN
             jexc_N93961 := jr_excObj(jres_N93961);

@@ -63,7 +63,7 @@ PROCEDURE (VAR this: KeylessBasicArrayListCacheDesc) m_get_0__p_rO*(): Object, E
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N68157;
 BEGIN
-        jtbrk_N68157 := FALSE; jtcont_N68157 := FALSE;
+        jtbrk_N68157 := FALSE; jtcont_N68157 := FALSE; jres_N68157 := NIL;
         jtry_N68157(); jres_N68157 := jr_takeExc();
         IF jres_N68157 # NIL THEN
             jexc_N68157 := jr_excObj(jres_N68157);

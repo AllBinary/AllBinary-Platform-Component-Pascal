@@ -52,7 +52,7 @@ PROCEDURE (VAR this: AuthenticationHelperFactoryDesc) m_getInstance_2__pOO_rO*(l
             jretv := AuthenticationHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69815;
 BEGIN
-        jtbrk_N69815 := FALSE; jtcont_N69815 := FALSE;
+        jtbrk_N69815 := FALSE; jtcont_N69815 := FALSE; jres_N69815 := NIL;
         jtry_N69815(); jres_N69815 := jr_takeExc();
         IF jres_N69815 # NIL THEN
             jexc_N69815 := jr_excObj(jres_N69815);
@@ -88,7 +88,7 @@ PROCEDURE (VAR this: AuthenticationHelperFactoryDesc) m_getInstance_2__pOO_rO*(l
             jretv := AuthenticationHelper__new_2__hOO(l_hashMap, l_httpServletRequest); jret := TRUE; RETURN;
   END jtry_N70114;
 BEGIN
-        jtbrk_N70114 := FALSE; jtcont_N70114 := FALSE;
+        jtbrk_N70114 := FALSE; jtcont_N70114 := FALSE; jres_N70114 := NIL;
         jtry_N70114(); jres_N70114 := jr_takeExc();
         IF jres_N70114 # NIL THEN
             jexc_N70114 := jr_excObj(jres_N70114);

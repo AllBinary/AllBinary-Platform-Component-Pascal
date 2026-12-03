@@ -85,7 +85,7 @@ PROCEDURE (VAR this: BillingAddressesViewDesc) m_toXmlNode_1__pO_rO*(l_document:
             jretv := l_billingAddressesNode; jret := TRUE; RETURN;
   END jtry_N73162;
 BEGIN
-        jtbrk_N73162 := FALSE; jtcont_N73162 := FALSE;
+        jtbrk_N73162 := FALSE; jtcont_N73162 := FALSE; jres_N73162 := NIL;
         jtry_N73162(); jres_N73162 := jr_takeExc();
         IF jres_N73162 # NIL THEN
             jexc_N73162 := jr_excObj(jres_N73162);
@@ -128,7 +128,7 @@ PROCEDURE (VAR this: BillingAddressesViewDesc) m_view_0__p_rT*(): Object, EXTENS
             jretv := BillingAddressesView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N73859;
 BEGIN
-        jtbrk_N73859 := FALSE; jtcont_N73859 := FALSE;
+        jtbrk_N73859 := FALSE; jtcont_N73859 := FALSE; jres_N73859 := NIL;
         jtry_N73859(); jres_N73859 := jr_takeExc();
         IF jres_N73859 # NIL THEN
             jexc_N73859 := jr_excObj(jres_N73859);

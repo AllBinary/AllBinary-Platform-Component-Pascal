@@ -352,7 +352,7 @@ PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m_onDestroyed_1__pO_rV*(l_destroy
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N99158;
 BEGIN
-        jtbrk_N99158 := FALSE; jtcont_N99158 := FALSE;
+        jtbrk_N99158 := FALSE; jtcont_N99158 := FALSE; jres_N99158 := NIL;
         jtry_N99158(); jres_N99158 := jr_takeExc();
         IF jres_N99158 # NIL THEN
             jexc_N99158 := jr_excObj(jres_N99158);

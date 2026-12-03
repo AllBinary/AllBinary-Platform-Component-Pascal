@@ -80,7 +80,7 @@ PROCEDURE (VAR this: HideVirtualKeyboardRunnableDesc) m_run_0__p_rV*(), EXTENSIB
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67785 := FALSE; jtcont_N67785 := FALSE;
+        jtbrk_N67785 := FALSE; jtcont_N67785 := FALSE; jres_N67785 := NIL;
         jtry_N67785(); jres_N67785 := jr_takeExc();
         IF jres_N67785 # NIL THEN
             jexc_N67785 := jr_excObj(jres_N67785);

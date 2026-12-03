@@ -113,7 +113,7 @@ PROCEDURE (VAR this: CellPositionFactoryDesc) m_getInstanceColRow_2__pII_rO*(l_i
             jretv := this.f_cellPositionArray.a[l_i_column](JObjArray).a[l_i_row]; jret := TRUE; RETURN;
   END jtry_N68493;
 BEGIN
-        jtbrk_N68493 := FALSE; jtcont_N68493 := FALSE;
+        jtbrk_N68493 := FALSE; jtcont_N68493 := FALSE; jres_N68493 := NIL;
         jtry_N68493(); jres_N68493 := jr_takeExc();
         IF jres_N68493 # NIL THEN
             jexc_N68493 := jr_excObj(jres_N68493);

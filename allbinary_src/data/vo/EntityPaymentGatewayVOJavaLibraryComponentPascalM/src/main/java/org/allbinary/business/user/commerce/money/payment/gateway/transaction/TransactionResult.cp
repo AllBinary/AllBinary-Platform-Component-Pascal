@@ -57,7 +57,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     TransactionResult__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70011 := FALSE; jtcont_N70011 := FALSE;
+        jtbrk_N70011 := FALSE; jtcont_N70011 := FALSE; jres_N70011 := NIL;
         jtry_N70011(); jres_N70011 := jr_takeExc();
         IF jres_N70011 # NIL THEN
             jexc_N70011 := jr_excObj(jres_N70011);

@@ -67,7 +67,7 @@ BEGIN
             ELSIF TextItemUserIdentifierVisitor__u_isLetter_1__hC(this.jself, l_charValue) THEN
                 RETURN jgetf_TRUE__cBooleanFactory(BooleanFactory__s_getInstance_0__h());
             ELSE
-                jtbrk_N68986 := FALSE; jtcont_N68986 := FALSE;
+                jtbrk_N68986 := FALSE; jtcont_N68986 := FALSE; jres_N68986 := NIL;
                 jtry_N68986(); jres_N68986 := jr_takeExc();
                 IF jres_N68986 # NIL THEN
                     jexc_N68986 := jr_excObj(jres_N68986);

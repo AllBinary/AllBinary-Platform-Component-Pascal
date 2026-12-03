@@ -113,7 +113,7 @@ PROCEDURE (VAR this: TouchButtonDesc) m_updateRectangle_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71621;
 BEGIN
-        jtbrk_N71621 := FALSE; jtcont_N71621 := FALSE;
+        jtbrk_N71621 := FALSE; jtcont_N71621 := FALSE; jres_N71621 := NIL;
         jtry_N71621(); jres_N71621 := jr_takeExc();
         IF jres_N71621 # NIL THEN
             jexc_N71621 := jr_excObj(jres_N71621);

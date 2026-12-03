@@ -102,7 +102,7 @@ PROCEDURE (VAR this: HttpComponentViewDesc) m_toXmlDoc_0__p_rO*(): Object, EXTEN
             jretv := jm_getDoc_0__h__cTransformDocumentInterface(HttpComponentView__u_getTransformDocumentInterface_0__h(this.jself)); jret := TRUE; RETURN;
   END jtry_N74206;
 BEGIN
-        jtbrk_N74206 := FALSE; jtcont_N74206 := FALSE;
+        jtbrk_N74206 := FALSE; jtcont_N74206 := FALSE; jres_N74206 := NIL;
         jtry_N74206(); jres_N74206 := jr_takeExc();
         IF jres_N74206 # NIL THEN
             jexc_N74206 := jr_excObj(jres_N74206);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: HttpComponentViewDesc) m_view_0__p_rT*(): Object, EXTENSIBL
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N75039;
 BEGIN
-        jtbrk_N75039 := FALSE; jtcont_N75039 := FALSE;
+        jtbrk_N75039 := FALSE; jtcont_N75039 := FALSE; jres_N75039 := NIL;
         jtry_N75039(); jres_N75039 := jr_takeExc();
         IF jres_N75039 # NIL THEN
             jexc_N75039 := jr_excObj(jres_N75039);

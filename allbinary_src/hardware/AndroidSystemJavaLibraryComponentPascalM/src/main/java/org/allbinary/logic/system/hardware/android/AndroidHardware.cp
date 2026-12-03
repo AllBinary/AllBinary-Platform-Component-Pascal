@@ -67,25 +67,25 @@ PROCEDURE (VAR this: AndroidHardwareDesc) m_init_1__pT_rV*(l_filePath: Object), 
   VAR
     l_lineNumberReader: Object;
     l_e: Object;
-    jres_N71679: Object;
-    jexc_N71679: Object;
-    jtbrk_N71679: BOOLEAN;
-    jtcont_N71679: BOOLEAN;
-  PROCEDURE jtry_N71679();
+    jres_N72123: Object;
+    jexc_N72123: Object;
+    jtbrk_N72123: BOOLEAN;
+    jtcont_N72123: BOOLEAN;
+  PROCEDURE jtry_N72123();
   BEGIN
             l_lineNumberReader := AndroidHardware__u_get_1__hT(this.jself, l_filePath);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71679;
+  END jtry_N72123;
 BEGIN
         l_lineNumberReader := NullCloseable__sget_NULL_CLOSEABLE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71679 := FALSE; jtcont_N71679 := FALSE;
-        jtry_N71679(); jres_N71679 := jr_takeExc();
-        IF jres_N71679 # NIL THEN
-            jexc_N71679 := jr_excObj(jres_N71679);
+        jtbrk_N72123 := FALSE; jtcont_N72123 := FALSE; jres_N72123 := NIL;
+        jtry_N72123(); jres_N72123 := jr_takeExc();
+        IF jres_N72123 # NIL THEN
+            jexc_N72123 := jr_excObj(jres_N72123);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71679) THEN
-                l_e := jexc_N71679;
+            IF jisa_Exception(jexc_N72123) THEN
+                l_e := jexc_N72123;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Hardware Data: "), AndroidHardware__u_toString_0__h(this.jself)), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             jr_throw(l_e);
@@ -96,7 +96,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N71679);
+                jr_throw(jres_N72123);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

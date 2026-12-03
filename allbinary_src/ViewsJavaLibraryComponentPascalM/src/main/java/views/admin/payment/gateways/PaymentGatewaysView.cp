@@ -83,7 +83,7 @@ PROCEDURE (VAR this: PaymentGatewaysViewDesc) m_toXmlNode_1__pO_rO*(l_document: 
             jretv := l_paymentGatewaysNode; jret := TRUE; RETURN;
   END jtry_N72963;
 BEGIN
-        jtbrk_N72963 := FALSE; jtcont_N72963 := FALSE;
+        jtbrk_N72963 := FALSE; jtcont_N72963 := FALSE; jres_N72963 := NIL;
         jtry_N72963(); jres_N72963 := jr_takeExc();
         IF jres_N72963 # NIL THEN
             jexc_N72963 := jr_excObj(jres_N72963);
@@ -128,7 +128,7 @@ PROCEDURE (VAR this: PaymentGatewaysViewDesc) m_view_0__p_rT*(): Object, EXTENSI
             jretv := PaymentGatewaysView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N73825;
 BEGIN
-        jtbrk_N73825 := FALSE; jtcont_N73825 := FALSE;
+        jtbrk_N73825 := FALSE; jtcont_N73825 := FALSE; jres_N73825 := NIL;
         jtry_N73825(); jres_N73825 := jr_takeExc();
         IF jres_N73825 # NIL THEN
             jexc_N73825 := jr_excObj(jres_N73825);

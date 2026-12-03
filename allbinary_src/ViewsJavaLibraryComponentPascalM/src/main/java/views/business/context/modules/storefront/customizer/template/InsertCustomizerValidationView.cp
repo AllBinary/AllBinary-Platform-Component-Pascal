@@ -211,7 +211,7 @@ PROCEDURE (VAR this: InsertCustomizerValidationViewDesc) m_isValid_0__p_rO*(): O
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N74773;
 BEGIN
-        jtbrk_N74773 := FALSE; jtcont_N74773 := FALSE;
+        jtbrk_N74773 := FALSE; jtcont_N74773 := FALSE; jres_N74773 := NIL;
         jtry_N74773(); jres_N74773 := jr_takeExc();
         IF jres_N74773 # NIL THEN
             jexc_N74773 := jr_excObj(jres_N74773);
@@ -252,7 +252,7 @@ PROCEDURE (VAR this: InsertCustomizerValidationViewDesc) m_validationInfo_0__p_r
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N77837;
 BEGIN
-        jtbrk_N77837 := FALSE; jtcont_N77837 := FALSE;
+        jtbrk_N77837 := FALSE; jtcont_N77837 := FALSE; jres_N77837 := NIL;
         jtry_N77837(); jres_N77837 := jr_takeExc();
         IF jres_N77837 # NIL THEN
             jexc_N77837 := jr_excObj(jres_N77837);

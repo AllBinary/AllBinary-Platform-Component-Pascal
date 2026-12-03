@@ -73,7 +73,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m_getCurrentLocation_0__p_rT*(): Object,
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N72702;
 BEGIN
-        jtbrk_N72702 := FALSE; jtcont_N72702 := FALSE;
+        jtbrk_N72702 := FALSE; jtcont_N72702 := FALSE; jres_N72702 := NIL;
         jtry_N72702(); jres_N72702 := jr_takeExc();
         IF jres_N72702 # NIL THEN
             jexc_N72702 := jr_excObj(jres_N72702);
@@ -125,7 +125,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m_getCurrentHomeLocation_0__p_rT*(): Obj
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73204;
 BEGIN
-        jtbrk_N73204 := FALSE; jtcont_N73204 := FALSE;
+        jtbrk_N73204 := FALSE; jtcont_N73204 := FALSE; jres_N73204 := NIL;
         jtry_N73204(); jres_N73204 := jr_takeExc();
         IF jres_N73204 # NIL THEN
             jexc_N73204 := jr_excObj(jres_N73204);
@@ -182,7 +182,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENS
             jretv := StoreFrontTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N73706;
 BEGIN
-        jtbrk_N73706 := FALSE; jtcont_N73706 := FALSE;
+        jtbrk_N73706 := FALSE; jtcont_N73706 := FALSE; jres_N73706 := NIL;
         jtry_N73706(); jres_N73706 := jr_takeExc();
         IF jres_N73706 # NIL THEN
             jexc_N73706 := jr_excObj(jres_N73706);

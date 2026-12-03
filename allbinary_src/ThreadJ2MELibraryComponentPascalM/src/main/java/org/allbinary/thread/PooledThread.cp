@@ -93,7 +93,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_task2 := jgetf_NULL_PRIORITY_RUNNABLE__cThreadObjectUtil(this.f_threadObjectUtil);
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N70493 := FALSE; jtcont_N70493 := FALSE;
+            jtbrk_N70493 := FALSE; jtcont_N70493 := FALSE; jres_N70493 := NIL;
             jtry_N70493(); jres_N70493 := jr_takeExc();
             IF jres_N70493 # NIL THEN
                 jexc_N70493 := jr_excObj(jres_N70493);
@@ -115,7 +115,7 @@ BEGIN
                 EXIT;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N70796 := FALSE; jtcont_N70796 := FALSE;
+            jtbrk_N70796 := FALSE; jtcont_N70796 := FALSE; jres_N70796 := NIL;
             jtry_N70796(); jres_N70796 := jr_takeExc();
             IF jres_N70796 # NIL THEN
                 jexc_N70796 := jr_excObj(jres_N70796);

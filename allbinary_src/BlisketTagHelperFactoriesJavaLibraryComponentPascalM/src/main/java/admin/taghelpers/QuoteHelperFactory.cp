@@ -52,7 +52,7 @@ PROCEDURE (VAR this: QuoteHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap:
             jretv := QuoteHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69853;
 BEGIN
-        jtbrk_N69853 := FALSE; jtcont_N69853 := FALSE;
+        jtbrk_N69853 := FALSE; jtcont_N69853 := FALSE; jres_N69853 := NIL;
         jtry_N69853(); jres_N69853 := jr_takeExc();
         IF jres_N69853 # NIL THEN
             jexc_N69853 := jr_excObj(jres_N69853);

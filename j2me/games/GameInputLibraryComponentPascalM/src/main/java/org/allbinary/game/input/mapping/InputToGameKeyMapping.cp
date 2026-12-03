@@ -278,7 +278,7 @@ PROCEDURE (VAR this: InputToGameKeyMappingDesc) m_init_1__pO_rV*(l_canvas: Objec
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79684;
 BEGIN
-        jtbrk_N79684 := FALSE; jtcont_N79684 := FALSE;
+        jtbrk_N79684 := FALSE; jtcont_N79684 := FALSE; jres_N79684 := NIL;
         jtry_N79684(); jres_N79684 := jr_takeExc();
         IF jres_N79684 # NIL THEN
             jexc_N79684 := jr_excObj(jres_N79684);

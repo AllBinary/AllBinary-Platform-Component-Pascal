@@ -68,7 +68,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     AndroidMediaPlayerWrapperListener__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73073 := FALSE; jtcont_N73073 := FALSE;
+        jtbrk_N73073 := FALSE; jtcont_N73073 := FALSE; jres_N73073 := NIL;
         jtry_N73073(); jres_N73073 := jr_takeExc();
         IF jres_N73073 # NIL THEN
             jexc_N73073 := jr_excObj(jres_N73073);

@@ -116,7 +116,7 @@ PROCEDURE (VAR this: DownloadableItemValidationDesc) m_isValid_0__p_rO*(): Objec
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N71688;
 BEGIN
-        jtbrk_N71688 := FALSE; jtcont_N71688 := FALSE;
+        jtbrk_N71688 := FALSE; jtcont_N71688 := FALSE; jres_N71688 := NIL;
         jtry_N71688(); jres_N71688 := jr_takeExc();
         IF jres_N71688 # NIL THEN
             jexc_N71688 := jr_excObj(jres_N71688);
@@ -266,7 +266,7 @@ PROCEDURE (VAR this: DownloadableItemValidationDesc) m_validationInfo_0__p_rT*()
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73603;
 BEGIN
-        jtbrk_N73603 := FALSE; jtcont_N73603 := FALSE;
+        jtbrk_N73603 := FALSE; jtcont_N73603 := FALSE; jres_N73603 := NIL;
         jtry_N73603(); jres_N73603 := jr_takeExc();
         IF jres_N73603 # NIL THEN
             jexc_N73603 := jr_excObj(jres_N73603);

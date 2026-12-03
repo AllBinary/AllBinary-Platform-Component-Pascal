@@ -76,7 +76,7 @@ BEGIN
         l_textLength := jm_length_0__h__cString(l_string);
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((l_textLength > 0) & (l_textLength < this.f_maxChars)) THEN
-            jtbrk_N75527 := FALSE; jtcont_N75527 := FALSE;
+            jtbrk_N75527 := FALSE; jtcont_N75527 := FALSE; jres_N75527 := NIL;
             jtry_N75527(); jres_N75527 := jr_takeExc();
             IF jres_N75527 # NIL THEN
                 jexc_N75527 := jr_excObj(jres_N75527);
@@ -153,7 +153,7 @@ BEGIN
         l_stringMaker := StringMaker__new_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((l_textLength > 0) & (l_textLength < this.f_maxChars)) THEN
-            jtbrk_N76441 := FALSE; jtcont_N76441 := FALSE;
+            jtbrk_N76441 := FALSE; jtcont_N76441 := FALSE; jres_N76441 := NIL;
             jtry_N76441(); jres_N76441 := jr_takeExc();
             IF jres_N76441 # NIL THEN
                 jexc_N76441 := jr_excObj(jres_N76441);

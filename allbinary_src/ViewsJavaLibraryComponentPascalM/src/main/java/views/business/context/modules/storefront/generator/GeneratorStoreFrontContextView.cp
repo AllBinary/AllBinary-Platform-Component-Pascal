@@ -71,7 +71,7 @@ PROCEDURE (VAR this: GeneratorStoreFrontContextViewDesc) m_view_0__p_rT*(): Obje
             jretv := GeneratorStoreFrontContextView__u_view_1__hT(this.jself, jgetf_ALL__cTransformInfosData(TransformInfosData__s_getInstance_0__h())); jret := TRUE; RETURN;
   END jtry_N70511;
 BEGIN
-        jtbrk_N70511 := FALSE; jtcont_N70511 := FALSE;
+        jtbrk_N70511 := FALSE; jtcont_N70511 := FALSE; jres_N70511 := NIL;
         jtry_N70511(); jres_N70511 := jr_takeExc();
         IF jres_N70511 # NIL THEN
             jexc_N70511 := jr_excObj(jres_N70511);

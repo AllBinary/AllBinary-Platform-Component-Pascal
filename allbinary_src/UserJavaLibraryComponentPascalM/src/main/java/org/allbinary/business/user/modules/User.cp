@@ -86,7 +86,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END User__new_1__pO;
-PROCEDURE User__init_1__pO*(this: User; l_userHashMap: Object);
+PROCEDURE User__init_b_1__pO*(this: User; l_userHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -96,17 +96,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_userConfigurationInterface := UserConfigurationInterfaceFactory__s_getInstance_1__hO(User__u_getRole_0__h(this));
         IF jr_exc # NIL THEN RETURN END;
-END User__init_1__pO;
-PROCEDURE User__new_1__pO*(l_userHashMap: Object): Object;
+END User__init_b_1__pO;
+PROCEDURE User__new_b_1__pO*(l_userHashMap: Object): Object;
   VAR this: User;
 BEGIN
     User__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    User__init_1__pO(this, l_userHashMap);
+    User__init_b_1__pO(this, l_userHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END User__new_1__pO;
+END User__new_b_1__pO;
 PROCEDURE (VAR this: UserDesc) m_getFormData_1__pO_rV*(l_userHashMap: Object), EXTENSIBLE;
   VAR
     l_stringUtil: Object;
@@ -187,13 +187,13 @@ PROCEDURE (VAR this: UserDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
     l_stringValidationUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N80330: Object;
-    jexc_N80330: Object;
-    jtbrk_N80330: BOOLEAN;
-    jtcont_N80330: BOOLEAN;
+    jres_N80368: Object;
+    jexc_N80368: Object;
+    jtbrk_N80368: BOOLEAN;
+    jtcont_N80368: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N80330();
+  PROCEDURE jtry_N80368();
   BEGIN
             l_valid := TRUE;
             IF (~jm_booleanValue_0__h__cBoolean(jm_isValid_1__hT__cUserName(UserName__s_getInstance_0__h(), this.f_userName))) THEN
@@ -219,15 +219,15 @@ PROCEDURE (VAR this: UserDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_valid; jret := TRUE; RETURN;
-  END jtry_N80330;
+  END jtry_N80368;
 BEGIN
-        jtbrk_N80330 := FALSE; jtcont_N80330 := FALSE;
-        jtry_N80330(); jres_N80330 := jr_takeExc();
-        IF jres_N80330 # NIL THEN
-            jexc_N80330 := jr_excObj(jres_N80330);
+        jtbrk_N80368 := FALSE; jtcont_N80368 := FALSE; jres_N80368 := NIL;
+        jtry_N80368(); jres_N80368 := jr_takeExc();
+        IF jres_N80368 # NIL THEN
+            jexc_N80368 := jr_excObj(jres_N80368);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N80330) THEN
-                l_e := jexc_N80330;
+            IF jisa_Exception(jexc_N80368) THEN
+                l_e := jexc_N80368;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -237,7 +237,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N80330);
+                jr_throw(jres_N80368);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -250,13 +250,13 @@ PROCEDURE (VAR this: UserDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
     l_stringValidationUtil: Object;
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N81209: Object;
-    jexc_N81209: Object;
-    jtbrk_N81209: BOOLEAN;
-    jtcont_N81209: BOOLEAN;
+    jres_N81247: Object;
+    jexc_N81247: Object;
+    jtbrk_N81247: BOOLEAN;
+    jtcont_N81247: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N81209();
+  PROCEDURE jtry_N81247();
   BEGIN
             l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -282,15 +282,15 @@ PROCEDURE (VAR this: UserDesc) m_validationInfo_0__p_rT*(): Object, EXTENSIBLE;
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N81209;
+  END jtry_N81247;
 BEGIN
-        jtbrk_N81209 := FALSE; jtcont_N81209 := FALSE;
-        jtry_N81209(); jres_N81209 := jr_takeExc();
-        IF jres_N81209 # NIL THEN
-            jexc_N81209 := jr_excObj(jres_N81209);
+        jtbrk_N81247 := FALSE; jtcont_N81247 := FALSE; jres_N81247 := NIL;
+        jtry_N81247(); jres_N81247 := jr_takeExc();
+        IF jres_N81247 # NIL THEN
+            jexc_N81247 := jr_excObj(jres_N81247);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N81209) THEN
-                l_e := jexc_N81209;
+            IF jisa_Exception(jexc_N81247) THEN
+                l_e := jexc_N81247;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -298,7 +298,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jr_str("Error Validating Form");
             ELSE
-                jr_throw(jres_N81209);
+                jr_throw(jres_N81247);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

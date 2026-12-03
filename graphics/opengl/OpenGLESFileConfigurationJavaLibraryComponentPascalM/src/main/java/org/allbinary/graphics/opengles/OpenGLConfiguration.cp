@@ -64,11 +64,11 @@ END OpenGLConfiguration__s_getInstance_0__p;
 PROCEDURE OpenGLConfiguration__init_0__p*(this: OpenGLConfiguration);
   VAR
     l_e: Object;
-    jres_N73316: Object;
-    jexc_N73316: Object;
-    jtbrk_N73316: BOOLEAN;
-    jtcont_N73316: BOOLEAN;
-  PROCEDURE jtry_N73316();
+    jres_N73340: Object;
+    jexc_N73340: Object;
+    jtbrk_N73340: BOOLEAN;
+    jtcont_N73340: BOOLEAN;
+  PROCEDURE jtry_N73340();
   BEGIN
             IF jm_isFile_1__hT__cFileFactory(FileFactory__s_getInstance_0__h(), this.f_FILE) THEN
                 OpenGLConfiguration__u_read_0__h(this);
@@ -78,23 +78,23 @@ PROCEDURE OpenGLConfiguration__init_0__p*(this: OpenGLConfiguration);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73316;
+  END jtry_N73340;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     OpenGLConfiguration__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73316 := FALSE; jtcont_N73316 := FALSE;
-        jtry_N73316(); jres_N73316 := jr_takeExc();
-        IF jres_N73316 # NIL THEN
-            jexc_N73316 := jr_excObj(jres_N73316);
+        jtbrk_N73340 := FALSE; jtcont_N73340 := FALSE; jres_N73340 := NIL;
+        jtry_N73340(); jres_N73340 := jr_takeExc();
+        IF jres_N73340 # NIL THEN
+            jexc_N73340 := jr_excObj(jres_N73340);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73316) THEN
-                l_e := jexc_N73316;
+            IF jisa_Exception(jexc_N73340) THEN
+                l_e := jexc_N73340;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N73316);
+                jr_throw(jres_N73340);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -211,11 +211,11 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m_write_0__p_rV*(), EXTENSIBLE;
     l_fileOutputStream: Object;
     l_dataOutputStream: Object;
     l_e: Object;
-    jres_N75534: Object;
-    jexc_N75534: Object;
-    jtbrk_N75534: BOOLEAN;
-    jtcont_N75534: BOOLEAN;
-  PROCEDURE jtry_N75534();
+    jres_N75558: Object;
+    jexc_N75558: Object;
+    jtbrk_N75558: BOOLEAN;
+    jtcont_N75558: BOOLEAN;
+  PROCEDURE jtry_N75558();
   BEGIN
             PreLogUtil__s_put_3__hTOT(jr_concat(jr_str("Write Configuration: "), OpenGLConfiguration__u_toString_0__h(this.jself)), this.jself, jr_str("write"));
             IF jr_exc # NIL THEN RETURN END;
@@ -244,23 +244,23 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m_write_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_flush_0__h__cAbDataOutputStream(l_dataOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75534;
+  END jtry_N75558;
 BEGIN
         l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N75534 := FALSE; jtcont_N75534 := FALSE;
-        jtry_N75534(); jres_N75534 := jr_takeExc();
-        IF jres_N75534 # NIL THEN
-            jexc_N75534 := jr_excObj(jres_N75534);
+        jtbrk_N75558 := FALSE; jtcont_N75558 := FALSE; jres_N75558 := NIL;
+        jtry_N75558(); jres_N75558 := jr_takeExc();
+        IF jres_N75558 # NIL THEN
+            jexc_N75558 := jr_excObj(jres_N75558);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75534) THEN
-                l_e := jexc_N75534;
+            IF jisa_Exception(jexc_N75558) THEN
+                l_e := jexc_N75558;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_closeable);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N75534);
+                jr_throw(jres_N75558);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -76,7 +76,7 @@ PROCEDURE (VAR this: BuildingScrollTouchButtonsBuilderDesc) m_getList_0__p_rO*()
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N69287;
 BEGIN
-        jtbrk_N69287 := FALSE; jtcont_N69287 := FALSE;
+        jtbrk_N69287 := FALSE; jtcont_N69287 := FALSE; jres_N69287 := NIL;
         jtry_N69287(); jres_N69287 := jr_takeExc();
         IF jres_N69287 # NIL THEN
             jexc_N69287 := jr_excObj(jres_N69287);

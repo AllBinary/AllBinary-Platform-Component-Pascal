@@ -48,16 +48,16 @@ PROCEDURE (VAR this: SecretCompositeDesc) m_encrypt_1__pAB_rAB*(l_array: JIntArr
 BEGIN
         l_array := SecretComposite__u_mutilate_1__hAB(this.jself, l_array);
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_init_2__hUO__cCipher(this.f_cipher, Cipher__sget_ENCRYPT_MODE(), this.f_secretKey);
+        jm_init_2__hIO__cCipher(this.f_cipher, Cipher__sget_ENCRYPT_MODE(), this.f_secretKey);
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN jm_doFinal_1__hAB__cCipher(this.f_cipher, l_array);
     RETURN NIL;
 END m_encrypt_1__pAB_rAB;
 PROCEDURE (VAR this: SecretCompositeDesc) m_decrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
 BEGIN
-        jm_init_2__hUO__cCipher(this.f_cipher, Cipher__sget_DECRYPT_MODE(), this.f_secretKey);
+        jm_init_2__hIO__cCipher(this.f_cipher, Cipher__sget_DECRYPT_MODE(), this.f_secretKey);
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN SecretComposite__u_mutilate_1__hU(this.jself, jm_doFinal_1__hAB__cCipher(this.f_cipher, l_array));
+        RETURN SecretComposite__u_mutilate_1__hAB(this.jself, jm_doFinal_1__hAB__cCipher(this.f_cipher, l_array));
     RETURN NIL;
 END m_decrypt_1__pAB_rAB;
 PROCEDURE (VAR this: SecretCompositeDesc) m_mutilate_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;

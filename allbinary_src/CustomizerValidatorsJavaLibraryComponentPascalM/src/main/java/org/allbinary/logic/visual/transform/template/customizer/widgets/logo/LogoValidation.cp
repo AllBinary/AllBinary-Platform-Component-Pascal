@@ -67,7 +67,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LogoValidation__new_1__pO;
-PROCEDURE LogoValidation__init_1__pO*(this: LogoValidation; l_hashMap: Object);
+PROCEDURE LogoValidation__init_b_1__pO*(this: LogoValidation; l_hashMap: Object);
 BEGIN
     Validation__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -76,17 +76,17 @@ BEGIN
         this.f_isFile := TRUE;
         LogoValidation__u_getFormData_1__hO(this, l_hashMap);
         IF jr_exc # NIL THEN RETURN END;
-END LogoValidation__init_1__pO;
-PROCEDURE LogoValidation__new_1__pO*(l_hashMap: Object): Object;
+END LogoValidation__init_b_1__pO;
+PROCEDURE LogoValidation__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: LogoValidation;
 BEGIN
     LogoValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    LogoValidation__init_1__pO(this, l_hashMap);
+    LogoValidation__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END LogoValidation__new_1__pO;
+END LogoValidation__new_b_1__pO;
 PROCEDURE (VAR this: LogoValidationDesc) m_getFormData_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
   VAR
     l_stringBuffer: Object;
@@ -178,7 +178,7 @@ PROCEDURE (VAR this: LogoValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBL
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N74355;
 BEGIN
-        jtbrk_N74355 := FALSE; jtcont_N74355 := FALSE;
+        jtbrk_N74355 := FALSE; jtcont_N74355 := FALSE; jres_N74355 := NIL;
         jtry_N74355(); jres_N74355 := jr_takeExc();
         IF jres_N74355 # NIL THEN
             jexc_N74355 := jr_excObj(jres_N74355);
@@ -219,7 +219,7 @@ PROCEDURE (VAR this: LogoValidationDesc) m_validationInfo_0__p_rT*(): Object, EX
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N75729;
 BEGIN
-        jtbrk_N75729 := FALSE; jtcont_N75729 := FALSE;
+        jtbrk_N75729 := FALSE; jtcont_N75729 := FALSE; jres_N75729 := NIL;
         jtry_N75729(); jres_N75729 := jr_takeExc();
         IF jres_N75729 # NIL THEN
             jexc_N75729 := jr_excObj(jres_N75729);

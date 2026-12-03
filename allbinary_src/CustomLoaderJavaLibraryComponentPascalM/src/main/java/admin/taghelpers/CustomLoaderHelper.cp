@@ -72,7 +72,7 @@ PROCEDURE (VAR this: CustomLoaderHelperDesc) m_getWebappPath_0__p_rT*(): Object,
             jretv := URLGLOBALS__s_getWebappPath_0__h(); jret := TRUE; RETURN;
   END jtry_N69065;
 BEGIN
-        jtbrk_N69065 := FALSE; jtcont_N69065 := FALSE;
+        jtbrk_N69065 := FALSE; jtcont_N69065 := FALSE; jres_N69065 := NIL;
         jtry_N69065(); jres_N69065 := jr_takeExc();
         IF jres_N69065 # NIL THEN
             jexc_N69065 := jr_excObj(jres_N69065);
@@ -107,7 +107,7 @@ PROCEDURE (VAR this: CustomLoaderHelperDesc) m_setWebappPath_1__pT_rV*(l_path: O
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69179;
 BEGIN
-        jtbrk_N69179 := FALSE; jtcont_N69179 := FALSE;
+        jtbrk_N69179 := FALSE; jtcont_N69179 := FALSE; jres_N69179 := NIL;
         jtry_N69179(); jres_N69179 := jr_takeExc();
         IF jres_N69179 # NIL THEN
             jexc_N69179 := jr_excObj(jres_N69179);

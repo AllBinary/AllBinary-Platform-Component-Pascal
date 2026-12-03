@@ -173,7 +173,7 @@ PROCEDURE (VAR this: InventoryItemViewDesc) m_view_0__p_rT*(): Object, EXTENSIBL
             jretv := InventoryItemView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N78803;
 BEGIN
-        jtbrk_N78803 := FALSE; jtcont_N78803 := FALSE;
+        jtbrk_N78803 := FALSE; jtcont_N78803 := FALSE; jres_N78803 := NIL;
         jtry_N78803(); jres_N78803 := jr_takeExc();
         IF jres_N78803 # NIL THEN
             jexc_N78803 := jr_excObj(jres_N78803);

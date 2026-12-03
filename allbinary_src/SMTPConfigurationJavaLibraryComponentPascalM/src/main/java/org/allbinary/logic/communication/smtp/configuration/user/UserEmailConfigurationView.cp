@@ -61,24 +61,24 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UserEmailConfigurationView__new_1__pO;
-PROCEDURE UserEmailConfigurationView__init_1__pO*(this: UserEmailConfigurationView; l_userEmailConfigurationInterface: Object);
+PROCEDURE UserEmailConfigurationView__init_b_1__pO*(this: UserEmailConfigurationView; l_userEmailConfigurationInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     UserEmailConfigurationView__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_userEmailConfigurationInterface := l_userEmailConfigurationInterface;
-END UserEmailConfigurationView__init_1__pO;
-PROCEDURE UserEmailConfigurationView__new_1__pO*(l_userEmailConfigurationInterface: Object): Object;
+END UserEmailConfigurationView__init_b_1__pO;
+PROCEDURE UserEmailConfigurationView__new_b_1__pO*(l_userEmailConfigurationInterface: Object): Object;
   VAR this: UserEmailConfigurationView;
 BEGIN
     UserEmailConfigurationView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UserEmailConfigurationView__init_1__pO(this, l_userEmailConfigurationInterface);
+    UserEmailConfigurationView__init_b_1__pO(this, l_userEmailConfigurationInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END UserEmailConfigurationView__new_1__pO;
+END UserEmailConfigurationView__new_b_1__pO;
 PROCEDURE (VAR this: UserEmailConfigurationViewDesc) m_getEmailConfigurationInterface_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN this.f_userEmailConfigurationInterface;

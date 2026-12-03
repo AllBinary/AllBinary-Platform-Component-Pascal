@@ -163,7 +163,7 @@ PROCEDURE (VAR this: CommandFormInputProcessorDesc) m_processInputList_0__p_rI*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84498;
 BEGIN
-        jtbrk_N84498 := FALSE; jtcont_N84498 := FALSE;
+        jtbrk_N84498 := FALSE; jtcont_N84498 := FALSE; jres_N84498 := NIL;
         jtry_N84498(); jres_N84498 := jr_takeExc();
         IF jres_N84498 # NIL THEN
             jexc_N84498 := jr_excObj(jres_N84498);

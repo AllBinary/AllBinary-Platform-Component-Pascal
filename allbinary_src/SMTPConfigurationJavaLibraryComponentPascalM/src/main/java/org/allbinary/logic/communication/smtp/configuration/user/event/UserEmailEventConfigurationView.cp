@@ -55,7 +55,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UserEmailEventConfigurationView__new_1__pO;
-PROCEDURE UserEmailEventConfigurationView__init_1__pO*(this: UserEmailEventConfigurationView; l_userEmailEventConfigurationInterface: Object);
+PROCEDURE UserEmailEventConfigurationView__init_b_1__pO*(this: UserEmailEventConfigurationView; l_userEmailEventConfigurationInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -63,17 +63,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         UserEmailEventConfigurationView__u_setUserEmailEventConfigurationInterface_1__hO(this, l_userEmailEventConfigurationInterface);
         IF jr_exc # NIL THEN RETURN END;
-END UserEmailEventConfigurationView__init_1__pO;
-PROCEDURE UserEmailEventConfigurationView__new_1__pO*(l_userEmailEventConfigurationInterface: Object): Object;
+END UserEmailEventConfigurationView__init_b_1__pO;
+PROCEDURE UserEmailEventConfigurationView__new_b_1__pO*(l_userEmailEventConfigurationInterface: Object): Object;
   VAR this: UserEmailEventConfigurationView;
 BEGIN
     UserEmailEventConfigurationView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UserEmailEventConfigurationView__init_1__pO(this, l_userEmailEventConfigurationInterface);
+    UserEmailEventConfigurationView__init_b_1__pO(this, l_userEmailEventConfigurationInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END UserEmailEventConfigurationView__new_1__pO;
+END UserEmailEventConfigurationView__new_b_1__pO;
 PROCEDURE (VAR this: UserEmailEventConfigurationViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
   VAR
     l_userEmailEventConfigurationMapping: Object;

@@ -96,13 +96,13 @@ PROCEDURE (VAR this: AbFileSystemDesc) m_readAsString_2__pTAB_rT*(l_fileName: Ob
     l_idFile: Object;
     l_size: INTEGER;
     l_e: Object;
-    jres_N72022: Object;
-    jexc_N72022: Object;
-    jtbrk_N72022: BOOLEAN;
-    jtcont_N72022: BOOLEAN;
+    jres_N72054: Object;
+    jexc_N72054: Object;
+    jtbrk_N72054: BOOLEAN;
+    jtcont_N72054: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72022();
+  PROCEDURE jtry_N72054();
   BEGIN
             l_idFile := FileInputStream__new_1__hT(l_fileName);
             IF jr_exc # NIL THEN RETURN END;
@@ -113,23 +113,23 @@ PROCEDURE (VAR this: AbFileSystemDesc) m_readAsString_2__pTAB_rT*(l_fileName: Ob
                 jretv := String__new_3__hABII(l_bytes, 0, l_size); jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72022;
+  END jtry_N72054;
 BEGIN
         l_closeable := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72022 := FALSE; jtcont_N72022 := FALSE;
-        jtry_N72022(); jres_N72022 := jr_takeExc();
-        IF jres_N72022 # NIL THEN
-            jexc_N72022 := jr_excObj(jres_N72022);
+        jtbrk_N72054 := FALSE; jtcont_N72054 := FALSE; jres_N72054 := NIL;
+        jtry_N72054(); jres_N72054 := jr_takeExc();
+        IF jres_N72054 # NIL THEN
+            jexc_N72054 := jr_excObj(jres_N72054);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72022) THEN
-                l_e := jexc_N72022;
+            IF jisa_Exception(jexc_N72054) THEN
+                l_e := jexc_N72054;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("readAsString"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
             AbFileSystem__u_close_1__hO(this.jself, l_closeable);
             IF jr_exc # NIL THEN RETURN NIL END;
-                jr_throw(jres_N72022);
+                jr_throw(jres_N72054);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -144,13 +144,13 @@ PROCEDURE (VAR this: AbFileSystemDesc) m_close_1__pO_rZ*(l_closeable: Object): B
   VAR
     l_inputStream: Object;
     l_e: Object;
-    jres_N72477: Object;
-    jexc_N72477: Object;
-    jtbrk_N72477: BOOLEAN;
-    jtcont_N72477: BOOLEAN;
+    jres_N72509: Object;
+    jexc_N72509: Object;
+    jtbrk_N72509: BOOLEAN;
+    jtcont_N72509: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N72477();
+  PROCEDURE jtry_N72509();
   BEGIN
             IF (l_closeable # NIL) THEN
                 l_inputStream := (jcast_InputStream(l_closeable));
@@ -160,20 +160,20 @@ PROCEDURE (VAR this: AbFileSystemDesc) m_close_1__pO_rZ*(l_closeable: Object): B
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N72477;
+  END jtry_N72509;
 BEGIN
-        jtbrk_N72477 := FALSE; jtcont_N72477 := FALSE;
-        jtry_N72477(); jres_N72477 := jr_takeExc();
-        IF jres_N72477 # NIL THEN
-            jexc_N72477 := jr_excObj(jres_N72477);
+        jtbrk_N72509 := FALSE; jtcont_N72509 := FALSE; jres_N72509 := NIL;
+        jtry_N72509(); jres_N72509 := jr_takeExc();
+        IF jres_N72509 # NIL THEN
+            jexc_N72509 := jr_excObj(jres_N72509);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N72477) THEN
-                l_e := jexc_N72477;
+            IF jisa_Exception(jexc_N72509) THEN
+                l_e := jexc_N72509;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_CLOSE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N72477);
+                jr_throw(jres_N72509);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

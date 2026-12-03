@@ -314,7 +314,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m_rotateJMenuItemMousePressed_1__p
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77848;
 BEGIN
-        jtbrk_N77848 := FALSE; jtcont_N77848 := FALSE;
+        jtbrk_N77848 := FALSE; jtcont_N77848 := FALSE; jres_N77848 := NIL;
         jtry_N77848(); jres_N77848 := jr_takeExc();
         IF jres_N77848 # NIL THEN
             jexc_N77848 := jr_excObj(jres_N77848);
@@ -392,7 +392,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m_workAreaJTreeMousePressed_1__pO_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78138;
 BEGIN
-        jtbrk_N78138 := FALSE; jtcont_N78138 := FALSE;
+        jtbrk_N78138 := FALSE; jtcont_N78138 := FALSE; jres_N78138 := NIL;
         jtry_N78138(); jres_N78138 := jr_takeExc();
         IF jres_N78138 # NIL THEN
             jexc_N78138 := jr_excObj(jres_N78138);
@@ -427,7 +427,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m_copyJMenuItemMousePressed_1__pO_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79347;
 BEGIN
-        jtbrk_N79347 := FALSE; jtcont_N79347 := FALSE;
+        jtbrk_N79347 := FALSE; jtcont_N79347 := FALSE; jres_N79347 := NIL;
         jtry_N79347(); jres_N79347 := jr_takeExc();
         IF jres_N79347 # NIL THEN
             jexc_N79347 := jr_excObj(jres_N79347);
@@ -474,7 +474,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m_deleteJMenuItemMousePressed_1__p
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79531;
 BEGIN
-        jtbrk_N79531 := FALSE; jtcont_N79531 := FALSE;
+        jtbrk_N79531 := FALSE; jtcont_N79531 := FALSE; jres_N79531 := NIL;
         jtry_N79531(); jres_N79531 := jr_takeExc();
         IF jres_N79531 # NIL THEN
             jexc_N79531 := jr_excObj(jres_N79531);

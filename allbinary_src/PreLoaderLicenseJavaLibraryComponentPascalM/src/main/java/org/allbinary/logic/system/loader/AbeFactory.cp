@@ -66,7 +66,7 @@ PROCEDURE (VAR this: AbeFactoryDesc) m_getInstance_2__pOT_rO*(l_abeClientInforma
             jretv := jm_newInstance_0__h__cClass(AbeFactory__u_getClass_2__hOT(this.jself, l_abeClientInformation, l_className)); jret := TRUE; RETURN;
   END jtry_N69718;
 BEGIN
-        jtbrk_N69718 := FALSE; jtcont_N69718 := FALSE;
+        jtbrk_N69718 := FALSE; jtcont_N69718 := FALSE; jres_N69718 := NIL;
         jtry_N69718(); jres_N69718 := jr_takeExc();
         IF jres_N69718 # NIL THEN
             jexc_N69718 := jr_excObj(jres_N69718);
@@ -133,7 +133,7 @@ PROCEDURE (VAR this: AbeFactoryDesc) m_getInstance_4__pOTAOAO_rO*(l_abeClientInf
   END jtry_N70219;
 BEGIN
         l_constructor := NIL;
-        jtbrk_N70219 := FALSE; jtcont_N70219 := FALSE;
+        jtbrk_N70219 := FALSE; jtcont_N70219 := FALSE; jres_N70219 := NIL;
         jtry_N70219(); jres_N70219 := jr_takeExc();
         IF jres_N70219 # NIL THEN
             jexc_N70219 := jr_excObj(jres_N70219);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: AbeFactoryDesc) m_getClass_2__pOT_rO*(l_abeClientInformatio
             END;
   END jtry_N71546;
 BEGIN
-        jtbrk_N71546 := FALSE; jtcont_N71546 := FALSE;
+        jtbrk_N71546 := FALSE; jtcont_N71546 := FALSE; jres_N71546 := NIL;
         jtry_N71546(); jres_N71546 := jr_takeExc();
         IF jres_N71546 # NIL THEN
             jexc_N71546 := jr_excObj(jres_N71546);

@@ -45,7 +45,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_instance := jr_str("BufferedImagePoolSingleton");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67963 := FALSE; jtcont_N67963 := FALSE;
+        jtbrk_N67963 := FALSE; jtcont_N67963 := FALSE; jres_N67963 := NIL;
         jtry_N67963(); jres_N67963 := jr_takeExc();
         IF jres_N67963 # NIL THEN
             jexc_N67963 := jr_excObj(jres_N67963);

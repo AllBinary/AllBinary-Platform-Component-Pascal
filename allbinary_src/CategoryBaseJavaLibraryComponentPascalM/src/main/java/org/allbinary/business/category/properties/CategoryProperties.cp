@@ -63,7 +63,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CategoryProperties__new_1__pO;
-PROCEDURE CategoryProperties__init_1__pO*(this: CategoryProperties; l_categoryPropertiesHashMap: Object);
+PROCEDURE CategoryProperties__init_b_1__pO*(this: CategoryProperties; l_categoryPropertiesHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -71,17 +71,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_category := String__new_1__hT(jcast_String(jm_get_1__hT__cHashMap(l_categoryPropertiesHashMap, jgetf_NAME__cCategoryData(CategoryData__s_getInstance_0__h()))));
         IF jr_exc # NIL THEN RETURN END;
-END CategoryProperties__init_1__pO;
-PROCEDURE CategoryProperties__new_1__pO*(l_categoryPropertiesHashMap: Object): Object;
+END CategoryProperties__init_b_1__pO;
+PROCEDURE CategoryProperties__new_b_1__pO*(l_categoryPropertiesHashMap: Object): Object;
   VAR this: CategoryProperties;
 BEGIN
     CategoryProperties__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CategoryProperties__init_1__pO(this, l_categoryPropertiesHashMap);
+    CategoryProperties__init_b_1__pO(this, l_categoryPropertiesHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CategoryProperties__new_1__pO;
+END CategoryProperties__new_b_1__pO;
 PROCEDURE (VAR this: CategoryPropertiesDesc) m_isRealRoot_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
 BEGIN
         RETURN FALSE;

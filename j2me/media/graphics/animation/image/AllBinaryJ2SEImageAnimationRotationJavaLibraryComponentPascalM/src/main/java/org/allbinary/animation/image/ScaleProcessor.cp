@@ -69,7 +69,7 @@ PROCEDURE (VAR this: ScaleProcessorDesc) m_update_8__pOAOAOIFFFF_rV*(l_originalI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72587;
 BEGIN
-        jtbrk_N72587 := FALSE; jtcont_N72587 := FALSE;
+        jtbrk_N72587 := FALSE; jtcont_N72587 := FALSE; jres_N72587 := NIL;
         jtry_N72587(); jres_N72587 := jr_takeExc();
         IF jres_N72587 # NIL THEN
             jexc_N72587 := jr_excObj(jres_N72587);

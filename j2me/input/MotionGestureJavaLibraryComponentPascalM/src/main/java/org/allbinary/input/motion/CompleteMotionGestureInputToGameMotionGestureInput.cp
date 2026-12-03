@@ -127,7 +127,7 @@ PROCEDURE (VAR this: CompleteMotionGestureInputToGameMotionGestureInputDesc) m_i
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69772 := FALSE; jtcont_N69772 := FALSE;
+        jtbrk_N69772 := FALSE; jtcont_N69772 := FALSE; jres_N69772 := NIL;
         jtry_N69772(); jres_N69772 := jr_takeExc();
         IF jres_N69772 # NIL THEN
             jexc_N69772 := jr_excObj(jres_N69772);

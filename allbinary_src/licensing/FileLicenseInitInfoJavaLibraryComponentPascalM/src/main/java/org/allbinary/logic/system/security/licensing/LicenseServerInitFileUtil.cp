@@ -48,11 +48,11 @@ PROCEDURE (VAR this: LicenseServerInitFileUtilDesc) m_init_0__p_rV*(), EXTENSIBL
   VAR
     l_filePath: Object;
     l_e: Object;
-    jres_N71779: Object;
-    jexc_N71779: Object;
-    jtbrk_N71779: BOOLEAN;
-    jtcont_N71779: BOOLEAN;
-  PROCEDURE jtry_N71779();
+    jres_N71791: Object;
+    jexc_N71791: Object;
+    jtbrk_N71791: BOOLEAN;
+    jtcont_N71791: BOOLEAN;
+  PROCEDURE jtry_N71791();
   BEGIN
             l_filePath := jgetf_INITFILENAME__cLicenseInitInfoUtil(LicenseInitInfoUtil__s_getInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;
@@ -66,19 +66,19 @@ PROCEDURE (VAR this: LicenseServerInitFileUtilDesc) m_init_0__p_rV*(), EXTENSIBL
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71779;
+  END jtry_N71791;
 BEGIN
-        jtbrk_N71779 := FALSE; jtcont_N71779 := FALSE;
-        jtry_N71779(); jres_N71779 := jr_takeExc();
-        IF jres_N71779 # NIL THEN
-            jexc_N71779 := jr_excObj(jres_N71779);
+        jtbrk_N71791 := FALSE; jtcont_N71791 := FALSE; jres_N71791 := NIL;
+        jtry_N71791(); jres_N71791 := jr_takeExc();
+        IF jres_N71791 # NIL THEN
+            jexc_N71791 := jr_excObj(jres_N71791);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71779) THEN
-                l_e := jexc_N71779;
+            IF jisa_Exception(jexc_N71791) THEN
+                l_e := jexc_N71791;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71779);
+                jr_throw(jres_N71791);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -94,11 +94,11 @@ PROCEDURE (VAR this: LicenseServerInitFileUtilDesc) m_write_0__p_rV*(), EXTENSIB
     l_b: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N72204: Object;
-    jexc_N72204: Object;
-    jtbrk_N72204: BOOLEAN;
-    jtcont_N72204: BOOLEAN;
-  PROCEDURE jtry_N72204();
+    jres_N72216: Object;
+    jexc_N72216: Object;
+    jtbrk_N72216: BOOLEAN;
+    jtcont_N72216: BOOLEAN;
+  PROCEDURE jtry_N72216();
   BEGIN
             l_resourceUtil := ResourceUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -131,22 +131,22 @@ PROCEDURE (VAR this: LicenseServerInitFileUtilDesc) m_write_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
             jm_flush_0__h__cOutputStream(l_fileOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72204;
+  END jtry_N72216;
 BEGIN
         l_fileOutputStream := this.f_NULL_OUTPUT_STREAM;
-        jtbrk_N72204 := FALSE; jtcont_N72204 := FALSE;
-        jtry_N72204(); jres_N72204 := jr_takeExc();
-        IF jres_N72204 # NIL THEN
-            jexc_N72204 := jr_excObj(jres_N72204);
+        jtbrk_N72216 := FALSE; jtcont_N72216 := FALSE; jres_N72216 := NIL;
+        jtry_N72216(); jres_N72216 := jr_takeExc();
+        IF jres_N72216 # NIL THEN
+            jexc_N72216 := jr_excObj(jres_N72216);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N72204) THEN
-                l_e := jexc_N72204;
+            IF jisa_Exception(jexc_N72216) THEN
+                l_e := jexc_N72216;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_fileOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N72204);
+                jr_throw(jres_N72216);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

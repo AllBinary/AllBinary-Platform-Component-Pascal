@@ -62,7 +62,7 @@ PROCEDURE (VAR this: CategoryPropertiesValidationViewDesc) m_validationInfo_0__p
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N70895;
 BEGIN
-        jtbrk_N70895 := FALSE; jtcont_N70895 := FALSE;
+        jtbrk_N70895 := FALSE; jtcont_N70895 := FALSE; jres_N70895 := NIL;
         jtry_N70895(); jres_N70895 := jr_takeExc();
         IF jres_N70895 # NIL THEN
             jexc_N70895 := jr_excObj(jres_N70895);

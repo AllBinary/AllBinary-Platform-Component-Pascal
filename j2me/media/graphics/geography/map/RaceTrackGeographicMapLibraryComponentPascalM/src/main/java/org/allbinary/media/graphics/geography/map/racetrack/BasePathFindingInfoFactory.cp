@@ -166,7 +166,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
                 l_column := jm_getColumn_0__h__cGeographicMapCellPosition(l_cellPosition);
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N71625 := FALSE; jtcont_N71625 := FALSE;
+                jtbrk_N71625 := FALSE; jtcont_N71625 := FALSE; jres_N71625 := NIL;
                 jtry_N71625(); jres_N71625 := jr_takeExc();
                 IF jres_N71625 # NIL THEN
                     jexc_N71625 := jr_excObj(jres_N71625);

@@ -358,7 +358,7 @@ PROCEDURE (VAR this: InventorySearchUtilDesc) m_search_3__pOOO_rAT*(l_abeClientI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80952;
 BEGIN
-        jtbrk_N80952 := FALSE; jtcont_N80952 := FALSE;
+        jtbrk_N80952 := FALSE; jtcont_N80952 := FALSE; jres_N80952 := NIL;
         jtry_N80952(); jres_N80952 := jr_takeExc();
         IF jres_N80952 # NIL THEN
             jexc_N80952 := jr_excObj(jres_N80952);

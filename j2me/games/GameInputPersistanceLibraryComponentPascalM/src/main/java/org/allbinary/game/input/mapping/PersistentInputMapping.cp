@@ -140,7 +140,7 @@ PROCEDURE (VAR this: PersistentInputMappingDesc) m_init_1__pO_rV*(l_abeClientInf
 BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71834 := FALSE; jtcont_N71834 := FALSE;
+        jtbrk_N71834 := FALSE; jtcont_N71834 := FALSE; jres_N71834 := NIL;
         jtry_N71834(); jres_N71834 := jr_takeExc();
         IF jres_N71834 # NIL THEN
             jexc_N71834 := jr_excObj(jres_N71834);

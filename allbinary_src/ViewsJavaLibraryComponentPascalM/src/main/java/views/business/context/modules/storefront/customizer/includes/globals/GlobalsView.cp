@@ -60,7 +60,7 @@ PROCEDURE (VAR this: GlobalsViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object):
             jretv := jm_toXmlNode_1__hO__cGlobalsValidation(this.f_globalsValidation, l_document); jret := TRUE; RETURN;
   END jtry_N72586;
 BEGIN
-        jtbrk_N72586 := FALSE; jtcont_N72586 := FALSE;
+        jtbrk_N72586 := FALSE; jtcont_N72586 := FALSE; jres_N72586 := NIL;
         jtry_N72586(); jres_N72586 := jr_takeExc();
         IF jres_N72586 # NIL THEN
             jexc_N72586 := jr_excObj(jres_N72586);
@@ -99,7 +99,7 @@ PROCEDURE (VAR this: GlobalsViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := GlobalsView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N72857;
 BEGIN
-        jtbrk_N72857 := FALSE; jtcont_N72857 := FALSE;
+        jtbrk_N72857 := FALSE; jtcont_N72857 := FALSE; jres_N72857 := NIL;
         jtry_N72857(); jres_N72857 := jr_takeExc();
         IF jres_N72857 # NIL THEN
             jexc_N72857 := jr_excObj(jres_N72857);

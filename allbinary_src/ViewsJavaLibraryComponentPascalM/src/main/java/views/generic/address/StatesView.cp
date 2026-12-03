@@ -48,13 +48,13 @@ PROCEDURE (VAR this: StatesViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): 
     l_lineReader: Object;
     l_option: Object;
     l_e: Object;
-    jres_N71718: Object;
-    jexc_N71718: Object;
-    jtbrk_N71718: BOOLEAN;
-    jtcont_N71718: BOOLEAN;
+    jres_N71724: Object;
+    jexc_N71724: Object;
+    jtbrk_N71724: BOOLEAN;
+    jtcont_N71724: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71718();
+  PROCEDURE jtry_N71724();
   BEGIN
             l_node := jm_createElement_1__hT__cDocument(l_document, StreetAddressData__sget_STATES());
             IF jr_exc # NIL THEN RETURN END;
@@ -71,15 +71,15 @@ PROCEDURE (VAR this: StatesViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): 
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_node; jret := TRUE; RETURN;
-  END jtry_N71718;
+  END jtry_N71724;
 BEGIN
-        jtbrk_N71718 := FALSE; jtcont_N71718 := FALSE;
-        jtry_N71718(); jres_N71718 := jr_takeExc();
-        IF jres_N71718 # NIL THEN
-            jexc_N71718 := jr_excObj(jres_N71718);
+        jtbrk_N71724 := FALSE; jtcont_N71724 := FALSE; jres_N71724 := NIL;
+        jtry_N71724(); jres_N71724 := jr_takeExc();
+        IF jres_N71724 # NIL THEN
+            jexc_N71724 := jr_excObj(jres_N71724);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71718) THEN
-                l_e := jexc_N71718;
+            IF jisa_Exception(jexc_N71724) THEN
+                l_e := jexc_N71724;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -87,7 +87,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N71718);
+                jr_throw(jres_N71724);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

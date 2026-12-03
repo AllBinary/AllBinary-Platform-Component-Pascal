@@ -169,7 +169,7 @@ BEGIN
             RETURN SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this.jself);
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71076 := FALSE; jtcont_N71076 := FALSE;
+        jtbrk_N71076 := FALSE; jtcont_N71076 := FALSE; jres_N71076 := NIL;
         jtry_N71076(); jres_N71076 := jr_takeExc();
         IF jres_N71076 # NIL THEN
             jexc_N71076 := jr_excObj(jres_N71076);
@@ -344,7 +344,7 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m_readInt_3__pOTI_rI*(l_anyType:
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75139;
 BEGIN
-        jtbrk_N75139 := FALSE; jtcont_N75139 := FALSE;
+        jtbrk_N75139 := FALSE; jtcont_N75139 := FALSE; jres_N75139 := NIL;
         jtry_N75139(); jres_N75139 := jr_takeExc();
         IF jres_N75139 # NIL THEN
             jexc_N75139 := jr_excObj(jres_N75139);

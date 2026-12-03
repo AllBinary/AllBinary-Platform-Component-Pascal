@@ -118,7 +118,7 @@ PROCEDURE (VAR this: VectorMirrorGeneratorDesc) m_getInstance_2__pAI3I_rAI3*(l_p
             jretv := l_newPoints; jret := TRUE; RETURN;
   END jtry_N68594;
 BEGIN
-        jtbrk_N68594 := FALSE; jtcont_N68594 := FALSE;
+        jtbrk_N68594 := FALSE; jtcont_N68594 := FALSE; jres_N68594 := NIL;
         jtry_N68594(); jres_N68594 := jr_takeExc();
         IF jres_N68594 # NIL THEN
             jexc_N68594 := jr_excObj(jres_N68594);

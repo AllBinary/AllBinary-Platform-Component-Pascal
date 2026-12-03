@@ -52,7 +52,7 @@ PROCEDURE (VAR this: TitleProgressBarSetProgressRunnableDesc) m_run_0__p_rV*(), 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80580;
 BEGIN
-        jtbrk_N80580 := FALSE; jtcont_N80580 := FALSE;
+        jtbrk_N80580 := FALSE; jtcont_N80580 := FALSE; jres_N80580 := NIL;
         jtry_N80580(); jres_N80580 := jr_takeExc();
         IF jres_N80580 # NIL THEN
             jexc_N80580 := jr_excObj(jres_N80580);

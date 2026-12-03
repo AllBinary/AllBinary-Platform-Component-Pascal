@@ -287,11 +287,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_createStripImageJMenuItemActionPerfo
   VAR
     l_imageUnifierJPanel: Object;
     l_e: Object;
-    jres_N82093: Object;
-    jexc_N82093: Object;
-    jtbrk_N82093: BOOLEAN;
-    jtcont_N82093: BOOLEAN;
-  PROCEDURE jtry_N82093();
+    jres_N82314: Object;
+    jexc_N82314: Object;
+    jtbrk_N82314: BOOLEAN;
+    jtcont_N82314: BOOLEAN;
+  PROCEDURE jtry_N82314();
   BEGIN
             l_imageUnifierJPanel := ImageUnifierJPanel__new_1__hO(this.f_imageProcessorInput);
             IF jr_exc # NIL THEN RETURN END;
@@ -303,19 +303,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_createStripImageJMenuItemActionPerfo
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_imageUnifierJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82093;
+  END jtry_N82314;
 BEGIN
-        jtbrk_N82093 := FALSE; jtcont_N82093 := FALSE;
-        jtry_N82093(); jres_N82093 := jr_takeExc();
-        IF jres_N82093 # NIL THEN
-            jexc_N82093 := jr_excObj(jres_N82093);
+        jtbrk_N82314 := FALSE; jtcont_N82314 := FALSE; jres_N82314 := NIL;
+        jtry_N82314(); jres_N82314 := jr_takeExc();
+        IF jres_N82314 # NIL THEN
+            jexc_N82314 := jr_excObj(jres_N82314);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82093) THEN
-                l_e := jexc_N82093;
+            IF jisa_Exception(jexc_N82314) THEN
+                l_e := jexc_N82314;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("createStripImageJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82093);
+                jr_throw(jres_N82314);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -325,11 +325,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_okJButtonActionPerformed_1__pO_rV*(l
   VAR
     l_imageAnalysisResultsArray: JObjArray;
     l_e: Object;
-    jres_N82428: Object;
-    jexc_N82428: Object;
-    jtbrk_N82428: BOOLEAN;
-    jtcont_N82428: BOOLEAN;
-  PROCEDURE jtry_N82428();
+    jres_N82649: Object;
+    jexc_N82649: Object;
+    jtbrk_N82649: BOOLEAN;
+    jtcont_N82649: BOOLEAN;
+  PROCEDURE jtry_N82649();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("okJButtonActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -345,19 +345,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_okJButtonActionPerformed_1__pO_rV*(l
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), NIL);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82428;
+  END jtry_N82649;
 BEGIN
-        jtbrk_N82428 := FALSE; jtcont_N82428 := FALSE;
-        jtry_N82428(); jres_N82428 := jr_takeExc();
-        IF jres_N82428 # NIL THEN
-            jexc_N82428 := jr_excObj(jres_N82428);
+        jtbrk_N82649 := FALSE; jtcont_N82649 := FALSE; jres_N82649 := NIL;
+        jtry_N82649(); jres_N82649 := jr_takeExc();
+        IF jres_N82649 # NIL THEN
+            jexc_N82649 := jr_excObj(jres_N82649);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82428) THEN
-                l_e := jexc_N82428;
+            IF jisa_Exception(jexc_N82649) THEN
+                l_e := jexc_N82649;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("okJButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82428);
+                jr_throw(jres_N82649);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -369,29 +369,29 @@ END m_processingJMenuActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: ImageToolJFrameDesc) m_openImageJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N82942: Object;
-    jexc_N82942: Object;
-    jtbrk_N82942: BOOLEAN;
-    jtcont_N82942: BOOLEAN;
-  PROCEDURE jtry_N82942();
+    jres_N83163: Object;
+    jexc_N83163: Object;
+    jtbrk_N83163: BOOLEAN;
+    jtcont_N83163: BOOLEAN;
+  PROCEDURE jtry_N83163();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("openImageJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
             jm_setVisible_1__hZ__cFileJDialog(this.f_fileJDialog, TRUE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82942;
+  END jtry_N83163;
 BEGIN
-        jtbrk_N82942 := FALSE; jtcont_N82942 := FALSE;
-        jtry_N82942(); jres_N82942 := jr_takeExc();
-        IF jres_N82942 # NIL THEN
-            jexc_N82942 := jr_excObj(jres_N82942);
+        jtbrk_N83163 := FALSE; jtcont_N83163 := FALSE; jres_N83163 := NIL;
+        jtry_N83163(); jres_N83163 := jr_takeExc();
+        IF jres_N83163 # NIL THEN
+            jexc_N83163 := jr_excObj(jres_N83163);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82942) THEN
-                l_e := jexc_N82942;
+            IF jisa_Exception(jexc_N83163) THEN
+                l_e := jexc_N83163;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("openImageJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82942);
+                jr_throw(jres_N83163);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -402,11 +402,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_onFiles_1__pAO_rV*(l_files: JObjArra
     l_bufferedImageArray: JObjArray;
     l_index: INTEGER;
     l_e: Object;
-    jres_N83178: Object;
-    jexc_N83178: Object;
-    jtbrk_N83178: BOOLEAN;
-    jtcont_N83178: BOOLEAN;
-  PROCEDURE jtry_N83178();
+    jres_N83399: Object;
+    jexc_N83399: Object;
+    jtbrk_N83399: BOOLEAN;
+    jtcont_N83399: BOOLEAN;
+  PROCEDURE jtry_N83399();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_str("Reading "), jr_strI(jr_alen(l_files))), jr_str(" files.")), this.jself, jr_str("onFiles"));
             IF jr_exc # NIL THEN RETURN END;
@@ -436,19 +436,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_onFiles_1__pAO_rV*(l_files: JObjArra
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N83178;
+  END jtry_N83399;
 BEGIN
-        jtbrk_N83178 := FALSE; jtcont_N83178 := FALSE;
-        jtry_N83178(); jres_N83178 := jr_takeExc();
-        IF jres_N83178 # NIL THEN
-            jexc_N83178 := jr_excObj(jres_N83178);
+        jtbrk_N83399 := FALSE; jtcont_N83399 := FALSE; jres_N83399 := NIL;
+        jtry_N83399(); jres_N83399 := jr_takeExc();
+        IF jres_N83399 # NIL THEN
+            jexc_N83399 := jr_excObj(jres_N83399);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N83178) THEN
-                l_e := jexc_N83178;
+            IF jisa_Exception(jexc_N83399) THEN
+                l_e := jexc_N83399;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onFiles"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N83178);
+                jr_throw(jres_N83399);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -460,29 +460,29 @@ END m_fileJMenuActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: ImageToolJFrameDesc) m_analyzeJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N84600: Object;
-    jexc_N84600: Object;
-    jtbrk_N84600: BOOLEAN;
-    jtcont_N84600: BOOLEAN;
-  PROCEDURE jtry_N84600();
+    jres_N84821: Object;
+    jexc_N84821: Object;
+    jtbrk_N84821: BOOLEAN;
+    jtcont_N84821: BOOLEAN;
+  PROCEDURE jtry_N84821();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("analyzeJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
             jm_setVisible_1__hZ__cJDialog(this.f_analysisActionJDialog, TRUE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84600;
+  END jtry_N84821;
 BEGIN
-        jtbrk_N84600 := FALSE; jtcont_N84600 := FALSE;
-        jtry_N84600(); jres_N84600 := jr_takeExc();
-        IF jres_N84600 # NIL THEN
-            jexc_N84600 := jr_excObj(jres_N84600);
+        jtbrk_N84821 := FALSE; jtcont_N84821 := FALSE; jres_N84821 := NIL;
+        jtry_N84821(); jres_N84821 := jr_takeExc();
+        IF jres_N84821 # NIL THEN
+            jexc_N84821 := jr_excObj(jres_N84821);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N84600) THEN
-                l_e := jexc_N84600;
+            IF jisa_Exception(jexc_N84821) THEN
+                l_e := jexc_N84821;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("analyzeJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N84600);
+                jr_throw(jres_N84821);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -492,11 +492,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateRotationSpriteJMenuItemActio
   VAR
     l_spriteImageJPanel: Object;
     l_e: Object;
-    jres_N84836: Object;
-    jexc_N84836: Object;
-    jtbrk_N84836: BOOLEAN;
-    jtcont_N84836: BOOLEAN;
-  PROCEDURE jtry_N84836();
+    jres_N85057: Object;
+    jexc_N85057: Object;
+    jtbrk_N85057: BOOLEAN;
+    jtcont_N85057: BOOLEAN;
+  PROCEDURE jtry_N85057();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("generateRotationSpriteJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -510,19 +510,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateRotationSpriteJMenuItemActio
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_spriteImageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84836;
+  END jtry_N85057;
 BEGIN
-        jtbrk_N84836 := FALSE; jtcont_N84836 := FALSE;
-        jtry_N84836(); jres_N84836 := jr_takeExc();
-        IF jres_N84836 # NIL THEN
-            jexc_N84836 := jr_excObj(jres_N84836);
+        jtbrk_N85057 := FALSE; jtcont_N85057 := FALSE; jres_N85057 := NIL;
+        jtry_N85057(); jres_N85057 := jr_takeExc();
+        IF jres_N85057 # NIL THEN
+            jexc_N85057 := jr_excObj(jres_N85057);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N84836) THEN
-                l_e := jexc_N84836;
+            IF jisa_Exception(jexc_N85057) THEN
+                l_e := jexc_N85057;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("generateRotationSpriteJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N84836);
+                jr_throw(jres_N85057);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -532,11 +532,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateSpriteSplitterMenuItemAction
   VAR
     l_imageJPanel: Object;
     l_e: Object;
-    jres_N85208: Object;
-    jexc_N85208: Object;
-    jtbrk_N85208: BOOLEAN;
-    jtcont_N85208: BOOLEAN;
-  PROCEDURE jtry_N85208();
+    jres_N85429: Object;
+    jexc_N85429: Object;
+    jtbrk_N85429: BOOLEAN;
+    jtcont_N85429: BOOLEAN;
+  PROCEDURE jtry_N85429();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("generateRotationSpriteJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -550,19 +550,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateSpriteSplitterMenuItemAction
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_imageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N85208;
+  END jtry_N85429;
 BEGIN
-        jtbrk_N85208 := FALSE; jtcont_N85208 := FALSE;
-        jtry_N85208(); jres_N85208 := jr_takeExc();
-        IF jres_N85208 # NIL THEN
-            jexc_N85208 := jr_excObj(jres_N85208);
+        jtbrk_N85429 := FALSE; jtcont_N85429 := FALSE; jres_N85429 := NIL;
+        jtry_N85429(); jres_N85429 := jr_takeExc();
+        IF jres_N85429 # NIL THEN
+            jexc_N85429 := jr_excObj(jres_N85429);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N85208) THEN
-                l_e := jexc_N85208;
+            IF jisa_Exception(jexc_N85429) THEN
+                l_e := jexc_N85429;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("generateRotationMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N85208);
+                jr_throw(jres_N85429);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -572,11 +572,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateRotationMenuItemActionPerfor
   VAR
     l_rotationImageJPanel: Object;
     l_e: Object;
-    jres_N85580: Object;
-    jexc_N85580: Object;
-    jtbrk_N85580: BOOLEAN;
-    jtcont_N85580: BOOLEAN;
-  PROCEDURE jtry_N85580();
+    jres_N85801: Object;
+    jexc_N85801: Object;
+    jtbrk_N85801: BOOLEAN;
+    jtcont_N85801: BOOLEAN;
+  PROCEDURE jtry_N85801();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("generateRotationSpriteJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -590,19 +590,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateRotationMenuItemActionPerfor
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_rotationImageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N85580;
+  END jtry_N85801;
 BEGIN
-        jtbrk_N85580 := FALSE; jtcont_N85580 := FALSE;
-        jtry_N85580(); jres_N85580 := jr_takeExc();
-        IF jres_N85580 # NIL THEN
-            jexc_N85580 := jr_excObj(jres_N85580);
+        jtbrk_N85801 := FALSE; jtcont_N85801 := FALSE; jres_N85801 := NIL;
+        jtry_N85801(); jres_N85801 := jr_takeExc();
+        IF jres_N85801 # NIL THEN
+            jexc_N85801 := jr_excObj(jres_N85801);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N85580) THEN
-                l_e := jexc_N85580;
+            IF jisa_Exception(jexc_N85801) THEN
+                l_e := jexc_N85801;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("generateRotationMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N85580);
+                jr_throw(jres_N85801);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -612,11 +612,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_scaleImagesJMenuItemActionPerformed_
   VAR
     l_resizeImageJPanel: Object;
     l_e: Object;
-    jres_N85952: Object;
-    jexc_N85952: Object;
-    jtbrk_N85952: BOOLEAN;
-    jtcont_N85952: BOOLEAN;
-  PROCEDURE jtry_N85952();
+    jres_N86173: Object;
+    jexc_N86173: Object;
+    jtbrk_N86173: BOOLEAN;
+    jtcont_N86173: BOOLEAN;
+  PROCEDURE jtry_N86173();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("scaleImagesJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -630,19 +630,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_scaleImagesJMenuItemActionPerformed_
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_resizeImageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N85952;
+  END jtry_N86173;
 BEGIN
-        jtbrk_N85952 := FALSE; jtcont_N85952 := FALSE;
-        jtry_N85952(); jres_N85952 := jr_takeExc();
-        IF jres_N85952 # NIL THEN
-            jexc_N85952 := jr_excObj(jres_N85952);
+        jtbrk_N86173 := FALSE; jtcont_N86173 := FALSE; jres_N86173 := NIL;
+        jtry_N86173(); jres_N86173 := jr_takeExc();
+        IF jres_N86173 # NIL THEN
+            jexc_N86173 := jr_excObj(jres_N86173);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N85952) THEN
-                l_e := jexc_N85952;
+            IF jisa_Exception(jexc_N86173) THEN
+                l_e := jexc_N86173;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("scaleImagesJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N85952);
+                jr_throw(jres_N86173);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -652,11 +652,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_createIconsJMenuItemActionPerformed_
   VAR
     l_createIconImagesJPanel: Object;
     l_e: Object;
-    jres_N86332: Object;
-    jexc_N86332: Object;
-    jtbrk_N86332: BOOLEAN;
-    jtcont_N86332: BOOLEAN;
-  PROCEDURE jtry_N86332();
+    jres_N86553: Object;
+    jexc_N86553: Object;
+    jtbrk_N86553: BOOLEAN;
+    jtcont_N86553: BOOLEAN;
+  PROCEDURE jtry_N86553();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("createIconsJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -670,19 +670,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_createIconsJMenuItemActionPerformed_
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_createIconImagesJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N86332;
+  END jtry_N86553;
 BEGIN
-        jtbrk_N86332 := FALSE; jtcont_N86332 := FALSE;
-        jtry_N86332(); jres_N86332 := jr_takeExc();
-        IF jres_N86332 # NIL THEN
-            jexc_N86332 := jr_excObj(jres_N86332);
+        jtbrk_N86553 := FALSE; jtcont_N86553 := FALSE; jres_N86553 := NIL;
+        jtry_N86553(); jres_N86553 := jr_takeExc();
+        IF jres_N86553 # NIL THEN
+            jexc_N86553 := jr_excObj(jres_N86553);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N86332) THEN
-                l_e := jexc_N86332;
+            IF jisa_Exception(jexc_N86553) THEN
+                l_e := jexc_N86553;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("scaleImagesJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N86332);
+                jr_throw(jres_N86553);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -692,11 +692,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_canvasImagesJMenuItemActionPerformed
   VAR
     l_resizeImageJPanel: Object;
     l_e: Object;
-    jres_N86712: Object;
-    jexc_N86712: Object;
-    jtbrk_N86712: BOOLEAN;
-    jtcont_N86712: BOOLEAN;
-  PROCEDURE jtry_N86712();
+    jres_N86933: Object;
+    jexc_N86933: Object;
+    jtbrk_N86933: BOOLEAN;
+    jtcont_N86933: BOOLEAN;
+  PROCEDURE jtry_N86933();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("canvasImagesJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -710,19 +710,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_canvasImagesJMenuItemActionPerformed
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_resizeImageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N86712;
+  END jtry_N86933;
 BEGIN
-        jtbrk_N86712 := FALSE; jtcont_N86712 := FALSE;
-        jtry_N86712(); jres_N86712 := jr_takeExc();
-        IF jres_N86712 # NIL THEN
-            jexc_N86712 := jr_excObj(jres_N86712);
+        jtbrk_N86933 := FALSE; jtcont_N86933 := FALSE; jres_N86933 := NIL;
+        jtry_N86933(); jres_N86933 := jr_takeExc();
+        IF jres_N86933 # NIL THEN
+            jexc_N86933 := jr_excObj(jres_N86933);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N86712) THEN
-                l_e := jexc_N86712;
+            IF jisa_Exception(jexc_N86933) THEN
+                l_e := jexc_N86933;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("scaleImagesJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N86712);
+                jr_throw(jres_N86933);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -732,11 +732,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateMirrorSpriteMenuItemActionPe
   VAR
     l_spriteImageJPanel: Object;
     l_e: Object;
-    jres_N87092: Object;
-    jexc_N87092: Object;
-    jtbrk_N87092: BOOLEAN;
-    jtcont_N87092: BOOLEAN;
-  PROCEDURE jtry_N87092();
+    jres_N87313: Object;
+    jexc_N87313: Object;
+    jtbrk_N87313: BOOLEAN;
+    jtcont_N87313: BOOLEAN;
+  PROCEDURE jtry_N87313();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("generateMirrorSpriteJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -750,19 +750,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_generateMirrorSpriteMenuItemActionPe
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_spriteImageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N87092;
+  END jtry_N87313;
 BEGIN
-        jtbrk_N87092 := FALSE; jtcont_N87092 := FALSE;
-        jtry_N87092(); jres_N87092 := jr_takeExc();
-        IF jres_N87092 # NIL THEN
-            jexc_N87092 := jr_excObj(jres_N87092);
+        jtbrk_N87313 := FALSE; jtcont_N87313 := FALSE; jres_N87313 := NIL;
+        jtry_N87313(); jres_N87313 := jr_takeExc();
+        IF jres_N87313 # NIL THEN
+            jexc_N87313 := jr_excObj(jres_N87313);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N87092) THEN
-                l_e := jexc_N87092;
+            IF jisa_Exception(jexc_N87313) THEN
+                l_e := jexc_N87313;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("generateMirrorSpriteJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N87092);
+                jr_throw(jres_N87313);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -772,11 +772,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_mirrorJMenuItemActionPerformed_1__pO
   VAR
     l_mirrorImageJPanel: Object;
     l_e: Object;
-    jres_N87446: Object;
-    jexc_N87446: Object;
-    jtbrk_N87446: BOOLEAN;
-    jtcont_N87446: BOOLEAN;
-  PROCEDURE jtry_N87446();
+    jres_N87667: Object;
+    jexc_N87667: Object;
+    jtbrk_N87667: BOOLEAN;
+    jtcont_N87667: BOOLEAN;
+  PROCEDURE jtry_N87667();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("generateMirrorJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
@@ -790,19 +790,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m_mirrorJMenuItemActionPerformed_1__pO
             IF jr_exc # NIL THEN RETURN END;
             jr_setget(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), l_mirrorImageJPanel);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N87446;
+  END jtry_N87667;
 BEGIN
-        jtbrk_N87446 := FALSE; jtcont_N87446 := FALSE;
-        jtry_N87446(); jres_N87446 := jr_takeExc();
-        IF jres_N87446 # NIL THEN
-            jexc_N87446 := jr_excObj(jres_N87446);
+        jtbrk_N87667 := FALSE; jtcont_N87667 := FALSE; jres_N87667 := NIL;
+        jtry_N87667(); jres_N87667 := jr_takeExc();
+        IF jres_N87667 # NIL THEN
+            jexc_N87667 := jr_excObj(jres_N87667);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N87446) THEN
-                l_e := jexc_N87446;
+            IF jisa_Exception(jexc_N87667) THEN
+                l_e := jexc_N87667;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("generateMirrorJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N87446);
+                jr_throw(jres_N87667);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -1347,11 +1347,11 @@ PROCEDURE (VAR this: ImageToolJFrame_15Desc) m_extractIndexNumberIfAnyFromFileNa
     l_end: INTEGER;
     l_number: Object;
     l_e: Object;
-    jres_N83567: Object;
-    jexc_N83567: Object;
-    jtbrk_N83567: BOOLEAN;
-    jtcont_N83567: BOOLEAN;
-  PROCEDURE jtry_N83567();
+    jres_N83788: Object;
+    jexc_N83788: Object;
+    jtbrk_N83788: BOOLEAN;
+    jtcont_N83788: BOOLEAN;
+  PROCEDURE jtry_N83788();
   BEGIN
                         l_start := (jm_lastIndexOf_1__hC__cString(l_name, 95) + 1);
                         IF jr_exc # NIL THEN RETURN END;
@@ -1361,19 +1361,19 @@ PROCEDURE (VAR this: ImageToolJFrame_15Desc) m_extractIndexNumberIfAnyFromFileNa
                         IF jr_exc # NIL THEN RETURN END;
                         l_i := Integer__s_parseInt_1__hT(l_number);
                         IF jr_exc # NIL THEN RETURN END;
-  END jtry_N83567;
+  END jtry_N83788;
 BEGIN
                     l_i := 0;
-                    jtbrk_N83567 := FALSE; jtcont_N83567 := FALSE;
-                    jtry_N83567(); jres_N83567 := jr_takeExc();
-                    IF jres_N83567 # NIL THEN
-                        jexc_N83567 := jr_excObj(jres_N83567);
+                    jtbrk_N83788 := FALSE; jtcont_N83788 := FALSE; jres_N83788 := NIL;
+                    jtry_N83788(); jres_N83788 := jr_takeExc();
+                    IF jres_N83788 # NIL THEN
+                        jexc_N83788 := jr_excObj(jres_N83788);
                         IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_Exception(jexc_N83567) THEN
-                            l_e := jexc_N83567;
+            IF jisa_Exception(jexc_N83788) THEN
+                            l_e := jexc_N83788;
                         l_i := 0;
             ELSE
-                            jr_throw(jres_N83567);
+                            jr_throw(jres_N83788);
                             IF jr_exc # NIL THEN RETURN 0 END;
                         END;
                         IF jr_exc # NIL THEN RETURN 0 END;

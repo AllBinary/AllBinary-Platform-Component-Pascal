@@ -116,7 +116,7 @@ PROCEDURE (VAR this: OverrideObjectConfigRootContextViewDesc) m_view_0__p_rT*():
             jretv := jm_view_0__h__cTransformInterface(l_componentInterface); jret := TRUE; RETURN;
   END jtry_N72889;
 BEGIN
-        jtbrk_N72889 := FALSE; jtcont_N72889 := FALSE;
+        jtbrk_N72889 := FALSE; jtcont_N72889 := FALSE; jres_N72889 := NIL;
         jtry_N72889(); jres_N72889 := jr_takeExc();
         IF jres_N72889 # NIL THEN
             jexc_N72889 := jr_excObj(jres_N72889);

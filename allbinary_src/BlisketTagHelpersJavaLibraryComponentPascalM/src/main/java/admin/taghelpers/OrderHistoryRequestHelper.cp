@@ -94,7 +94,7 @@ PROCEDURE (VAR this: OrderHistoryRequestHelperDesc) m_setOrderStatus_0__p_rT*():
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N74419;
 BEGIN
-        jtbrk_N74419 := FALSE; jtcont_N74419 := FALSE;
+        jtbrk_N74419 := FALSE; jtcont_N74419 := FALSE; jres_N74419 := NIL;
         jtry_N74419(); jres_N74419 := jr_takeExc();
         IF jres_N74419 # NIL THEN
             jexc_N74419 := jr_excObj(jres_N74419);
@@ -152,7 +152,7 @@ PROCEDURE (VAR this: OrderHistoryRequestHelperDesc) m_setOrderStatus_1__pT_rT*(l
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N75065;
 BEGIN
-        jtbrk_N75065 := FALSE; jtcont_N75065 := FALSE;
+        jtbrk_N75065 := FALSE; jtcont_N75065 := FALSE; jres_N75065 := NIL;
         jtry_N75065(); jres_N75065 := jr_takeExc();
         IF jres_N75065 # NIL THEN
             jexc_N75065 := jr_excObj(jres_N75065);

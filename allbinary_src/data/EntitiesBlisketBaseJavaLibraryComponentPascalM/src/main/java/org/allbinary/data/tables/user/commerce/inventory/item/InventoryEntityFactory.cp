@@ -65,7 +65,7 @@ PROCEDURE (VAR this: InventoryEntityFactoryDesc) m_getInventoryEntityInstance_0_
             jretv := InventoryEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N72071;
 BEGIN
-        jtbrk_N72071 := FALSE; jtcont_N72071 := FALSE;
+        jtbrk_N72071 := FALSE; jtcont_N72071 := FALSE; jres_N72071 := NIL;
         jtry_N72071(); jres_N72071 := jr_takeExc();
         IF jres_N72071 # NIL THEN
             jexc_N72071 := jr_excObj(jres_N72071);

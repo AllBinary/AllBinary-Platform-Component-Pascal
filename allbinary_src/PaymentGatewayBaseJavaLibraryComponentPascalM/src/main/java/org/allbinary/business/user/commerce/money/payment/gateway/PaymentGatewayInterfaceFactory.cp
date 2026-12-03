@@ -60,7 +60,7 @@ PROCEDURE (VAR this: PaymentGatewayInterfaceFactoryDesc) m_getInstance_1__pO_rO*
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72333 := FALSE; jtcont_N72333 := FALSE;
+        jtbrk_N72333 := FALSE; jtcont_N72333 := FALSE; jres_N72333 := NIL;
         jtry_N72333(); jres_N72333 := jr_takeExc();
         IF jres_N72333 # NIL THEN
             jexc_N72333 := jr_excObj(jres_N72333);
@@ -125,7 +125,7 @@ PROCEDURE (VAR this: PaymentGatewayInterfaceFactoryDesc) m_getInstance_1__pO_rO*
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72978 := FALSE; jtcont_N72978 := FALSE;
+        jtbrk_N72978 := FALSE; jtcont_N72978 := FALSE; jres_N72978 := NIL;
         jtry_N72978(); jres_N72978 := jr_takeExc();
         IF jres_N72978 # NIL THEN
             jexc_N72978 := jr_excObj(jres_N72978);

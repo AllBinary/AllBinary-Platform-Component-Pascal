@@ -54,7 +54,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     TransformDocument__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70769 := FALSE; jtcont_N70769 := FALSE;
+        jtbrk_N70769 := FALSE; jtcont_N70769 := FALSE; jres_N70769 := NIL;
         jtry_N70769(); jres_N70769 := jr_takeExc();
         IF jres_N70769 # NIL THEN
             jexc_N70769 := jr_excObj(jres_N70769);

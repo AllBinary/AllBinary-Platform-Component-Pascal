@@ -206,11 +206,11 @@ PROCEDURE (VAR this: MirrorSpriteImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIBLE
     l_isWritten: BOOLEAN;
     l_index: INTEGER;
     l_e: Object;
-    jres_N72276: Object;
-    jexc_N72276: Object;
-    jtbrk_N72276: BOOLEAN;
-    jtcont_N72276: BOOLEAN;
-  PROCEDURE jtry_N72276();
+    jres_N72288: Object;
+    jexc_N72288: Object;
+    jtbrk_N72288: BOOLEAN;
+    jtcont_N72288: BOOLEAN;
+  PROCEDURE jtry_N72288();
   BEGIN
                     
                     l_imageProcessorInput := jm_getImageProcessorInput_0__h(this.f_jouter_MirrorSpriteImageJPanel_1);
@@ -248,21 +248,21 @@ PROCEDURE (VAR this: MirrorSpriteImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIBLE
                         l_index := l_index + 1;
                     END;
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72276;
+  END jtry_N72288;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N72276 := FALSE; jtcont_N72276 := FALSE;
-                jtry_N72276(); jres_N72276 := jr_takeExc();
-                IF jres_N72276 # NIL THEN
-                    jexc_N72276 := jr_excObj(jres_N72276);
+                jtbrk_N72288 := FALSE; jtcont_N72288 := FALSE; jres_N72288 := NIL;
+                jtry_N72288(); jres_N72288 := jr_takeExc();
+                IF jres_N72288 # NIL THEN
+                    jexc_N72288 := jr_excObj(jres_N72288);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N72276) THEN
-                        l_e := jexc_N72276;
+                    IF jisa_Exception(jexc_N72288) THEN
+                        l_e := jexc_N72288;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(MirrorSpriteImageJPanel_1__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(MirrorSpriteImageJPanel_1__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N72276);
+                        jr_throw(jres_N72288);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;

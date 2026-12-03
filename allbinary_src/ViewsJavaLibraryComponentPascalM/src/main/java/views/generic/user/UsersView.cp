@@ -80,7 +80,7 @@ PROCEDURE (VAR this: UsersViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): O
             jretv := l_usersNode; jret := TRUE; RETURN;
   END jtry_N74127;
 BEGIN
-        jtbrk_N74127 := FALSE; jtcont_N74127 := FALSE;
+        jtbrk_N74127 := FALSE; jtcont_N74127 := FALSE; jres_N74127 := NIL;
         jtry_N74127(); jres_N74127 := jr_takeExc();
         IF jres_N74127 # NIL THEN
             jexc_N74127 := jr_excObj(jres_N74127);
@@ -123,7 +123,7 @@ PROCEDURE (VAR this: UsersViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := UsersView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N74840;
 BEGIN
-        jtbrk_N74840 := FALSE; jtcont_N74840 := FALSE;
+        jtbrk_N74840 := FALSE; jtcont_N74840 := FALSE; jres_N74840 := NIL;
         jtry_N74840(); jres_N74840 := jr_takeExc();
         IF jres_N74840 # NIL THEN
             jexc_N74840 := jr_excObj(jres_N74840);

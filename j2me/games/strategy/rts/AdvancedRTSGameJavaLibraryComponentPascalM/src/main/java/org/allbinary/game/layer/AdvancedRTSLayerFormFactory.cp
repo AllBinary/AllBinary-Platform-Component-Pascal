@@ -46,7 +46,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_scrollSelectionForm := ScrollSelectionForm__s_getNullScrollSelectionForm_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N81707 := FALSE; jtcont_N81707 := FALSE;
+        jtbrk_N81707 := FALSE; jtcont_N81707 := FALSE; jres_N81707 := NIL;
         jtry_N81707(); jres_N81707 := jr_takeExc();
         IF jres_N81707 # NIL THEN
             jexc_N81707 := jr_excObj(jres_N81707);

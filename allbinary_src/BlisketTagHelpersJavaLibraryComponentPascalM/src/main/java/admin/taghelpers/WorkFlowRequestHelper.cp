@@ -91,14 +91,14 @@ PROCEDURE (VAR this: WorkFlowRequestHelperDesc) m_delete_0__p_rT*(): Object, EXT
                 IF jr_exc # NIL THEN RETURN END;
   END jtry_N71554;
 BEGIN
-        jtbrk_N71185 := FALSE; jtcont_N71185 := FALSE;
+        jtbrk_N71185 := FALSE; jtcont_N71185 := FALSE; jres_N71185 := NIL;
         jtry_N71185(); jres_N71185 := jr_takeExc();
         IF jres_N71185 # NIL THEN
             jexc_N71185 := jr_excObj(jres_N71185);
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jisa_Exception(jexc_N71185) THEN
                 l_e := jexc_N71185;
-            jtbrk_N71554 := FALSE; jtcont_N71554 := FALSE;
+            jtbrk_N71554 := FALSE; jtcont_N71554 := FALSE; jres_N71554 := NIL;
             jtry_N71554(); jres_N71554 := jr_takeExc();
             IF jres_N71554 # NIL THEN
                 jexc_N71554 := jr_excObj(jres_N71554);
@@ -151,7 +151,7 @@ PROCEDURE (VAR this: WorkFlowRequestHelperDesc) m_insert_0__p_rT*(): Object, EXT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72079;
 BEGIN
-        jtbrk_N72079 := FALSE; jtcont_N72079 := FALSE;
+        jtbrk_N72079 := FALSE; jtcont_N72079 := FALSE; jres_N72079 := NIL;
         jtry_N72079(); jres_N72079 := jr_takeExc();
         IF jres_N72079 # NIL THEN
             jexc_N72079 := jr_excObj(jres_N72079);
@@ -198,7 +198,7 @@ PROCEDURE (VAR this: WorkFlowRequestHelperDesc) m_update_0__p_rT*(): Object, EXT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72466;
 BEGIN
-        jtbrk_N72466 := FALSE; jtcont_N72466 := FALSE;
+        jtbrk_N72466 := FALSE; jtcont_N72466 := FALSE; jres_N72466 := NIL;
         jtry_N72466(); jres_N72466 := jr_takeExc();
         IF jres_N72466 # NIL THEN
             jexc_N72466 := jr_excObj(jres_N72466);

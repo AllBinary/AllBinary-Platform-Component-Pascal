@@ -402,7 +402,7 @@ PROCEDURE (VAR this: KeyboardActionScriptInputJPanelDesc) m_okJButtonActionPerfo
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79988;
 BEGIN
-        jtbrk_N79988 := FALSE; jtcont_N79988 := FALSE;
+        jtbrk_N79988 := FALSE; jtcont_N79988 := FALSE; jres_N79988 := NIL;
         jtry_N79988(); jres_N79988 := jr_takeExc();
         IF jres_N79988 # NIL THEN
             jexc_N79988 := jr_excObj(jres_N79988);

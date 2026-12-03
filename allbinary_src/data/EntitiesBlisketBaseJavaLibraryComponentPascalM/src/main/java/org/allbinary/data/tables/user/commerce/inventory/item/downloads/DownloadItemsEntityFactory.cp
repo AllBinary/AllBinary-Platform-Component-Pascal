@@ -65,7 +65,7 @@ PROCEDURE (VAR this: DownloadItemsEntityFactoryDesc) m_getDownloadItemsEntityIns
             jretv := DownloadItemsEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71658;
 BEGIN
-        jtbrk_N71658 := FALSE; jtcont_N71658 := FALSE;
+        jtbrk_N71658 := FALSE; jtcont_N71658 := FALSE; jres_N71658 := NIL;
         jtry_N71658(); jres_N71658 := jr_takeExc();
         IF jres_N71658 # NIL THEN
             jexc_N71658 := jr_excObj(jres_N71658);

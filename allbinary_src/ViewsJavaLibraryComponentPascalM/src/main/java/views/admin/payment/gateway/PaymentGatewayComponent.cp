@@ -72,7 +72,7 @@ PROCEDURE (VAR this: PaymentGatewayComponentDesc) m_view_0__p_rT*(): Object, EXT
             jretv := PaymentGatewayComponent__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N71003;
 BEGIN
-        jtbrk_N71003 := FALSE; jtcont_N71003 := FALSE;
+        jtbrk_N71003 := FALSE; jtcont_N71003 := FALSE; jres_N71003 := NIL;
         jtry_N71003(); jres_N71003 := jr_takeExc();
         IF jres_N71003 # NIL THEN
             jexc_N71003 := jr_excObj(jres_N71003);

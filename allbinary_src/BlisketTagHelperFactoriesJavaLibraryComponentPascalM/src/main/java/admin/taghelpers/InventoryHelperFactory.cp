@@ -52,7 +52,7 @@ PROCEDURE (VAR this: InventoryHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hash
             jretv := InventoryHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69932;
 BEGIN
-        jtbrk_N69932 := FALSE; jtcont_N69932 := FALSE;
+        jtbrk_N69932 := FALSE; jtcont_N69932 := FALSE; jres_N69932 := NIL;
         jtry_N69932(); jres_N69932 := jr_takeExc();
         IF jres_N69932 # NIL THEN
             jexc_N69932 := jr_excObj(jres_N69932);

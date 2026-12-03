@@ -77,7 +77,7 @@ PROCEDURE (VAR this: DateRangeOrderHistoryTagDesc) m_doStartTag_0__p_rI*(): INTE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69620;
 BEGIN
-        jtbrk_N69620 := FALSE; jtcont_N69620 := FALSE;
+        jtbrk_N69620 := FALSE; jtcont_N69620 := FALSE; jres_N69620 := NIL;
         jtry_N69620(); jres_N69620 := jr_takeExc();
         IF jres_N69620 # NIL THEN
             jexc_N69620 := jr_excObj(jres_N69620);

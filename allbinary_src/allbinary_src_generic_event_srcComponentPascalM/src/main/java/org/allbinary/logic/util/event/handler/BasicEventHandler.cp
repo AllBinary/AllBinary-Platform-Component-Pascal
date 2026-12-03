@@ -80,7 +80,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < jm_size_0__h__cBasicArrayList(this.f_eventListenerInterfaceList)) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N68601 := FALSE; jtcont_N68601 := FALSE;
+            jtbrk_N68601 := FALSE; jtcont_N68601 := FALSE; jres_N68601 := NIL;
             jtry_N68601(); jres_N68601 := jr_takeExc();
             IF jres_N68601 # NIL THEN
                 jexc_N68601 := jr_excObj(jres_N68601);
@@ -156,7 +156,7 @@ BEGIN
         
         WHILE (l_index < jm_size_0__h__cBasicArrayList(this.f_eventListenerInterfaceList)) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N69580 := FALSE; jtcont_N69580 := FALSE;
+            jtbrk_N69580 := FALSE; jtcont_N69580 := FALSE; jres_N69580 := NIL;
             jtry_N69580(); jres_N69580 := jr_takeExc();
             IF jres_N69580 # NIL THEN
                 jexc_N69580 := jr_excObj(jres_N69580);

@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StoreFrontsEntityFactoryDesc) m_getStoreFrontsEntityInstanc
             jretv := StoreFrontsEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N72589;
 BEGIN
-        jtbrk_N72589 := FALSE; jtcont_N72589 := FALSE;
+        jtbrk_N72589 := FALSE; jtcont_N72589 := FALSE; jres_N72589 := NIL;
         jtry_N72589(); jres_N72589 := jr_takeExc();
         IF jres_N72589 # NIL THEN
             jexc_N72589 := jr_excObj(jres_N72589);

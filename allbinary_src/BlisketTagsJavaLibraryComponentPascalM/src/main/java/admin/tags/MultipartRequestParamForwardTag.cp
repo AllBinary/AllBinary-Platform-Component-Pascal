@@ -79,7 +79,7 @@ PROCEDURE (VAR this: MultipartRequestParamForwardTagDesc) m_doStartTag_0__p_rI*(
             jretv := Tag__sget_SKIP_BODY(); jret := TRUE; RETURN;
   END jtry_N71163;
 BEGIN
-        jtbrk_N71163 := FALSE; jtcont_N71163 := FALSE;
+        jtbrk_N71163 := FALSE; jtcont_N71163 := FALSE; jres_N71163 := NIL;
         jtry_N71163(); jres_N71163 := jr_takeExc();
         IF jres_N71163 # NIL THEN
             jexc_N71163 := jr_excObj(jres_N71163);

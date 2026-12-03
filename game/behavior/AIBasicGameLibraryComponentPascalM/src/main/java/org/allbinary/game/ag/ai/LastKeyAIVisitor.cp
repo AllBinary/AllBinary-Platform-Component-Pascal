@@ -64,7 +64,7 @@ PROCEDURE (VAR this: LastKeyAIVisitorDesc) m_visit_1__pO_rO*(l_anyType: Object):
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69194;
 BEGIN
-        jtbrk_N69194 := FALSE; jtcont_N69194 := FALSE;
+        jtbrk_N69194 := FALSE; jtcont_N69194 := FALSE; jres_N69194 := NIL;
         jtry_N69194(); jres_N69194 := jr_takeExc();
         IF jres_N69194 # NIL THEN
             jexc_N69194 := jr_excObj(jres_N69194);

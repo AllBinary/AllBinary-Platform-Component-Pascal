@@ -143,7 +143,7 @@ PROCEDURE (VAR this: PathAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77994;
 BEGIN
-        jtbrk_N77994 := FALSE; jtcont_N77994 := FALSE;
+        jtbrk_N77994 := FALSE; jtcont_N77994 := FALSE; jres_N77994 := NIL;
         jtry_N77994(); jres_N77994 := jr_takeExc();
         IF jres_N77994 # NIL THEN
             jexc_N77994 := jr_excObj(jres_N77994);

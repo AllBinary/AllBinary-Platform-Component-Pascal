@@ -110,7 +110,7 @@ PROCEDURE (VAR this: InputAutomationRobotBundleActivatorDesc) m_addRobots_1__pO_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69525;
 BEGIN
-        jtbrk_N69525 := FALSE; jtcont_N69525 := FALSE;
+        jtbrk_N69525 := FALSE; jtcont_N69525 := FALSE; jres_N69525 := NIL;
         jtry_N69525(); jres_N69525 := jr_takeExc();
         IF jres_N69525 # NIL THEN
             jexc_N69525 := jr_excObj(jres_N69525);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: InputAutomationRobotBundleActivatorDesc) m_removeRobots_1__
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69977;
 BEGIN
-        jtbrk_N69977 := FALSE; jtcont_N69977 := FALSE;
+        jtbrk_N69977 := FALSE; jtcont_N69977 := FALSE; jres_N69977 := NIL;
         jtry_N69977(); jres_N69977 := jr_takeExc();
         IF jres_N69977 # NIL THEN
             jexc_N69977 := jr_excObj(jres_N69977);

@@ -265,7 +265,7 @@ PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m_paint_1__pO_rV*(l_graphic
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78181;
 BEGIN
-        jtbrk_N78181 := FALSE; jtcont_N78181 := FALSE;
+        jtbrk_N78181 := FALSE; jtcont_N78181 := FALSE; jres_N78181 := NIL;
         jtry_N78181(); jres_N78181 := jr_takeExc();
         IF jres_N78181 # NIL THEN
             jexc_N78181 := jr_excObj(jres_N78181);

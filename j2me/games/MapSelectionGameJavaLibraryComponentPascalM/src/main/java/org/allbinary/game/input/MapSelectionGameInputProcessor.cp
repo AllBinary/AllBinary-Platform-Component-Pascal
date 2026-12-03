@@ -198,7 +198,7 @@ PROCEDURE (VAR this: MapSelectionRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
   END jtry_N86299;
 BEGIN
-            jtbrk_N86299 := FALSE; jtcont_N86299 := FALSE;
+            jtbrk_N86299 := FALSE; jtcont_N86299 := FALSE; jres_N86299 := NIL;
             jtry_N86299(); jres_N86299 := jr_takeExc();
             IF jres_N86299 # NIL THEN
                 jexc_N86299 := jr_excObj(jres_N86299);

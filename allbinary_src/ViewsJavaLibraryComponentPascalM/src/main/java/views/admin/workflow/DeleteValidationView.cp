@@ -73,7 +73,7 @@ PROCEDURE (VAR this: DeleteValidationViewDesc) m_isValid_0__p_rO*(): Object, EXT
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N72990;
 BEGIN
-        jtbrk_N72990 := FALSE; jtcont_N72990 := FALSE;
+        jtbrk_N72990 := FALSE; jtcont_N72990 := FALSE; jres_N72990 := NIL;
         jtry_N72990(); jres_N72990 := jr_takeExc();
         IF jres_N72990 # NIL THEN
             jexc_N72990 := jr_excObj(jres_N72990);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: DeleteValidationViewDesc) m_validationInfo_0__p_rT*(): Obje
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73492;
 BEGIN
-        jtbrk_N73492 := FALSE; jtcont_N73492 := FALSE;
+        jtbrk_N73492 := FALSE; jtcont_N73492 := FALSE; jres_N73492 := NIL;
         jtry_N73492(); jres_N73492 := jr_takeExc();
         IF jres_N73492 # NIL THEN
             jexc_N73492 := jr_excObj(jres_N73492);

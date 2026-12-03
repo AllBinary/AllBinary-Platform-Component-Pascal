@@ -73,7 +73,7 @@ PROCEDURE (VAR this: EditValidationUserViewDesc) m_isValid_0__p_rO*(): Object, E
             jretv := jm_isValid_0__h__cUserInterface(this.f_user); jret := TRUE; RETURN;
   END jtry_N73501;
 BEGIN
-        jtbrk_N73501 := FALSE; jtcont_N73501 := FALSE;
+        jtbrk_N73501 := FALSE; jtcont_N73501 := FALSE; jres_N73501 := NIL;
         jtry_N73501(); jres_N73501 := jr_takeExc();
         IF jres_N73501 # NIL THEN
             jexc_N73501 := jr_excObj(jres_N73501);
@@ -144,7 +144,7 @@ PROCEDURE (VAR this: EditValidationUserViewDesc) m_validationInfo_0__p_rT*(): Ob
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73943;
 BEGIN
-        jtbrk_N73943 := FALSE; jtcont_N73943 := FALSE;
+        jtbrk_N73943 := FALSE; jtcont_N73943 := FALSE; jres_N73943 := NIL;
         jtry_N73943(); jres_N73943 := jr_takeExc();
         IF jres_N73943 # NIL THEN
             jexc_N73943 := jr_excObj(jres_N73943);

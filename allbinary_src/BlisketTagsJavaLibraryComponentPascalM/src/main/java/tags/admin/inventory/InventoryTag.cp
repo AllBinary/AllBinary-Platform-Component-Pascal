@@ -87,7 +87,7 @@ PROCEDURE (VAR this: InventoryTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68156;
 BEGIN
-        jtbrk_N68156 := FALSE; jtcont_N68156 := FALSE;
+        jtbrk_N68156 := FALSE; jtcont_N68156 := FALSE; jres_N68156 := NIL;
         jtry_N68156(); jres_N68156 := jr_takeExc();
         IF jres_N68156 # NIL THEN
             jexc_N68156 := jr_excObj(jres_N68156);

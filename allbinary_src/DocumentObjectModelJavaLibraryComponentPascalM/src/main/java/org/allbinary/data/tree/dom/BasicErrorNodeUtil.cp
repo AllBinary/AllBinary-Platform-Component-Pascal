@@ -56,7 +56,7 @@ PROCEDURE BasicErrorNodeUtil__s_get_2__pOT*(l_document: Object; l_errorText: Obj
 BEGIN
     BasicErrorNodeUtil__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68427 := FALSE; jtcont_N68427 := FALSE;
+        jtbrk_N68427 := FALSE; jtcont_N68427 := FALSE; jres_N68427 := NIL;
         jtry_N68427(); jres_N68427 := jr_takeExc();
         IF jres_N68427 # NIL THEN
             jexc_N68427 := jr_excObj(jres_N68427);

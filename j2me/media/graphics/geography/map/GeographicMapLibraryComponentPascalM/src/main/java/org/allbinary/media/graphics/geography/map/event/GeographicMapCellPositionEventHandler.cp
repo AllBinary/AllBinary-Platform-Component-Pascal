@@ -93,7 +93,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE;
+            jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE; jres_N70731 := NIL;
             jtry_N70731(); jres_N70731 := jr_takeExc();
             IF jres_N70731 # NIL THEN
                 jexc_N70731 := jr_excObj(jres_N70731);
@@ -154,7 +154,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N71170 := FALSE; jtcont_N71170 := FALSE;
+            jtbrk_N71170 := FALSE; jtcont_N71170 := FALSE; jres_N71170 := NIL;
             jtry_N71170(); jres_N71170 := jr_takeExc();
             IF jres_N71170 # NIL THEN
                 jexc_N71170 := jr_excObj(jres_N71170);
@@ -178,7 +178,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N71578 := FALSE; jtcont_N71578 := FALSE;
+            jtbrk_N71578 := FALSE; jtcont_N71578 := FALSE; jres_N71578 := NIL;
             jtry_N71578(); jres_N71578 := jr_takeExc();
             IF jres_N71578 # NIL THEN
                 jexc_N71578 := jr_excObj(jres_N71578);

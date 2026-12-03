@@ -95,7 +95,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Payment__new_1__pO;
-PROCEDURE Payment__init_1__pO*(this: Payment; l_request: Object);
+PROCEDURE Payment__init_b_1__pO*(this: Payment; l_request: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -129,17 +129,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_magneticInkCheckReader := jm_getParameter_1__hT__cServletRequest(l_request, PaymentData__sget_MAGNETICINKCHECKREADER());
         IF jr_exc # NIL THEN RETURN END;
-END Payment__init_1__pO;
-PROCEDURE Payment__new_1__pO*(l_request: Object): Object;
+END Payment__init_b_1__pO;
+PROCEDURE Payment__new_b_1__pO*(l_request: Object): Object;
   VAR this: Payment;
 BEGIN
     Payment__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    Payment__init_1__pO(this, l_request);
+    Payment__init_b_1__pO(this, l_request);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END Payment__new_1__pO;
+END Payment__new_b_1__pO;
 PROCEDURE Payment__init_0__p*(this: Payment);
 BEGIN
     Object__init_0__h(this);

@@ -410,7 +410,7 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m_paintNotVisited_2__pOO_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78461;
 BEGIN
-        jtbrk_N78461 := FALSE; jtcont_N78461 := FALSE;
+        jtbrk_N78461 := FALSE; jtcont_N78461 := FALSE; jres_N78461 := NIL;
         jtry_N78461(); jres_N78461 := jr_takeExc();
         IF jres_N78461 # NIL THEN
             jexc_N78461 := jr_excObj(jres_N78461);

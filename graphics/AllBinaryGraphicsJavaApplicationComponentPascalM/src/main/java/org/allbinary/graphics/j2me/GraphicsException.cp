@@ -43,7 +43,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         GraphicsException__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67677 := FALSE; jtcont_N67677 := FALSE;
+        jtbrk_N67677 := FALSE; jtcont_N67677 := FALSE; jres_N67677 := NIL;
         jtry_N67677(); jres_N67677 := jr_takeExc();
         IF jres_N67677 # NIL THEN
             jexc_N67677 := jr_excObj(jres_N67677);
@@ -86,7 +86,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         GraphicsException__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67894 := FALSE; jtcont_N67894 := FALSE;
+        jtbrk_N67894 := FALSE; jtcont_N67894 := FALSE; jres_N67894 := NIL;
         jtry_N67894(); jres_N67894 := jr_takeExc();
         IF jres_N67894 # NIL THEN
             jexc_N67894 := jr_excObj(jres_N67894);

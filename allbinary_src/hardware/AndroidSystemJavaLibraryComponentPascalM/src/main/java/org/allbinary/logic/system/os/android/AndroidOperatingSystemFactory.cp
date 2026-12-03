@@ -90,7 +90,7 @@ PROCEDURE (VAR this: AndroidOperatingSystemFactoryDesc) m_getOperatingSystemInst
             jretv := l_GenericOperatingSystem; jret := TRUE; RETURN;
   END jtry_N68701;
 BEGIN
-        jtbrk_N68701 := FALSE; jtcont_N68701 := FALSE;
+        jtbrk_N68701 := FALSE; jtcont_N68701 := FALSE; jres_N68701 := NIL;
         jtry_N68701(); jres_N68701 := jr_takeExc();
         IF jres_N68701 # NIL THEN
             jexc_N68701 := jr_excObj(jres_N68701);

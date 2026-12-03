@@ -69,7 +69,7 @@ PROCEDURE (VAR this: PaymentTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67966;
 BEGIN
-        jtbrk_N67966 := FALSE; jtcont_N67966 := FALSE;
+        jtbrk_N67966 := FALSE; jtcont_N67966 := FALSE; jres_N67966 := NIL;
         jtry_N67966(); jres_N67966 := jr_takeExc();
         IF jres_N67966 # NIL THEN
             jexc_N67966 := jr_excObj(jres_N67966);

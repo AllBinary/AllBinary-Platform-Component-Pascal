@@ -57,7 +57,7 @@ PROCEDURE (VAR this: PreviewGeneratorStoreFrontContextViewDesc) m_view_0__p_rT*(
             jretv := PreviewGeneratorStoreFrontContextView__u_view_1__hT(this.jself, jgetf_PREVIEW__cTransformInfosData(TransformInfosData__s_getInstance_0__h())); jret := TRUE; RETURN;
   END jtry_N70131;
 BEGIN
-        jtbrk_N70131 := FALSE; jtcont_N70131 := FALSE;
+        jtbrk_N70131 := FALSE; jtcont_N70131 := FALSE; jres_N70131 := NIL;
         jtry_N70131(); jres_N70131 := jr_takeExc();
         IF jres_N70131 # NIL THEN
             jexc_N70131 := jr_excObj(jres_N70131);

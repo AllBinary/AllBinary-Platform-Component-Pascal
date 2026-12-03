@@ -65,7 +65,7 @@ PROCEDURE (VAR this: WorkFlowEntityFactoryDesc) m_create2_0__p_rO*(): Object, EX
             jretv := WorkFlowEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71508;
 BEGIN
-        jtbrk_N71508 := FALSE; jtcont_N71508 := FALSE;
+        jtbrk_N71508 := FALSE; jtcont_N71508 := FALSE; jres_N71508 := NIL;
         jtry_N71508(); jres_N71508 := jr_takeExc();
         IF jres_N71508 # NIL THEN
             jexc_N71508 := jr_excObj(jres_N71508);

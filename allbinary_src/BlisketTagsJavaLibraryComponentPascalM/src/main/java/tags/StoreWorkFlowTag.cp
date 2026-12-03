@@ -79,7 +79,7 @@ PROCEDURE (VAR this: StoreWorkFlowTagDesc) m_process_0__p_rI*(): INTEGER, EXTENS
             jretv := jm_intValue_0__h__cInteger(l_result); jret := TRUE; RETURN;
   END jtry_N70514;
 BEGIN
-        jtbrk_N70514 := FALSE; jtcont_N70514 := FALSE;
+        jtbrk_N70514 := FALSE; jtcont_N70514 := FALSE; jres_N70514 := NIL;
         jtry_N70514(); jres_N70514 := jr_takeExc();
         IF jres_N70514 # NIL THEN
             jexc_N70514 := jr_excObj(jres_N70514);
@@ -123,7 +123,7 @@ PROCEDURE (VAR this: StoreWorkFlowTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXT
             jretv := StoreWorkFlowTag__u_process_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N71078;
 BEGIN
-        jtbrk_N71078 := FALSE; jtcont_N71078 := FALSE;
+        jtbrk_N71078 := FALSE; jtcont_N71078 := FALSE; jres_N71078 := NIL;
         jtry_N71078(); jres_N71078 := jr_takeExc();
         IF jres_N71078 # NIL THEN
             jexc_N71078 := jr_excObj(jres_N71078);

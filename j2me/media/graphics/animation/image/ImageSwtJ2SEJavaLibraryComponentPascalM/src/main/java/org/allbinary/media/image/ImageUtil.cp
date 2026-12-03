@@ -62,7 +62,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     ImageUtil__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N91774 := FALSE; jtcont_N91774 := FALSE;
+        jtbrk_N91774 := FALSE; jtcont_N91774 := FALSE; jres_N91774 := NIL;
         jtry_N91774(); jres_N91774 := jr_takeExc();
         IF jres_N91774 # NIL THEN
             jexc_N91774 := jr_excObj(jres_N91774);

@@ -138,7 +138,7 @@ PROCEDURE (VAR this: ImageComparisonWorkerDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72435;
 BEGIN
-        jtbrk_N72435 := FALSE; jtcont_N72435 := FALSE;
+        jtbrk_N72435 := FALSE; jtcont_N72435 := FALSE; jres_N72435 := NIL;
         jtry_N72435(); jres_N72435 := jr_takeExc();
         IF jres_N72435 # NIL THEN
             jexc_N72435 := jr_excObj(jres_N72435);

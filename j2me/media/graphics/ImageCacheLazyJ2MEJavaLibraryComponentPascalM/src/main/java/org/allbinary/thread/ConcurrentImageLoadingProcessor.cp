@@ -122,7 +122,7 @@ PROCEDURE (VAR this: ImageCacheRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
 BEGIN
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N82862 := FALSE; jtcont_N82862 := FALSE;
+            jtbrk_N82862 := FALSE; jtcont_N82862 := FALSE; jres_N82862 := NIL;
             jtry_N82862(); jres_N82862 := jr_takeExc();
             IF jres_N82862 # NIL THEN
                 jexc_N82862 := jr_excObj(jres_N82862);

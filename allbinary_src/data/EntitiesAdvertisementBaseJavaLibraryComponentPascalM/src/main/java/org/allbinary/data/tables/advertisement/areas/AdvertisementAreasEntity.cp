@@ -61,7 +61,7 @@ PROCEDURE (VAR this: AdvertisementAreasEntityDesc) m_delete_1__pT_rV*(l_value: O
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75190;
 BEGIN
-        jtbrk_N75190 := FALSE; jtcont_N75190 := FALSE;
+        jtbrk_N75190 := FALSE; jtcont_N75190 := FALSE; jres_N75190 := NIL;
         jtry_N75190(); jres_N75190 := jr_takeExc();
         IF jres_N75190 # NIL THEN
             jexc_N75190 := jr_excObj(jres_N75190);

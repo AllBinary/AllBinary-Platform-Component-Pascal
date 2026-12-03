@@ -72,7 +72,7 @@ PROCEDURE (VAR this: BasketTagDesc) m_isBasketEmpty_0__p_rZ*(): BOOLEAN, EXTENSI
             jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
   END jtry_N72613;
 BEGIN
-        jtbrk_N72613 := FALSE; jtcont_N72613 := FALSE;
+        jtbrk_N72613 := FALSE; jtcont_N72613 := FALSE; jres_N72613 := NIL;
         jtry_N72613(); jres_N72613 := jr_takeExc();
         IF jres_N72613 # NIL THEN
             jexc_N72613 := jr_excObj(jres_N72613);
@@ -122,7 +122,7 @@ PROCEDURE (VAR this: BasketTagDesc) m_addItemToBasket_0__p_rZ*(): BOOLEAN, EXTEN
             jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
   END jtry_N73084;
 BEGIN
-        jtbrk_N73084 := FALSE; jtcont_N73084 := FALSE;
+        jtbrk_N73084 := FALSE; jtcont_N73084 := FALSE; jres_N73084 := NIL;
         jtry_N73084(); jres_N73084 := jr_takeExc();
         IF jres_N73084 # NIL THEN
             jexc_N73084 := jr_excObj(jres_N73084);
@@ -174,7 +174,7 @@ PROCEDURE (VAR this: BasketTagDesc) m_removeItemFromBasket_0__p_rZ*(): BOOLEAN, 
             jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
   END jtry_N73586;
 BEGIN
-        jtbrk_N73586 := FALSE; jtcont_N73586 := FALSE;
+        jtbrk_N73586 := FALSE; jtcont_N73586 := FALSE; jres_N73586 := NIL;
         jtry_N73586(); jres_N73586 := jr_takeExc();
         IF jres_N73586 # NIL THEN
             jexc_N73586 := jr_excObj(jres_N73586);
@@ -226,7 +226,7 @@ PROCEDURE (VAR this: BasketTagDesc) m_adjustBasket_0__p_rZ*(): BOOLEAN, EXTENSIB
             jretv := jm_booleanValue_0__h__cBoolean(l_emptyBoolean); jret := TRUE; RETURN;
   END jtry_N74088;
 BEGIN
-        jtbrk_N74088 := FALSE; jtcont_N74088 := FALSE;
+        jtbrk_N74088 := FALSE; jtcont_N74088 := FALSE; jres_N74088 := NIL;
         jtry_N74088(); jres_N74088 := jr_takeExc();
         IF jres_N74088 # NIL THEN
             jexc_N74088 := jr_excObj(jres_N74088);
@@ -296,7 +296,7 @@ PROCEDURE (VAR this: BasketTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE
             jretv := BasketTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N74590;
 BEGIN
-        jtbrk_N74590 := FALSE; jtcont_N74590 := FALSE;
+        jtbrk_N74590 := FALSE; jtcont_N74590 := FALSE; jres_N74590 := NIL;
         jtry_N74590(); jres_N74590 := jr_takeExc();
         IF jres_N74590 # NIL THEN
             jexc_N74590 := jr_excObj(jres_N74590);

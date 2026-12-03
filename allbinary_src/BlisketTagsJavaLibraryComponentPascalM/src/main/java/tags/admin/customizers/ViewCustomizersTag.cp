@@ -53,7 +53,7 @@ PROCEDURE (VAR this: ViewCustomizersTagDesc) m_doStartTag_0__p_rI*(): INTEGER, E
             jretv := ViewCustomizersTag__super_doStartTag_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N67349;
 BEGIN
-        jtbrk_N67349 := FALSE; jtcont_N67349 := FALSE;
+        jtbrk_N67349 := FALSE; jtcont_N67349 := FALSE; jres_N67349 := NIL;
         jtry_N67349(); jres_N67349 := jr_takeExc();
         IF jres_N67349 # NIL THEN
             jexc_N67349 := jr_excObj(jres_N67349);

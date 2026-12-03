@@ -103,7 +103,7 @@ PROCEDURE (VAR this: BasicUriResolverDesc) m_resolve_2__pTT_rO*(l_href: Object; 
             jretv := StreamSource__new_1__hO(jm_getInputStream_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()), jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h())), l_abPath)); jret := TRUE; RETURN;
   END jtry_N69787;
 BEGIN
-        jtbrk_N69787 := FALSE; jtcont_N69787 := FALSE;
+        jtbrk_N69787 := FALSE; jtcont_N69787 := FALSE; jres_N69787 := NIL;
         jtry_N69787(); jres_N69787 := jr_takeExc();
         IF jres_N69787 # NIL THEN
             jexc_N69787 := jr_excObj(jres_N69787);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: BasicUriResolverDesc) m_toString_0__p_rT*(): Object, EXTENS
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N70918;
 BEGIN
-        jtbrk_N70918 := FALSE; jtcont_N70918 := FALSE;
+        jtbrk_N70918 := FALSE; jtcont_N70918 := FALSE; jres_N70918 := NIL;
         jtry_N70918(); jres_N70918 := jr_takeExc();
         IF jres_N70918 # NIL THEN
             jexc_N70918 := jr_excObj(jres_N70918);

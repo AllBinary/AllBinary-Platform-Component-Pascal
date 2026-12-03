@@ -54,32 +54,32 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_1__pT_rO*(l_path: Object): 
   VAR
     l_files: Object;
     l_e: Object;
-    jres_N70871: Object;
-    jexc_N70871: Object;
-    jtbrk_N70871: BOOLEAN;
-    jtcont_N70871: BOOLEAN;
+    jres_N71010: Object;
+    jexc_N71010: Object;
+    jtbrk_N71010: BOOLEAN;
+    jtcont_N71010: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70871();
+  PROCEDURE jtry_N71010();
   BEGIN
             l_files := jm_search_1__hO__cSubDirectory(this.f_subDirectory, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N70871;
+  END jtry_N71010;
 BEGIN
-        jtbrk_N70871 := FALSE; jtcont_N70871 := FALSE;
-        jtry_N70871(); jres_N70871 := jr_takeExc();
-        IF jres_N70871 # NIL THEN
-            jexc_N70871 := jr_excObj(jres_N70871);
+        jtbrk_N71010 := FALSE; jtcont_N71010 := FALSE; jres_N71010 := NIL;
+        jtry_N71010(); jres_N71010 := jr_takeExc();
+        IF jres_N71010 # NIL THEN
+            jexc_N71010 := jr_excObj(jres_N71010);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70871) THEN
-                l_e := jexc_N70871;
+            IF jisa_Exception(jexc_N71010) THEN
+                l_e := jexc_N71010;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N70871);
+                jr_throw(jres_N71010);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -96,13 +96,13 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_2__pTAT_rO*(l_path: Object;
     l_visitorFileFilter: Object;
     l_files: Object;
     l_e: Object;
-    jres_N71163: Object;
-    jexc_N71163: Object;
-    jtbrk_N71163: BOOLEAN;
-    jtcont_N71163: BOOLEAN;
+    jres_N71302: Object;
+    jexc_N71302: Object;
+    jtbrk_N71302: BOOLEAN;
+    jtcont_N71302: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71163();
+  PROCEDURE jtry_N71302();
   BEGIN
             l_includeExtensionBasicArrayList := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -121,21 +121,21 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_2__pTAT_rO*(l_path: Object;
             l_files := jm_search_2__hOO__cSubDirectory(this.f_subDirectory, l_visitorFileFilter, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N71163;
+  END jtry_N71302;
 BEGIN
-        jtbrk_N71163 := FALSE; jtcont_N71163 := FALSE;
-        jtry_N71163(); jres_N71163 := jr_takeExc();
-        IF jres_N71163 # NIL THEN
-            jexc_N71163 := jr_excObj(jres_N71163);
+        jtbrk_N71302 := FALSE; jtcont_N71302 := FALSE; jres_N71302 := NIL;
+        jtry_N71302(); jres_N71302 := jr_takeExc();
+        IF jres_N71302 # NIL THEN
+            jexc_N71302 := jr_excObj(jres_N71302);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71163) THEN
-                l_e := jexc_N71163;
+            IF jisa_Exception(jexc_N71302) THEN
+                l_e := jexc_N71302;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N71163);
+                jr_throw(jres_N71302);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -150,13 +150,13 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_2__pTT_rO*(l_path: Object; 
     l_visitorFileFilter: Object;
     l_files: Object;
     l_e: Object;
-    jres_N71780: Object;
-    jexc_N71780: Object;
-    jtbrk_N71780: BOOLEAN;
-    jtcont_N71780: BOOLEAN;
+    jres_N71919: Object;
+    jexc_N71919: Object;
+    jtbrk_N71919: BOOLEAN;
+    jtcont_N71919: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71780();
+  PROCEDURE jtry_N71919();
   BEGIN
             l_includeExtensionBasicArrayList := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -167,21 +167,21 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_2__pTT_rO*(l_path: Object; 
             l_files := jm_search_2__hOO__cSubDirectory(this.f_subDirectory, l_visitorFileFilter, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N71780;
+  END jtry_N71919;
 BEGIN
-        jtbrk_N71780 := FALSE; jtcont_N71780 := FALSE;
-        jtry_N71780(); jres_N71780 := jr_takeExc();
-        IF jres_N71780 # NIL THEN
-            jexc_N71780 := jr_excObj(jres_N71780);
+        jtbrk_N71919 := FALSE; jtcont_N71919 := FALSE; jres_N71919 := NIL;
+        jtry_N71919(); jres_N71919 := jr_takeExc();
+        IF jres_N71919 # NIL THEN
+            jexc_N71919 := jr_excObj(jres_N71919);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71780) THEN
-                l_e := jexc_N71780;
+            IF jisa_Exception(jexc_N71919) THEN
+                l_e := jexc_N71919;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N71780);
+                jr_throw(jres_N71919);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -196,13 +196,13 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_3__pTTT_rO*(l_path: Object;
     l_visitorFileFilter: Object;
     l_files: Object;
     l_e: Object;
-    jres_N72260: Object;
-    jexc_N72260: Object;
-    jtbrk_N72260: BOOLEAN;
-    jtcont_N72260: BOOLEAN;
+    jres_N72399: Object;
+    jexc_N72399: Object;
+    jtbrk_N72399: BOOLEAN;
+    jtcont_N72399: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72260();
+  PROCEDURE jtry_N72399();
   BEGIN
             l_includeExtensionBasicArrayList := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -213,21 +213,21 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getFiles_3__pTTT_rO*(l_path: Object;
             l_files := jm_search_2__hOO__cSubDirectory(this.f_subDirectory, l_visitorFileFilter, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N72260;
+  END jtry_N72399;
 BEGIN
-        jtbrk_N72260 := FALSE; jtcont_N72260 := FALSE;
-        jtry_N72260(); jres_N72260 := jr_takeExc();
-        IF jres_N72260 # NIL THEN
-            jexc_N72260 := jr_excObj(jres_N72260);
+        jtbrk_N72399 := FALSE; jtcont_N72399 := FALSE; jres_N72399 := NIL;
+        jtry_N72399(); jres_N72399 := jr_takeExc();
+        IF jres_N72399 # NIL THEN
+            jexc_N72399 := jr_excObj(jres_N72399);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72260) THEN
-                l_e := jexc_N72260;
+            IF jisa_Exception(jexc_N72399) THEN
+                l_e := jexc_N72399;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N72260);
+                jr_throw(jres_N72399);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -244,13 +244,13 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getTrackedFiles_2__pTAT_rO*(l_path: 
     l_visitorFileFilter: Object;
     l_files: Object;
     l_e: Object;
-    jres_N72772: Object;
-    jexc_N72772: Object;
-    jtbrk_N72772: BOOLEAN;
-    jtcont_N72772: BOOLEAN;
+    jres_N72911: Object;
+    jexc_N72911: Object;
+    jtbrk_N72911: BOOLEAN;
+    jtcont_N72911: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72772();
+  PROCEDURE jtry_N72911();
   BEGIN
             l_includeExtensionBasicArrayList := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -269,21 +269,21 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getTrackedFiles_2__pTAT_rO*(l_path: 
             l_files := jm_search_2__hOO__cSubDirectory(this.f_subDirectory, l_visitorFileFilter, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N72772;
+  END jtry_N72911;
 BEGIN
-        jtbrk_N72772 := FALSE; jtcont_N72772 := FALSE;
-        jtry_N72772(); jres_N72772 := jr_takeExc();
-        IF jres_N72772 # NIL THEN
-            jexc_N72772 := jr_excObj(jres_N72772);
+        jtbrk_N72911 := FALSE; jtcont_N72911 := FALSE; jres_N72911 := NIL;
+        jtry_N72911(); jres_N72911 := jr_takeExc();
+        IF jres_N72911 # NIL THEN
+            jexc_N72911 := jr_excObj(jres_N72911);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N72772) THEN
-                l_e := jexc_N72772;
+            IF jisa_Exception(jexc_N72911) THEN
+                l_e := jexc_N72911;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N72772);
+                jr_throw(jres_N72911);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -298,13 +298,13 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getTrackedFiles_2__pTT_rO*(l_path: O
     l_visitorFileFilter: Object;
     l_files: Object;
     l_e: Object;
-    jres_N73389: Object;
-    jexc_N73389: Object;
-    jtbrk_N73389: BOOLEAN;
-    jtcont_N73389: BOOLEAN;
+    jres_N73528: Object;
+    jexc_N73528: Object;
+    jtbrk_N73528: BOOLEAN;
+    jtcont_N73528: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N73389();
+  PROCEDURE jtry_N73528();
   BEGIN
             l_includeExtensionBasicArrayList := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -315,21 +315,21 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getTrackedFiles_2__pTT_rO*(l_path: O
             l_files := jm_search_2__hOO__cSubDirectory(this.f_subDirectory, l_visitorFileFilter, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N73389;
+  END jtry_N73528;
 BEGIN
-        jtbrk_N73389 := FALSE; jtcont_N73389 := FALSE;
-        jtry_N73389(); jres_N73389 := jr_takeExc();
-        IF jres_N73389 # NIL THEN
-            jexc_N73389 := jr_excObj(jres_N73389);
+        jtbrk_N73528 := FALSE; jtcont_N73528 := FALSE; jres_N73528 := NIL;
+        jtry_N73528(); jres_N73528 := jr_takeExc();
+        IF jres_N73528 # NIL THEN
+            jexc_N73528 := jr_excObj(jres_N73528);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N73389) THEN
-                l_e := jexc_N73389;
+            IF jisa_Exception(jexc_N73528) THEN
+                l_e := jexc_N73528;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N73389);
+                jr_throw(jres_N73528);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -343,34 +343,34 @@ PROCEDURE (VAR this: FileListFetcherDesc) m_getDirectories_1__pT_rO*(l_path: Obj
     l_visitorFileFilter: Object;
     l_files: Object;
     l_e: Object;
-    jres_N73869: Object;
-    jexc_N73869: Object;
-    jtbrk_N73869: BOOLEAN;
-    jtcont_N73869: BOOLEAN;
+    jres_N74008: Object;
+    jexc_N74008: Object;
+    jtbrk_N74008: BOOLEAN;
+    jtcont_N74008: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N73869();
+  PROCEDURE jtry_N74008();
   BEGIN
             l_visitorFileFilter := VisitorFileFilter__new_1__hO(DirectoryBooleanFileVisitor__new_0__h());
             IF jr_exc # NIL THEN RETURN END;
             l_files := jm_search_2__hOO__cSubDirectory(this.f_subDirectory, l_visitorFileFilter, AbFile__s_createAbFile_1__hT(l_path));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_files; jret := TRUE; RETURN;
-  END jtry_N73869;
+  END jtry_N74008;
 BEGIN
-        jtbrk_N73869 := FALSE; jtcont_N73869 := FALSE;
-        jtry_N73869(); jres_N73869 := jr_takeExc();
-        IF jres_N73869 # NIL THEN
-            jexc_N73869 := jr_excObj(jres_N73869);
+        jtbrk_N74008 := FALSE; jtcont_N74008 := FALSE; jres_N74008 := NIL;
+        jtry_N74008(); jres_N74008 := jr_takeExc();
+        IF jres_N74008 # NIL THEN
+            jexc_N74008 := jr_excObj(jres_N74008);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N73869) THEN
-                l_e := jexc_N73869;
+            IF jisa_Exception(jexc_N74008) THEN
+                l_e := jexc_N74008;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jr_concat(jr_str("Error: "), jr_strO(l_e)), jr_strx("\nMsg: ")), jm_getMessage_0__h(l_e)));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N73869);
+                jr_throw(jres_N74008);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

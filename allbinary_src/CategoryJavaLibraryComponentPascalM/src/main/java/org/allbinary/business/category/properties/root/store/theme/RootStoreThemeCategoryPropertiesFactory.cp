@@ -60,7 +60,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreThemeCategoryPropertiesFactory__new_2__pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory__init_2__pOO*(this: RootStoreThemeCategoryPropertiesFactory; l_transformInfoInterface: Object; l_node: Object);
+PROCEDURE RootStoreThemeCategoryPropertiesFactory__init_b_2__pOO*(this: RootStoreThemeCategoryPropertiesFactory; l_transformInfoInterface: Object; l_node: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -68,18 +68,18 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_categoryPropertiesInterface := jcast_CategoryPropertiesInterface(RootStoreThemeCategoryProperties__new_2__hOO(l_transformInfoInterface, l_node));
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryPropertiesFactory__init_2__pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory__new_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
+END RootStoreThemeCategoryPropertiesFactory__init_b_2__pOO;
+PROCEDURE RootStoreThemeCategoryPropertiesFactory__new_b_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
   VAR this: RootStoreThemeCategoryPropertiesFactory;
 BEGIN
     RootStoreThemeCategoryPropertiesFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryPropertiesFactory__init_2__pOO(this, l_transformInfoInterface, l_node);
+    RootStoreThemeCategoryPropertiesFactory__init_b_2__pOO(this, l_transformInfoInterface, l_node);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryPropertiesFactory__new_2__pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory__init_2__pOO*(this: RootStoreThemeCategoryPropertiesFactory; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
+END RootStoreThemeCategoryPropertiesFactory__new_b_2__pOO;
+PROCEDURE RootStoreThemeCategoryPropertiesFactory__init_c_2__pOO*(this: RootStoreThemeCategoryPropertiesFactory; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -87,17 +87,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_categoryPropertiesInterface := jcast_CategoryPropertiesInterface(RootStoreThemeCategoryProperties__new_2__hOO(l_transformInfoInterface, l_categoryPropertiesHashMap));
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryPropertiesFactory__init_2__pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory__new_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
+END RootStoreThemeCategoryPropertiesFactory__init_c_2__pOO;
+PROCEDURE RootStoreThemeCategoryPropertiesFactory__new_c_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreThemeCategoryPropertiesFactory;
 BEGIN
     RootStoreThemeCategoryPropertiesFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryPropertiesFactory__init_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+    RootStoreThemeCategoryPropertiesFactory__init_c_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryPropertiesFactory__new_2__pOO;
+END RootStoreThemeCategoryPropertiesFactory__new_c_2__pOO;
 PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_commonStrings: Object;
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesFactoryDesc) m_getInstance_
             jretv := jcast_CategoryPropertiesInterface(this.f_categoryPropertiesInterface); jret := TRUE; RETURN;
   END jtry_N72346;
 BEGIN
-        jtbrk_N72346 := FALSE; jtcont_N72346 := FALSE;
+        jtbrk_N72346 := FALSE; jtcont_N72346 := FALSE; jres_N72346 := NIL;
         jtry_N72346(); jres_N72346 := jr_takeExc();
         IF jres_N72346 # NIL THEN
             jexc_N72346 := jr_excObj(jres_N72346);

@@ -54,7 +54,7 @@ PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_isValid_0__p_rO*(): Object
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72062;
 BEGIN
-        jtbrk_N72062 := FALSE; jtcont_N72062 := FALSE;
+        jtbrk_N72062 := FALSE; jtcont_N72062 := FALSE; jres_N72062 := NIL;
         jtry_N72062(); jres_N72062 := jr_takeExc();
         IF jres_N72062 # NIL THEN
             jexc_N72062 := jr_excObj(jres_N72062);
@@ -93,7 +93,7 @@ PROCEDURE (VAR this: EditGlobalsValidationViewDesc) m_validationInfo_0__p_rT*():
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N72335;
 BEGIN
-        jtbrk_N72335 := FALSE; jtcont_N72335 := FALSE;
+        jtbrk_N72335 := FALSE; jtcont_N72335 := FALSE; jres_N72335 := NIL;
         jtry_N72335(); jres_N72335 := jr_takeExc();
         IF jres_N72335 # NIL THEN
             jexc_N72335 := jr_excObj(jres_N72335);

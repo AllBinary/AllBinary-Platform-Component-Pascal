@@ -52,7 +52,7 @@ PROCEDURE (VAR this: ShippingAddressHelperFactoryDesc) m_getInstance_2__pOO_rO*(
             jretv := ShippingAddressHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69754;
 BEGIN
-        jtbrk_N69754 := FALSE; jtcont_N69754 := FALSE;
+        jtbrk_N69754 := FALSE; jtcont_N69754 := FALSE; jres_N69754 := NIL;
         jtry_N69754(); jres_N69754 := jr_takeExc();
         IF jres_N69754 # NIL THEN
             jexc_N69754 := jr_excObj(jres_N69754);

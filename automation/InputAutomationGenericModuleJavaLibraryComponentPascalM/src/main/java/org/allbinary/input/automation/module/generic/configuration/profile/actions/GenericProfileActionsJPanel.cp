@@ -163,27 +163,27 @@ END m_setModel_0__p_rV;
 PROCEDURE (VAR this: GenericProfileActionsJPanelDesc) m_saveJButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N74749: Object;
-    jexc_N74749: Object;
-    jtbrk_N74749: BOOLEAN;
-    jtcont_N74749: BOOLEAN;
-  PROCEDURE jtry_N74749();
+    jres_N74761: Object;
+    jexc_N74761: Object;
+    jtbrk_N74761: BOOLEAN;
+    jtcont_N74761: BOOLEAN;
+  PROCEDURE jtry_N74761();
   BEGIN
             jm_save_0__h__cGenericProfileActions(GenericProfileActionsJPanel__u_getGenericProfileActions_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74749;
+  END jtry_N74761;
 BEGIN
-        jtbrk_N74749 := FALSE; jtcont_N74749 := FALSE;
-        jtry_N74749(); jres_N74749 := jr_takeExc();
-        IF jres_N74749 # NIL THEN
-            jexc_N74749 := jr_excObj(jres_N74749);
+        jtbrk_N74761 := FALSE; jtcont_N74761 := FALSE; jres_N74761 := NIL;
+        jtry_N74761(); jres_N74761 := jr_takeExc();
+        IF jres_N74761 # NIL THEN
+            jexc_N74761 := jr_excObj(jres_N74761);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74749) THEN
-                l_e := jexc_N74749;
+            IF jisa_Exception(jexc_N74761) THEN
+                l_e := jexc_N74761;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("saveJButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N74749);
+                jr_throw(jres_N74761);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -220,29 +220,29 @@ PROCEDURE (VAR this: GenericProfileActionsJPanelDesc) m_genericProfileActionsJLi
   VAR
     l_profileActionNameString: Object;
     l_e: Object;
-    jres_N75617: Object;
-    jexc_N75617: Object;
-    jtbrk_N75617: BOOLEAN;
-    jtcont_N75617: BOOLEAN;
-  PROCEDURE jtry_N75617();
+    jres_N75629: Object;
+    jexc_N75629: Object;
+    jtbrk_N75629: BOOLEAN;
+    jtcont_N75629: BOOLEAN;
+  PROCEDURE jtry_N75629();
   BEGIN
             l_profileActionNameString := jcast_String(jm_getSelectedValue_0__h__cJList(this.f_genericProfileActionsJList));
             IF jr_exc # NIL THEN RETURN END;
             GenericProfileActionsJPanel__u_updateProfileActionUI_1__hT(this.jself, l_profileActionNameString);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75617;
+  END jtry_N75629;
 BEGIN
-        jtbrk_N75617 := FALSE; jtcont_N75617 := FALSE;
-        jtry_N75617(); jres_N75617 := jr_takeExc();
-        IF jres_N75617 # NIL THEN
-            jexc_N75617 := jr_excObj(jres_N75617);
+        jtbrk_N75629 := FALSE; jtcont_N75629 := FALSE; jres_N75629 := NIL;
+        jtry_N75629(); jres_N75629 := jr_takeExc();
+        IF jres_N75629 # NIL THEN
+            jexc_N75629 := jr_excObj(jres_N75629);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75617) THEN
-                l_e := jexc_N75617;
+            IF jisa_Exception(jexc_N75629) THEN
+                l_e := jexc_N75629;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("genericProfileActionsJListValueChanged"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N75617);
+                jr_throw(jres_N75629);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -252,11 +252,11 @@ PROCEDURE (VAR this: GenericProfileActionsJPanelDesc) m_okNewProfileActionJButto
   VAR
     l_newActionName: Object;
     l_e: Object;
-    jres_N75866: Object;
-    jexc_N75866: Object;
-    jtbrk_N75866: BOOLEAN;
-    jtcont_N75866: BOOLEAN;
-  PROCEDURE jtry_N75866();
+    jres_N75878: Object;
+    jexc_N75878: Object;
+    jtbrk_N75878: BOOLEAN;
+    jtcont_N75878: BOOLEAN;
+  PROCEDURE jtry_N75878();
   BEGIN
             l_newActionName := jm_getText_0__h__cJTextField(this.f_newProfileActionJTextField);
             IF jr_exc # NIL THEN RETURN END;
@@ -270,19 +270,19 @@ PROCEDURE (VAR this: GenericProfileActionsJPanelDesc) m_okNewProfileActionJButto
             IF jr_exc # NIL THEN RETURN END;
             GenericProfileActionsJPanel__u_updateProfileActionUI_1__hT(this.jself, l_newActionName);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75866;
+  END jtry_N75878;
 BEGIN
-        jtbrk_N75866 := FALSE; jtcont_N75866 := FALSE;
-        jtry_N75866(); jres_N75866 := jr_takeExc();
-        IF jres_N75866 # NIL THEN
-            jexc_N75866 := jr_excObj(jres_N75866);
+        jtbrk_N75878 := FALSE; jtcont_N75878 := FALSE; jres_N75878 := NIL;
+        jtry_N75878(); jres_N75878 := jr_takeExc();
+        IF jres_N75878 # NIL THEN
+            jexc_N75878 := jr_excObj(jres_N75878);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75866) THEN
-                l_e := jexc_N75866;
+            IF jisa_Exception(jexc_N75878) THEN
+                l_e := jexc_N75878;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("okNewProfileActionJButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N75866);
+                jr_throw(jres_N75878);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -294,11 +294,11 @@ PROCEDURE (VAR this: GenericProfileActionsJPanelDesc) m_deleteActionJButtonActio
     l_nextSelectedValueString: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N76224: Object;
-    jexc_N76224: Object;
-    jtbrk_N76224: BOOLEAN;
-    jtcont_N76224: BOOLEAN;
-  PROCEDURE jtry_N76224();
+    jres_N76236: Object;
+    jexc_N76236: Object;
+    jtbrk_N76236: BOOLEAN;
+    jtcont_N76236: BOOLEAN;
+  PROCEDURE jtry_N76236();
   BEGIN
             l_anyType := jm_getSelectedValues_0__h__cJList(this.f_genericProfileActionsJList);
             IF jr_exc # NIL THEN RETURN END;
@@ -314,19 +314,19 @@ PROCEDURE (VAR this: GenericProfileActionsJPanelDesc) m_deleteActionJButtonActio
             IF jr_exc # NIL THEN RETURN END;
             GenericProfileActionsJPanel__u_selectFirstElement_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76224;
+  END jtry_N76236;
 BEGIN
-        jtbrk_N76224 := FALSE; jtcont_N76224 := FALSE;
-        jtry_N76224(); jres_N76224 := jr_takeExc();
-        IF jres_N76224 # NIL THEN
-            jexc_N76224 := jr_excObj(jres_N76224);
+        jtbrk_N76236 := FALSE; jtcont_N76236 := FALSE; jres_N76236 := NIL;
+        jtry_N76236(); jres_N76236 := jr_takeExc();
+        IF jres_N76236 # NIL THEN
+            jexc_N76236 := jr_excObj(jres_N76236);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N76224) THEN
-                l_e := jexc_N76224;
+            IF jisa_Exception(jexc_N76236) THEN
+                l_e := jexc_N76236;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("deleteActionJButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N76224);
+                jr_throw(jres_N76236);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

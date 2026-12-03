@@ -67,7 +67,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigAndManipulatorFactoryDesc) m_getIn
             jretv := TransformInfoObjectConfigAndManipulatorFactory__u_getInstance_3__hOOO(this.jself, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hT(l_data)); jret := TRUE; RETURN;
   END jtry_N73149;
 BEGIN
-        jtbrk_N73149 := FALSE; jtcont_N73149 := FALSE;
+        jtbrk_N73149 := FALSE; jtcont_N73149 := FALSE; jres_N73149 := NIL;
         jtry_N73149(); jres_N73149 := jr_takeExc();
         IF jres_N73149 # NIL THEN
             jexc_N73149 := jr_excObj(jres_N73149);
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigAndManipulatorFactoryDesc) m_getIn
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73616;
 BEGIN
-        jtbrk_N73616 := FALSE; jtcont_N73616 := FALSE;
+        jtbrk_N73616 := FALSE; jtcont_N73616 := FALSE; jres_N73616 := NIL;
         jtry_N73616(); jres_N73616 := jr_takeExc();
         IF jres_N73616 # NIL THEN
             jexc_N73616 := jr_excObj(jres_N73616);
@@ -166,7 +166,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigAndManipulatorFactoryDesc) m_getIn
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74211;
 BEGIN
-        jtbrk_N74211 := FALSE; jtcont_N74211 := FALSE;
+        jtbrk_N74211 := FALSE; jtcont_N74211 := FALSE; jres_N74211 := NIL;
         jtry_N74211(); jres_N74211 := jr_takeExc();
         IF jres_N74211 # NIL THEN
             jexc_N74211 := jr_excObj(jres_N74211);

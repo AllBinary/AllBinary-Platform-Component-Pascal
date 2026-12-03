@@ -217,7 +217,7 @@ PROCEDURE (VAR this: SimpleStateTaxModuleDesc) m_isValid_2__pOO_rO*(l_streetAddr
             jretv := FALSE; jret := TRUE; RETURN;
   END jtry_N75711;
 BEGIN
-        jtbrk_N75711 := FALSE; jtcont_N75711 := FALSE;
+        jtbrk_N75711 := FALSE; jtcont_N75711 := FALSE; jres_N75711 := NIL;
         jtry_N75711(); jres_N75711 := jr_takeExc();
         IF jres_N75711 # NIL THEN
             jexc_N75711 := jr_excObj(jres_N75711);

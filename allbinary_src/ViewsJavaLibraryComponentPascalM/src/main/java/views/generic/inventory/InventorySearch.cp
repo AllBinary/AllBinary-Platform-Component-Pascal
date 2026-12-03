@@ -97,7 +97,7 @@ PROCEDURE (VAR this: InventorySearchDesc) m_searchSingleStaticPage_0__p_rT*(): O
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75497;
 BEGIN
-        jtbrk_N75497 := FALSE; jtcont_N75497 := FALSE;
+        jtbrk_N75497 := FALSE; jtcont_N75497 := FALSE; jres_N75497 := NIL;
         jtry_N75497(); jres_N75497 := jr_takeExc();
         IF jres_N75497 # NIL THEN
             jexc_N75497 := jr_excObj(jres_N75497);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: InventorySearchDesc) m_searchSingleDynamicPage_0__p_rT*(): 
             jretv := l_str.a[jm_intValue_0__h__cInteger(jm_getStartPageInt_0__h__cSearchParams(jm_getParams_0__h__cSearchRequest(this.f_searchRequest)))]; jret := TRUE; RETURN;
   END jtry_N76531;
 BEGIN
-        jtbrk_N76531 := FALSE; jtcont_N76531 := FALSE;
+        jtbrk_N76531 := FALSE; jtcont_N76531 := FALSE; jres_N76531 := NIL;
         jtry_N76531(); jres_N76531 := jr_takeExc();
         IF jres_N76531 # NIL THEN
             jexc_N76531 := jr_excObj(jres_N76531);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BasicGroupItemsHelperFactoryDesc) m_getInstance_2__pOO_rO*(
             jretv := BasicGroupItemsHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69093;
 BEGIN
-        jtbrk_N69093 := FALSE; jtcont_N69093 := FALSE;
+        jtbrk_N69093 := FALSE; jtcont_N69093 := FALSE; jres_N69093 := NIL;
         jtry_N69093(); jres_N69093 := jr_takeExc();
         IF jres_N69093 # NIL THEN
             jexc_N69093 := jr_excObj(jres_N69093);

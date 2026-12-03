@@ -139,7 +139,7 @@ PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m_getPathsList_3__pOOO_rO*(l_
             jretv := jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h()); jret := TRUE; RETURN;
   END jtry_N82700;
 BEGIN
-        jtbrk_N82700 := FALSE; jtcont_N82700 := FALSE;
+        jtbrk_N82700 := FALSE; jtcont_N82700 := FALSE; jres_N82700 := NIL;
         jtry_N82700(); jres_N82700 := jr_takeExc();
         IF jres_N82700 # NIL THEN
             jexc_N82700 := jr_excObj(jres_N82700);

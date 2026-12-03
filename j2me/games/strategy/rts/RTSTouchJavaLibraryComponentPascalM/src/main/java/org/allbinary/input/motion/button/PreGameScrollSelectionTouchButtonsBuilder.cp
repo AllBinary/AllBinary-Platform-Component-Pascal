@@ -81,7 +81,7 @@ PROCEDURE (VAR this: PreGameScrollSelectionTouchButtonsBuilderDesc) m_getList_0_
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N69309;
 BEGIN
-        jtbrk_N69309 := FALSE; jtcont_N69309 := FALSE;
+        jtbrk_N69309 := FALSE; jtcont_N69309 := FALSE; jres_N69309 := NIL;
         jtry_N69309(); jres_N69309 := jr_takeExc();
         IF jres_N69309 # NIL THEN
             jexc_N69309 := jr_excObj(jres_N69309);

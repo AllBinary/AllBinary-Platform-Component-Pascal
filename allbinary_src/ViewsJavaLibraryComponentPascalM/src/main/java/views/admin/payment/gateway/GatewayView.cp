@@ -65,7 +65,7 @@ PROCEDURE (VAR this: GatewayViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := jm_view_0__h__cPaymentGatewayComponent(PaymentGatewayComponent__new_2__hOO(GatewayView__u_getTransformInfoInterface_0__h(this.jself), l_paymentGatewayInterface)); jret := TRUE; RETURN;
   END jtry_N71792;
 BEGIN
-        jtbrk_N71792 := FALSE; jtcont_N71792 := FALSE;
+        jtbrk_N71792 := FALSE; jtcont_N71792 := FALSE; jres_N71792 := NIL;
         jtry_N71792(); jres_N71792 := jr_takeExc();
         IF jres_N71792 # NIL THEN
             jexc_N71792 := jr_excObj(jres_N71792);

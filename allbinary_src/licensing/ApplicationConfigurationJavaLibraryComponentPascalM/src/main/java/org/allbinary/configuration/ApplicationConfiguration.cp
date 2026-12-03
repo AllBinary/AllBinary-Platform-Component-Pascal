@@ -51,11 +51,11 @@ PROCEDURE ApplicationConfiguration__init_0__p*(this: ApplicationConfiguration);
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N72400: Object;
-    jexc_N72400: Object;
-    jtbrk_N72400: BOOLEAN;
-    jtcont_N72400: BOOLEAN;
-  PROCEDURE jtry_N72400();
+    jres_N72424: Object;
+    jexc_N72424: Object;
+    jtbrk_N72424: BOOLEAN;
+    jtcont_N72424: BOOLEAN;
+  PROCEDURE jtry_N72424();
   BEGIN
             IF jm_isFile_1__hT__cFileFactory(FileFactory__s_getInstance_0__h(), this.f_FILE) THEN
                 ApplicationConfiguration__u_read_0__h(this);
@@ -65,25 +65,25 @@ PROCEDURE ApplicationConfiguration__init_0__p*(this: ApplicationConfiguration);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72400;
+  END jtry_N72424;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     ApplicationConfiguration__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72400 := FALSE; jtcont_N72400 := FALSE;
-        jtry_N72400(); jres_N72400 := jr_takeExc();
-        IF jres_N72400 # NIL THEN
-            jexc_N72400 := jr_excObj(jres_N72400);
+        jtbrk_N72424 := FALSE; jtcont_N72424 := FALSE; jres_N72424 := NIL;
+        jtry_N72424(); jres_N72424 := jr_takeExc();
+        IF jres_N72424 # NIL THEN
+            jexc_N72424 := jr_excObj(jres_N72424);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N72400) THEN
-                l_e := jexc_N72400;
+            IF jisa_Exception(jexc_N72424) THEN
+                l_e := jexc_N72424;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N72400);
+                jr_throw(jres_N72424);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -163,11 +163,11 @@ PROCEDURE (VAR this: ApplicationConfigurationDesc) m_write_0__p_rV*(), EXTENSIBL
     l_fileOutputStream: Object;
     l_dataOutputStream: Object;
     l_e: Object;
-    jres_N73521: Object;
-    jexc_N73521: Object;
-    jtbrk_N73521: BOOLEAN;
-    jtcont_N73521: BOOLEAN;
-  PROCEDURE jtry_N73521();
+    jres_N73545: Object;
+    jexc_N73545: Object;
+    jtbrk_N73545: BOOLEAN;
+    jtcont_N73545: BOOLEAN;
+  PROCEDURE jtry_N73545();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Write Configuration: "), ApplicationConfiguration__u_toString_0__h(this.jself)), this.jself, jr_str("write"));
             IF jr_exc # NIL THEN RETURN END;
@@ -204,23 +204,23 @@ PROCEDURE (VAR this: ApplicationConfigurationDesc) m_write_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
             jm_flush_0__h__cAbDataOutputStream(l_dataOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73521;
+  END jtry_N73545;
 BEGIN
         l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73521 := FALSE; jtcont_N73521 := FALSE;
-        jtry_N73521(); jres_N73521 := jr_takeExc();
-        IF jres_N73521 # NIL THEN
-            jexc_N73521 := jr_excObj(jres_N73521);
+        jtbrk_N73545 := FALSE; jtcont_N73545 := FALSE; jres_N73545 := NIL;
+        jtry_N73545(); jres_N73545 := jr_takeExc();
+        IF jres_N73545 # NIL THEN
+            jexc_N73545 := jr_excObj(jres_N73545);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73521) THEN
-                l_e := jexc_N73521;
+            IF jisa_Exception(jexc_N73545) THEN
+                l_e := jexc_N73545;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_closeable);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N73521);
+                jr_throw(jres_N73545);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

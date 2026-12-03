@@ -52,7 +52,7 @@ PROCEDURE (VAR this: PaymentHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMa
             jretv := PaymentHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N86107;
 BEGIN
-        jtbrk_N86107 := FALSE; jtcont_N86107 := FALSE;
+        jtbrk_N86107 := FALSE; jtcont_N86107 := FALSE; jres_N86107 := NIL;
         jtry_N86107(); jres_N86107 := jr_takeExc();
         IF jres_N86107 # NIL THEN
             jexc_N86107 := jr_excObj(jres_N86107);

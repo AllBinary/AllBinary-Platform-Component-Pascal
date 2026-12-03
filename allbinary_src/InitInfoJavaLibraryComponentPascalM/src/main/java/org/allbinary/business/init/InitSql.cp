@@ -106,13 +106,13 @@ PROCEDURE (VAR this: InitSqlDesc) m_createTable_1__pT_rZ*(l_tableData: Object): 
   VAR
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N76396: Object;
-    jexc_N76396: Object;
-    jtbrk_N76396: BOOLEAN;
-    jtcont_N76396: BOOLEAN;
+    jres_N76408: Object;
+    jexc_N76408: Object;
+    jtbrk_N76408: BOOLEAN;
+    jtcont_N76408: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N76396();
+  PROCEDURE jtry_N76408();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -125,15 +125,15 @@ PROCEDURE (VAR this: InitSqlDesc) m_createTable_1__pT_rZ*(l_tableData: Object): 
             InitSql__u_executeSQLStatement_1__hT(this.jself, l_tableData);
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N76396;
+  END jtry_N76408;
 BEGIN
-        jtbrk_N76396 := FALSE; jtcont_N76396 := FALSE;
-        jtry_N76396(); jres_N76396 := jr_takeExc();
-        IF jres_N76396 # NIL THEN
-            jexc_N76396 := jr_excObj(jres_N76396);
+        jtbrk_N76408 := FALSE; jtcont_N76408 := FALSE; jres_N76408 := NIL;
+        jtry_N76408(); jres_N76408 := jr_takeExc();
+        IF jres_N76408 # NIL THEN
+            jexc_N76408 := jr_excObj(jres_N76408);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N76396) THEN
-                l_e := jexc_N76396;
+            IF jisa_Exception(jexc_N76408) THEN
+                l_e := jexc_N76408;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), InitSql__uget_INIT_SQL(this.jself), jr_str("createTable()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -141,7 +141,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N76396);
+                jr_throw(jres_N76408);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -153,28 +153,28 @@ PROCEDURE (VAR this: InitSqlDesc) m_dropTable_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
   VAR
     l_sqlStatement: Object;
     l_e: Object;
-    jres_N76867: Object;
-    jexc_N76867: Object;
-    jtbrk_N76867: BOOLEAN;
-    jtcont_N76867: BOOLEAN;
+    jres_N76879: Object;
+    jexc_N76879: Object;
+    jtbrk_N76879: BOOLEAN;
+    jtcont_N76879: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N76867();
+  PROCEDURE jtry_N76879();
   BEGIN
             InitSql__u_executeSQLStatement_1__hT(this.jself, l_sqlStatement);
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N76867;
+  END jtry_N76879;
 BEGIN
         l_sqlStatement := jr_concat(jgetf_DROP_TABLE__cSqlStrings(this.f_sqlStrings), this.f_tableName);
         IF jr_exc # NIL THEN RETURN FALSE END;
-        jtbrk_N76867 := FALSE; jtcont_N76867 := FALSE;
-        jtry_N76867(); jres_N76867 := jr_takeExc();
-        IF jres_N76867 # NIL THEN
-            jexc_N76867 := jr_excObj(jres_N76867);
+        jtbrk_N76879 := FALSE; jtcont_N76879 := FALSE; jres_N76879 := NIL;
+        jtry_N76879(); jres_N76879 := jr_takeExc();
+        IF jres_N76879 # NIL THEN
+            jexc_N76879 := jr_excObj(jres_N76879);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N76867) THEN
-                l_e := jexc_N76867;
+            IF jisa_Exception(jexc_N76879) THEN
+                l_e := jexc_N76879;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), InitSql__uget_INIT_SQL(this.jself), jr_str("dropTables()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -182,7 +182,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N76867);
+                jr_throw(jres_N76879);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -208,13 +208,13 @@ PROCEDURE (VAR this: InitSqlDesc) m_getRow_1__pO_rO*(l_keysAndValues: Object): O
     l_field: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N77258: Object;
-    jexc_N77258: Object;
-    jtbrk_N77258: BOOLEAN;
-    jtcont_N77258: BOOLEAN;
+    jres_N77270: Object;
+    jexc_N77270: Object;
+    jtbrk_N77270: BOOLEAN;
+    jtcont_N77270: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N77258();
+  PROCEDURE jtry_N77270();
   BEGIN
             l_result := NIL;
             l_set := jm_keySet_0__h__cHashMap(l_keysAndValues);
@@ -289,7 +289,7 @@ PROCEDURE (VAR this: InitSqlDesc) m_getRow_1__pO_rO*(l_keysAndValues: Object): O
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := NIL; jret := TRUE; RETURN;
-  END jtry_N77258;
+  END jtry_N77270;
 BEGIN
         l_stringBuffer := StringMaker__new_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -299,13 +299,13 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_WHERE__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N77258 := FALSE; jtcont_N77258 := FALSE;
-        jtry_N77258(); jres_N77258 := jr_takeExc();
-        IF jres_N77258 # NIL THEN
-            jexc_N77258 := jr_excObj(jres_N77258);
+        jtbrk_N77270 := FALSE; jtcont_N77270 := FALSE; jres_N77270 := NIL;
+        jtry_N77270(); jres_N77270 := jr_takeExc();
+        IF jres_N77270 # NIL THEN
+            jexc_N77270 := jr_excObj(jres_N77270);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N77258) THEN
-                l_e := jexc_N77258;
+            IF jisa_Exception(jexc_N77270) THEN
+                l_e := jexc_N77270;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jr_concat(this.f_FAILED_SQL_STATEMENT, jr_strO(l_stringBuffer)), this.f_INIT_SQL, this.f_METHOD_GET_ROW, l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -313,7 +313,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N77258);
+                jr_throw(jres_N77270);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -331,11 +331,11 @@ PROCEDURE (VAR this: InitSqlDesc) m_updateWhere_3__pTTO_rV*(l_key: Object; l_val
     l_i: INTEGER;
     l_sqlStatement: Object;
     l_e: Object;
-    jres_N79144: Object;
-    jexc_N79144: Object;
-    jtbrk_N79144: BOOLEAN;
-    jtcont_N79144: BOOLEAN;
-  PROCEDURE jtry_N79144();
+    jres_N79156: Object;
+    jexc_N79156: Object;
+    jtbrk_N79156: BOOLEAN;
+    jtcont_N79156: BOOLEAN;
+  PROCEDURE jtry_N79156();
   BEGIN
             l_columnArray := jm_toArray_0__h__cSet(jm_keySet_0__h__cHashMap(l_updatedKeyValuePairs));
             IF jr_exc # NIL THEN RETURN END;
@@ -391,7 +391,7 @@ PROCEDURE (VAR this: InitSqlDesc) m_updateWhere_3__pTTO_rV*(l_key: Object; l_val
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79144;
+  END jtry_N79156;
 BEGIN
         l_stringBuffer := StringMaker__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
@@ -401,20 +401,20 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SET__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N79144 := FALSE; jtcont_N79144 := FALSE;
-        jtry_N79144(); jres_N79144 := jr_takeExc();
-        IF jres_N79144 # NIL THEN
-            jexc_N79144 := jr_excObj(jres_N79144);
+        jtbrk_N79156 := FALSE; jtcont_N79156 := FALSE; jres_N79156 := NIL;
+        jtry_N79156(); jres_N79156 := jr_takeExc();
+        IF jres_N79156 # NIL THEN
+            jexc_N79156 := jr_excObj(jres_N79156);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N79144) THEN
-                l_e := jexc_N79144;
+            IF jisa_Exception(jexc_N79156) THEN
+                l_e := jexc_N79156;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jr_concat(this.f_FAILED_SQL_STATEMENT, jr_strO(l_stringBuffer)), this.f_INIT_SQL, InitSql__uget_METHOD_UPDATE_WHERE(this.jself), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N79144);
+                jr_throw(jres_N79156);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -428,11 +428,11 @@ PROCEDURE (VAR this: InitSqlDesc) m_insert_1__pO_rV*(l_values: Object), EXTENSIB
     l_i: INTEGER;
     l_sqlStatement: Object;
     l_e: Object;
-    jres_N80601: Object;
-    jexc_N80601: Object;
-    jtbrk_N80601: BOOLEAN;
-    jtcont_N80601: BOOLEAN;
-  PROCEDURE jtry_N80601();
+    jres_N80613: Object;
+    jexc_N80613: Object;
+    jtbrk_N80613: BOOLEAN;
+    jtcont_N80613: BOOLEAN;
+  PROCEDURE jtry_N80613();
   BEGIN
             l_size := jm_size_0__h__cBasicArrayList(l_values);
             IF jr_exc # NIL THEN RETURN END;
@@ -463,7 +463,7 @@ PROCEDURE (VAR this: InitSqlDesc) m_insert_1__pO_rV*(l_values: Object), EXTENSIB
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80601;
+  END jtry_N80613;
 BEGIN
         l_stringBuffer := StringMaker__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
@@ -473,20 +473,20 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_VALUES__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N80601 := FALSE; jtcont_N80601 := FALSE;
-        jtry_N80601(); jres_N80601 := jr_takeExc();
-        IF jres_N80601 # NIL THEN
-            jexc_N80601 := jr_excObj(jres_N80601);
+        jtbrk_N80613 := FALSE; jtcont_N80613 := FALSE; jres_N80613 := NIL;
+        jtry_N80613(); jres_N80613 := jr_takeExc();
+        IF jres_N80613 # NIL THEN
+            jexc_N80613 := jr_excObj(jres_N80613);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N80601) THEN
-                l_e := jexc_N80601;
+            IF jisa_Exception(jexc_N80613) THEN
+                l_e := jexc_N80613;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jr_concat(this.f_FAILED_SQL_STATEMENT, jm_toString_0__h__cStringMaker(l_stringBuffer)), this.f_INIT_SQL, InitSql__uget_INSERT(this.jself), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N80601);
+                jr_throw(jres_N80613);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -507,13 +507,13 @@ PROCEDURE (VAR this: InitSqlDesc) m_executeSQLStatement_1__pT_rO*(l_statement: O
     l_stmt: Object;
     l_rset: Object;
     l_e: Object;
-    jres_N81637: Object;
-    jexc_N81637: Object;
-    jtbrk_N81637: BOOLEAN;
-    jtcont_N81637: BOOLEAN;
+    jres_N81649: Object;
+    jexc_N81649: Object;
+    jtbrk_N81649: BOOLEAN;
+    jtcont_N81649: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N81637();
+  PROCEDURE jtry_N81649();
   BEGIN
             IF (this.f_conn = NIL) THEN
                 InitSql__u_initialize_0__h(this.jself);
@@ -529,15 +529,15 @@ PROCEDURE (VAR this: InitSqlDesc) m_executeSQLStatement_1__pT_rO*(l_statement: O
             jm_close_0__h__cStatement(l_stmt);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_rset; jret := TRUE; RETURN;
-  END jtry_N81637;
+  END jtry_N81649;
 BEGIN
-        jtbrk_N81637 := FALSE; jtcont_N81637 := FALSE;
-        jtry_N81637(); jres_N81637 := jr_takeExc();
-        IF jres_N81637 # NIL THEN
-            jexc_N81637 := jr_excObj(jres_N81637);
+        jtbrk_N81649 := FALSE; jtcont_N81649 := FALSE; jres_N81649 := NIL;
+        jtry_N81649(); jres_N81649 := jr_takeExc();
+        IF jres_N81649 # NIL THEN
+            jexc_N81649 := jr_excObj(jres_N81649);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_SQLException(jexc_N81637) THEN
-                l_e := jexc_N81637;
+            IF jisa_SQLException(jexc_N81649) THEN
+                l_e := jexc_N81649;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), InitSql__uget_INIT_SQL(this.jself), jr_str("executeSQLStatement()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -545,8 +545,8 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
-            ELSIF jisa_Exception(jexc_N81637) THEN
-                l_e := jexc_N81637;
+            ELSIF jisa_Exception(jexc_N81649) THEN
+                l_e := jexc_N81649;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), InitSql__uget_INIT_SQL(this.jself), jr_str("executeSQLStatement()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -555,7 +555,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N81637);
+                jr_throw(jres_N81649);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -566,11 +566,11 @@ END m_executeSQLStatement_1__pT_rO;
 PROCEDURE (VAR this: InitSqlDesc) m_createConnection_0__p_rV*(), EXTENSIBLE;
   VAR
     l_se: Object;
-    jres_N82249: Object;
-    jexc_N82249: Object;
-    jtbrk_N82249: BOOLEAN;
-    jtcont_N82249: BOOLEAN;
-  PROCEDURE jtry_N82249();
+    jres_N82261: Object;
+    jexc_N82261: Object;
+    jtbrk_N82261: BOOLEAN;
+    jtcont_N82261: BOOLEAN;
+  PROCEDURE jtry_N82261();
   BEGIN
             IF (this.f_useridAndPassword = TRUE) THEN
                 this.f_conn := DriverManager__s_getConnection_3__hTTT(jm_getUrl_0__h__cDbConnectionInfo(this.f_databaseConnectionInfoInterface), this.f_userid, this.f_password);
@@ -580,21 +580,21 @@ PROCEDURE (VAR this: InitSqlDesc) m_createConnection_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82249;
+  END jtry_N82261;
 BEGIN
-        jtbrk_N82249 := FALSE; jtcont_N82249 := FALSE;
-        jtry_N82249(); jres_N82249 := jr_takeExc();
-        IF jres_N82249 # NIL THEN
-            jexc_N82249 := jr_excObj(jres_N82249);
+        jtbrk_N82261 := FALSE; jtcont_N82261 := FALSE; jres_N82261 := NIL;
+        jtry_N82261(); jres_N82261 := jr_takeExc();
+        IF jres_N82261 # NIL THEN
+            jexc_N82261 := jr_excObj(jres_N82261);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_SQLException(jexc_N82249) THEN
-                l_se := jexc_N82249;
+            IF jisa_SQLException(jexc_N82261) THEN
+                l_se := jexc_N82261;
             PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), InitSql__uget_INIT_SQL(this.jself), jr_str("createConnection()"), l_se);
             IF jr_exc # NIL THEN RETURN END;
             jr_throw(l_se);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82249);
+                jr_throw(jres_N82261);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -605,25 +605,25 @@ PROCEDURE (VAR this: InitSqlDesc) m_initialize_0__p_rV*(), EXTENSIBLE;
     l_jdbcDriver: Object;
     l_e: Object;
     l_se: Object;
-    jres_N82577: Object;
-    jexc_N82577: Object;
-    jtbrk_N82577: BOOLEAN;
-    jtcont_N82577: BOOLEAN;
-    jres_N82585: Object;
-    jexc_N82585: Object;
-    jtbrk_N82585: BOOLEAN;
-    jtcont_N82585: BOOLEAN;
-  PROCEDURE ^ jtry_N82577();
-  PROCEDURE ^ jtry_N82585();
-  PROCEDURE jtry_N82577();
+    jres_N82589: Object;
+    jexc_N82589: Object;
+    jtbrk_N82589: BOOLEAN;
+    jtcont_N82589: BOOLEAN;
+    jres_N82597: Object;
+    jexc_N82597: Object;
+    jtbrk_N82597: BOOLEAN;
+    jtcont_N82597: BOOLEAN;
+  PROCEDURE ^ jtry_N82589();
+  PROCEDURE ^ jtry_N82597();
+  PROCEDURE jtry_N82589();
   BEGIN
-            jtbrk_N82585 := FALSE; jtcont_N82585 := FALSE;
-            jtry_N82585(); jres_N82585 := jr_takeExc();
-            IF jres_N82585 # NIL THEN
-                jexc_N82585 := jr_excObj(jres_N82585);
+            jtbrk_N82597 := FALSE; jtcont_N82597 := FALSE; jres_N82597 := NIL;
+            jtry_N82597(); jres_N82597 := jr_takeExc();
+            IF jres_N82597 # NIL THEN
+                jexc_N82597 := jr_excObj(jres_N82597);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82585) THEN
-                    l_e := jexc_N82585;
+            IF jisa_Exception(jexc_N82597) THEN
+                    l_e := jexc_N82597;
                 IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                     PreLogUtil__s_putOE_4__hTTTU(jr_concat(jr_str("LoadDriver Failed: "), jm_getJdbcDriver_0__h__cDbConnectionInfo(this.f_databaseConnectionInfoInterface)), this.f_INIT_SQL, jr_str("initialize()"), l_e);
                     IF jr_exc # NIL THEN RETURN END;
@@ -632,7 +632,7 @@ PROCEDURE (VAR this: InitSqlDesc) m_initialize_0__p_rV*(), EXTENSIBLE;
                 jr_throw(l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N82585);
+                    jr_throw(jres_N82597);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -643,8 +643,8 @@ PROCEDURE (VAR this: InitSqlDesc) m_initialize_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             InitSql__u_createConnection_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82577;
-  PROCEDURE jtry_N82585();
+  END jtry_N82589;
+  PROCEDURE jtry_N82597();
   BEGIN
                 l_jdbcDriver := jm_getJdbcDriver_0__h__cDbConnectionInfo(this.f_databaseConnectionInfoInterface);
                 IF jr_exc # NIL THEN RETURN END;
@@ -652,15 +652,15 @@ PROCEDURE (VAR this: InitSqlDesc) m_initialize_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
                 jm_newInstance_0__h__cClass(Class__s_forName_1__hT(l_jdbcDriver));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82585;
+  END jtry_N82597;
 BEGIN
-        jtbrk_N82577 := FALSE; jtcont_N82577 := FALSE;
-        jtry_N82577(); jres_N82577 := jr_takeExc();
-        IF jres_N82577 # NIL THEN
-            jexc_N82577 := jr_excObj(jres_N82577);
+        jtbrk_N82589 := FALSE; jtcont_N82589 := FALSE; jres_N82589 := NIL;
+        jtry_N82589(); jres_N82589 := jr_takeExc();
+        IF jres_N82589 # NIL THEN
+            jexc_N82589 := jr_excObj(jres_N82589);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82577) THEN
-                l_se := jexc_N82577;
+            IF jisa_Exception(jexc_N82589) THEN
+                l_se := jexc_N82589;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), InitSql__uget_INIT_SQL(this.jself), jr_str("initialize()"), l_se);
                 IF jr_exc # NIL THEN RETURN END;
@@ -669,7 +669,7 @@ BEGIN
             jr_throw(l_se);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82577);
+                jr_throw(jres_N82589);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

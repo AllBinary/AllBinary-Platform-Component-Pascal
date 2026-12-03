@@ -190,7 +190,7 @@ PROCEDURE (VAR this: GameInputMotionEventProcessorAPI5Desc) m_process_1__pO_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70086;
 BEGIN
-        jtbrk_N70086 := FALSE; jtcont_N70086 := FALSE;
+        jtbrk_N70086 := FALSE; jtcont_N70086 := FALSE; jres_N70086 := NIL;
         jtry_N70086(); jres_N70086 := jr_takeExc();
         IF jres_N70086 # NIL THEN
             jexc_N70086 := jr_excObj(jres_N70086);

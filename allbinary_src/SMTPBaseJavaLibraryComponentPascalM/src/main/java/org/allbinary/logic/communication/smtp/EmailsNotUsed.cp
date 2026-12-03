@@ -93,7 +93,7 @@ PROCEDURE (VAR this: EmailsNotUsedDesc) m_toXmlNode_1__pO_rO*(l_document: Object
             jretv := l_node; jret := TRUE; RETURN;
   END jtry_N72368;
 BEGIN
-        jtbrk_N72368 := FALSE; jtcont_N72368 := FALSE;
+        jtbrk_N72368 := FALSE; jtcont_N72368 := FALSE; jres_N72368 := NIL;
         jtry_N72368(); jres_N72368 := jr_takeExc();
         IF jres_N72368 # NIL THEN
             jexc_N72368 := jr_excObj(jres_N72368);

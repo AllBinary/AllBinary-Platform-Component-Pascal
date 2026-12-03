@@ -131,7 +131,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_rows := BasicGeographicMapCellPositionFactory__u_getRows_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71170 := FALSE; jtcont_N71170 := FALSE;
+        jtbrk_N71170 := FALSE; jtcont_N71170 := FALSE; jres_N71170 := NIL;
         jtry_N71170(); jres_N71170 := jr_takeExc();
         IF jres_N71170 # NIL THEN
             jexc_N71170 := jr_excObj(jres_N71170);

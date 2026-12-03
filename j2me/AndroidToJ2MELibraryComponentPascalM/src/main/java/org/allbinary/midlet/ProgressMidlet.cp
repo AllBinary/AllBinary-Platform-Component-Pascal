@@ -79,7 +79,7 @@ PROCEDURE (VAR this: ProgressMidletDesc) m_exitProgress_1__pZ_rV*(l_isProgress: 
 BEGIN
         l_processor := jm_getExitInstance_1__hO__cMidletExitProcessorFactory(MidletExitProcessorFactory__s_getInstance_0__h(), this.jself);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72554 := FALSE; jtcont_N72554 := FALSE;
+        jtbrk_N72554 := FALSE; jtcont_N72554 := FALSE; jres_N72554 := NIL;
         jtry_N72554(); jres_N72554 := jr_takeExc();
         IF jres_N72554 # NIL THEN
             jexc_N72554 := jr_excObj(jres_N72554);
@@ -88,7 +88,7 @@ BEGIN
                 l_e := jexc_N72554;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("exit"), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N72787 := FALSE; jtcont_N72787 := FALSE;
+            jtbrk_N72787 := FALSE; jtcont_N72787 := FALSE; jres_N72787 := NIL;
             jtry_N72787(); jres_N72787 := jr_takeExc();
             IF jres_N72787 # NIL THEN
                 jexc_N72787 := jr_excObj(jres_N72787);

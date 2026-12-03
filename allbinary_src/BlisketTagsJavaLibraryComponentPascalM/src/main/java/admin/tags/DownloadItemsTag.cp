@@ -70,7 +70,7 @@ PROCEDURE (VAR this: DownloadItemsTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXT
             jretv := DownloadItemsTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N70246;
 BEGIN
-        jtbrk_N70246 := FALSE; jtcont_N70246 := FALSE;
+        jtbrk_N70246 := FALSE; jtcont_N70246 := FALSE; jres_N70246 := NIL;
         jtry_N70246(); jres_N70246 := jr_takeExc();
         IF jres_N70246 # NIL THEN
             jexc_N70246 := jr_excObj(jres_N70246);

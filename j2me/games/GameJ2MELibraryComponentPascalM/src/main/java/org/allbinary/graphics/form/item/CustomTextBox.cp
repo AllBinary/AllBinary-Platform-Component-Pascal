@@ -103,7 +103,7 @@ PROCEDURE (VAR this: CustomTextBoxDesc) m_keyPressedByDevice_2__pII_rV*(l_keyCod
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N85840;
 BEGIN
-        jtbrk_N85840 := FALSE; jtcont_N85840 := FALSE;
+        jtbrk_N85840 := FALSE; jtcont_N85840 := FALSE; jres_N85840 := NIL;
         jtry_N85840(); jres_N85840 := jr_takeExc();
         IF jres_N85840 # NIL THEN
             jexc_N85840 := jr_excObj(jres_N85840);

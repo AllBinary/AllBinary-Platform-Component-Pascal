@@ -64,7 +64,7 @@ PROCEDURE (VAR this: DeleteValidationStoreFrontViewDesc) m_isValid_0__p_rO*(): O
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N73049;
 BEGIN
-        jtbrk_N73049 := FALSE; jtcont_N73049 := FALSE;
+        jtbrk_N73049 := FALSE; jtcont_N73049 := FALSE; jres_N73049 := NIL;
         jtry_N73049(); jres_N73049 := jr_takeExc();
         IF jres_N73049 # NIL THEN
             jexc_N73049 := jr_excObj(jres_N73049);
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: DeleteValidationStoreFrontViewDesc) m_validationInfo_0__p_r
             jretv := jr_str("Unkown Error"); jret := TRUE; RETURN;
   END jtry_N73550;
 BEGIN
-        jtbrk_N73550 := FALSE; jtcont_N73550 := FALSE;
+        jtbrk_N73550 := FALSE; jtcont_N73550 := FALSE; jres_N73550 := NIL;
         jtry_N73550(); jres_N73550 := jr_takeExc();
         IF jres_N73550 # NIL THEN
             jexc_N73550 := jr_excObj(jres_N73550);

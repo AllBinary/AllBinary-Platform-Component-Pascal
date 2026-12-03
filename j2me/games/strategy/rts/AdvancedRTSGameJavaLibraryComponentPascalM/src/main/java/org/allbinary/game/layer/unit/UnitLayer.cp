@@ -412,7 +412,7 @@ PROCEDURE (VAR this: UnitLayerDesc) m_onMovement_1__pO_rV*(l_trackingEvent: Obje
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N108765;
 BEGIN
-        jtbrk_N108765 := FALSE; jtcont_N108765 := FALSE;
+        jtbrk_N108765 := FALSE; jtcont_N108765 := FALSE; jres_N108765 := NIL;
         jtry_N108765(); jres_N108765 := jr_takeExc();
         IF jres_N108765 # NIL THEN
             jexc_N108765 := jr_excObj(jres_N108765);
@@ -1018,7 +1018,7 @@ PROCEDURE (VAR this: UnitLayerDesc) m_move_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N118402;
 BEGIN
-        jtbrk_N118402 := FALSE; jtcont_N118402 := FALSE;
+        jtbrk_N118402 := FALSE; jtcont_N118402 := FALSE; jres_N118402 := NIL;
         jtry_N118402(); jres_N118402 := jr_takeExc();
         IF jres_N118402 # NIL THEN
             jexc_N118402 := jr_excObj(jres_N118402);

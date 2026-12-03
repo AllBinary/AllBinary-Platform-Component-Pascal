@@ -71,7 +71,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RequestParams__new_1__pO;
-PROCEDURE RequestParams__init_1__pO*(this: RequestParams; l_pageContext: Object);
+PROCEDURE RequestParams__init_b_1__pO*(this: RequestParams; l_pageContext: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -81,17 +81,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Request Params Size: "), jr_strI(jm_size_0__h__cSet(jm_keySet_0__h__cMap(RequestParams__u_getMap_0__h(this))))), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
-END RequestParams__init_1__pO;
-PROCEDURE RequestParams__new_1__pO*(l_pageContext: Object): Object;
+END RequestParams__init_b_1__pO;
+PROCEDURE RequestParams__new_b_1__pO*(l_pageContext: Object): Object;
   VAR this: RequestParams;
 BEGIN
     RequestParams__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RequestParams__init_1__pO(this, l_pageContext);
+    RequestParams__init_b_1__pO(this, l_pageContext);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RequestParams__new_1__pO;
+END RequestParams__new_b_1__pO;
 PROCEDURE (VAR this: RequestParamsDesc) m_setMap_1__pO_rV*(l_map: Object), EXTENSIBLE;
 BEGIN
         this.f_map := l_map;
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: RequestParamsDesc) m_toXmlNode_1__pO_rO*(l_document: Object
             jretv := l_node; jret := TRUE; RETURN;
   END jtry_N71783;
 BEGIN
-        jtbrk_N71783 := FALSE; jtcont_N71783 := FALSE;
+        jtbrk_N71783 := FALSE; jtcont_N71783 := FALSE; jres_N71783 := NIL;
         jtry_N71783(); jres_N71783 := jr_takeExc();
         IF jres_N71783 # NIL THEN
             jexc_N71783 := jr_excObj(jres_N71783);

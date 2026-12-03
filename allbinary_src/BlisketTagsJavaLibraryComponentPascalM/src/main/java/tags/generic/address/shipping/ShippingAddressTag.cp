@@ -95,7 +95,7 @@ PROCEDURE (VAR this: ShippingAddressTagDesc) m_doStartTag_0__p_rI*(): INTEGER, E
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68317;
 BEGIN
-        jtbrk_N68317 := FALSE; jtcont_N68317 := FALSE;
+        jtbrk_N68317 := FALSE; jtcont_N68317 := FALSE; jres_N68317 := NIL;
         jtry_N68317(); jres_N68317 := jr_takeExc();
         IF jres_N68317 # NIL THEN
             jexc_N68317 := jr_excObj(jres_N68317);

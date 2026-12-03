@@ -78,7 +78,7 @@ PROCEDURE (VAR this: GameKeyFromMotionGestureEventListenerDesc) m_onCompleteMoti
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69324;
 BEGIN
-        jtbrk_N69324 := FALSE; jtcont_N69324 := FALSE;
+        jtbrk_N69324 := FALSE; jtcont_N69324 := FALSE; jres_N69324 := NIL;
         jtry_N69324(); jres_N69324 := jr_takeExc();
         IF jres_N69324 # NIL THEN
             jexc_N69324 := jr_excObj(jres_N69324);

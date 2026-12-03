@@ -76,7 +76,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70045 := FALSE; jtcont_N70045 := FALSE;
+        jtbrk_N70045 := FALSE; jtcont_N70045 := FALSE; jres_N70045 := NIL;
         jtry_N70045(); jres_N70045 := jr_takeExc();
         IF jres_N70045 # NIL THEN
             jexc_N70045 := jr_excObj(jres_N70045);
@@ -150,7 +150,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71146 := FALSE; jtcont_N71146 := FALSE;
+        jtbrk_N71146 := FALSE; jtcont_N71146 := FALSE; jres_N71146 := NIL;
         jtry_N71146(); jres_N71146 := jr_takeExc();
         IF jres_N71146 # NIL THEN
             jexc_N71146 := jr_excObj(jres_N71146);
@@ -227,7 +227,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72274 := FALSE; jtcont_N72274 := FALSE;
+        jtbrk_N72274 := FALSE; jtcont_N72274 := FALSE; jres_N72274 := NIL;
         jtry_N72274(); jres_N72274 := jr_takeExc();
         IF jres_N72274 # NIL THEN
             jexc_N72274 := jr_excObj(jres_N72274);
@@ -285,7 +285,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N73512 := FALSE; jtcont_N73512 := FALSE;
+        jtbrk_N73512 := FALSE; jtcont_N73512 := FALSE; jres_N73512 := NIL;
         jtry_N73512(); jres_N73512 := jr_takeExc();
         IF jres_N73512 # NIL THEN
             jexc_N73512 := jr_excObj(jres_N73512);

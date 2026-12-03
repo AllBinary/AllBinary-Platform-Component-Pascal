@@ -134,7 +134,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Initializer__new_1__pO;
-PROCEDURE Initializer__init_1__pO*(this: Initializer; l_initHashMap: Object);
+PROCEDURE Initializer__init_b_1__pO*(this: Initializer; l_initHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -142,17 +142,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         Initializer__u_getFormData_1__hO(this, l_initHashMap);
         IF jr_exc # NIL THEN RETURN END;
-END Initializer__init_1__pO;
-PROCEDURE Initializer__new_1__pO*(l_initHashMap: Object): Object;
+END Initializer__init_b_1__pO;
+PROCEDURE Initializer__new_b_1__pO*(l_initHashMap: Object): Object;
   VAR this: Initializer;
 BEGIN
     Initializer__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    Initializer__init_1__pO(this, l_initHashMap);
+    Initializer__init_b_1__pO(this, l_initHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END Initializer__new_1__pO;
+END Initializer__new_b_1__pO;
 PROCEDURE (VAR this: InitializerDesc) m_getFormData_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
   VAR
     l_initializerData: Object;
@@ -237,7 +237,7 @@ PROCEDURE (VAR this: InitializerDesc) m_getFormData_1__pO_rV*(l_hashMap: Object)
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75246;
 BEGIN
-        jtbrk_N75246 := FALSE; jtcont_N75246 := FALSE;
+        jtbrk_N75246 := FALSE; jtcont_N75246 := FALSE; jres_N75246 := NIL;
         jtry_N75246(); jres_N75246 := jr_takeExc();
         IF jres_N75246 # NIL THEN
             jexc_N75246 := jr_excObj(jres_N75246);
@@ -270,7 +270,7 @@ PROCEDURE (VAR this: InitializerDesc) m_isJdbcDriverValid_1__pT_rZ*(l_jdbcDriver
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N77766;
 BEGIN
-        jtbrk_N77766 := FALSE; jtcont_N77766 := FALSE;
+        jtbrk_N77766 := FALSE; jtcont_N77766 := FALSE; jres_N77766 := NIL;
         jtry_N77766(); jres_N77766 := jr_takeExc();
         IF jres_N77766 # NIL THEN
             jexc_N77766 := jr_excObj(jres_N77766);

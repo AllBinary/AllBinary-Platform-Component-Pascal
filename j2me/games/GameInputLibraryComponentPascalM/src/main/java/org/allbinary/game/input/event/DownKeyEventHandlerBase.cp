@@ -112,7 +112,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N68605 := FALSE; jtcont_N68605 := FALSE;
+            jtbrk_N68605 := FALSE; jtcont_N68605 := FALSE; jres_N68605 := NIL;
             jtry_N68605(); jres_N68605 := jr_takeExc();
             IF jres_N68605 # NIL THEN
                 jexc_N68605 := jr_excObj(jres_N68605);
@@ -133,7 +133,7 @@ BEGIN
         
         WHILE (l_index < jm_size_0__h__cBasicArrayList(this.f_eventListenerInterfaceList)) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N68964 := FALSE; jtcont_N68964 := FALSE;
+            jtbrk_N68964 := FALSE; jtcont_N68964 := FALSE; jres_N68964 := NIL;
             jtry_N68964(); jres_N68964 := jr_takeExc();
             IF jres_N68964 # NIL THEN
                 jexc_N68964 := jr_excObj(jres_N68964);
@@ -189,7 +189,7 @@ BEGIN
         l_index := l_size;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N69355 := FALSE; jtcont_N69355 := FALSE;
+            jtbrk_N69355 := FALSE; jtcont_N69355 := FALSE; jres_N69355 := NIL;
             jtry_N69355(); jres_N69355 := jr_takeExc();
             IF jres_N69355 # NIL THEN
                 jexc_N69355 := jr_excObj(jres_N69355);
@@ -210,7 +210,7 @@ BEGIN
         
         WHILE (l_index < jm_size_0__h__cBasicArrayList(this.f_eventListenerInterfaceList)) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N69699 := FALSE; jtcont_N69699 := FALSE;
+            jtbrk_N69699 := FALSE; jtcont_N69699 := FALSE; jres_N69699 := NIL;
             jtry_N69699(); jres_N69699 := jr_takeExc();
             IF jres_N69699 # NIL THEN
                 jexc_N69699 := jr_excObj(jres_N69699);
@@ -279,7 +279,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < jm_size_0__h__cBasicArrayList(this.f_list)) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N70653 := FALSE; jtcont_N70653 := FALSE;
+            jtbrk_N70653 := FALSE; jtcont_N70653 := FALSE; jres_N70653 := NIL;
             jtry_N70653(); jres_N70653 := jr_takeExc();
             IF jres_N70653 # NIL THEN
                 jexc_N70653 := jr_excObj(jres_N70653);

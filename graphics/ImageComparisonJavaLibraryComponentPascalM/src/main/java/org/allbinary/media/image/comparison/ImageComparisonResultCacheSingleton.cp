@@ -46,7 +46,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_instance := jr_str("ImageComparisonCacheSingleton");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68001 := FALSE; jtcont_N68001 := FALSE;
+        jtbrk_N68001 := FALSE; jtcont_N68001 := FALSE; jres_N68001 := NIL;
         jtry_N68001(); jres_N68001 := jr_takeExc();
         IF jres_N68001 # NIL THEN
             jexc_N68001 := jr_excObj(jres_N68001);

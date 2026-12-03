@@ -91,7 +91,7 @@ PROCEDURE (VAR this: DeleteFileValidationViewDesc) m_isValid_0__p_rO*(): Object,
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N76074;
 BEGIN
-        jtbrk_N76074 := FALSE; jtcont_N76074 := FALSE;
+        jtbrk_N76074 := FALSE; jtcont_N76074 := FALSE; jres_N76074 := NIL;
         jtry_N76074(); jres_N76074 := jr_takeExc();
         IF jres_N76074 # NIL THEN
             jexc_N76074 := jr_excObj(jres_N76074);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: DeleteFileValidationViewDesc) m_validationInfo_0__p_rT*(): 
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N76701;
 BEGIN
-        jtbrk_N76701 := FALSE; jtcont_N76701 := FALSE;
+        jtbrk_N76701 := FALSE; jtcont_N76701 := FALSE; jres_N76701 := NIL;
         jtry_N76701(); jres_N76701 := jr_takeExc();
         IF jres_N76701 # NIL THEN
             jexc_N76701 := jr_excObj(jres_N76701);

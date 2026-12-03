@@ -42,7 +42,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultipartRequestParams__new_1__pO;
-PROCEDURE MultipartRequestParams__init_1__pO*(this: MultipartRequestParams; l_pageContext: Object);
+PROCEDURE MultipartRequestParams__init_b_1__pO*(this: MultipartRequestParams; l_pageContext: Object);
 BEGIN
         RequestParams__init_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
@@ -50,17 +50,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         MultipartRequestParams__u_processMultipartRequest_1__hO(this, jcast_HttpServletRequest(jm_getRequest_0__h__cPageContext(l_pageContext)));
         IF jr_exc # NIL THEN RETURN END;
-END MultipartRequestParams__init_1__pO;
-PROCEDURE MultipartRequestParams__new_1__pO*(l_pageContext: Object): Object;
+END MultipartRequestParams__init_b_1__pO;
+PROCEDURE MultipartRequestParams__new_b_1__pO*(l_pageContext: Object): Object;
   VAR this: MultipartRequestParams;
 BEGIN
     MultipartRequestParams__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    MultipartRequestParams__init_1__pO(this, l_pageContext);
+    MultipartRequestParams__init_b_1__pO(this, l_pageContext);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END MultipartRequestParams__new_1__pO;
+END MultipartRequestParams__new_b_1__pO;
 PROCEDURE (VAR this: MultipartRequestParamsDesc) m_setSpecial_0__p_rV*(), EXTENSIBLE;
 BEGIN
         this.f_special := TRUE;
@@ -126,7 +126,7 @@ PROCEDURE (VAR this: MultipartRequestParamsDesc) m_processMultipartRequest_1__pO
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78852;
 BEGIN
-        jtbrk_N78852 := FALSE; jtcont_N78852 := FALSE;
+        jtbrk_N78852 := FALSE; jtcont_N78852 := FALSE; jres_N78852 := NIL;
         jtry_N78852(); jres_N78852 := jr_takeExc();
         IF jres_N78852 # NIL THEN
             jexc_N78852 := jr_excObj(jres_N78852);

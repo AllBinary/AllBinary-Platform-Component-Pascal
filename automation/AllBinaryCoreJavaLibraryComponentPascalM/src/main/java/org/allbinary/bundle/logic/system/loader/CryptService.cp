@@ -68,7 +68,7 @@ PROCEDURE (VAR this: CryptServiceDesc) m_getDecryptedInputStream_3__pOTO_rO*(l_a
             jretv := ByteArrayInputStream__new_1__hAB(l_decrypted); jret := TRUE; RETURN;
   END jtry_N70751;
 BEGIN
-        jtbrk_N70751 := FALSE; jtcont_N70751 := FALSE;
+        jtbrk_N70751 := FALSE; jtcont_N70751 := FALSE; jres_N70751 := NIL;
         jtry_N70751(); jres_N70751 := jr_takeExc();
         IF jres_N70751 # NIL THEN
             jexc_N70751 := jr_excObj(jres_N70751);
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: CryptServiceDesc) m_showLicenseDialog_2__pOO_rV*(l_abeClien
             IF jr_exc # NIL THEN RETURN END;
             l_basicTextJDialog := BasicTextJDialog__new_1__hT(jm_getMessage_0__h__cException(l_e));
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N71330 := FALSE; jtcont_N71330 := FALSE;
+            jtbrk_N71330 := FALSE; jtcont_N71330 := FALSE; jres_N71330 := NIL;
             jtry_N71330(); jres_N71330 := jr_takeExc();
             IF jres_N71330 # NIL THEN
                 jexc_N71330 := jr_excObj(jres_N71330);
@@ -147,7 +147,7 @@ PROCEDURE (VAR this: CryptServiceDesc) m_showLicenseDialog_2__pOO_rV*(l_abeClien
                 IF jr_exc # NIL THEN RETURN END;
   END jtry_N71330;
 BEGIN
-        jtbrk_N71182 := FALSE; jtcont_N71182 := FALSE;
+        jtbrk_N71182 := FALSE; jtcont_N71182 := FALSE; jres_N71182 := NIL;
         jtry_N71182(); jres_N71182 := jr_takeExc();
         IF jres_N71182 # NIL THEN
             jexc_N71182 := jr_excObj(jres_N71182);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperFactoryDesc) m_getInstance_2__pOO_r
             jretv := StoreFrontsRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69879;
 BEGIN
-        jtbrk_N69879 := FALSE; jtcont_N69879 := FALSE;
+        jtbrk_N69879 := FALSE; jtcont_N69879 := FALSE; jres_N69879 := NIL;
         jtry_N69879(); jres_N69879 := jr_takeExc();
         IF jres_N69879 # NIL THEN
             jexc_N69879 := jr_excObj(jres_N69879);

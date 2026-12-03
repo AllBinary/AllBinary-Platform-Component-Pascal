@@ -47,7 +47,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         CompleteMotionGestureInputEvent__u_setName_1__hT(this, l_name);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68061 := FALSE; jtcont_N68061 := FALSE;
+        jtbrk_N68061 := FALSE; jtcont_N68061 := FALSE; jres_N68061 := NIL;
         jtry_N68061(); jres_N68061 := jr_takeExc();
         IF jres_N68061 # NIL THEN
             jexc_N68061 := jr_excObj(jres_N68061);

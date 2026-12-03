@@ -50,7 +50,7 @@ PROCEDURE NullGameCanvas__s_createNull_0__p*(): Object;
 BEGIN
     NullGameCanvas__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N84815 := FALSE; jtcont_N84815 := FALSE;
+        jtbrk_N84815 := FALSE; jtcont_N84815 := FALSE; jres_N84815 := NIL;
         jtry_N84815(); jres_N84815 := jr_takeExc();
         IF jres_N84815 # NIL THEN
             jexc_N84815 := jr_excObj(jres_N84815);
@@ -168,7 +168,7 @@ PROCEDURE (VAR this: NullGameCanvasDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N86225;
 BEGIN
-        jtbrk_N86225 := FALSE; jtcont_N86225 := FALSE;
+        jtbrk_N86225 := FALSE; jtcont_N86225 := FALSE; jres_N86225 := NIL;
         jtry_N86225(); jres_N86225 := jr_takeExc();
         IF jres_N86225 # NIL THEN
             jexc_N86225 := jr_excObj(jres_N86225);

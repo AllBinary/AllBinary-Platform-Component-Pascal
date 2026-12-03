@@ -76,7 +76,7 @@ PROCEDURE (VAR this: OrderTagDesc) m_process_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73390;
 BEGIN
-        jtbrk_N73390 := FALSE; jtcont_N73390 := FALSE;
+        jtbrk_N73390 := FALSE; jtcont_N73390 := FALSE; jres_N73390 := NIL;
         jtry_N73390(); jres_N73390 := jr_takeExc();
         IF jres_N73390 # NIL THEN
             jexc_N73390 := jr_excObj(jres_N73390);
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: OrderTagDesc) m_setPaymentGateway_0__p_rO*(): Object, EXTEN
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73954;
 BEGIN
-        jtbrk_N73954 := FALSE; jtcont_N73954 := FALSE;
+        jtbrk_N73954 := FALSE; jtcont_N73954 := FALSE; jres_N73954 := NIL;
         jtry_N73954(); jres_N73954 := jr_takeExc();
         IF jres_N73954 # NIL THEN
             jexc_N73954 := jr_excObj(jres_N73954);
@@ -190,7 +190,7 @@ PROCEDURE (VAR this: OrderTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
             jretv := TagSupport__sget_SKIP_BODY(); jret := TRUE; RETURN;
   END jtry_N74499;
 BEGIN
-        jtbrk_N74499 := FALSE; jtcont_N74499 := FALSE;
+        jtbrk_N74499 := FALSE; jtcont_N74499 := FALSE; jres_N74499 := NIL;
         jtry_N74499(); jres_N74499 := jr_takeExc();
         IF jres_N74499 # NIL THEN
             jexc_N74499 := jr_excObj(jres_N74499);

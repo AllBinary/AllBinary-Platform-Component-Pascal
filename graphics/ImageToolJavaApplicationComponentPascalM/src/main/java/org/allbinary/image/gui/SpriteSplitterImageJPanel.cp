@@ -329,11 +329,11 @@ PROCEDURE (VAR this: SpriteSplitterImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIB
     l_increaseWidth: INTEGER;
     l_increaseHeight: INTEGER;
     l_e: Object;
-    jres_N72596: Object;
-    jexc_N72596: Object;
-    jtbrk_N72596: BOOLEAN;
-    jtcont_N72596: BOOLEAN;
-  PROCEDURE jtry_N72596();
+    jres_N72608: Object;
+    jexc_N72608: Object;
+    jtbrk_N72608: BOOLEAN;
+    jtcont_N72608: BOOLEAN;
+  PROCEDURE jtry_N72608();
   BEGIN
                     l_spriteSplitterUtil := SpriteSplitterUtil__s_getInstance_0__h();
                     IF jr_exc # NIL THEN RETURN END;
@@ -353,21 +353,21 @@ PROCEDURE (VAR this: SpriteSplitterImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIB
                     IF jr_exc # NIL THEN RETURN END;
                     jm_process_9__hOOOIIIITO__cSpriteSplitterUtil(l_spriteSplitterUtil, jm_getImageProcessorInput_0__h(this.f_jouter_SpriteSplitterImageJPanel_1), l_totalFrames, l_totalAnimations, l_widthReduction, l_heightReduction, l_increaseWidth, l_increaseHeight, l_spriteType, this.f_jouter_SpriteSplitterImageJPanel_1);
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72596;
+  END jtry_N72608;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N72596 := FALSE; jtcont_N72596 := FALSE;
-                jtry_N72596(); jres_N72596 := jr_takeExc();
-                IF jres_N72596 # NIL THEN
-                    jexc_N72596 := jr_excObj(jres_N72596);
+                jtbrk_N72608 := FALSE; jtcont_N72608 := FALSE; jres_N72608 := NIL;
+                jtry_N72608(); jres_N72608 := jr_takeExc();
+                IF jres_N72608 # NIL THEN
+                    jexc_N72608 := jr_excObj(jres_N72608);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N72596) THEN
-                        l_e := jexc_N72596;
+                    IF jisa_Exception(jexc_N72608) THEN
+                        l_e := jexc_N72608;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(SpriteSplitterImageJPanel_1__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(SpriteSplitterImageJPanel_1__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N72596);
+                        jr_throw(jres_N72608);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;

@@ -114,7 +114,7 @@ PROCEDURE (VAR this: MakeToastDesc) m_run_0__p_rV*(), EXTENSIBLE;
 BEGIN
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N68113 := FALSE; jtcont_N68113 := FALSE;
+            jtbrk_N68113 := FALSE; jtcont_N68113 := FALSE; jres_N68113 := NIL;
             jtry_N68113(); jres_N68113 := jr_takeExc();
             IF jres_N68113 # NIL THEN
                 jexc_N68113 := jr_excObj(jres_N68113);

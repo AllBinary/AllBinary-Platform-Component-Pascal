@@ -142,7 +142,7 @@ PROCEDURE (VAR this: VectorExplosionGeneratorDesc) m_getInstanceStartFrame_4__pA
             jretv := l_pointsBasicArrayList; jret := TRUE; RETURN;
   END jtry_N68285;
 BEGIN
-        jtbrk_N68285 := FALSE; jtcont_N68285 := FALSE;
+        jtbrk_N68285 := FALSE; jtcont_N68285 := FALSE; jres_N68285 := NIL;
         jtry_N68285(); jres_N68285 := jr_takeExc();
         IF jres_N68285 # NIL THEN
             jexc_N68285 := jr_excObj(jres_N68285);

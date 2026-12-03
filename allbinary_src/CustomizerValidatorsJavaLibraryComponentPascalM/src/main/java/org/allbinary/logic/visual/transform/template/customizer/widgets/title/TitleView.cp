@@ -85,7 +85,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TitleView__new_1__pO;
-PROCEDURE TitleView__init_1__pO*(this: TitleView; l_hashMap: Object);
+PROCEDURE TitleView__init_b_1__pO*(this: TitleView; l_hashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -98,17 +98,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         TitleView__u_getFormData_1__hO(this, l_hashMap);
         IF jr_exc # NIL THEN RETURN END;
-END TitleView__init_1__pO;
-PROCEDURE TitleView__new_1__pO*(l_hashMap: Object): Object;
+END TitleView__init_b_1__pO;
+PROCEDURE TitleView__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: TitleView;
 BEGIN
     TitleView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TitleView__init_1__pO(this, l_hashMap);
+    TitleView__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TitleView__new_1__pO;
+END TitleView__new_b_1__pO;
 PROCEDURE (VAR this: TitleViewDesc) m_getTitle_0__p_rT*(): Object, EXTENSIBLE;
 BEGIN
         RETURN this.f_title;

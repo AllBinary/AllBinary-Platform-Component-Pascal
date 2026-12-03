@@ -69,24 +69,24 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UserConfigurationView__new_1__pO;
-PROCEDURE UserConfigurationView__init_1__pO*(this: UserConfigurationView; l_userConfigurationInterface: Object);
+PROCEDURE UserConfigurationView__init_b_1__pO*(this: UserConfigurationView; l_userConfigurationInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     UserConfigurationView__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_userConfigurationInterface := l_userConfigurationInterface;
-END UserConfigurationView__init_1__pO;
-PROCEDURE UserConfigurationView__new_1__pO*(l_userConfigurationInterface: Object): Object;
+END UserConfigurationView__init_b_1__pO;
+PROCEDURE UserConfigurationView__new_b_1__pO*(l_userConfigurationInterface: Object): Object;
   VAR this: UserConfigurationView;
 BEGIN
     UserConfigurationView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UserConfigurationView__init_1__pO(this, l_userConfigurationInterface);
+    UserConfigurationView__init_b_1__pO(this, l_userConfigurationInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END UserConfigurationView__new_1__pO;
+END UserConfigurationView__new_b_1__pO;
 PROCEDURE (VAR this: UserConfigurationViewDesc) m_getUserConfigurationInterface_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN this.f_userConfigurationInterface;

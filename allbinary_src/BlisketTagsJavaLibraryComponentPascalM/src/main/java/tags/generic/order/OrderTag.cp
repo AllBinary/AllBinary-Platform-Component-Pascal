@@ -64,7 +64,7 @@ PROCEDURE (VAR this: OrderTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67805;
 BEGIN
-        jtbrk_N67805 := FALSE; jtcont_N67805 := FALSE;
+        jtbrk_N67805 := FALSE; jtcont_N67805 := FALSE; jres_N67805 := NIL;
         jtry_N67805(); jres_N67805 := jr_takeExc();
         IF jres_N67805 # NIL THEN
             jexc_N67805 := jr_excObj(jres_N67805);

@@ -119,7 +119,7 @@ PROCEDURE (VAR this: GameMotionGestureListenerDesc) m_released_1__pO_rV*(l_ev: O
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69934;
 BEGIN
-        jtbrk_N69934 := FALSE; jtcont_N69934 := FALSE;
+        jtbrk_N69934 := FALSE; jtcont_N69934 := FALSE; jres_N69934 := NIL;
         jtry_N69934(); jres_N69934 := jr_takeExc();
         IF jres_N69934 # NIL THEN
             jexc_N69934 := jr_excObj(jres_N69934);
@@ -176,7 +176,7 @@ PROCEDURE (VAR this: GameMotionGestureListenerDesc) m_onMotionGestureEvent_1__pO
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70401;
 BEGIN
-        jtbrk_N70401 := FALSE; jtcont_N70401 := FALSE;
+        jtbrk_N70401 := FALSE; jtcont_N70401 := FALSE; jres_N70401 := NIL;
         jtry_N70401(); jres_N70401 := jr_takeExc();
         IF jres_N70401 # NIL THEN
             jexc_N70401 := jr_excObj(jres_N70401);

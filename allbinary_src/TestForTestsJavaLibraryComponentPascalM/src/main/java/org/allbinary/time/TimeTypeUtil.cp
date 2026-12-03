@@ -72,12 +72,12 @@ BEGIN
     RETURN 0;
 END m_getHourOfDay_0__p_rI;
 PROCEDURE (VAR this: TimeTypeUtilDesc) m_getNightOrDay_0__p_rT*(): Object, EXTENSIBLE;
-  PROCEDURE jif_N66852(): Object;
+  PROCEDURE jif_N66890(): Object;
   BEGIN
     IF TimeTypeUtil__u_isNight_0__h(this.jself) THEN RETURN this.f_NIGHT ELSE RETURN this.f_DAY END;
-  END jif_N66852;
+  END jif_N66890;
 BEGIN
-        RETURN jif_N66852();
+        RETURN jif_N66890();
     RETURN NIL;
 END m_getNightOrDay_0__p_rT;
 PROCEDURE (VAR this: TimeTypeUtilDesc) m_getHourOfDay_1__pJ_rI*(l_timeInMillis: LONGINT): INTEGER, EXTENSIBLE;
@@ -101,12 +101,12 @@ BEGIN
     RETURN FALSE;
 END m_isNight_1__pJ_rZ;
 PROCEDURE (VAR this: TimeTypeUtilDesc) m_getNightOrDay_1__pJ_rT*(l_timeInMillis: LONGINT): Object, EXTENSIBLE;
-  PROCEDURE jif_N67226(): Object;
+  PROCEDURE jif_N67264(): Object;
   BEGIN
     IF TimeTypeUtil__u_isNight_1__hJ(this.jself, l_timeInMillis) THEN RETURN this.f_NIGHT ELSE RETURN this.f_DAY END;
-  END jif_N67226;
+  END jif_N67264;
 BEGIN
-        RETURN jif_N67226();
+        RETURN jif_N67264();
     RETURN NIL;
 END m_getNightOrDay_1__pJ_rT;
 

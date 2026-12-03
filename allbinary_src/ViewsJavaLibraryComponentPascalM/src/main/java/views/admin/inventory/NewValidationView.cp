@@ -51,7 +51,7 @@ PROCEDURE (VAR this: NewValidationViewDesc) m_isValid_0__p_rO*(): Object, EXTENS
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N72359;
 BEGIN
-        jtbrk_N72359 := FALSE; jtcont_N72359 := FALSE;
+        jtbrk_N72359 := FALSE; jtcont_N72359 := FALSE; jres_N72359 := NIL;
         jtry_N72359(); jres_N72359 := jr_takeExc();
         IF jres_N72359 # NIL THEN
             jexc_N72359 := jr_excObj(jres_N72359);

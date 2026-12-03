@@ -177,7 +177,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StoreFront__new_1__pO;
-PROCEDURE StoreFront__init_1__pO*(this: StoreFront; l_hashMap: Object);
+PROCEDURE StoreFront__init_b_1__pO*(this: StoreFront; l_hashMap: Object);
   VAR
     l_domDocumentString: Object;
     l_document: Object;
@@ -197,17 +197,17 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-END StoreFront__init_1__pO;
-PROCEDURE StoreFront__new_1__pO*(l_hashMap: Object): Object;
+END StoreFront__init_b_1__pO;
+PROCEDURE StoreFront__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: StoreFront;
 BEGIN
     StoreFront__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StoreFront__init_1__pO(this, l_hashMap);
+    StoreFront__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StoreFront__new_1__pO;
+END StoreFront__new_b_1__pO;
 PROCEDURE (VAR this: StoreFrontDesc) m_isColumn_1__pT_rZ*(l_columnName: Object): BOOLEAN, EXTENSIBLE;
 BEGIN
         IF ((jm_compareTo_1__hT__cString(l_columnName, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h())) = 0) OR (jm_compareTo_1__hT__cString(l_columnName, UserData__sget_MAINEMAIL()) = 0)) THEN
@@ -493,13 +493,13 @@ PROCEDURE (VAR this: StoreFrontDesc) m_validationInfo_0__p_rT*(): Object, EXTENS
     l_stringValidationUtil: Object;
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N86282: Object;
-    jexc_N86282: Object;
-    jtbrk_N86282: BOOLEAN;
-    jtcont_N86282: BOOLEAN;
+    jres_N86445: Object;
+    jexc_N86445: Object;
+    jtbrk_N86445: BOOLEAN;
+    jtcont_N86445: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N86282();
+  PROCEDURE jtry_N86445();
   BEGIN
             l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -648,15 +648,15 @@ PROCEDURE (VAR this: StoreFrontDesc) m_validationInfo_0__p_rT*(): Object, EXTENS
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N86282;
+  END jtry_N86445;
 BEGIN
-        jtbrk_N86282 := FALSE; jtcont_N86282 := FALSE;
-        jtry_N86282(); jres_N86282 := jr_takeExc();
-        IF jres_N86282 # NIL THEN
-            jexc_N86282 := jr_excObj(jres_N86282);
+        jtbrk_N86445 := FALSE; jtcont_N86445 := FALSE; jres_N86445 := NIL;
+        jtry_N86445(); jres_N86445 := jr_takeExc();
+        IF jres_N86445 # NIL THEN
+            jexc_N86445 := jr_excObj(jres_N86445);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N86282) THEN
-                l_e := jexc_N86282;
+            IF jisa_Exception(jexc_N86445) THEN
+                l_e := jexc_N86445;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -664,7 +664,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jr_str("Error Validating Form");
             ELSE
-                jr_throw(jres_N86282);
+                jr_throw(jres_N86445);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -811,32 +811,32 @@ PROCEDURE (VAR this: StoreFrontDesc) m_getSubStores_0__p_rO*(): Object, EXTENSIB
     l_tokenizer: Object;
     l_subStoreVector: Object;
     l_e: Object;
-    jres_N91170: Object;
-    jexc_N91170: Object;
-    jtbrk_N91170: BOOLEAN;
-    jtcont_N91170: BOOLEAN;
+    jres_N91333: Object;
+    jexc_N91333: Object;
+    jtbrk_N91333: BOOLEAN;
+    jtcont_N91333: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N91170();
+  PROCEDURE jtry_N91333();
   BEGIN
             l_tokenizer := Tokenizer__new_1__hT(jgetf_SEMICOLON__cCommonSeps(CommonSeps__s_getInstance_0__h()));
             IF jr_exc # NIL THEN RETURN END;
             l_subStoreVector := jm_getTokensFromString_2__hTO__cTokenizer(l_tokenizer, this.f_subStores, BasicArrayListD__new_0__h());
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_subStoreVector; jret := TRUE; RETURN;
-  END jtry_N91170;
+  END jtry_N91333;
 BEGIN
-        jtbrk_N91170 := FALSE; jtcont_N91170 := FALSE;
-        jtry_N91170(); jres_N91170 := jr_takeExc();
-        IF jres_N91170 # NIL THEN
-            jexc_N91170 := jr_excObj(jres_N91170);
+        jtbrk_N91333 := FALSE; jtcont_N91333 := FALSE; jres_N91333 := NIL;
+        jtry_N91333(); jres_N91333 := jr_takeExc();
+        IF jres_N91333 # NIL THEN
+            jexc_N91333 := jr_excObj(jres_N91333);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N91170) THEN
-                l_e := jexc_N91170;
+            IF jisa_Exception(jexc_N91333) THEN
+                l_e := jexc_N91333;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N91170);
+                jr_throw(jres_N91333);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -1058,11 +1058,11 @@ PROCEDURE (VAR this: StoreFrontDesc) m_install_2__pII_rV*(l_current: INTEGER; l_
     l_file: Object;
     l_halfViewTotal: INTEGER;
     l_e: Object;
-    jres_N94913: Object;
-    jexc_N94913: Object;
-    jtbrk_N94913: BOOLEAN;
-    jtcont_N94913: BOOLEAN;
-  PROCEDURE jtry_N94913();
+    jres_N95076: Object;
+    jexc_N95076: Object;
+    jtbrk_N95076: BOOLEAN;
+    jtcont_N95076: BOOLEAN;
+  PROCEDURE jtry_N95076();
   BEGIN
             IF (~StoreFront__u_createDirectories_0__h(this.jself)) THEN
                 jr_throw(Exception__new_1__hT(jr_str("Unable to create store directories")));
@@ -1146,15 +1146,15 @@ PROCEDURE (VAR this: StoreFrontDesc) m_install_2__pII_rV*(l_current: INTEGER; l_
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N94913;
+  END jtry_N95076;
 BEGIN
-        jtbrk_N94913 := FALSE; jtcont_N94913 := FALSE;
-        jtry_N94913(); jres_N94913 := jr_takeExc();
-        IF jres_N94913 # NIL THEN
-            jexc_N94913 := jr_excObj(jres_N94913);
+        jtbrk_N95076 := FALSE; jtcont_N95076 := FALSE; jres_N95076 := NIL;
+        jtry_N95076(); jres_N95076 := jr_takeExc();
+        IF jres_N95076 # NIL THEN
+            jexc_N95076 := jr_excObj(jres_N95076);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N94913) THEN
-                l_e := jexc_N94913;
+            IF jisa_Exception(jexc_N95076) THEN
+                l_e := jexc_N95076;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("install()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
@@ -1163,7 +1163,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N94913);
+                jr_throw(jres_N95076);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -99,7 +99,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OrderHistory__new_2__pOO;
-PROCEDURE OrderHistory__init_2__pOO*(this: OrderHistory; l_basketInterface: Object; l_orderHistoryHashMap: Object);
+PROCEDURE OrderHistory__init_b_2__pOO*(this: OrderHistory; l_basketInterface: Object; l_orderHistoryHashMap: Object);
 BEGIN
         Order__init_6__hTOTTTT(this, jcast_String(jm_get_1__hT__cHashMap(l_orderHistoryHashMap, jgetf_NAME__cStoreFrontData(StoreFrontData__s_getInstance_0__h()))), l_basketInterface, jcast_String(jm_get_1__hT__cHashMap(l_orderHistoryHashMap, OrderData__sget_ID())), jcast_String(jm_get_1__hT__cHashMap(l_orderHistoryHashMap, ShippingMethodData__sget_NAME())), jcast_String(jm_get_1__hT__cHashMap(l_orderHistoryHashMap, jgetf_SPECIAL__cEntryData(EntryData__s_getInstance_0__h()))), jcast_String(jm_get_1__hT__cHashMap(l_orderHistoryHashMap, PaymentData__sget_METHOD())));
         IF jr_exc # NIL THEN RETURN END;
@@ -139,17 +139,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         OrderHistory__super_setStoreCancelComments_1__hT(this, jcast_String(jm_get_1__hT__cHashMap(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT())));
         IF jr_exc # NIL THEN RETURN END;
-END OrderHistory__init_2__pOO;
-PROCEDURE OrderHistory__new_2__pOO*(l_basketInterface: Object; l_orderHistoryHashMap: Object): Object;
+END OrderHistory__init_b_2__pOO;
+PROCEDURE OrderHistory__new_b_2__pOO*(l_basketInterface: Object; l_orderHistoryHashMap: Object): Object;
   VAR this: OrderHistory;
 BEGIN
     OrderHistory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    OrderHistory__init_2__pOO(this, l_basketInterface, l_orderHistoryHashMap);
+    OrderHistory__init_b_2__pOO(this, l_basketInterface, l_orderHistoryHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END OrderHistory__new_2__pOO;
+END OrderHistory__new_b_2__pOO;
 PROCEDURE (VAR this: OrderHistoryDesc) m_setUserName_1__pT_rV*(l_value: Object), EXTENSIBLE;
 BEGIN
         this.f_userName := l_value;

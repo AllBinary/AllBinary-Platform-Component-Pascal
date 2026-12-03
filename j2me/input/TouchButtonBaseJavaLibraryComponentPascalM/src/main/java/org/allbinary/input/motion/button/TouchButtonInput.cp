@@ -70,7 +70,7 @@ PROCEDURE (VAR this: TouchButtonInputDesc) m_update_1__pO_rV*(l_inputToGameKeyMa
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69448;
 BEGIN
-        jtbrk_N69448 := FALSE; jtcont_N69448 := FALSE;
+        jtbrk_N69448 := FALSE; jtcont_N69448 := FALSE; jres_N69448 := NIL;
         jtry_N69448(); jres_N69448 := jr_takeExc();
         IF jres_N69448 # NIL THEN
             jexc_N69448 := jr_excObj(jres_N69448);

@@ -169,7 +169,7 @@ PROCEDURE (VAR this: FeaturesDesc) m_init_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71295;
 BEGIN
-        jtbrk_N71295 := FALSE; jtcont_N71295 := FALSE;
+        jtbrk_N71295 := FALSE; jtcont_N71295 := FALSE; jres_N71295 := NIL;
         jtry_N71295(); jres_N71295 := jr_takeExc();
         IF jres_N71295 # NIL THEN
             jexc_N71295 := jr_excObj(jres_N71295);

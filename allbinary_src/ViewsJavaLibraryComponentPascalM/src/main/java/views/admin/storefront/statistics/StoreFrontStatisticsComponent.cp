@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StoreFrontStatisticsComponentDesc) m_view_0__p_rT*(): Objec
             jretv := StoreFrontStatisticsComponent__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N71786;
 BEGIN
-        jtbrk_N71786 := FALSE; jtcont_N71786 := FALSE;
+        jtbrk_N71786 := FALSE; jtcont_N71786 := FALSE; jres_N71786 := NIL;
         jtry_N71786(); jres_N71786 := jr_takeExc();
         IF jres_N71786 # NIL THEN
             jexc_N71786 := jr_excObj(jres_N71786);

@@ -79,7 +79,7 @@ PROCEDURE (VAR this: InputAutomationRobotOSGIServiceVisitorDesc) m_visit_1__pO_r
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N69202;
 BEGIN
-        jtbrk_N69202 := FALSE; jtcont_N69202 := FALSE;
+        jtbrk_N69202 := FALSE; jtcont_N69202 := FALSE; jres_N69202 := NIL;
         jtry_N69202(); jres_N69202 := jr_takeExc();
         IF jres_N69202 # NIL THEN
             jexc_N69202 := jr_excObj(jres_N69202);

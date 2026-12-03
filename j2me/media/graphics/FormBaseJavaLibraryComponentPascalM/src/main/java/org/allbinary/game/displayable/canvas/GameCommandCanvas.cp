@@ -97,7 +97,7 @@ BEGIN
         GameCommandCanvas__u_initCommands_1__hO(this, l_cmdListener);
         IF jr_exc # NIL THEN RETURN END;
         IF (l_cmdListener # NullCommandListener__sget_NULL_COMMAND_LISTENER()) THEN
-            jtbrk_N88085 := FALSE; jtcont_N88085 := FALSE;
+            jtbrk_N88085 := FALSE; jtcont_N88085 := FALSE; jres_N88085 := NIL;
             jtry_N88085(); jres_N88085 := jr_takeExc();
             IF jres_N88085 # NIL THEN
                 jexc_N88085 := jr_excObj(jres_N88085);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_updateMeasurement_1__pO_rV*(l_grap
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N88305;
 BEGIN
-        jtbrk_N88305 := FALSE; jtcont_N88305 := FALSE;
+        jtbrk_N88305 := FALSE; jtcont_N88305 := FALSE; jres_N88305 := NIL;
         jtry_N88305(); jres_N88305 := jr_takeExc();
         IF jres_N88305 # NIL THEN
             jexc_N88305 := jr_excObj(jres_N88305);
@@ -328,7 +328,7 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_addGameKeyEvent_3__pIIZ_rV*(l_keyC
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N91772;
 BEGIN
-        jtbrk_N91772 := FALSE; jtcont_N91772 := FALSE;
+        jtbrk_N91772 := FALSE; jtcont_N91772 := FALSE; jres_N91772 := NIL;
         jtry_N91772(); jres_N91772 := jr_takeExc();
         IF jres_N91772 # NIL THEN
             jexc_N91772 := jr_excObj(jres_N91772);
@@ -371,7 +371,7 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_removeGameKeyEvent_3__pIIZ_rV*(l_k
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N92362;
 BEGIN
-        jtbrk_N92362 := FALSE; jtcont_N92362 := FALSE;
+        jtbrk_N92362 := FALSE; jtcont_N92362 := FALSE; jres_N92362 := NIL;
         jtry_N92362(); jres_N92362 := jr_takeExc();
         IF jres_N92362 # NIL THEN
             jexc_N92362 := jr_excObj(jres_N92362);

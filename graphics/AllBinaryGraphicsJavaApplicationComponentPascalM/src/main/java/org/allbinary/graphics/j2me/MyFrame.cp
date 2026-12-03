@@ -474,27 +474,27 @@ END m_initComponents_0__p_rV;
 PROCEDURE (VAR this: MyFrameDesc) m_explodeAllJMenuItemMousePressed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N90751: Object;
-    jexc_N90751: Object;
-    jtbrk_N90751: BOOLEAN;
-    jtcont_N90751: BOOLEAN;
-  PROCEDURE jtry_N90751();
+    jres_N90763: Object;
+    jexc_N90763: Object;
+    jtbrk_N90763: BOOLEAN;
+    jtcont_N90763: BOOLEAN;
+  PROCEDURE jtry_N90763();
   BEGIN
             MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1__hO(MyCanvasEventSource__new_2__hTN(MyCanvasEventService__sget_EXPLODE(), NIL)));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N90751;
+  END jtry_N90763;
 BEGIN
-        jtbrk_N90751 := FALSE; jtcont_N90751 := FALSE;
-        jtry_N90751(); jres_N90751 := jr_takeExc();
-        IF jres_N90751 # NIL THEN
-            jexc_N90751 := jr_excObj(jres_N90751);
+        jtbrk_N90763 := FALSE; jtcont_N90763 := FALSE; jres_N90763 := NIL;
+        jtry_N90763(); jres_N90763 := jr_takeExc();
+        IF jres_N90763 # NIL THEN
+            jexc_N90763 := jr_excObj(jres_N90763);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N90751) THEN
-                l_e := jexc_N90751;
+            IF jisa_Exception(jexc_N90763) THEN
+                l_e := jexc_N90763;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("explodeAllJMenuItemMousePressed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N90751);
+                jr_throw(jres_N90763);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -503,27 +503,27 @@ END m_explodeAllJMenuItemMousePressed_1__pO_rV;
 PROCEDURE (VAR this: MyFrameDesc) m_autoExplodeJMenuItemMousePressed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N91004: Object;
-    jexc_N91004: Object;
-    jtbrk_N91004: BOOLEAN;
-    jtcont_N91004: BOOLEAN;
-  PROCEDURE jtry_N91004();
+    jres_N91016: Object;
+    jexc_N91016: Object;
+    jtbrk_N91016: BOOLEAN;
+    jtcont_N91016: BOOLEAN;
+  PROCEDURE jtry_N91016();
   BEGIN
             MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1__hO(MyCanvasEventSource__new_2__hTN(MyCanvasEventService__sget_AUTOEXPLODE(), NIL)));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N91004;
+  END jtry_N91016;
 BEGIN
-        jtbrk_N91004 := FALSE; jtcont_N91004 := FALSE;
-        jtry_N91004(); jres_N91004 := jr_takeExc();
-        IF jres_N91004 # NIL THEN
-            jexc_N91004 := jr_excObj(jres_N91004);
+        jtbrk_N91016 := FALSE; jtcont_N91016 := FALSE; jres_N91016 := NIL;
+        jtry_N91016(); jres_N91016 := jr_takeExc();
+        IF jres_N91016 # NIL THEN
+            jexc_N91016 := jr_excObj(jres_N91016);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N91004) THEN
-                l_e := jexc_N91004;
+            IF jisa_Exception(jexc_N91016) THEN
+                l_e := jexc_N91016;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("autoExplodeJMenuItemMousePressed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N91004);
+                jr_throw(jres_N91016);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -608,27 +608,27 @@ END m_jButton2ActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: MyFrameDesc) m_centerJMenuItemActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N92571: Object;
-    jexc_N92571: Object;
-    jtbrk_N92571: BOOLEAN;
-    jtcont_N92571: BOOLEAN;
-  PROCEDURE jtry_N92571();
+    jres_N92583: Object;
+    jexc_N92583: Object;
+    jtbrk_N92583: BOOLEAN;
+    jtcont_N92583: BOOLEAN;
+  PROCEDURE jtry_N92583();
   BEGIN
             MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1__hO(MyCanvasEventSource__new_2__hTN(MyCanvasEventService__sget_CENTER(), NIL)));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N92571;
+  END jtry_N92583;
 BEGIN
-        jtbrk_N92571 := FALSE; jtcont_N92571 := FALSE;
-        jtry_N92571(); jres_N92571 := jr_takeExc();
-        IF jres_N92571 # NIL THEN
-            jexc_N92571 := jr_excObj(jres_N92571);
+        jtbrk_N92583 := FALSE; jtcont_N92583 := FALSE; jres_N92583 := NIL;
+        jtry_N92583(); jres_N92583 := jr_takeExc();
+        IF jres_N92583 # NIL THEN
+            jexc_N92583 := jr_excObj(jres_N92583);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N92571) THEN
-                l_e := jexc_N92571;
+            IF jisa_Exception(jexc_N92583) THEN
+                l_e := jexc_N92583;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("centerJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N92571);
+                jr_throw(jres_N92583);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -647,27 +647,27 @@ END m_jButton1ActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: MyFrameDesc) m_jMenuItem1ActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N92946: Object;
-    jexc_N92946: Object;
-    jtbrk_N92946: BOOLEAN;
-    jtcont_N92946: BOOLEAN;
-  PROCEDURE jtry_N92946();
+    jres_N92958: Object;
+    jexc_N92958: Object;
+    jtbrk_N92958: BOOLEAN;
+    jtcont_N92958: BOOLEAN;
+  PROCEDURE jtry_N92958();
   BEGIN
             jm_autoMirror_0__h__cWorkAreaJPanelInterface(MyFrame__u_getSelectedWorkArea_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N92946;
+  END jtry_N92958;
 BEGIN
-        jtbrk_N92946 := FALSE; jtcont_N92946 := FALSE;
-        jtry_N92946(); jres_N92946 := jr_takeExc();
-        IF jres_N92946 # NIL THEN
-            jexc_N92946 := jr_excObj(jres_N92946);
+        jtbrk_N92958 := FALSE; jtcont_N92958 := FALSE; jres_N92958 := NIL;
+        jtry_N92958(); jres_N92958 := jr_takeExc();
+        IF jres_N92958 # NIL THEN
+            jexc_N92958 := jr_excObj(jres_N92958);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N92946) THEN
-                l_e := jexc_N92946;
+            IF jisa_Exception(jexc_N92958) THEN
+                l_e := jexc_N92958;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("centerJMenuItemActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N92946);
+                jr_throw(jres_N92958);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -679,11 +679,11 @@ PROCEDURE (VAR this: MyFrameDesc) m_onFiles_1__pAO_rV*(l_files: JObjArray), EXTE
     l_workAreaJPanel: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N93124: Object;
-    jexc_N93124: Object;
-    jtbrk_N93124: BOOLEAN;
-    jtcont_N93124: BOOLEAN;
-  PROCEDURE jtry_N93124();
+    jres_N93136: Object;
+    jexc_N93136: Object;
+    jtbrk_N93136: BOOLEAN;
+    jtcont_N93136: BOOLEAN;
+  PROCEDURE jtry_N93136();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Reading: "), jr_strO(l_files)), this.jself, jr_str("onFiles"));
             IF jr_exc # NIL THEN RETURN END;
@@ -703,19 +703,19 @@ PROCEDURE (VAR this: MyFrameDesc) m_onFiles_1__pAO_rV*(l_files: JObjArray), EXTE
             IF jr_exc # NIL THEN RETURN END;
             jm_setVisible_1__hZ__cFileJDialog(this.f_fileJDialog, FALSE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N93124;
+  END jtry_N93136;
 BEGIN
-        jtbrk_N93124 := FALSE; jtcont_N93124 := FALSE;
-        jtry_N93124(); jres_N93124 := jr_takeExc();
-        IF jres_N93124 # NIL THEN
-            jexc_N93124 := jr_excObj(jres_N93124);
+        jtbrk_N93136 := FALSE; jtcont_N93136 := FALSE; jres_N93136 := NIL;
+        jtry_N93136(); jres_N93136 := jr_takeExc();
+        IF jres_N93136 # NIL THEN
+            jexc_N93136 := jr_excObj(jres_N93136);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N93124) THEN
-                l_e := jexc_N93124;
+            IF jisa_Exception(jexc_N93136) THEN
+                l_e := jexc_N93136;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onFiles"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N93124);
+                jr_throw(jres_N93136);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -727,11 +727,11 @@ PROCEDURE (VAR this: MyFrameDesc) m_newGraphics_0__p_rV*(), EXTENSIBLE;
     l_dim: Object;
     l_newDialog: Object;
     l_e: Object;
-    jres_N93676: Object;
-    jexc_N93676: Object;
-    jtbrk_N93676: BOOLEAN;
-    jtcont_N93676: BOOLEAN;
-  PROCEDURE jtry_N93676();
+    jres_N93688: Object;
+    jexc_N93688: Object;
+    jtbrk_N93688: BOOLEAN;
+    jtcont_N93688: BOOLEAN;
+  PROCEDURE jtry_N93688();
   BEGIN
             l_newName := jr_concat(jr_str("graphic"), jr_strI(MyFrame__sget_numberOfWorkAreas()));
             IF jr_exc # NIL THEN RETURN END;
@@ -739,22 +739,22 @@ PROCEDURE (VAR this: MyFrameDesc) m_newGraphics_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             l_newDialog := NewWorkAreaJDialog__new_4__hOZOT(this.jself, FALSE, l_dim, l_newName);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N93676;
+  END jtry_N93688;
 BEGIN
-        jtbrk_N93676 := FALSE; jtcont_N93676 := FALSE;
-        jtry_N93676(); jres_N93676 := jr_takeExc();
-        IF jres_N93676 # NIL THEN
-            jexc_N93676 := jr_excObj(jres_N93676);
+        jtbrk_N93688 := FALSE; jtcont_N93688 := FALSE; jres_N93688 := NIL;
+        jtry_N93688(); jres_N93688 := jr_takeExc();
+        IF jres_N93688 # NIL THEN
+            jexc_N93688 := jr_excObj(jres_N93688);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N93676) THEN
-                l_e := jexc_N93676;
+            IF jisa_Exception(jexc_N93688) THEN
+                l_e := jexc_N93688;
             IF LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT()) THEN
                 jm_put_4__hTOTU__cGuiLog(this.f_guiLog, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("newJMenuItemActionPerformed"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N93676);
+                jr_throw(jres_N93688);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -763,32 +763,32 @@ END m_newGraphics_0__p_rV;
 PROCEDURE (VAR this: MyFrameDesc) m_openGraphics_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N94004: Object;
-    jexc_N94004: Object;
-    jtbrk_N94004: BOOLEAN;
-    jtcont_N94004: BOOLEAN;
-  PROCEDURE jtry_N94004();
+    jres_N94016: Object;
+    jexc_N94016: Object;
+    jtbrk_N94016: BOOLEAN;
+    jtcont_N94016: BOOLEAN;
+  PROCEDURE jtry_N94016();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Starting"), this.jself, jr_str("openImageJMenuItemActionPerformed"));
             IF jr_exc # NIL THEN RETURN END;
             jm_setVisible_1__hZ__cFileJDialog(this.f_fileJDialog, TRUE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N94004;
+  END jtry_N94016;
 BEGIN
-        jtbrk_N94004 := FALSE; jtcont_N94004 := FALSE;
-        jtry_N94004(); jres_N94004 := jr_takeExc();
-        IF jres_N94004 # NIL THEN
-            jexc_N94004 := jr_excObj(jres_N94004);
+        jtbrk_N94016 := FALSE; jtcont_N94016 := FALSE; jres_N94016 := NIL;
+        jtry_N94016(); jres_N94016 := jr_takeExc();
+        IF jres_N94016 # NIL THEN
+            jexc_N94016 := jr_excObj(jres_N94016);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N94004) THEN
-                l_e := jexc_N94004;
+            IF jisa_Exception(jexc_N94016) THEN
+                l_e := jexc_N94016;
             IF LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT()) THEN
                 jm_put_4__hTOTU__cGuiLog(this.f_guiLog, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("open"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N94004);
+                jr_throw(jres_N94016);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -800,11 +800,11 @@ PROCEDURE (VAR this: MyFrameDesc) m_export_0__p_rV*(), EXTENSIBLE;
     l_file: Object;
     l_document: Object;
     l_e: Object;
-    jres_N94244: Object;
-    jexc_N94244: Object;
-    jtbrk_N94244: BOOLEAN;
-    jtcont_N94244: BOOLEAN;
-  PROCEDURE jtry_N94244();
+    jres_N94256: Object;
+    jexc_N94256: Object;
+    jtbrk_N94256: BOOLEAN;
+    jtcont_N94256: BOOLEAN;
+  PROCEDURE jtry_N94256();
   BEGIN
             l_workAreaJPanel := jcast_WorkAreaJPanelInterface(jm_getSelectedComponent_0__h__cJTabbedPane(this.f_jTabbedPane));
             IF jr_exc # NIL THEN RETURN END;
@@ -816,22 +816,22 @@ PROCEDURE (VAR this: MyFrameDesc) m_export_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_export_3__hOTO__cXslHelper(this.f_xslHelper, l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str("/")), this.f_JAVA_TEMPLATE), l_document);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N94244;
+  END jtry_N94256;
 BEGIN
-        jtbrk_N94244 := FALSE; jtcont_N94244 := FALSE;
-        jtry_N94244(); jres_N94244 := jr_takeExc();
-        IF jres_N94244 # NIL THEN
-            jexc_N94244 := jr_excObj(jres_N94244);
+        jtbrk_N94256 := FALSE; jtcont_N94256 := FALSE; jres_N94256 := NIL;
+        jtry_N94256(); jres_N94256 := jr_takeExc();
+        IF jres_N94256 # NIL THEN
+            jexc_N94256 := jr_excObj(jres_N94256);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N94244) THEN
-                l_e := jexc_N94244;
+            IF jisa_Exception(jexc_N94256) THEN
+                l_e := jexc_N94256;
             IF LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT()) THEN
                 jm_put_4__hTOTU__cGuiLog(this.f_guiLog, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("export"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N94244);
+                jr_throw(jres_N94256);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -841,32 +841,32 @@ PROCEDURE (VAR this: MyFrameDesc) m_save_0__p_rV*(), EXTENSIBLE;
   VAR
     l_workAreaJPanel: Object;
     l_e: Object;
-    jres_N94777: Object;
-    jexc_N94777: Object;
-    jtbrk_N94777: BOOLEAN;
-    jtcont_N94777: BOOLEAN;
-  PROCEDURE jtry_N94777();
+    jres_N94789: Object;
+    jexc_N94789: Object;
+    jtbrk_N94789: BOOLEAN;
+    jtcont_N94789: BOOLEAN;
+  PROCEDURE jtry_N94789();
   BEGIN
             l_workAreaJPanel := jcast_WorkAreaJPanelInterface(jm_getSelectedComponent_0__h__cJTabbedPane(this.f_jTabbedPane));
             IF jr_exc # NIL THEN RETURN END;
             jm_save_2__hOO__cDomHelper(DomHelper__s_getInstance_0__h(), File__new_1__hT(jr_concat(jr_concat(jr_concat(this.f_SAVE_PATH, jr_str("/")), jm_getName_0__h__cWorkAreaJPanelInterface(l_workAreaJPanel)), this.f_SAVEEXTENSION)), jm_toDocument_0__h__cWorkAreaJPanelInterface(l_workAreaJPanel));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N94777;
+  END jtry_N94789;
 BEGIN
-        jtbrk_N94777 := FALSE; jtcont_N94777 := FALSE;
-        jtry_N94777(); jres_N94777 := jr_takeExc();
-        IF jres_N94777 # NIL THEN
-            jexc_N94777 := jr_excObj(jres_N94777);
+        jtbrk_N94789 := FALSE; jtcont_N94789 := FALSE; jres_N94789 := NIL;
+        jtry_N94789(); jres_N94789 := jr_takeExc();
+        IF jres_N94789 # NIL THEN
+            jexc_N94789 := jr_excObj(jres_N94789);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N94777) THEN
-                l_e := jexc_N94777;
+            IF jisa_Exception(jexc_N94789) THEN
+                l_e := jexc_N94789;
             IF LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT()) THEN
                 jm_put_4__hTOTU__cGuiLog(this.f_guiLog, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N94777);
+                jr_throw(jres_N94789);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -919,11 +919,11 @@ PROCEDURE (VAR this: MyFrameDesc) m_add_1__pO_rV*(l_newCanvasInterface: Object),
   VAR
     l_animationThread: Object;
     l_e: Object;
-    jres_N95818: Object;
-    jexc_N95818: Object;
-    jtbrk_N95818: BOOLEAN;
-    jtcont_N95818: BOOLEAN;
-  PROCEDURE jtry_N95818();
+    jres_N95830: Object;
+    jexc_N95830: Object;
+    jtbrk_N95830: BOOLEAN;
+    jtcont_N95830: BOOLEAN;
+  PROCEDURE jtry_N95830();
   BEGIN
             this.f_numberOfWorkAreas := this.f_numberOfWorkAreas + 1;
             IF (this.f_numberOfWorkAreas = MyFrame__sget_MAXWORKAREAS()) THEN
@@ -941,22 +941,22 @@ PROCEDURE (VAR this: MyFrameDesc) m_add_1__pO_rV*(l_newCanvasInterface: Object),
             IF jr_exc # NIL THEN RETURN END;
             MyFrame__u_updateSelectedWorkArea_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N95818;
+  END jtry_N95830;
 BEGIN
-        jtbrk_N95818 := FALSE; jtcont_N95818 := FALSE;
-        jtry_N95818(); jres_N95818 := jr_takeExc();
-        IF jres_N95818 # NIL THEN
-            jexc_N95818 := jr_excObj(jres_N95818);
+        jtbrk_N95830 := FALSE; jtcont_N95830 := FALSE; jres_N95830 := NIL;
+        jtry_N95830(); jres_N95830 := jr_takeExc();
+        IF jres_N95830 # NIL THEN
+            jexc_N95830 := jr_excObj(jres_N95830);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N95818) THEN
-                l_e := jexc_N95818;
+            IF jisa_Exception(jexc_N95830) THEN
+                l_e := jexc_N95830;
             IF LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION()) THEN
                 jm_put_4__hTOTU__cGuiLog(this.f_guiLog, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("addNewCanvas"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N95818);
+                jr_throw(jres_N95830);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -977,11 +977,11 @@ PROCEDURE MyFrame__s_main_1__pAT*(l_args: JObjArray);
   VAR
     l_logUtil: Object;
     l_e: Object;
-    jres_N96471: Object;
-    jexc_N96471: Object;
-    jtbrk_N96471: BOOLEAN;
-    jtcont_N96471: BOOLEAN;
-  PROCEDURE jtry_N96471();
+    jres_N96483: Object;
+    jexc_N96483: Object;
+    jtbrk_N96483: BOOLEAN;
+    jtcont_N96483: BOOLEAN;
+  PROCEDURE jtry_N96483();
   BEGIN
             AngleFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -989,23 +989,23 @@ PROCEDURE MyFrame__s_main_1__pAT*(l_args: JObjArray);
             IF jr_exc # NIL THEN RETURN END;
             jm_show_0__h__cMyFrame(MyFrame__new_0__h());
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N96471;
+  END jtry_N96483;
 BEGIN
     MyFrame__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N96471 := FALSE; jtcont_N96471 := FALSE;
-        jtry_N96471(); jres_N96471 := jr_takeExc();
-        IF jres_N96471 # NIL THEN
-            jexc_N96471 := jr_excObj(jres_N96471);
+        jtbrk_N96483 := FALSE; jtcont_N96483 := FALSE; jres_N96483 := NIL;
+        jtry_N96483(); jres_N96483 := jr_takeExc();
+        IF jres_N96483 # NIL THEN
+            jexc_N96483 := jr_excObj(jres_N96483);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N96471) THEN
-                l_e := jexc_N96471;
+            IF jisa_Exception(jexc_N96483) THEN
+                l_e := jexc_N96483;
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTNTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(CommonStrings__s_getInstance_0__h()), NIL, jr_str("main"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N96471);
+                jr_throw(jres_N96483);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

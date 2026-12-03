@@ -64,7 +64,7 @@ PROCEDURE (VAR this: StoreValidationTransformTagDesc) m_doStartTag_0__p_rI*(): I
             jretv := StoreValidationTransformTag__super_doStartTag_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N69487;
 BEGIN
-        jtbrk_N69487 := FALSE; jtcont_N69487 := FALSE;
+        jtbrk_N69487 := FALSE; jtcont_N69487 := FALSE; jres_N69487 := NIL;
         jtry_N69487(); jres_N69487 := jr_takeExc();
         IF jres_N69487 # NIL THEN
             jexc_N69487 := jr_excObj(jres_N69487);

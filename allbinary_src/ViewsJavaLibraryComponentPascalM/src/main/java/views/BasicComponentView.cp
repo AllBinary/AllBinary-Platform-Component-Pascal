@@ -122,7 +122,7 @@ PROCEDURE (VAR this: BasicComponentViewDesc) m_view_0__p_rT*(): Object, EXTENSIB
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73858;
 BEGIN
-        jtbrk_N73858 := FALSE; jtcont_N73858 := FALSE;
+        jtbrk_N73858 := FALSE; jtcont_N73858 := FALSE; jres_N73858 := NIL;
         jtry_N73858(); jres_N73858 := jr_takeExc();
         IF jres_N73858 # NIL THEN
             jexc_N73858 := jr_excObj(jres_N73858);

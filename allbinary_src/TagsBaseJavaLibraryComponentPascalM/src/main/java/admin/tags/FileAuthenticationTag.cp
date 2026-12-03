@@ -115,13 +115,13 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_changePassword_0__p_rZ*(): BOO
     l_newReenteredPassword: Object;
     l_installerInfo: Object;
     l_e: Object;
-    jres_N72614: Object;
-    jexc_N72614: Object;
-    jtbrk_N72614: BOOLEAN;
-    jtcont_N72614: BOOLEAN;
+    jres_N72652: Object;
+    jexc_N72652: Object;
+    jtbrk_N72652: BOOLEAN;
+    jtcont_N72652: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N72614();
+  PROCEDURE jtry_N72652();
   BEGIN
             l_userName := jm_getParameter_1__hT__cHttpServletRequest(this.f_request, WeblisketSessionData__sget_REMOVABLEUSERNAME());
             IF jr_exc # NIL THEN RETURN END;
@@ -150,19 +150,19 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_changePassword_0__p_rZ*(): BOO
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry_N72614;
+  END jtry_N72652;
 BEGIN
-        jtbrk_N72614 := FALSE; jtcont_N72614 := FALSE;
-        jtry_N72614(); jres_N72614 := jr_takeExc();
-        IF jres_N72614 # NIL THEN
-            jexc_N72614 := jr_excObj(jres_N72614);
+        jtbrk_N72652 := FALSE; jtcont_N72652 := FALSE; jres_N72652 := NIL;
+        jtry_N72652(); jres_N72652 := jr_takeExc();
+        IF jres_N72652 # NIL THEN
+            jexc_N72652 := jr_excObj(jres_N72652);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_LicensingException(jexc_N72614) THEN
-                l_e := jexc_N72614;
+            IF jisa_LicensingException(jexc_N72652) THEN
+                l_e := jexc_N72652;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            ELSIF jisa_Exception(jexc_N72614) THEN
-                l_e := jexc_N72614;
+            ELSIF jisa_Exception(jexc_N72652) THEN
+                l_e := jexc_N72652;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("invalidateSession()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -170,7 +170,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N72614);
+                jr_throw(jres_N72652);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -181,26 +181,26 @@ END m_changePassword_0__p_rZ;
 PROCEDURE (VAR this: FileAuthenticationTagDesc) m_invalidateSession_0__p_rI*(): INTEGER, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N73406: Object;
-    jexc_N73406: Object;
-    jtbrk_N73406: BOOLEAN;
-    jtcont_N73406: BOOLEAN;
+    jres_N73444: Object;
+    jexc_N73444: Object;
+    jtbrk_N73444: BOOLEAN;
+    jtcont_N73444: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry_N73406();
+  PROCEDURE jtry_N73444();
   BEGIN
             jm_clear_0__h__cBasicWeblisketSession(this.f_weblisketSession);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_intValue_0__h__cInteger(Integer__new_1__hU(TagSupport__sget_EVAL_BODY_INCLUDE())); jret := TRUE; RETURN;
-  END jtry_N73406;
+  END jtry_N73444;
 BEGIN
-        jtbrk_N73406 := FALSE; jtcont_N73406 := FALSE;
-        jtry_N73406(); jres_N73406 := jr_takeExc();
-        IF jres_N73406 # NIL THEN
-            jexc_N73406 := jr_excObj(jres_N73406);
+        jtbrk_N73444 := FALSE; jtcont_N73444 := FALSE; jres_N73444 := NIL;
+        jtry_N73444(); jres_N73444 := jr_takeExc();
+        IF jres_N73444 # NIL THEN
+            jexc_N73444 := jr_excObj(jres_N73444);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_Exception(jexc_N73406) THEN
-                l_e := jexc_N73406;
+            IF jisa_Exception(jexc_N73444) THEN
+                l_e := jexc_N73444;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("invalidateSession()"), l_e);
                 IF jr_exc # NIL THEN RETURN 0 END;
@@ -208,7 +208,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN TagSupport__sget_SKIP_BODY();
             ELSE
-                jr_throw(jres_N73406);
+                jr_throw(jres_N73444);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;
@@ -224,13 +224,13 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_isSessionOld_0__p_rZ*(): BOOLE
     l_timeFirst: LONGINT;
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N73682: Object;
-    jexc_N73682: Object;
-    jtbrk_N73682: BOOLEAN;
-    jtcont_N73682: BOOLEAN;
+    jres_N73720: Object;
+    jexc_N73720: Object;
+    jtbrk_N73720: BOOLEAN;
+    jtcont_N73720: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N73682();
+  PROCEDURE jtry_N73720();
   BEGIN
             IF (this.f_role # NIL) THEN
                 l_timeCreated := jm_getCreationTime_0__h__cBasicWeblisketSession(this.f_weblisketSession);
@@ -273,15 +273,15 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_isSessionOld_0__p_rZ*(): BOOLE
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_booleanValue_0__h__cBoolean(FileAuthenticationTag__u_isRarelyUsedSession_0__h(this.jself)); jret := TRUE; RETURN;
-  END jtry_N73682;
+  END jtry_N73720;
 BEGIN
-        jtbrk_N73682 := FALSE; jtcont_N73682 := FALSE;
-        jtry_N73682(); jres_N73682 := jr_takeExc();
-        IF jres_N73682 # NIL THEN
-            jexc_N73682 := jr_excObj(jres_N73682);
+        jtbrk_N73720 := FALSE; jtcont_N73720 := FALSE; jres_N73720 := NIL;
+        jtry_N73720(); jres_N73720 := jr_takeExc();
+        IF jres_N73720 # NIL THEN
+            jexc_N73720 := jr_excObj(jres_N73720);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N73682) THEN
-                l_e := jexc_N73682;
+            IF jisa_Exception(jexc_N73720) THEN
+                l_e := jexc_N73720;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isSessionOld()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -289,7 +289,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N73682);
+                jr_throw(jres_N73720);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -350,26 +350,26 @@ END m_isRarelyUsedSession_0__p_rO;
 PROCEDURE (VAR this: FileAuthenticationTagDesc) m_isRoleValid_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N75348: Object;
-    jexc_N75348: Object;
-    jtbrk_N75348: BOOLEAN;
-    jtcont_N75348: BOOLEAN;
+    jres_N75386: Object;
+    jexc_N75386: Object;
+    jtbrk_N75386: BOOLEAN;
+    jtcont_N75386: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N75348();
+  PROCEDURE jtry_N75386();
   BEGIN
             FileAuthenticationTag__u_makeSessionValid_2__hOT(this.jself, jgetf_INSTALLER__cBasicUserRoleFactory(BasicUserRoleFactory__s_getInstance_0__h()), FileAuthenticationTag__uget_userName(this.jself));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_booleanValue_0__h__cBoolean(TRUE); jret := TRUE; RETURN;
-  END jtry_N75348;
+  END jtry_N75386;
 BEGIN
-        jtbrk_N75348 := FALSE; jtcont_N75348 := FALSE;
-        jtry_N75348(); jres_N75348 := jr_takeExc();
-        IF jres_N75348 # NIL THEN
-            jexc_N75348 := jr_excObj(jres_N75348);
+        jtbrk_N75386 := FALSE; jtcont_N75386 := FALSE; jres_N75386 := NIL;
+        jtry_N75386(); jres_N75386 := jr_takeExc();
+        IF jres_N75386 # NIL THEN
+            jexc_N75386 := jr_excObj(jres_N75386);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N75348) THEN
-                l_e := jexc_N75348;
+            IF jisa_Exception(jexc_N75386) THEN
+                l_e := jexc_N75386;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isRoleValid()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -377,7 +377,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N75348);
+                jr_throw(jres_N75386);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -390,28 +390,28 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_validRole_0__p_rT*(): Object, 
     l_stringBuffer: Object;
     l_error: Object;
     l_e: Object;
-    jres_N75635: Object;
-    jexc_N75635: Object;
-    jtbrk_N75635: BOOLEAN;
-    jtcont_N75635: BOOLEAN;
+    jres_N75673: Object;
+    jexc_N75673: Object;
+    jtbrk_N75673: BOOLEAN;
+    jtcont_N75673: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75635();
+  PROCEDURE jtry_N75673();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Trying New login<p>"));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N75635;
+  END jtry_N75673;
 BEGIN
-        jtbrk_N75635 := FALSE; jtcont_N75635 := FALSE;
-        jtry_N75635(); jres_N75635 := jr_takeExc();
-        IF jres_N75635 # NIL THEN
-            jexc_N75635 := jr_excObj(jres_N75635);
+        jtbrk_N75673 := FALSE; jtcont_N75673 := FALSE; jres_N75673 := NIL;
+        jtry_N75673(); jres_N75673 := jr_takeExc();
+        IF jres_N75673 # NIL THEN
+            jexc_N75673 := jr_excObj(jres_N75673);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75635) THEN
-                l_e := jexc_N75635;
+            IF jisa_Exception(jexc_N75673) THEN
+                l_e := jexc_N75673;
             l_error := jr_str("Failed to set valid role");
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -421,7 +421,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N75635);
+                jr_throw(jres_N75673);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -434,13 +434,13 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_invalidRole_0__p_rT*(): Object
     l_stringBuffer: Object;
     l_error: Object;
     l_e: Object;
-    jres_N75973: Object;
-    jexc_N75973: Object;
-    jtbrk_N75973: BOOLEAN;
-    jtcont_N75973: BOOLEAN;
+    jres_N76011: Object;
+    jexc_N76011: Object;
+    jtbrk_N76011: BOOLEAN;
+    jtcont_N76011: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75973();
+  PROCEDURE jtry_N76011();
   BEGIN
             jm_setAuthenticated_1__hZ__cBasicWeblisketSession(this.f_weblisketSession, FALSE);
             IF jr_exc # NIL THEN RETURN END;
@@ -451,15 +451,15 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_invalidRole_0__p_rT*(): Object
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Trying New login<p>"));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N75973;
+  END jtry_N76011;
 BEGIN
-        jtbrk_N75973 := FALSE; jtcont_N75973 := FALSE;
-        jtry_N75973(); jres_N75973 := jr_takeExc();
-        IF jres_N75973 # NIL THEN
-            jexc_N75973 := jr_excObj(jres_N75973);
+        jtbrk_N76011 := FALSE; jtcont_N76011 := FALSE; jres_N76011 := NIL;
+        jtry_N76011(); jres_N76011 := jr_takeExc();
+        IF jres_N76011 # NIL THEN
+            jexc_N76011 := jr_excObj(jres_N76011);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75973) THEN
-                l_e := jexc_N75973;
+            IF jisa_Exception(jexc_N76011) THEN
+                l_e := jexc_N76011;
             l_error := jr_str("Failed to set role invalid");
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -469,7 +469,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N75973);
+                jr_throw(jres_N76011);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -483,13 +483,13 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_isAuthenticationSessionValid_0
     l_mustBeOfRole: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N76364: Object;
-    jexc_N76364: Object;
-    jtbrk_N76364: BOOLEAN;
-    jtcont_N76364: BOOLEAN;
+    jres_N76402: Object;
+    jexc_N76402: Object;
+    jtbrk_N76402: BOOLEAN;
+    jtcont_N76402: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N76364();
+  PROCEDURE jtry_N76402();
   BEGIN
             IF jm_getFromString_1__hT__cBooleanUtil(BooleanUtil__s_getInstance_0__h(), this.f_authenticated) THEN
                 l_size := jm_size_0__h__cBasicArrayList(this.f_roles);
@@ -510,15 +510,15 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_isAuthenticationSessionValid_0
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_booleanValue_0__h__cBoolean(FALSE); jret := TRUE; RETURN;
-  END jtry_N76364;
+  END jtry_N76402;
 BEGIN
-        jtbrk_N76364 := FALSE; jtcont_N76364 := FALSE;
-        jtry_N76364(); jres_N76364 := jr_takeExc();
-        IF jres_N76364 # NIL THEN
-            jexc_N76364 := jr_excObj(jres_N76364);
+        jtbrk_N76402 := FALSE; jtcont_N76402 := FALSE; jres_N76402 := NIL;
+        jtry_N76402(); jres_N76402 := jr_takeExc();
+        IF jres_N76402 # NIL THEN
+            jexc_N76402 := jr_excObj(jres_N76402);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N76364) THEN
-                l_e := jexc_N76364;
+            IF jisa_Exception(jexc_N76402) THEN
+                l_e := jexc_N76402;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isAuthenticationSessionValid()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -526,7 +526,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N76364);
+                jr_throw(jres_N76402);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -539,13 +539,13 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_processIfNewLogin_0__p_rZ*(): 
     l_login: Object;
     l_installerInfo: Object;
     l_e: Object;
-    jres_N76971: Object;
-    jexc_N76971: Object;
-    jtbrk_N76971: BOOLEAN;
-    jtcont_N76971: BOOLEAN;
+    jres_N77009: Object;
+    jexc_N77009: Object;
+    jtbrk_N77009: BOOLEAN;
+    jtcont_N77009: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N76971();
+  PROCEDURE jtry_N77009();
   BEGIN
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_concat(jr_concat(jr_str("Starting for User: "), this.f_userName), jr_str(" Attempt: ")), jr_strO(jm_getAttempts_0__h__cBasicWeblisketSession(this.f_weblisketSession))), this.jself, jr_str("processIfNewLogin()"));
@@ -578,15 +578,15 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_processIfNewLogin_0__p_rZ*(): 
             FileAuthenticationTag__u_nextAttempt_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_booleanValue_0__h__cBoolean(FALSE); jret := TRUE; RETURN;
-  END jtry_N76971;
+  END jtry_N77009;
 BEGIN
-        jtbrk_N76971 := FALSE; jtcont_N76971 := FALSE;
-        jtry_N76971(); jres_N76971 := jr_takeExc();
-        IF jres_N76971 # NIL THEN
-            jexc_N76971 := jr_excObj(jres_N76971);
+        jtbrk_N77009 := FALSE; jtcont_N77009 := FALSE; jres_N77009 := NIL;
+        jtry_N77009(); jres_N77009 := jr_takeExc();
+        IF jres_N77009 # NIL THEN
+            jexc_N77009 := jr_excObj(jres_N77009);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N76971) THEN
-                l_e := jexc_N76971;
+            IF jisa_Exception(jexc_N77009) THEN
+                l_e := jexc_N77009;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("processIfNewLogin()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -594,7 +594,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N76971);
+                jr_throw(jres_N77009);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -605,13 +605,13 @@ END m_processIfNewLogin_0__p_rZ;
 PROCEDURE (VAR this: FileAuthenticationTagDesc) m_processInvalidation_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N77915: Object;
-    jexc_N77915: Object;
-    jtbrk_N77915: BOOLEAN;
-    jtcont_N77915: BOOLEAN;
+    jres_N77953: Object;
+    jexc_N77953: Object;
+    jtbrk_N77953: BOOLEAN;
+    jtcont_N77953: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N77915();
+  PROCEDURE jtry_N77953();
   BEGIN
             IF jm_getFromString_1__hT__cBooleanUtil(BooleanUtil__s_getInstance_0__h(), this.f_timeout) THEN
                 FileAuthenticationTag__u_invalidateSession_0__h(this.jself);
@@ -624,15 +624,15 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_processInvalidation_0__p_rZ*()
                 IF jr_exc # NIL THEN RETURN END;
                 jretv := jm_booleanValue_0__h__cBoolean(FALSE); jret := TRUE; RETURN;
             END;
-  END jtry_N77915;
+  END jtry_N77953;
 BEGIN
-        jtbrk_N77915 := FALSE; jtcont_N77915 := FALSE;
-        jtry_N77915(); jres_N77915 := jr_takeExc();
-        IF jres_N77915 # NIL THEN
-            jexc_N77915 := jr_excObj(jres_N77915);
+        jtbrk_N77953 := FALSE; jtcont_N77953 := FALSE; jres_N77953 := NIL;
+        jtry_N77953(); jres_N77953 := jr_takeExc();
+        IF jres_N77953 # NIL THEN
+            jexc_N77953 := jr_excObj(jres_N77953);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N77915) THEN
-                l_e := jexc_N77915;
+            IF jisa_Exception(jexc_N77953) THEN
+                l_e := jexc_N77953;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isSetToInvalidate()"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -640,7 +640,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N77915);
+                jr_throw(jres_N77953);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -653,13 +653,13 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_doStartTag_0__p_rI*(): INTEGER
     l_stringUtil: Object;
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N78305: Object;
-    jexc_N78305: Object;
-    jtbrk_N78305: BOOLEAN;
-    jtcont_N78305: BOOLEAN;
+    jres_N78343: Object;
+    jexc_N78343: Object;
+    jtbrk_N78343: BOOLEAN;
+    jtcont_N78343: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry_N78305();
+  PROCEDURE jtry_N78343();
   BEGIN
             l_stringUtil := StringUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -823,25 +823,25 @@ PROCEDURE (VAR this: FileAuthenticationTagDesc) m_doStartTag_0__p_rI*(): INTEGER
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := FileAuthenticationTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
-  END jtry_N78305;
+  END jtry_N78343;
 BEGIN
-        jtbrk_N78305 := FALSE; jtcont_N78305 := FALSE;
-        jtry_N78305(); jres_N78305 := jr_takeExc();
-        IF jres_N78305 # NIL THEN
-            jexc_N78305 := jr_excObj(jres_N78305);
+        jtbrk_N78343 := FALSE; jtcont_N78343 := FALSE; jres_N78343 := NIL;
+        jtry_N78343(); jres_N78343 := jr_takeExc();
+        IF jres_N78343 # NIL THEN
+            jexc_N78343 := jr_excObj(jres_N78343);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_LicensingException(jexc_N78305) THEN
-                l_e := jexc_N78305;
+            IF jisa_LicensingException(jexc_N78343) THEN
+                l_e := jexc_N78343;
             AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(this.f_pageContext, l_e);
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN FileAuthenticationTag__uget_SKIP_BODY(this.jself);
-            ELSIF jisa_Exception(jexc_N78305) THEN
-                l_e := jexc_N78305;
+            ELSIF jisa_Exception(jexc_N78343) THEN
+                l_e := jexc_N78343;
             AbResponseHandler__s_sendJspTagRedirect_2__hUU(this.f_pageContext, l_e);
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN FileAuthenticationTag__uget_SKIP_BODY(this.jself);
             ELSE
-                jr_throw(jres_N78305);
+                jr_throw(jres_N78343);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;

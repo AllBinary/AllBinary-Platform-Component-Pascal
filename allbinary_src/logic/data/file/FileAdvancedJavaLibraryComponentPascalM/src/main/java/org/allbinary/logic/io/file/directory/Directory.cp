@@ -61,13 +61,13 @@ PROCEDURE (VAR this: DirectoryDesc) m_create_1__pT_rZ*(l_directory: Object): BOO
   VAR
     l_directoryFile: Object;
     l_e: Object;
-    jres_N70495: Object;
-    jexc_N70495: Object;
-    jtbrk_N70495: BOOLEAN;
-    jtcont_N70495: BOOLEAN;
+    jres_N70634: Object;
+    jexc_N70634: Object;
+    jtbrk_N70634: BOOLEAN;
+    jtcont_N70634: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N70495();
+  PROCEDURE jtry_N70634();
   BEGIN
             l_directoryFile := jm_getInstance_1__hT__cFileFactory(FileFactory__s_getInstance_0__h(), l_directory);
             IF jr_exc # NIL THEN RETURN END;
@@ -81,20 +81,20 @@ PROCEDURE (VAR this: DirectoryDesc) m_create_1__pT_rZ*(l_directory: Object): BOO
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N70495;
+  END jtry_N70634;
 BEGIN
-        jtbrk_N70495 := FALSE; jtcont_N70495 := FALSE;
-        jtry_N70495(); jres_N70495 := jr_takeExc();
-        IF jres_N70495 # NIL THEN
-            jexc_N70495 := jr_excObj(jres_N70495);
+        jtbrk_N70634 := FALSE; jtcont_N70634 := FALSE; jres_N70634 := NIL;
+        jtry_N70634(); jres_N70634 := jr_takeExc();
+        IF jres_N70634 # NIL THEN
+            jexc_N70634 := jr_excObj(jres_N70634);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N70495) THEN
-                l_e := jexc_N70495;
+            IF jisa_Exception(jexc_N70634) THEN
+                l_e := jexc_N70634;
             PreLogUtil__s_putOE_4__hTOTU(jr_concat(jr_str("Error Creating Directories: "), l_directory), this.jself, jr_str("create"), l_e);
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N70495);
+                jr_throw(jres_N70634);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

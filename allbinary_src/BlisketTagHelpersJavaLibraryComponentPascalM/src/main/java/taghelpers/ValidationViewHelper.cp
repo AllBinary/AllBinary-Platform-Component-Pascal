@@ -65,7 +65,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m_isValid_0__p_rO*(): Object, EXT
             jretv := jm_isValid_0__h__cValidationComponentInterface(this.f_viewInterface); jret := TRUE; RETURN;
   END jtry_N71477;
 BEGIN
-        jtbrk_N71477 := FALSE; jtcont_N71477 := FALSE;
+        jtbrk_N71477 := FALSE; jtcont_N71477 := FALSE; jres_N71477 := NIL;
         jtry_N71477(); jres_N71477 := jr_takeExc();
         IF jres_N71477 # NIL THEN
             jexc_N71477 := jr_excObj(jres_N71477);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m_validationInfo_0__p_rT*(): Obje
             jretv := jm_validationInfo_0__h__cValidationComponentInterface(this.f_viewInterface); jret := TRUE; RETURN;
   END jtry_N71847;
 BEGIN
-        jtbrk_N71847 := FALSE; jtcont_N71847 := FALSE;
+        jtbrk_N71847 := FALSE; jtcont_N71847 := FALSE; jres_N71847 := NIL;
         jtry_N71847(); jres_N71847 := jr_takeExc();
         IF jres_N71847 # NIL THEN
             jexc_N71847 := jr_excObj(jres_N71847);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m_toValidationInfoDoc_0__p_rO*():
             jretv := jm_toValidationInfoDoc_0__h__cValidationComponentInterface(this.f_viewInterface); jret := TRUE; RETURN;
   END jtry_N72076;
 BEGIN
-        jtbrk_N72076 := FALSE; jtcont_N72076 := FALSE;
+        jtbrk_N72076 := FALSE; jtcont_N72076 := FALSE; jres_N72076 := NIL;
         jtry_N72076(); jres_N72076 := jr_takeExc();
         IF jres_N72076 # NIL THEN
             jexc_N72076 := jr_excObj(jres_N72076);
@@ -173,7 +173,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m_toValidationInfoNode_1__pO_rO*(
             jretv := jm_toValidationInfoNode_1__hO__cValidationComponentInterface(this.f_viewInterface, l_document); jret := TRUE; RETURN;
   END jtry_N72304;
 BEGIN
-        jtbrk_N72304 := FALSE; jtcont_N72304 := FALSE;
+        jtbrk_N72304 := FALSE; jtcont_N72304 := FALSE; jres_N72304 := NIL;
         jtry_N72304(); jres_N72304 := jr_takeExc();
         IF jres_N72304 # NIL THEN
             jexc_N72304 := jr_excObj(jres_N72304);

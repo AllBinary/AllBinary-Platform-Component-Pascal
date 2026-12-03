@@ -61,7 +61,7 @@ PROCEDURE (VAR this: NoBuildingSelectedTouchButtonsBuilderDesc) m_getList_0__p_r
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N68023;
 BEGIN
-        jtbrk_N68023 := FALSE; jtcont_N68023 := FALSE;
+        jtbrk_N68023 := FALSE; jtcont_N68023 := FALSE; jres_N68023 := NIL;
         jtry_N68023(); jres_N68023 := jr_takeExc();
         IF jres_N68023 # NIL THEN
             jexc_N68023 := jr_excObj(jres_N68023);

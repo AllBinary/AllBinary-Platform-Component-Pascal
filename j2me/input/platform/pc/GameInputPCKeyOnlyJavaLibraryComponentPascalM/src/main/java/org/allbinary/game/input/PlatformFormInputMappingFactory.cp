@@ -93,7 +93,7 @@ PROCEDURE (VAR this: PlatformFormInputMappingFactoryDesc) m_getOrCreate_0__p_rO*
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70499;
 BEGIN
-        jtbrk_N70499 := FALSE; jtcont_N70499 := FALSE;
+        jtbrk_N70499 := FALSE; jtcont_N70499 := FALSE; jres_N70499 := NIL;
         jtry_N70499(); jres_N70499 := jr_takeExc();
         IF jres_N70499 # NIL THEN
             jexc_N70499 := jr_excObj(jres_N70499);

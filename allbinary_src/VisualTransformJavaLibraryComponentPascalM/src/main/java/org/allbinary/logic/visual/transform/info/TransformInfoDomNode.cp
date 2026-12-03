@@ -139,7 +139,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TransformInfoDomNode__new_1__pO;
-PROCEDURE TransformInfoDomNode__init_1__pO*(this: TransformInfoDomNode; l_transformInfoInterface: Object);
+PROCEDURE TransformInfoDomNode__init_b_1__pO*(this: TransformInfoDomNode; l_transformInfoInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -148,17 +148,17 @@ BEGIN
         this.f_transformInfoInterface := l_transformInfoInterface;
         this.f_mappedName := jm_getName_0__h__cTransformInfoInterface(l_transformInfoInterface);
         IF jr_exc # NIL THEN RETURN END;
-END TransformInfoDomNode__init_1__pO;
-PROCEDURE TransformInfoDomNode__new_1__pO*(l_transformInfoInterface: Object): Object;
+END TransformInfoDomNode__init_b_1__pO;
+PROCEDURE TransformInfoDomNode__new_b_1__pO*(l_transformInfoInterface: Object): Object;
   VAR this: TransformInfoDomNode;
 BEGIN
     TransformInfoDomNode__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TransformInfoDomNode__init_1__pO(this, l_transformInfoInterface);
+    TransformInfoDomNode__init_b_1__pO(this, l_transformInfoInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TransformInfoDomNode__new_1__pO;
+END TransformInfoDomNode__new_b_1__pO;
 PROCEDURE TransformInfoDomNode__init_2__pOT*(this: TransformInfoDomNode; l_transformInfoInterface: Object; l_mappedName: Object);
 BEGIN
     Object__init_0__h(this);

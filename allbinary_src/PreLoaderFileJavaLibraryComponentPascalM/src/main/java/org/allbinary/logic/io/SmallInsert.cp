@@ -51,13 +51,13 @@ PROCEDURE (VAR this: SmallInsertDesc) m_atBeginning_1__pT_rZ*(l_text: Object): B
     l_idFile: Object;
     l_idOutData: Object;
     l_e: Object;
-    jres_N69368: Object;
-    jexc_N69368: Object;
-    jtbrk_N69368: BOOLEAN;
-    jtcont_N69368: BOOLEAN;
+    jres_N69400: Object;
+    jexc_N69400: Object;
+    jtbrk_N69400: BOOLEAN;
+    jtcont_N69400: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N69368();
+  PROCEDURE jtry_N69400();
   BEGIN
             l_idFile := FileOutputStream__new_1__hT(this.f_fileName);
             IF jr_exc # NIL THEN RETURN END;
@@ -66,15 +66,15 @@ PROCEDURE (VAR this: SmallInsertDesc) m_atBeginning_1__pT_rZ*(l_text: Object): B
             jm_writeBytes_1__hT__cDataOutputStream(l_idOutData, jr_concat(l_text, this.f_string));
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N69368;
+  END jtry_N69400;
 BEGIN
-        jtbrk_N69368 := FALSE; jtcont_N69368 := FALSE;
-        jtry_N69368(); jres_N69368 := jr_takeExc();
-        IF jres_N69368 # NIL THEN
-            jexc_N69368 := jr_excObj(jres_N69368);
+        jtbrk_N69400 := FALSE; jtcont_N69400 := FALSE; jres_N69400 := NIL;
+        jtry_N69400(); jres_N69400 := jr_takeExc();
+        IF jres_N69400 # NIL THEN
+            jexc_N69400 := jr_excObj(jres_N69400);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N69368) THEN
-                l_e := jexc_N69368;
+            IF jisa_Exception(jexc_N69400) THEN
+                l_e := jexc_N69400;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("insertAtBeginning"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -82,7 +82,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N69368);
+                jr_throw(jres_N69400);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -98,13 +98,13 @@ PROCEDURE (VAR this: SmallInsertDesc) m_after_2__pTT_rZ*(l_text: Object; l_after
     l_idFile: Object;
     l_idOutData: Object;
     l_e: Object;
-    jres_N69748: Object;
-    jexc_N69748: Object;
-    jtbrk_N69748: BOOLEAN;
-    jtcont_N69748: BOOLEAN;
+    jres_N69780: Object;
+    jexc_N69780: Object;
+    jtbrk_N69780: BOOLEAN;
+    jtcont_N69780: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N69748();
+  PROCEDURE jtry_N69780();
   BEGIN
             l_index := jm_indexOf_1__hT__cString(this.f_string, l_after);
             IF jr_exc # NIL THEN RETURN END;
@@ -131,15 +131,15 @@ PROCEDURE (VAR this: SmallInsertDesc) m_after_2__pTT_rZ*(l_text: Object; l_after
             jm_close_0__h__cFileOutputStream(l_idFile);
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N69748;
+  END jtry_N69780;
 BEGIN
-        jtbrk_N69748 := FALSE; jtcont_N69748 := FALSE;
-        jtry_N69748(); jres_N69748 := jr_takeExc();
-        IF jres_N69748 # NIL THEN
-            jexc_N69748 := jr_excObj(jres_N69748);
+        jtbrk_N69780 := FALSE; jtcont_N69780 := FALSE; jres_N69780 := NIL;
+        jtry_N69780(); jres_N69780 := jr_takeExc();
+        IF jres_N69780 # NIL THEN
+            jexc_N69780 := jr_excObj(jres_N69780);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N69748) THEN
-                l_e := jexc_N69748;
+            IF jisa_Exception(jexc_N69780) THEN
+                l_e := jexc_N69780;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("after"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -147,7 +147,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N69748);
+                jr_throw(jres_N69780);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -160,13 +160,13 @@ PROCEDURE (VAR this: SmallInsertDesc) m_atEnd_1__pT_rZ*(l_text: Object): BOOLEAN
     l_idFile: Object;
     l_idOutData: Object;
     l_e: Object;
-    jres_N70549: Object;
-    jexc_N70549: Object;
-    jtbrk_N70549: BOOLEAN;
-    jtcont_N70549: BOOLEAN;
+    jres_N70581: Object;
+    jexc_N70581: Object;
+    jtbrk_N70581: BOOLEAN;
+    jtcont_N70581: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N70549();
+  PROCEDURE jtry_N70581();
   BEGIN
             l_idFile := FileOutputStream__new_1__hT(this.f_fileName);
             IF jr_exc # NIL THEN RETURN END;
@@ -175,15 +175,15 @@ PROCEDURE (VAR this: SmallInsertDesc) m_atEnd_1__pT_rZ*(l_text: Object): BOOLEAN
             jm_writeBytes_1__hT__cDataOutputStream(l_idOutData, jr_concat(this.f_string, l_text));
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N70549;
+  END jtry_N70581;
 BEGIN
-        jtbrk_N70549 := FALSE; jtcont_N70549 := FALSE;
-        jtry_N70549(); jres_N70549 := jr_takeExc();
-        IF jres_N70549 # NIL THEN
-            jexc_N70549 := jr_excObj(jres_N70549);
+        jtbrk_N70581 := FALSE; jtcont_N70581 := FALSE; jres_N70581 := NIL;
+        jtry_N70581(); jres_N70581 := jr_takeExc();
+        IF jres_N70581 # NIL THEN
+            jexc_N70581 := jr_excObj(jres_N70581);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N70549) THEN
-                l_e := jexc_N70549;
+            IF jisa_Exception(jexc_N70581) THEN
+                l_e := jexc_N70581;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("insertAtEnd"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -191,7 +191,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N70549);
+                jr_throw(jres_N70581);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

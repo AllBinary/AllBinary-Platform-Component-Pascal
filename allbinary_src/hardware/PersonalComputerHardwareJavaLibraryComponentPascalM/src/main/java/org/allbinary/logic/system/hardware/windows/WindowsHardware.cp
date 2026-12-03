@@ -82,7 +82,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     WindowsHardware__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71319 := FALSE; jtcont_N71319 := FALSE;
+        jtbrk_N71319 := FALSE; jtcont_N71319 := FALSE; jres_N71319 := NIL;
         jtry_N71319(); jres_N71319 := jr_takeExc();
         IF jres_N71319 # NIL THEN
             jexc_N71319 := jr_excObj(jres_N71319);

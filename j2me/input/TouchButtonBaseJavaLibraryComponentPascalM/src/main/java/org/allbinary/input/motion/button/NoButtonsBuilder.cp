@@ -57,7 +57,7 @@ PROCEDURE (VAR this: NoButtonsBuilderDesc) m_getList_0__p_rO*(): Object, EXTENSI
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N67927;
 BEGIN
-        jtbrk_N67927 := FALSE; jtcont_N67927 := FALSE;
+        jtbrk_N67927 := FALSE; jtcont_N67927 := FALSE; jres_N67927 := NIL;
         jtry_N67927(); jres_N67927 := jr_takeExc();
         IF jres_N67927 # NIL THEN
             jexc_N67927 := jr_excObj(jres_N67927);

@@ -52,23 +52,23 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END EditCssStyleValidation__new_1__pO;
-PROCEDURE EditCssStyleValidation__init_1__pO*(this: EditCssStyleValidation; l_hashMap: Object);
+PROCEDURE EditCssStyleValidation__init_b_1__pO*(this: EditCssStyleValidation; l_hashMap: Object);
 BEGIN
         CssStyleValidation__init_1__hO(this, l_hashMap);
         IF jr_exc # NIL THEN RETURN END;
         EditCssStyleValidation__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-END EditCssStyleValidation__init_1__pO;
-PROCEDURE EditCssStyleValidation__new_1__pO*(l_hashMap: Object): Object;
+END EditCssStyleValidation__init_b_1__pO;
+PROCEDURE EditCssStyleValidation__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: EditCssStyleValidation;
 BEGIN
     EditCssStyleValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    EditCssStyleValidation__init_1__pO(this, l_hashMap);
+    EditCssStyleValidation__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END EditCssStyleValidation__new_1__pO;
+END EditCssStyleValidation__new_b_1__pO;
 PROCEDURE (VAR this: EditCssStyleValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN EditCssStyleValidation__super_isValid_0__h(this.jself);

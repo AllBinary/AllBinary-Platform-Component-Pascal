@@ -64,7 +64,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_commandStack := jm_createStack_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N80032 := FALSE; jtcont_N80032 := FALSE;
+        jtbrk_N80032 := FALSE; jtcont_N80032 := FALSE; jres_N80032 := NIL;
         jtry_N80032(); jres_N80032 := jr_takeExc();
         IF jres_N80032 # NIL THEN
             jexc_N80032 := jr_excObj(jres_N80032);

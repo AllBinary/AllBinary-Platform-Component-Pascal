@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BillingAddressHelperFactoryDesc) m_getInstance_2__pOO_rO*(l
             jretv := BillingAddressHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N86408;
 BEGIN
-        jtbrk_N86408 := FALSE; jtcont_N86408 := FALSE;
+        jtbrk_N86408 := FALSE; jtcont_N86408 := FALSE; jres_N86408 := NIL;
         jtry_N86408(); jres_N86408 := jr_takeExc();
         IF jres_N86408 # NIL THEN
             jexc_N86408 := jr_excObj(jres_N86408);

@@ -68,7 +68,7 @@ PROCEDURE (VAR this: WaypointLayerDesc) m_processTick_1__pO_rV*(l_allBinaryLayer
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81652;
 BEGIN
-        jtbrk_N81652 := FALSE; jtcont_N81652 := FALSE;
+        jtbrk_N81652 := FALSE; jtcont_N81652 := FALSE; jres_N81652 := NIL;
         jtry_N81652(); jres_N81652 := jr_takeExc();
         IF jres_N81652 # NIL THEN
             jexc_N81652 := jr_excObj(jres_N81652);

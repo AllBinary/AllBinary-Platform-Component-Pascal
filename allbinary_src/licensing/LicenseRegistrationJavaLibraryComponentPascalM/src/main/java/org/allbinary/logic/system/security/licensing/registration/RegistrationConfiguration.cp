@@ -39,11 +39,11 @@ PROCEDURE RegistrationConfiguration__init_0__p*(this: RegistrationConfiguration)
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N71058: Object;
-    jexc_N71058: Object;
-    jtbrk_N71058: BOOLEAN;
-    jtcont_N71058: BOOLEAN;
-  PROCEDURE jtry_N71058();
+    jres_N71082: Object;
+    jexc_N71082: Object;
+    jtbrk_N71082: BOOLEAN;
+    jtcont_N71082: BOOLEAN;
+  PROCEDURE jtry_N71082();
   BEGIN
             IF jm_isFile_1__hT__cFileFactory(FileFactory__s_getInstance_0__h(), this.f_FILE) THEN
                 RegistrationConfiguration__u_read_0__h(this);
@@ -53,25 +53,25 @@ PROCEDURE RegistrationConfiguration__init_0__p*(this: RegistrationConfiguration)
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71058;
+  END jtry_N71082;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     RegistrationConfiguration__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71058 := FALSE; jtcont_N71058 := FALSE;
-        jtry_N71058(); jres_N71058 := jr_takeExc();
-        IF jres_N71058 # NIL THEN
-            jexc_N71058 := jr_excObj(jres_N71058);
+        jtbrk_N71082 := FALSE; jtcont_N71082 := FALSE; jres_N71082 := NIL;
+        jtry_N71082(); jres_N71082 := jr_takeExc();
+        IF jres_N71082 # NIL THEN
+            jexc_N71082 := jr_excObj(jres_N71082);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71058) THEN
-                l_e := jexc_N71058;
+            IF jisa_Exception(jexc_N71082) THEN
+                l_e := jexc_N71082;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71058);
+                jr_throw(jres_N71082);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -116,11 +116,11 @@ PROCEDURE (VAR this: RegistrationConfigurationDesc) m_write_0__p_rV*(), EXTENSIB
     l_dataOutputStream: Object;
     l_fileInputStreamFactory: Object;
     l_fileOutputStream: Object;
-    jres_N71742: Object;
-    jexc_N71742: Object;
-    jtbrk_N71742: BOOLEAN;
-    jtcont_N71742: BOOLEAN;
-  PROCEDURE jtry_N71742();
+    jres_N71766: Object;
+    jexc_N71766: Object;
+    jtbrk_N71766: BOOLEAN;
+    jtcont_N71766: BOOLEAN;
+  PROCEDURE jtry_N71766();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Write Configuration: ")), RegistrationConfiguration__u_toString_0__h(this.jself))), this.jself, jr_str("write"));
             IF jr_exc # NIL THEN RETURN END;
@@ -134,18 +134,18 @@ PROCEDURE (VAR this: RegistrationConfigurationDesc) m_write_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
             jm_flush_0__h__cAbDataOutputStream(l_dataOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71742;
+  END jtry_N71766;
 BEGIN
         l_dataOutputStream := NIL;
-        jtbrk_N71742 := FALSE; jtcont_N71742 := FALSE;
-        jtry_N71742(); jres_N71742 := jr_takeExc();
-        IF jres_N71742 # NIL THEN
-            jexc_N71742 := jr_excObj(jres_N71742);
+        jtbrk_N71766 := FALSE; jtcont_N71766 := FALSE; jres_N71766 := NIL;
+        jtry_N71766(); jres_N71766 := jr_takeExc();
+        IF jres_N71766 # NIL THEN
+            jexc_N71766 := jr_excObj(jres_N71766);
             IF jr_exc # NIL THEN RETURN END;
             IF TRUE THEN
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_dataOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N71742);
+                jr_throw(jres_N71766);
                 IF jr_exc # NIL THEN RETURN END;
             END;
         END;

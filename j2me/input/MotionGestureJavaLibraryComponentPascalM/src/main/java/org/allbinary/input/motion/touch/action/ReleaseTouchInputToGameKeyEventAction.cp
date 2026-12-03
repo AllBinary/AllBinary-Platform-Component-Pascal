@@ -58,7 +58,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         ReleaseTouchInputToGameKeyEventAction__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68364 := FALSE; jtcont_N68364 := FALSE;
+        jtbrk_N68364 := FALSE; jtcont_N68364 := FALSE; jres_N68364 := NIL;
         jtry_N68364(); jres_N68364 := jr_takeExc();
         IF jres_N68364 # NIL THEN
             jexc_N68364 := jr_excObj(jres_N68364);

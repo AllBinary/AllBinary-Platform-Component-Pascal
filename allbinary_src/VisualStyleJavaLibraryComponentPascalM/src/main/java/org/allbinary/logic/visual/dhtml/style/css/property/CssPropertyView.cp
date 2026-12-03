@@ -60,24 +60,24 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CssPropertyView__new_1__pO;
-PROCEDURE CssPropertyView__init_1__pO*(this: CssPropertyView; l_cssProperty: Object);
+PROCEDURE CssPropertyView__init_b_1__pO*(this: CssPropertyView; l_cssProperty: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     CssPropertyView__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_cssProperty := l_cssProperty;
-END CssPropertyView__init_1__pO;
-PROCEDURE CssPropertyView__new_1__pO*(l_cssProperty: Object): Object;
+END CssPropertyView__init_b_1__pO;
+PROCEDURE CssPropertyView__new_b_1__pO*(l_cssProperty: Object): Object;
   VAR this: CssPropertyView;
 BEGIN
     CssPropertyView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CssPropertyView__init_1__pO(this, l_cssProperty);
+    CssPropertyView__init_b_1__pO(this, l_cssProperty);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CssPropertyView__new_1__pO;
+END CssPropertyView__new_b_1__pO;
 PROCEDURE (VAR this: CssPropertyViewDesc) m_getProperty_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN this.f_cssProperty;

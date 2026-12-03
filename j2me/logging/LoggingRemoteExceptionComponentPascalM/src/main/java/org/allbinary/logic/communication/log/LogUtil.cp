@@ -142,7 +142,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
                 l_message := jm_get_4__hTTTO__cLogFormatUtil(LogFormatUtil__s_getInstance_0__h(), l_className, l_functionName, l_specialMessage, l_exception);
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N71331 := FALSE; jtcont_N71331 := FALSE;
+                jtbrk_N71331 := FALSE; jtcont_N71331 := FALSE; jres_N71331 := NIL;
                 jtry_N71331(); jres_N71331 := jr_takeExc();
                 IF jres_N71331 # NIL THEN
                     jexc_N71331 := jr_excObj(jres_N71331);

@@ -56,7 +56,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m_drop_0__p_rT*(): Object, EXTENSI
             jretv := jm_dropTable_0__h__cTransformInfoEntity(TransformInfoEntityBuilder__s_getInstance_0__h()); jret := TRUE; RETURN;
   END jtry_N70614;
 BEGIN
-        jtbrk_N70614 := FALSE; jtcont_N70614 := FALSE;
+        jtbrk_N70614 := FALSE; jtcont_N70614 := FALSE; jres_N70614 := NIL;
         jtry_N70614(); jres_N70614 := jr_takeExc();
         IF jres_N70614 # NIL THEN
             jexc_N70614 := jr_excObj(jres_N70614);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m_create_0__p_rT*(): Object, EXTEN
             jretv := jm_createTable_0__h__cTransformInfoEntity(TransformInfoEntityBuilder__s_getInstance_0__h()); jret := TRUE; RETURN;
   END jtry_N70894;
 BEGIN
-        jtbrk_N70894 := FALSE; jtcont_N70894 := FALSE;
+        jtbrk_N70894 := FALSE; jtcont_N70894 := FALSE; jres_N70894 := NIL;
         jtry_N70894(); jres_N70894 := jr_takeExc();
         IF jres_N70894 # NIL THEN
             jexc_N70894 := jr_excObj(jres_N70894);
@@ -145,7 +145,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m_restore_0__p_rT*(): Object, EXTE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71159;
 BEGIN
-        jtbrk_N71159 := FALSE; jtcont_N71159 := FALSE;
+        jtbrk_N71159 := FALSE; jtcont_N71159 := FALSE; jres_N71159 := NIL;
         jtry_N71159(); jres_N71159 := jr_takeExc();
         IF jres_N71159 # NIL THEN
             jexc_N71159 := jr_excObj(jres_N71159);
@@ -195,7 +195,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m_backup_0__p_rT*(): Object, EXTEN
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71637;
 BEGIN
-        jtbrk_N71637 := FALSE; jtcont_N71637 := FALSE;
+        jtbrk_N71637 := FALSE; jtcont_N71637 := FALSE; jres_N71637 := NIL;
         jtry_N71637(); jres_N71637 := jr_takeExc();
         IF jres_N71637 # NIL THEN
             jexc_N71637 := jr_excObj(jres_N71637);

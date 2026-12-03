@@ -72,7 +72,7 @@ BEGIN
         l_initEmulatorFactory := InitEmulatorFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
         IF (~jm_isInitEmulator_0__h__cInitEmulatorFactory(l_initEmulatorFactory)) THEN
-            jtbrk_N72060 := FALSE; jtcont_N72060 := FALSE;
+            jtbrk_N72060 := FALSE; jtcont_N72060 := FALSE; jres_N72060 := NIL;
             jtry_N72060(); jres_N72060 := jr_takeExc();
             IF jres_N72060 # NIL THEN
                 jexc_N72060 := jr_excObj(jres_N72060);

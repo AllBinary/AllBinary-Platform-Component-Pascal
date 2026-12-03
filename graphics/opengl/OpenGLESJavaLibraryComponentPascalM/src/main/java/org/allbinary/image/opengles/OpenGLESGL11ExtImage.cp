@@ -59,7 +59,7 @@ PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m_onDisplayChangeEvent_1__pO_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76401;
 BEGIN
-        jtbrk_N76401 := FALSE; jtcont_N76401 := FALSE;
+        jtbrk_N76401 := FALSE; jtcont_N76401 := FALSE; jres_N76401 := NIL;
         jtry_N76401(); jres_N76401 := jr_takeExc();
         IF jres_N76401 # NIL THEN
             jexc_N76401 := jr_excObj(jres_N76401);

@@ -65,7 +65,7 @@ PROCEDURE (VAR this: LogTableEntityFactoryDesc) m_getLogTableEntityInstance_0__p
             jretv := LogTableEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71440;
 BEGIN
-        jtbrk_N71440 := FALSE; jtcont_N71440 := FALSE;
+        jtbrk_N71440 := FALSE; jtcont_N71440 := FALSE; jres_N71440 := NIL;
         jtry_N71440(); jres_N71440 := jr_takeExc();
         IF jres_N71440 # NIL THEN
             jexc_N71440 := jr_excObj(jres_N71440);

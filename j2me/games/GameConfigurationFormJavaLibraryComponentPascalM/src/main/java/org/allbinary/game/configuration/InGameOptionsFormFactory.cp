@@ -77,7 +77,7 @@ PROCEDURE (VAR this: InGameOptionsFormFactoryDesc) m_init_5__pOOTOO_rV*(l_comman
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76828;
 BEGIN
-        jtbrk_N76828 := FALSE; jtcont_N76828 := FALSE;
+        jtbrk_N76828 := FALSE; jtcont_N76828 := FALSE; jres_N76828 := NIL;
         jtry_N76828(); jres_N76828 := jr_takeExc();
         IF jres_N76828 # NIL THEN
             jexc_N76828 := jr_excObj(jres_N76828);

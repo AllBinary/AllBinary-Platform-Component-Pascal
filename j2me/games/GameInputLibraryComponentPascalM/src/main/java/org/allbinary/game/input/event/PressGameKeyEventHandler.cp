@@ -93,7 +93,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N69049 := FALSE; jtcont_N69049 := FALSE;
+            jtbrk_N69049 := FALSE; jtcont_N69049 := FALSE; jres_N69049 := NIL;
             jtry_N69049(); jres_N69049 := jr_takeExc();
             IF jres_N69049 # NIL THEN
                 jexc_N69049 := jr_excObj(jres_N69049);

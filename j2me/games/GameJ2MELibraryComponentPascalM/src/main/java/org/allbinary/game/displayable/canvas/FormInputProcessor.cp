@@ -79,7 +79,7 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m_keyPressedByDevice_2__pII_rV*(l_k
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N85256;
 BEGIN
-        jtbrk_N85256 := FALSE; jtcont_N85256 := FALSE;
+        jtbrk_N85256 := FALSE; jtcont_N85256 := FALSE; jres_N85256 := NIL;
         jtry_N85256(); jres_N85256 := jr_takeExc();
         IF jres_N85256 # NIL THEN
             jexc_N85256 := jr_excObj(jres_N85256);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m_keyReleasedByDevice_3__pOII_rV*(l
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N85823;
 BEGIN
-        jtbrk_N85823 := FALSE; jtcont_N85823 := FALSE;
+        jtbrk_N85823 := FALSE; jtcont_N85823 := FALSE; jres_N85823 := NIL;
         jtry_N85823(); jres_N85823 := jr_takeExc();
         IF jres_N85823 # NIL THEN
             jexc_N85823 := jr_excObj(jres_N85823);

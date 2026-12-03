@@ -78,7 +78,7 @@ PROCEDURE (VAR this: HardwareFactoryDesc) m_getInstance_1__pO_rO*(l_os: Object):
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68952;
 BEGIN
-        jtbrk_N68952 := FALSE; jtcont_N68952 := FALSE;
+        jtbrk_N68952 := FALSE; jtcont_N68952 := FALSE; jres_N68952 := NIL;
         jtry_N68952(); jres_N68952 := jr_takeExc();
         IF jres_N68952 # NIL THEN
             jexc_N68952 := jr_excObj(jres_N68952);

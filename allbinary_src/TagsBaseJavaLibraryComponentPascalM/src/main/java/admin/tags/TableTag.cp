@@ -128,7 +128,7 @@ PROCEDURE (VAR this: TableTagDesc) m_drop_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N72164;
 BEGIN
-        jtbrk_N72164 := FALSE; jtcont_N72164 := FALSE;
+        jtbrk_N72164 := FALSE; jtcont_N72164 := FALSE; jres_N72164 := NIL;
         jtry_N72164(); jres_N72164 := jr_takeExc();
         IF jres_N72164 # NIL THEN
             jexc_N72164 := jr_excObj(jres_N72164);
@@ -179,7 +179,7 @@ PROCEDURE (VAR this: TableTagDesc) m_create_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N72679;
 BEGIN
-        jtbrk_N72679 := FALSE; jtcont_N72679 := FALSE;
+        jtbrk_N72679 := FALSE; jtcont_N72679 := FALSE; jres_N72679 := NIL;
         jtry_N72679(); jres_N72679 := jr_takeExc();
         IF jres_N72679 # NIL THEN
             jexc_N72679 := jr_excObj(jres_N72679);
@@ -230,7 +230,7 @@ PROCEDURE (VAR this: TableTagDesc) m_restore_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73179;
 BEGIN
-        jtbrk_N73179 := FALSE; jtcont_N73179 := FALSE;
+        jtbrk_N73179 := FALSE; jtcont_N73179 := FALSE; jres_N73179 := NIL;
         jtry_N73179(); jres_N73179 := jr_takeExc();
         IF jres_N73179 # NIL THEN
             jexc_N73179 := jr_excObj(jres_N73179);
@@ -281,7 +281,7 @@ PROCEDURE (VAR this: TableTagDesc) m_backup_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73679;
 BEGIN
-        jtbrk_N73679 := FALSE; jtcont_N73679 := FALSE;
+        jtbrk_N73679 := FALSE; jtcont_N73679 := FALSE; jres_N73679 := NIL;
         jtry_N73679(); jres_N73679 := jr_takeExc();
         IF jres_N73679 # NIL THEN
             jexc_N73679 := jr_excObj(jres_N73679);
@@ -329,7 +329,7 @@ PROCEDURE (VAR this: TableTagDesc) m_insert_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N74179;
 BEGIN
-        jtbrk_N74179 := FALSE; jtcont_N74179 := FALSE;
+        jtbrk_N74179 := FALSE; jtcont_N74179 := FALSE; jres_N74179 := NIL;
         jtry_N74179(); jres_N74179 := jr_takeExc();
         IF jres_N74179 # NIL THEN
             jexc_N74179 := jr_excObj(jres_N74179);
@@ -377,7 +377,7 @@ PROCEDURE (VAR this: TableTagDesc) m_delete_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N74610;
 BEGIN
-        jtbrk_N74610 := FALSE; jtcont_N74610 := FALSE;
+        jtbrk_N74610 := FALSE; jtcont_N74610 := FALSE; jres_N74610 := NIL;
         jtry_N74610(); jres_N74610 := jr_takeExc();
         IF jres_N74610 # NIL THEN
             jexc_N74610 := jr_excObj(jres_N74610);
@@ -425,7 +425,7 @@ PROCEDURE (VAR this: TableTagDesc) m_update_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N75053;
 BEGIN
-        jtbrk_N75053 := FALSE; jtcont_N75053 := FALSE;
+        jtbrk_N75053 := FALSE; jtcont_N75053 := FALSE; jres_N75053 := NIL;
         jtry_N75053(); jres_N75053 := jr_takeExc();
         IF jres_N75053 # NIL THEN
             jexc_N75053 := jr_excObj(jres_N75053);
@@ -590,7 +590,7 @@ PROCEDURE (VAR this: TableTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE;
             jretv := TableTag__uget_EVAL_BODY_INCLUDE(this.jself); jret := TRUE; RETURN;
   END jtry_N75488;
 BEGIN
-        jtbrk_N75488 := FALSE; jtcont_N75488 := FALSE;
+        jtbrk_N75488 := FALSE; jtcont_N75488 := FALSE; jres_N75488 := NIL;
         jtry_N75488(); jres_N75488 := jr_takeExc();
         IF jres_N75488 # NIL THEN
             jexc_N75488 := jr_excObj(jres_N75488);

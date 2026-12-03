@@ -71,7 +71,7 @@ PROCEDURE (VAR this: TransformTemplateFactoryDesc) m_getInstance_4__pOTOO_rO*(l_
             jretv := jcast_TransformTemplateInterface(jm_getInstance_2__hOO__cTransformInfoObjectFactory(TransformInfoObjectFactory__s_getInstance_0__h(), l_abeClientInformation, l_transformInfoInterface)); jret := TRUE; RETURN;
   END jtry_N73254;
 BEGIN
-        jtbrk_N73254 := FALSE; jtcont_N73254 := FALSE;
+        jtbrk_N73254 := FALSE; jtcont_N73254 := FALSE; jres_N73254 := NIL;
         jtry_N73254(); jres_N73254 := jr_takeExc();
         IF jres_N73254 # NIL THEN
             jexc_N73254 := jr_excObj(jres_N73254);

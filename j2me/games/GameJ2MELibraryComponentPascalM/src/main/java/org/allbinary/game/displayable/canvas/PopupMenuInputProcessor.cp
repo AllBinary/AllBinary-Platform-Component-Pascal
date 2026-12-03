@@ -116,7 +116,7 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m_processInputList_0__p_rI*():
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N83990;
 BEGIN
-        jtbrk_N83990 := FALSE; jtcont_N83990 := FALSE;
+        jtbrk_N83990 := FALSE; jtcont_N83990 := FALSE; jres_N83990 := NIL;
         jtry_N83990(); jres_N83990 := jr_takeExc();
         IF jres_N83990 # NIL THEN
             jexc_N83990 := jr_excObj(jres_N83990);

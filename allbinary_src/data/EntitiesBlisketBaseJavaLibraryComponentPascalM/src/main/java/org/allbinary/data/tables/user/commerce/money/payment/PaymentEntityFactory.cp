@@ -65,7 +65,7 @@ PROCEDURE (VAR this: PaymentEntityFactoryDesc) m_getPaymentEntityInstance_0__p_r
             jretv := PaymentEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71606;
 BEGIN
-        jtbrk_N71606 := FALSE; jtcont_N71606 := FALSE;
+        jtbrk_N71606 := FALSE; jtcont_N71606 := FALSE; jres_N71606 := NIL;
         jtry_N71606(); jres_N71606 := jr_takeExc();
         IF jres_N71606 # NIL THEN
             jexc_N71606 := jr_excObj(jres_N71606);

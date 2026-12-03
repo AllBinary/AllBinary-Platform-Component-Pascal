@@ -79,7 +79,7 @@ PROCEDURE (VAR this: BasketHelperDesc) m_isBasketEmpty_0__p_rO*(): Object, EXTEN
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71746;
 BEGIN
-        jtbrk_N71746 := FALSE; jtcont_N71746 := FALSE;
+        jtbrk_N71746 := FALSE; jtcont_N71746 := FALSE; jres_N71746 := NIL;
         jtry_N71746(); jres_N71746 := jr_takeExc();
         IF jres_N71746 # NIL THEN
             jexc_N71746 := jr_excObj(jres_N71746);

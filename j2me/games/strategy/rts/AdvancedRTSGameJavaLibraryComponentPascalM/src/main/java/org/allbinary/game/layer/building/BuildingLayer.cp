@@ -130,7 +130,7 @@ PROCEDURE (VAR this: BuildingLayerDesc) m_onMovement_1__pO_rV*(l_trackingEvent: 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N89223;
 BEGIN
-        jtbrk_N89223 := FALSE; jtcont_N89223 := FALSE;
+        jtbrk_N89223 := FALSE; jtcont_N89223 := FALSE; jres_N89223 := NIL;
         jtry_N89223(); jres_N89223 := jr_takeExc();
         IF jres_N89223 # NIL THEN
             jexc_N89223 := jr_excObj(jres_N89223);

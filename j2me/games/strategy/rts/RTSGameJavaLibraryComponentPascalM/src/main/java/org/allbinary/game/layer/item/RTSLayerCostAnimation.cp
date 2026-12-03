@@ -92,7 +92,7 @@ PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m_onTechEvent_1__pO_rV*(l_event:
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75289;
 BEGIN
-        jtbrk_N75289 := FALSE; jtcont_N75289 := FALSE;
+        jtbrk_N75289 := FALSE; jtcont_N75289 := FALSE; jres_N75289 := NIL;
         jtry_N75289(); jres_N75289 := jr_takeExc();
         IF jres_N75289 # NIL THEN
             jexc_N75289 := jr_excObj(jres_N75289);

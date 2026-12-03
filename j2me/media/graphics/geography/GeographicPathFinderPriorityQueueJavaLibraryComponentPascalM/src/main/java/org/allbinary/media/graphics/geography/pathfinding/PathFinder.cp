@@ -116,7 +116,7 @@ PROCEDURE (VAR this: PathFinderDesc) m_searchTotalPath_3__pOOI_rO*(l_startPathFi
             jretv := PathFinder__u_search_2__hOO(this.jself, jcast_PathFindingNode(jm_get_1__hI__cBasicArrayList(l_startPathFindingNodeList, 0)), jcast_PathFindingNode(jm_get_1__hI__cBasicArrayList(l_endPathFindingNodeList, 0))); jret := TRUE; RETURN;
   END jtry_N74498;
 BEGIN
-        jtbrk_N74498 := FALSE; jtcont_N74498 := FALSE;
+        jtbrk_N74498 := FALSE; jtcont_N74498 := FALSE; jres_N74498 := NIL;
         jtry_N74498(); jres_N74498 := jr_takeExc();
         IF jres_N74498 # NIL THEN
             jexc_N74498 := jr_excObj(jres_N74498);

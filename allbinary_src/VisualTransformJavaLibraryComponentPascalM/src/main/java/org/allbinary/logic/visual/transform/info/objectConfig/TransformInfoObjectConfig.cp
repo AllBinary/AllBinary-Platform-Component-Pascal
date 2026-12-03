@@ -519,7 +519,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigDesc) m_toString_0__p_rT*(): Objec
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79706;
 BEGIN
-        jtbrk_N79706 := FALSE; jtcont_N79706 := FALSE;
+        jtbrk_N79706 := FALSE; jtcont_N79706 := FALSE; jres_N79706 := NIL;
         jtry_N79706(); jres_N79706 := jr_takeExc();
         IF jres_N79706 # NIL THEN
             jexc_N79706 := jr_excObj(jres_N79706);

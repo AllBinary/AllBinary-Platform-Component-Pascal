@@ -76,7 +76,7 @@ PROCEDURE (VAR this: ShippingTagDesc) m_setShippingType_0__p_rT*(): Object, EXTE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73028;
 BEGIN
-        jtbrk_N73028 := FALSE; jtcont_N73028 := FALSE;
+        jtbrk_N73028 := FALSE; jtcont_N73028 := FALSE; jres_N73028 := NIL;
         jtry_N73028(); jres_N73028 := jr_takeExc();
         IF jres_N73028 # NIL THEN
             jexc_N73028 := jr_excObj(jres_N73028);
@@ -130,7 +130,7 @@ PROCEDURE (VAR this: ShippingTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIB
             jretv := ShippingTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N73565;
 BEGIN
-        jtbrk_N73565 := FALSE; jtcont_N73565 := FALSE;
+        jtbrk_N73565 := FALSE; jtcont_N73565 := FALSE; jres_N73565 := NIL;
         jtry_N73565(); jres_N73565 := jr_takeExc();
         IF jres_N73565 # NIL THEN
             jexc_N73565 := jr_excObj(jres_N73565);

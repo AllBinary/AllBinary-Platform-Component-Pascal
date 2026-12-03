@@ -60,32 +60,32 @@ PROCEDURE (VAR this: WebCommandProcessorDesc) m_process_3__pOOO_rV*(l_midletComm
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N77531: Object;
-    jexc_N77531: Object;
-    jtbrk_N77531: BOOLEAN;
-    jtcont_N77531: BOOLEAN;
-  PROCEDURE jtry_N77531();
+    jres_N77952: Object;
+    jexc_N77952: Object;
+    jtbrk_N77952: BOOLEAN;
+    jtcont_N77952: BOOLEAN;
+  PROCEDURE jtry_N77952();
   BEGIN
-            IF (Desktop__s_isDesktopSupported_0__h() & jm_isSupported_1__hU(Desktop__s_getDesktop_0__h(), jgetf_BROWSE(Desktop__sget_Action()))) THEN
-                jm_browse_1__hO(Desktop__s_getDesktop_0__h(), URI__new_1__hT(jcast_String(jm_removeAt_1__hI__cBasicArrayList(this.f_list, 0))));
+            IF (Desktop__s_isDesktopSupported_0__h() & jm_isSupported_1__hT__cDesktop(Desktop__s_getDesktop_0__h(), jgetf_BROWSE__cDesktopAction(Desktop__sget_Action()))) THEN
+                jm_browse_1__hO__cDesktop(Desktop__s_getDesktop_0__h(), URI__new_1__hT(jcast_String(jm_removeAt_1__hI__cBasicArrayList(this.f_list, 0))));
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77531;
+  END jtry_N77952;
 BEGIN
-        jtbrk_N77531 := FALSE; jtcont_N77531 := FALSE;
-        jtry_N77531(); jres_N77531 := jr_takeExc();
-        IF jres_N77531 # NIL THEN
-            jexc_N77531 := jr_excObj(jres_N77531);
+        jtbrk_N77952 := FALSE; jtcont_N77952 := FALSE; jres_N77952 := NIL;
+        jtry_N77952(); jres_N77952 := jr_takeExc();
+        IF jres_N77952 # NIL THEN
+            jexc_N77952 := jr_excObj(jres_N77952);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N77531) THEN
-                l_e := jexc_N77531;
+            IF jisa_Exception(jexc_N77952) THEN
+                l_e := jexc_N77952;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_PROCESS__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N77531);
+                jr_throw(jres_N77952);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -89,7 +89,7 @@ PROCEDURE (VAR this: PCComponentFactoryDesc) m_getInstance_2__pTT_rO*(l_componen
             jretv := jcast_HardwareComponentInterface(Unknown__new_1__hT(l_componentData)); jret := TRUE; RETURN;
   END jtry_N71768;
 BEGIN
-        jtbrk_N71768 := FALSE; jtcont_N71768 := FALSE;
+        jtbrk_N71768 := FALSE; jtcont_N71768 := FALSE; jres_N71768 := NIL;
         jtry_N71768(); jres_N71768 := jr_takeExc();
         IF jres_N71768 # NIL THEN
             jexc_N71768 := jr_excObj(jres_N71768);

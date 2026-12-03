@@ -66,17 +66,17 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m_create_2__pTO_rV*(l_outFilename: Object;
     l_file: Object;
     l_e: Object;
     l_i: INTEGER;
-    jres_N73849: Object;
-    jexc_N73849: Object;
-    jtbrk_N73849: BOOLEAN;
-    jtcont_N73849: BOOLEAN;
-    jres_N74617: Object;
-    jexc_N74617: Object;
-    jtbrk_N74617: BOOLEAN;
-    jtcont_N74617: BOOLEAN;
-  PROCEDURE ^ jtry_N73849();
-  PROCEDURE ^ jtry_N74617();
-  PROCEDURE jtry_N73849();
+    jres_N74026: Object;
+    jexc_N74026: Object;
+    jtbrk_N74026: BOOLEAN;
+    jtcont_N74026: BOOLEAN;
+    jres_N74794: Object;
+    jexc_N74794: Object;
+    jtbrk_N74794: BOOLEAN;
+    jtcont_N74794: BOOLEAN;
+  PROCEDURE ^ jtry_N74026();
+  PROCEDURE ^ jtry_N74794();
+  PROCEDURE jtry_N74026();
   BEGIN
             l_zipFile := AbFile__s_createAbFile_1__hT(l_outFilename);
             IF jr_exc # NIL THEN RETURN END;
@@ -116,17 +116,17 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m_create_2__pTO_rV*(l_outFilename: Object;
                     IF jr_exc # NIL THEN RETURN END;
                     jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(l_stringBuffer), this.jself, jr_str("create()"));
                     IF jr_exc # NIL THEN RETURN END;
-                    jtbrk_N74617 := FALSE; jtcont_N74617 := FALSE;
-                    jtry_N74617(); jres_N74617 := jr_takeExc();
-                    IF jres_N74617 # NIL THEN
-                        jexc_N74617 := jr_excObj(jres_N74617);
+                    jtbrk_N74794 := FALSE; jtcont_N74794 := FALSE; jres_N74794 := NIL;
+                    jtry_N74794(); jres_N74794 := jr_takeExc();
+                    IF jres_N74794 # NIL THEN
+                        jexc_N74794 := jr_excObj(jres_N74794);
                         IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74617) THEN
-                            l_e := jexc_N74617;
+            IF jisa_Exception(jexc_N74794) THEN
+                            l_e := jexc_N74794;
                         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Skipping File (Probably Local): "), jm_getPath_0__h__cAbFile(l_file)), this.jself, jr_str("create()"));
                         IF jr_exc # NIL THEN RETURN END;
             ELSE
-                            jr_throw(jres_N74617);
+                            jr_throw(jres_N74794);
                             IF jr_exc # NIL THEN RETURN END;
                         END;
                         IF jr_exc # NIL THEN RETURN END;
@@ -139,8 +139,8 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m_create_2__pTO_rV*(l_outFilename: Object;
             IF jr_exc # NIL THEN RETURN END;
             jm_close_1__hO__cStreamUtil(l_streamUtil, l_outputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73849;
-  PROCEDURE jtry_N74617();
+  END jtry_N74026;
+  PROCEDURE jtry_N74794();
   BEGIN
                         l_fileInputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
                         IF jr_exc # NIL THEN RETURN END;
@@ -152,19 +152,19 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m_create_2__pTO_rV*(l_outFilename: Object;
                         IF jr_exc # NIL THEN RETURN END;
                         jm_close_1__hO__cStreamUtil(l_streamUtil, l_fileInputStream);
                         IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74617;
+  END jtry_N74794;
 BEGIN
-        jtbrk_N73849 := FALSE; jtcont_N73849 := FALSE;
-        jtry_N73849(); jres_N73849 := jr_takeExc();
-        IF jres_N73849 # NIL THEN
-            jexc_N73849 := jr_excObj(jres_N73849);
+        jtbrk_N74026 := FALSE; jtcont_N74026 := FALSE; jres_N74026 := NIL;
+        jtry_N74026(); jres_N74026 := jr_takeExc();
+        IF jres_N74026 # NIL THEN
+            jexc_N74026 := jr_excObj(jres_N74026);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73849) THEN
-                l_e := jexc_N73849;
+            IF jisa_Exception(jexc_N74026) THEN
+                l_e := jexc_N74026;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("create"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N73849);
+                jr_throw(jres_N74026);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -180,11 +180,11 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m_unzip_3__pTOT_rV*(l_path: Object; l_zipF
     l_entryName: Object;
     l_entryFile: Object;
     l_dataOutputStream: Object;
-    jres_N75267: Object;
-    jexc_N75267: Object;
-    jtbrk_N75267: BOOLEAN;
-    jtcont_N75267: BOOLEAN;
-  PROCEDURE jtry_N75267();
+    jres_N75444: Object;
+    jexc_N75444: Object;
+    jtbrk_N75444: BOOLEAN;
+    jtcont_N75444: BOOLEAN;
+  PROCEDURE jtry_N75444();
   BEGIN
             l_inputStream := ZipInputStream__new_1__hO(AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile));
             IF jr_exc # NIL THEN RETURN END;
@@ -231,20 +231,20 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m_unzip_3__pTOT_rV*(l_path: Object; l_zipF
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75267;
+  END jtry_N75444;
 BEGIN
         l_buffer := jr_newIntArray(16384);
         IF jr_exc # NIL THEN RETURN END;
         l_inputStream := NIL;
-        jtbrk_N75267 := FALSE; jtcont_N75267 := FALSE;
-        jtry_N75267(); jres_N75267 := jr_takeExc();
-        IF jres_N75267 # NIL THEN
-            jexc_N75267 := jr_excObj(jres_N75267);
+        jtbrk_N75444 := FALSE; jtcont_N75444 := FALSE; jres_N75444 := NIL;
+        jtry_N75444(); jres_N75444 := jr_takeExc();
+        IF jres_N75444 # NIL THEN
+            jexc_N75444 := jr_excObj(jres_N75444);
             IF jr_exc # NIL THEN RETURN END;
             IF TRUE THEN
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_inputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N75267);
+                jr_throw(jres_N75444);
                 IF jr_exc # NIL THEN RETURN END;
             END;
         END;

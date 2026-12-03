@@ -50,24 +50,24 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ContextConfigurationView__new_1__pO;
-PROCEDURE ContextConfigurationView__init_1__pO*(this: ContextConfigurationView; l_contextConfigurationInterface: Object);
+PROCEDURE ContextConfigurationView__init_b_1__pO*(this: ContextConfigurationView; l_contextConfigurationInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     ContextConfigurationView__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_contextConfigurationInterface := l_contextConfigurationInterface;
-END ContextConfigurationView__init_1__pO;
-PROCEDURE ContextConfigurationView__new_1__pO*(l_contextConfigurationInterface: Object): Object;
+END ContextConfigurationView__init_b_1__pO;
+PROCEDURE ContextConfigurationView__new_b_1__pO*(l_contextConfigurationInterface: Object): Object;
   VAR this: ContextConfigurationView;
 BEGIN
     ContextConfigurationView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    ContextConfigurationView__init_1__pO(this, l_contextConfigurationInterface);
+    ContextConfigurationView__init_b_1__pO(this, l_contextConfigurationInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END ContextConfigurationView__new_1__pO;
+END ContextConfigurationView__new_b_1__pO;
 PROCEDURE (VAR this: ContextConfigurationViewDesc) m_getContextConfigurationInterface_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN this.f_contextConfigurationInterface;

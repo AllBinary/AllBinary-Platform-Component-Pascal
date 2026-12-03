@@ -161,7 +161,7 @@ PROCEDURE (VAR this: BasicHighScoresFactory_1Desc) m_run_0__p_rV*(), EXTENSIBLE;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N71154 := FALSE; jtcont_N71154 := FALSE;
+                jtbrk_N71154 := FALSE; jtcont_N71154 := FALSE; jres_N71154 := NIL;
                 jtry_N71154(); jres_N71154 := jr_takeExc();
                 IF jres_N71154 # NIL THEN
                     jexc_N71154 := jr_excObj(jres_N71154);

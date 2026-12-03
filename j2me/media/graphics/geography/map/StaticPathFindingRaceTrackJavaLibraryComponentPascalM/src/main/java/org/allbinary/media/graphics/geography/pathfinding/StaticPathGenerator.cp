@@ -140,7 +140,7 @@ PROCEDURE (VAR this: StaticPathGeneratorDesc) m_createList_4__pOOOI_rO*(l_geogra
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N72372 := FALSE; jtcont_N72372 := FALSE;
+        jtbrk_N72372 := FALSE; jtcont_N72372 := FALSE; jres_N72372 := NIL;
         jtry_N72372(); jres_N72372 := jr_takeExc();
         IF jres_N72372 # NIL THEN
             jexc_N72372 := jr_excObj(jres_N72372);

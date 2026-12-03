@@ -65,7 +65,7 @@ PROCEDURE (VAR this: CategoryEntityFactoryDesc) m_getCategoryEntityInstance_0__p
             jretv := CategoryEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71466;
 BEGIN
-        jtbrk_N71466 := FALSE; jtcont_N71466 := FALSE;
+        jtbrk_N71466 := FALSE; jtcont_N71466 := FALSE; jres_N71466 := NIL;
         jtry_N71466(); jres_N71466 := jr_takeExc();
         IF jres_N71466 # NIL THEN
             jexc_N71466 := jr_excObj(jres_N71466);

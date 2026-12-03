@@ -61,7 +61,7 @@ PROCEDURE (VAR this: AffiliateSalesEntityDesc) m_delete_1__pT_rV*(l_value: Objec
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72581;
 BEGIN
-        jtbrk_N72581 := FALSE; jtcont_N72581 := FALSE;
+        jtbrk_N72581 := FALSE; jtcont_N72581 := FALSE; jres_N72581 := NIL;
         jtry_N72581(); jres_N72581 := jr_takeExc();
         IF jres_N72581 # NIL THEN
             jexc_N72581 := jr_excObj(jres_N72581);

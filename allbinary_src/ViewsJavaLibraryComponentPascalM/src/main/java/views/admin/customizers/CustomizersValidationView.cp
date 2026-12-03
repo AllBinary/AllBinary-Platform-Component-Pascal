@@ -57,7 +57,7 @@ PROCEDURE (VAR this: CustomizersValidationViewDesc) m_isValid_0__p_rO*(): Object
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71903;
 BEGIN
-        jtbrk_N71903 := FALSE; jtcont_N71903 := FALSE;
+        jtbrk_N71903 := FALSE; jtcont_N71903 := FALSE; jres_N71903 := NIL;
         jtry_N71903(); jres_N71903 := jr_takeExc();
         IF jres_N71903 # NIL THEN
             jexc_N71903 := jr_excObj(jres_N71903);
@@ -93,7 +93,7 @@ PROCEDURE (VAR this: CustomizersValidationViewDesc) m_validationInfo_0__p_rT*():
             jretv := jr_str("No Customizers"); jret := TRUE; RETURN;
   END jtry_N72196;
 BEGIN
-        jtbrk_N72196 := FALSE; jtcont_N72196 := FALSE;
+        jtbrk_N72196 := FALSE; jtcont_N72196 := FALSE; jres_N72196 := NIL;
         jtry_N72196(); jres_N72196 := jr_takeExc();
         IF jres_N72196 # NIL THEN
             jexc_N72196 := jr_excObj(jres_N72196);

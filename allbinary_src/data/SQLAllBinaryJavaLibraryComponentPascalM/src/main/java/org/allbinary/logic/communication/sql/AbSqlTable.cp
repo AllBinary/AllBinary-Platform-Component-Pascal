@@ -81,7 +81,7 @@ PROCEDURE (VAR this: AbSqlTableDesc) m_createTable_1__pT_rT*(l_data: Object): Ob
             jretv := jr_concat(this.f_tableName, jgetf_CREATE_RETURN__cSqlStrings(this.f_sqlStrings)); jret := TRUE; RETURN;
   END jtry_N71057;
 BEGIN
-        jtbrk_N71057 := FALSE; jtcont_N71057 := FALSE;
+        jtbrk_N71057 := FALSE; jtcont_N71057 := FALSE; jres_N71057 := NIL;
         jtry_N71057(); jres_N71057 := jr_takeExc();
         IF jres_N71057 # NIL THEN
             jexc_N71057 := jr_excObj(jres_N71057);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: AbSqlTableDesc) m_dropTable_0__p_rT*(): Object, EXTENSIBLE;
 BEGIN
         l_sqlStatement := jr_concat(jgetf_DROP_TABLE__cSqlStrings(this.f_sqlStrings), this.f_tableName);
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71616 := FALSE; jtcont_N71616 := FALSE;
+        jtbrk_N71616 := FALSE; jtcont_N71616 := FALSE; jres_N71616 := NIL;
         jtry_N71616(); jres_N71616 := jr_takeExc();
         IF jres_N71616 # NIL THEN
             jexc_N71616 := jr_excObj(jres_N71616);

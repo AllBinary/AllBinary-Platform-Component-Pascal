@@ -66,7 +66,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m_generateSelect_0__p_rT*(): Object, EX
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70180;
 BEGIN
-        jtbrk_N70180 := FALSE; jtcont_N70180 := FALSE;
+        jtbrk_N70180 := FALSE; jtcont_N70180 := FALSE; jres_N70180 := NIL;
         jtry_N70180(); jres_N70180 := jr_takeExc();
         IF jres_N70180 # NIL THEN
             jexc_N70180 := jr_excObj(jres_N70180);
@@ -118,7 +118,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m_install_0__p_rT*(): Object, EXTENSIBL
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70678;
 BEGIN
-        jtbrk_N70678 := FALSE; jtcont_N70678 := FALSE;
+        jtbrk_N70678 := FALSE; jtcont_N70678 := FALSE; jres_N70678 := NIL;
         jtry_N70678(); jres_N70678 := jr_takeExc();
         IF jres_N70678 # NIL THEN
             jexc_N70678 := jr_excObj(jres_N70678);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m_sendStoreCreatedEmails_0__p_rT*(): Ob
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71176;
 BEGIN
-        jtbrk_N71176 := FALSE; jtcont_N71176 := FALSE;
+        jtbrk_N71176 := FALSE; jtcont_N71176 := FALSE; jres_N71176 := NIL;
         jtry_N71176(); jres_N71176 := jr_takeExc();
         IF jres_N71176 # NIL THEN
             jexc_N71176 := jr_excObj(jres_N71176);
@@ -242,7 +242,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTEN
             jretv := StoreFrontsTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N71674;
 BEGIN
-        jtbrk_N71674 := FALSE; jtcont_N71674 := FALSE;
+        jtbrk_N71674 := FALSE; jtcont_N71674 := FALSE; jres_N71674 := NIL;
         jtry_N71674(); jres_N71674 := jr_takeExc();
         IF jres_N71674 # NIL THEN
             jexc_N71674 := jr_excObj(jres_N71674);

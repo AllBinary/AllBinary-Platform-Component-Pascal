@@ -69,7 +69,7 @@ PROCEDURE (VAR this: UserNameOrderHistoryTagDesc) m_doStartTag_0__p_rI*(): INTEG
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67836;
 BEGIN
-        jtbrk_N67836 := FALSE; jtcont_N67836 := FALSE;
+        jtbrk_N67836 := FALSE; jtcont_N67836 := FALSE; jres_N67836 := NIL;
         jtry_N67836(); jres_N67836 := jr_takeExc();
         IF jres_N67836 # NIL THEN
             jexc_N67836 := jr_excObj(jres_N67836);

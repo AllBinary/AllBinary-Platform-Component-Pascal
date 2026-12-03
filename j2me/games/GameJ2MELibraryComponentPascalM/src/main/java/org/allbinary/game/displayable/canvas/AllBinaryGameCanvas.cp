@@ -320,7 +320,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_updateMeasurement_1__pO_rV*(l_gr
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N108853;
 BEGIN
-        jtbrk_N108853 := FALSE; jtcont_N108853 := FALSE;
+        jtbrk_N108853 := FALSE; jtcont_N108853 := FALSE; jres_N108853 := NIL;
         jtry_N108853(); jres_N108853 := jr_takeExc();
         IF jres_N108853 # NIL THEN
             jexc_N108853 := jr_excObj(jres_N108853);
@@ -373,7 +373,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_onDisplayChangeEvent_1__pO_rV*(l
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N109959;
 BEGIN
-        jtbrk_N109959 := FALSE; jtcont_N109959 := FALSE;
+        jtbrk_N109959 := FALSE; jtcont_N109959 := FALSE; jres_N109959 := NIL;
         jtry_N109959(); jres_N109959 := jr_takeExc();
         IF jres_N109959 # NIL THEN
             jexc_N109959 := jr_excObj(jres_N109959);
@@ -459,7 +459,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_initMenu_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N111314;
 BEGIN
-        jtbrk_N111314 := FALSE; jtcont_N111314 := FALSE;
+        jtbrk_N111314 := FALSE; jtcont_N111314 := FALSE; jres_N111314 := NIL;
         jtry_N111314(); jres_N111314 := jr_takeExc();
         IF jres_N111314 # NIL THEN
             jexc_N111314 := jr_excObj(jres_N111314);
@@ -533,7 +533,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_updateMenu_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N112355;
 BEGIN
-        jtbrk_N112355 := FALSE; jtcont_N112355 := FALSE;
+        jtbrk_N112355 := FALSE; jtcont_N112355 := FALSE; jres_N112355 := NIL;
         jtry_N112355(); jres_N112355 := jr_takeExc();
         IF jres_N112355 # NIL THEN
             jexc_N112355 := jr_excObj(jres_N112355);
@@ -990,7 +990,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_itemStateChanged_1__pO_rV*(l_ite
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N118968;
 BEGIN
-        jtbrk_N118968 := FALSE; jtcont_N118968 := FALSE;
+        jtbrk_N118968 := FALSE; jtcont_N118968 := FALSE; jres_N118968 := NIL;
         jtry_N118968(); jres_N118968 := jr_takeExc();
         IF jres_N118968 # NIL THEN
             jexc_N118968 := jr_excObj(jres_N118968);
@@ -1604,7 +1604,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N129051;
 BEGIN
-        jtbrk_N129051 := FALSE; jtcont_N129051 := FALSE;
+        jtbrk_N129051 := FALSE; jtcont_N129051 := FALSE; jres_N129051 := NIL;
         jtry_N129051(); jres_N129051 := jr_takeExc();
         IF jres_N129051 # NIL THEN
             jexc_N129051 := jr_excObj(jres_N129051);
@@ -1716,7 +1716,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_setRunning_1__pZ_rV*(l_running: 
 BEGIN
         AllBinaryGameCanvas__super_setRunning_1__hZ(this.jself, l_running);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N130780 := FALSE; jtcont_N130780 := FALSE;
+        jtbrk_N130780 := FALSE; jtcont_N130780 := FALSE; jres_N130780 := NIL;
         jtry_N130780(); jres_N130780 := jr_takeExc();
         IF jres_N130780 # NIL THEN
             jexc_N130780 := jr_excObj(jres_N130780);

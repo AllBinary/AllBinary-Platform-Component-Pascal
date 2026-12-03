@@ -143,7 +143,7 @@ PROCEDURE (VAR this: EmailDesc) m_init_7__pTTTTTTT_rV*(l_from: Object; l_to: Obj
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74717;
 BEGIN
-        jtbrk_N74717 := FALSE; jtcont_N74717 := FALSE;
+        jtbrk_N74717 := FALSE; jtcont_N74717 := FALSE; jres_N74717 := NIL;
         jtry_N74717(); jres_N74717 := jr_takeExc();
         IF jres_N74717 # NIL THEN
             jexc_N74717 := jr_excObj(jres_N74717);
@@ -198,7 +198,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_put_2__hTT__cProperties(this.f_properties, Email__sget_SMTP_HOST(), l_server);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N75842 := FALSE; jtcont_N75842 := FALSE;
+        jtbrk_N75842 := FALSE; jtcont_N75842 := FALSE; jres_N75842 := NIL;
         jtry_N75842(); jres_N75842 := jr_takeExc();
         IF jres_N75842 # NIL THEN
             jexc_N75842 := jr_excObj(jres_N75842);
@@ -370,7 +370,7 @@ PROCEDURE (VAR this: EmailDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
             jretv := l_hashMap; jret := TRUE; RETURN;
   END jtry_N77500;
 BEGIN
-        jtbrk_N77500 := FALSE; jtcont_N77500 := FALSE;
+        jtbrk_N77500 := FALSE; jtcont_N77500 := FALSE; jres_N77500 := NIL;
         jtry_N77500(); jres_N77500 := jr_takeExc();
         IF jres_N77500 # NIL THEN
             jexc_N77500 := jr_excObj(jres_N77500);

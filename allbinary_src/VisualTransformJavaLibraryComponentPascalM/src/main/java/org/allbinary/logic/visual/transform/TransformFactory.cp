@@ -96,7 +96,7 @@ PROCEDURE (VAR this: TransformFactoryDesc) m_getInstance_3__pOTO_rO*(l_abeClient
             jretv := jcast_TransformInterface(l_anyType); jret := TRUE; RETURN;
   END jtry_N73957;
 BEGIN
-        jtbrk_N73957 := FALSE; jtcont_N73957 := FALSE;
+        jtbrk_N73957 := FALSE; jtcont_N73957 := FALSE; jres_N73957 := NIL;
         jtry_N73957(); jres_N73957 := jr_takeExc();
         IF jres_N73957 # NIL THEN
             jexc_N73957 := jr_excObj(jres_N73957);
@@ -164,7 +164,7 @@ PROCEDURE (VAR this: TransformFactoryDesc) m_getInstance_3__pOOO_rO*(l_abeClient
             jretv := jcast_TransformInterface(l_anyType); jret := TRUE; RETURN;
   END jtry_N74887;
 BEGIN
-        jtbrk_N74887 := FALSE; jtcont_N74887 := FALSE;
+        jtbrk_N74887 := FALSE; jtcont_N74887 := FALSE; jres_N74887 := NIL;
         jtry_N74887(); jres_N74887 := jr_takeExc();
         IF jres_N74887 # NIL THEN
             jexc_N74887 := jr_excObj(jres_N74887);
@@ -222,7 +222,7 @@ PROCEDURE (VAR this: TransformFactoryDesc) m_getInstance_2__pOO_rO*(l_abeClientI
             jretv := jcast_TransformInterface(l_anyType); jret := TRUE; RETURN;
   END jtry_N76117;
 BEGIN
-        jtbrk_N76117 := FALSE; jtcont_N76117 := FALSE;
+        jtbrk_N76117 := FALSE; jtcont_N76117 := FALSE; jres_N76117 := NIL;
         jtry_N76117(); jres_N76117 := jr_takeExc();
         IF jres_N76117 # NIL THEN
             jexc_N76117 := jr_excObj(jres_N76117);

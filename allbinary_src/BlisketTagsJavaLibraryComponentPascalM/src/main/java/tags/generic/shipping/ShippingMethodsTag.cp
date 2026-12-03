@@ -64,7 +64,7 @@ PROCEDURE (VAR this: ShippingMethodsTagDesc) m_doStartTag_0__p_rI*(): INTEGER, E
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67770;
 BEGIN
-        jtbrk_N67770 := FALSE; jtcont_N67770 := FALSE;
+        jtbrk_N67770 := FALSE; jtcont_N67770 := FALSE; jres_N67770 := NIL;
         jtry_N67770(); jres_N67770 := jr_takeExc();
         IF jres_N67770 # NIL THEN
             jexc_N67770 := jr_excObj(jres_N67770);

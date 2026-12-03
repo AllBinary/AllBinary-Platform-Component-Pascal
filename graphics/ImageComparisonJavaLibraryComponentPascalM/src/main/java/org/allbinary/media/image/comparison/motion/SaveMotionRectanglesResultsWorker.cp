@@ -105,7 +105,7 @@ PROCEDURE (VAR this: SaveMotionRectanglesResultsWorkerDesc) m_run_0__p_rV*(), EX
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71766;
 BEGIN
-        jtbrk_N71766 := FALSE; jtcont_N71766 := FALSE;
+        jtbrk_N71766 := FALSE; jtcont_N71766 := FALSE; jres_N71766 := NIL;
         jtry_N71766(); jres_N71766 := jr_takeExc();
         IF jres_N71766 # NIL THEN
             jexc_N71766 := jr_excObj(jres_N71766);

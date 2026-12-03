@@ -92,7 +92,7 @@ PROCEDURE (VAR this: InventorySearchProductUtilDesc) m_getProduct_3__pOOT_rT*(l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76113;
 BEGIN
-        jtbrk_N76113 := FALSE; jtcont_N76113 := FALSE;
+        jtbrk_N76113 := FALSE; jtcont_N76113 := FALSE; jres_N76113 := NIL;
         jtry_N76113(); jres_N76113 := jr_takeExc();
         IF jres_N76113 # NIL THEN
             jexc_N76113 := jr_excObj(jres_N76113);

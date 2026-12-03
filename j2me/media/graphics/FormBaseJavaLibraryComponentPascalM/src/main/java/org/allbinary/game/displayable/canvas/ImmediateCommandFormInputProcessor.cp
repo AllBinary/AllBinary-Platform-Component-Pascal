@@ -60,7 +60,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onPressGameKeyEve
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81639;
 BEGIN
-        jtbrk_N81639 := FALSE; jtcont_N81639 := FALSE;
+        jtbrk_N81639 := FALSE; jtcont_N81639 := FALSE; jres_N81639 := NIL;
         jtry_N81639(); jres_N81639 := jr_takeExc();
         IF jres_N81639 # NIL THEN
             jexc_N81639 := jr_excObj(jres_N81639);
@@ -96,7 +96,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onDownGameKeyEven
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81936;
 BEGIN
-        jtbrk_N81936 := FALSE; jtcont_N81936 := FALSE;
+        jtbrk_N81936 := FALSE; jtcont_N81936 := FALSE; jres_N81936 := NIL;
         jtry_N81936(); jres_N81936 := jr_takeExc();
         IF jres_N81936 # NIL THEN
             jexc_N81936 := jr_excObj(jres_N81936);
@@ -132,7 +132,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onUpGameKeyEvent_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N82233;
 BEGIN
-        jtbrk_N82233 := FALSE; jtcont_N82233 := FALSE;
+        jtbrk_N82233 := FALSE; jtcont_N82233 := FALSE; jres_N82233 := NIL;
         jtry_N82233(); jres_N82233 := jr_takeExc();
         IF jres_N82233 # NIL THEN
             jexc_N82233 := jr_excObj(jres_N82233);
@@ -168,7 +168,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onMotionGestureEv
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N82530;
 BEGIN
-        jtbrk_N82530 := FALSE; jtcont_N82530 := FALSE;
+        jtbrk_N82530 := FALSE; jtcont_N82530 := FALSE; jres_N82530 := NIL;
         jtry_N82530(); jres_N82530 := jr_takeExc();
         IF jres_N82530 # NIL THEN
             jexc_N82530 := jr_excObj(jres_N82530);

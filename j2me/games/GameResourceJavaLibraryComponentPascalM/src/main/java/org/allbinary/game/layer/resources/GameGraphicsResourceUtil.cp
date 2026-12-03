@@ -65,7 +65,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     GameGraphicsResourceUtil__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69345 := FALSE; jtcont_N69345 := FALSE;
+        jtbrk_N69345 := FALSE; jtcont_N69345 := FALSE; jres_N69345 := NIL;
         jtry_N69345(); jres_N69345 := jr_takeExc();
         IF jres_N69345 # NIL THEN
             jexc_N69345 := jr_excObj(jres_N69345);

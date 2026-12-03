@@ -55,23 +55,23 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ThemesValidation__new_1__pO;
-PROCEDURE ThemesValidation__init_1__pO*(this: ThemesValidation; l_hashMap: Object);
+PROCEDURE ThemesValidation__init_b_1__pO*(this: ThemesValidation; l_hashMap: Object);
 BEGIN
     Validation__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     ThemesValidation__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-END ThemesValidation__init_1__pO;
-PROCEDURE ThemesValidation__new_1__pO*(l_hashMap: Object): Object;
+END ThemesValidation__init_b_1__pO;
+PROCEDURE ThemesValidation__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: ThemesValidation;
 BEGIN
     ThemesValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    ThemesValidation__init_1__pO(this, l_hashMap);
+    ThemesValidation__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END ThemesValidation__new_1__pO;
+END ThemesValidation__new_b_1__pO;
 PROCEDURE (VAR this: ThemesValidationDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN TRUE;

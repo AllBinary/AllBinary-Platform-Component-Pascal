@@ -45,7 +45,7 @@ PROCEDURE AndroidMediaPlayerWrapper__s_createPlayerWrapper_0__p*(): Object;
 BEGIN
     AndroidMediaPlayerWrapper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N74658 := FALSE; jtcont_N74658 := FALSE;
+        jtbrk_N74658 := FALSE; jtcont_N74658 := FALSE; jres_N74658 := NIL;
         jtry_N74658(); jres_N74658 := jr_takeExc();
         IF jres_N74658 # NIL THEN
             jexc_N74658 := jr_excObj(jres_N74658);
@@ -97,7 +97,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     AndroidMediaPlayerWrapper__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N74947 := FALSE; jtcont_N74947 := FALSE;
+        jtbrk_N74947 := FALSE; jtcont_N74947 := FALSE; jres_N74947 := NIL;
         jtry_N74947(); jres_N74947 := jr_takeExc();
         IF jres_N74947 # NIL THEN
             jexc_N74947 := jr_excObj(jres_N74947);
@@ -174,7 +174,7 @@ PROCEDURE (VAR this: AndroidMediaPlayerWrapperDesc) m_close_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76064;
 BEGIN
-        jtbrk_N76064 := FALSE; jtcont_N76064 := FALSE;
+        jtbrk_N76064 := FALSE; jtcont_N76064 := FALSE; jres_N76064 := NIL;
         jtry_N76064(); jres_N76064 := jr_takeExc();
         IF jres_N76064 # NIL THEN
             jexc_N76064 := jr_excObj(jres_N76064);
@@ -212,7 +212,7 @@ PROCEDURE (VAR this: AndroidMediaPlayerWrapperDesc) m_start_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76276;
 BEGIN
-        jtbrk_N76276 := FALSE; jtcont_N76276 := FALSE;
+        jtbrk_N76276 := FALSE; jtcont_N76276 := FALSE; jres_N76276 := NIL;
         jtry_N76276(); jres_N76276 := jr_takeExc();
         IF jres_N76276 # NIL THEN
             jexc_N76276 := jr_excObj(jres_N76276);
@@ -245,7 +245,7 @@ PROCEDURE (VAR this: AndroidMediaPlayerWrapperDesc) m_stop_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76573;
 BEGIN
-        jtbrk_N76573 := FALSE; jtcont_N76573 := FALSE;
+        jtbrk_N76573 := FALSE; jtcont_N76573 := FALSE; jres_N76573 := NIL;
         jtry_N76573(); jres_N76573 := jr_takeExc();
         IF jres_N76573 # NIL THEN
             jexc_N76573 := jr_excObj(jres_N76573);

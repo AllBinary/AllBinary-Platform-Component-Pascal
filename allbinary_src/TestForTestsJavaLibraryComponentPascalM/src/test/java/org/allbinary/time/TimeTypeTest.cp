@@ -58,16 +58,16 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m_isNight_returnsTrue_for_hours_less_than
   VAR
     l_util: Object;
     l_h: INTEGER;
-    jfi_N67097: INTEGER;
-    jfit_N67097: JIntArray;
+    jfi_N67135: INTEGER;
+    jfit_N67135: JIntArray;
 BEGIN
-        jfit_N67097 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(6), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5);
+        jfit_N67135 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(6), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N67097 := 0;
+        jfi_N67135 := 0;
         LOOP
-            IF jfi_N67097 >= LEN(jfit_N67097.a^) THEN EXIT END;
+            IF jfi_N67135 >= LEN(jfit_N67135.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N67097.a[jfi_N67097]; jfi_N67097 := jfi_N67097 + 1;
+            l_h := jfit_N67135.a[jfi_N67135]; jfi_N67135 := jfi_N67135 + 1;
             l_util := TestableTimeTypeUtil__new_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertTrue_2__hZT(jm_isNight_0__h__cTimeTypeUtil(l_util), jr_concat(jr_str("Expected night for hour="), jr_strI(l_h)));
@@ -78,16 +78,16 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m_isNight_returnsTrue_for_hours_greater_t
   VAR
     l_util: Object;
     l_h: INTEGER;
-    jfi_N67319: INTEGER;
-    jfit_N67319: JIntArray;
+    jfi_N67357: INTEGER;
+    jfit_N67357: JIntArray;
 BEGIN
-        jfit_N67319 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(5), 0, 19), 1, 20), 2, 21), 3, 22), 4, 23);
+        jfit_N67357 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(5), 0, 19), 1, 20), 2, 21), 3, 22), 4, 23);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N67319 := 0;
+        jfi_N67357 := 0;
         LOOP
-            IF jfi_N67319 >= LEN(jfit_N67319.a^) THEN EXIT END;
+            IF jfi_N67357 >= LEN(jfit_N67357.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N67319.a[jfi_N67319]; jfi_N67319 := jfi_N67319 + 1;
+            l_h := jfit_N67357.a[jfi_N67357]; jfi_N67357 := jfi_N67357 + 1;
             l_util := TestableTimeTypeUtil__new_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertTrue_2__hZT(jm_isNight_0__h__cTimeTypeUtil(l_util), jr_concat(jr_str("Expected night for hour="), jr_strI(l_h)));
@@ -98,16 +98,16 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m_isNight_returnsFalse_for_boundary_hours
   VAR
     l_util: Object;
     l_h: INTEGER;
-    jfi_N67537: INTEGER;
-    jfit_N67537: JIntArray;
+    jfi_N67575: INTEGER;
+    jfit_N67575: JIntArray;
 BEGIN
-        jfit_N67537 := jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 18);
+        jfit_N67575 := jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 18);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N67537 := 0;
+        jfi_N67575 := 0;
         LOOP
-            IF jfi_N67537 >= LEN(jfit_N67537.a^) THEN EXIT END;
+            IF jfi_N67575 >= LEN(jfit_N67575.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N67537.a[jfi_N67537]; jfi_N67537 := jfi_N67537 + 1;
+            l_h := jfit_N67575.a[jfi_N67575]; jfi_N67575 := jfi_N67575 + 1;
             l_util := TestableTimeTypeUtil__new_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertFalse_2__hZT(jm_isNight_0__h__cTimeTypeUtil(l_util), jr_concat(jr_str("Expected day for boundary hour="), jr_strI(l_h)));
@@ -133,18 +133,18 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m_getHourOfDay_long_converts_epoch_to_loc
     l_util: Object;
     l_millis: LONGINT;
     l_h: INTEGER;
-    jfi_N68025: INTEGER;
-    jfit_N68025: JIntArray;
+    jfi_N68063: INTEGER;
+    jfit_N68063: JIntArray;
 BEGIN
         l_util := TimeTypeUtil__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jfit_N68025 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(5), 0, 0), 1, 6), 2, 12), 3, 18), 4, 23);
+        jfit_N68063 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(5), 0, 0), 1, 6), 2, 12), 3, 18), 4, 23);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N68025 := 0;
+        jfi_N68063 := 0;
         LOOP
-            IF jfi_N68025 >= LEN(jfit_N68025.a^) THEN EXIT END;
+            IF jfi_N68063 >= LEN(jfit_N68063.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N68025.a[jfi_N68025]; jfi_N68025 := jfi_N68025 + 1;
+            l_h := jfit_N68063.a[jfi_N68063]; jfi_N68063 := jfi_N68063 + 1;
             l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertEquals_3__hIIT(l_h, jm_getHourOfDay_1__hJ__cTimeTypeUtil(l_util, l_millis), jr_concat(jr_str("Hour mismatch for h="), jr_strI(l_h)));
@@ -156,32 +156,32 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m_isNight_long_expected_ranges_0__p_rV*()
     l_util: Object;
     l_millis: LONGINT;
     l_h: INTEGER;
-    jfi_N68301: INTEGER;
-    jfit_N68301: JIntArray;
-    jfi_N68517: INTEGER;
-    jfit_N68517: JIntArray;
+    jfi_N68339: INTEGER;
+    jfit_N68339: JIntArray;
+    jfi_N68555: INTEGER;
+    jfit_N68555: JIntArray;
 BEGIN
         l_util := TimeTypeUtil__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jfit_N68301 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(11), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5), 6, 19), 7, 20), 8, 21), 9, 22), 10, 23);
+        jfit_N68339 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(11), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5), 6, 19), 7, 20), 8, 21), 9, 22), 10, 23);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N68301 := 0;
+        jfi_N68339 := 0;
         LOOP
-            IF jfi_N68301 >= LEN(jfit_N68301.a^) THEN EXIT END;
+            IF jfi_N68339 >= LEN(jfit_N68339.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N68301.a[jfi_N68301]; jfi_N68301 := jfi_N68301 + 1;
+            l_h := jfit_N68339.a[jfi_N68339]; jfi_N68339 := jfi_N68339 + 1;
             l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertTrue_2__hZT(jm_isNight_1__hJ__cTimeTypeUtil(l_util, l_millis), jr_concat(jr_str("Expected night for hour="), jr_strI(l_h)));
             IF jr_exc # NIL THEN RETURN END;
         END;
-        jfit_N68517 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(4), 0, 6), 1, 7), 2, 12), 3, 18);
+        jfit_N68555 := jr_putInt(jr_putInt(jr_putInt(jr_putInt(jr_newIntArray(4), 0, 6), 1, 7), 2, 12), 3, 18);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N68517 := 0;
+        jfi_N68555 := 0;
         LOOP
-            IF jfi_N68517 >= LEN(jfit_N68517.a^) THEN EXIT END;
+            IF jfi_N68555 >= LEN(jfit_N68555.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N68517.a[jfi_N68517]; jfi_N68517 := jfi_N68517 + 1;
+            l_h := jfit_N68555.a[jfi_N68555]; jfi_N68555 := jfi_N68555 + 1;
             l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertFalse_2__hZT(jm_isNight_1__hJ__cTimeTypeUtil(l_util, l_millis), jr_concat(jr_str("Expected day for hour="), jr_strI(l_h)));
@@ -210,18 +210,18 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m_boundaries_day_for_long_based_api_0__p_
     l_util: Object;
     l_millis: LONGINT;
     l_h: INTEGER;
-    jfi_N69089: INTEGER;
-    jfit_N69089: JIntArray;
+    jfi_N69127: INTEGER;
+    jfit_N69127: JIntArray;
 BEGIN
         l_util := TimeTypeUtil__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jfit_N69089 := jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 18);
+        jfit_N69127 := jr_putInt(jr_putInt(jr_newIntArray(2), 0, 6), 1, 18);
         IF jr_exc # NIL THEN RETURN END;
-        jfi_N69089 := 0;
+        jfi_N69127 := 0;
         LOOP
-            IF jfi_N69089 >= LEN(jfit_N69089.a^) THEN EXIT END;
+            IF jfi_N69127 >= LEN(jfit_N69127.a^) THEN EXIT END;
             IF jr_exc # NIL THEN RETURN END;
-            l_h := jfit_N69089.a[jfi_N69089]; jfi_N69089 := jfi_N69089 + 1;
+            l_h := jfit_N69127.a[jfi_N69127]; jfi_N69127 := jfi_N69127 + 1;
             l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             IF jr_exc # NIL THEN RETURN END;
             Assertions__s_assertFalse_1__hZ(jm_isNight_1__hJ__cTimeTypeUtil(l_util, l_millis));

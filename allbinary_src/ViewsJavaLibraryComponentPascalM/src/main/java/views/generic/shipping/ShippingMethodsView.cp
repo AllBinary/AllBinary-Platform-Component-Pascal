@@ -136,7 +136,7 @@ PROCEDURE (VAR this: ShippingMethodsViewDesc) m_toXmlNode_1__pO_rO*(l_document: 
             jretv := l_shippingMethodsNode; jret := TRUE; RETURN;
   END jtry_N75381;
 BEGIN
-        jtbrk_N75381 := FALSE; jtcont_N75381 := FALSE;
+        jtbrk_N75381 := FALSE; jtcont_N75381 := FALSE; jres_N75381 := NIL;
         jtry_N75381(); jres_N75381 := jr_takeExc();
         IF jres_N75381 # NIL THEN
             jexc_N75381 := jr_excObj(jres_N75381);
@@ -181,7 +181,7 @@ PROCEDURE (VAR this: ShippingMethodsViewDesc) m_view_0__p_rT*(): Object, EXTENSI
             jretv := ShippingMethodsView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N77361;
 BEGIN
-        jtbrk_N77361 := FALSE; jtcont_N77361 := FALSE;
+        jtbrk_N77361 := FALSE; jtcont_N77361 := FALSE; jres_N77361 := NIL;
         jtry_N77361(); jres_N77361 := jr_takeExc();
         IF jres_N77361 # NIL THEN
             jexc_N77361 := jr_excObj(jres_N77361);

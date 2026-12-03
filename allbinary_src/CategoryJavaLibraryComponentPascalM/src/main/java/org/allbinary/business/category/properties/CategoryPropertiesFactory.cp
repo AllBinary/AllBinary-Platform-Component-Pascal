@@ -60,7 +60,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CategoryPropertiesFactory__new_1__pO;
-PROCEDURE CategoryPropertiesFactory__init_1__pO*(this: CategoryPropertiesFactory; l_categoryPropertiesHashMap: Object);
+PROCEDURE CategoryPropertiesFactory__init_b_1__pO*(this: CategoryPropertiesFactory; l_categoryPropertiesHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -68,17 +68,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_categoryPropertiesInterface := jcast_CategoryPropertiesInterface(CategoryProperties__new_1__hO(l_categoryPropertiesHashMap));
         IF jr_exc # NIL THEN RETURN END;
-END CategoryPropertiesFactory__init_1__pO;
-PROCEDURE CategoryPropertiesFactory__new_1__pO*(l_categoryPropertiesHashMap: Object): Object;
+END CategoryPropertiesFactory__init_b_1__pO;
+PROCEDURE CategoryPropertiesFactory__new_b_1__pO*(l_categoryPropertiesHashMap: Object): Object;
   VAR this: CategoryPropertiesFactory;
 BEGIN
     CategoryPropertiesFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CategoryPropertiesFactory__init_1__pO(this, l_categoryPropertiesHashMap);
+    CategoryPropertiesFactory__init_b_1__pO(this, l_categoryPropertiesHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CategoryPropertiesFactory__new_1__pO;
+END CategoryPropertiesFactory__new_b_1__pO;
 PROCEDURE (VAR this: CategoryPropertiesFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_commonStrings: Object;
@@ -94,7 +94,7 @@ PROCEDURE (VAR this: CategoryPropertiesFactoryDesc) m_getInstance_0__p_rO*(): Ob
             jretv := jcast_CategoryPropertiesInterface(this.f_categoryPropertiesInterface); jret := TRUE; RETURN;
   END jtry_N71446;
 BEGIN
-        jtbrk_N71446 := FALSE; jtcont_N71446 := FALSE;
+        jtbrk_N71446 := FALSE; jtcont_N71446 := FALSE; jres_N71446 := NIL;
         jtry_N71446(); jres_N71446 := jr_takeExc();
         IF jres_N71446 # NIL THEN
             jexc_N71446 := jr_excObj(jres_N71446);

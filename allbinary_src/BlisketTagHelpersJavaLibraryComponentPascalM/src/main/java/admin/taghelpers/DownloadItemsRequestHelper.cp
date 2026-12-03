@@ -79,7 +79,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperDesc) m_insert_0__p_rT*(): Object
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72476;
 BEGIN
-        jtbrk_N72476 := FALSE; jtcont_N72476 := FALSE;
+        jtbrk_N72476 := FALSE; jtcont_N72476 := FALSE; jres_N72476 := NIL;
         jtry_N72476(); jres_N72476 := jr_takeExc();
         IF jres_N72476 # NIL THEN
             jexc_N72476 := jr_excObj(jres_N72476);
@@ -128,7 +128,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperDesc) m_delete_0__p_rT*(): Object
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N73018;
 BEGIN
-        jtbrk_N73018 := FALSE; jtcont_N73018 := FALSE;
+        jtbrk_N73018 := FALSE; jtcont_N73018 := FALSE; jres_N73018 := NIL;
         jtry_N73018(); jres_N73018 := jr_takeExc();
         IF jres_N73018 # NIL THEN
             jexc_N73018 := jr_excObj(jres_N73018);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperDesc) m_update_0__p_rT*(): Object
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N73459;
 BEGIN
-        jtbrk_N73459 := FALSE; jtcont_N73459 := FALSE;
+        jtbrk_N73459 := FALSE; jtcont_N73459 := FALSE; jres_N73459 := NIL;
         jtry_N73459(); jres_N73459 := jr_takeExc();
         IF jres_N73459 # NIL THEN
             jexc_N73459 := jr_excObj(jres_N73459);

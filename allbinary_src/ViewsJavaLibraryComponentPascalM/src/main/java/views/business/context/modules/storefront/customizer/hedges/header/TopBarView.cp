@@ -58,7 +58,7 @@ PROCEDURE (VAR this: TopBarViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): 
             jretv := jm_toXmlNode_1__hO__cHeadingValidation(this.f_heading, l_document); jret := TRUE; RETURN;
   END jtry_N72349;
 BEGIN
-        jtbrk_N72349 := FALSE; jtcont_N72349 := FALSE;
+        jtbrk_N72349 := FALSE; jtcont_N72349 := FALSE; jres_N72349 := NIL;
         jtry_N72349(); jres_N72349 := jr_takeExc();
         IF jres_N72349 # NIL THEN
             jexc_N72349 := jr_excObj(jres_N72349);
@@ -97,7 +97,7 @@ PROCEDURE (VAR this: TopBarViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := TopBarView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N72620;
 BEGIN
-        jtbrk_N72620 := FALSE; jtcont_N72620 := FALSE;
+        jtbrk_N72620 := FALSE; jtcont_N72620 := FALSE; jres_N72620 := NIL;
         jtry_N72620(); jres_N72620 := jr_takeExc();
         IF jres_N72620 # NIL THEN
             jexc_N72620 := jr_excObj(jres_N72620);

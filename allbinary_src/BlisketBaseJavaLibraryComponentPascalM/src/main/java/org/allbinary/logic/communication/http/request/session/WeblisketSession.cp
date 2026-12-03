@@ -34,7 +34,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WeblisketSession__new_2__pOO;
-PROCEDURE WeblisketSession__init_2__pOO*(this: WeblisketSession; l_hashMap: Object; l_httpServletRequest: Object);
+PROCEDURE WeblisketSession__init_b_2__pOO*(this: WeblisketSession; l_hashMap: Object; l_httpServletRequest: Object);
   VAR
     l_propertiesHashMap: Object;
     l_request: Object;
@@ -52,17 +52,17 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-END WeblisketSession__init_2__pOO;
-PROCEDURE WeblisketSession__new_2__pOO*(l_hashMap: Object; l_httpServletRequest: Object): Object;
+END WeblisketSession__init_b_2__pOO;
+PROCEDURE WeblisketSession__new_b_2__pOO*(l_hashMap: Object; l_httpServletRequest: Object): Object;
   VAR this: WeblisketSession;
 BEGIN
     WeblisketSession__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    WeblisketSession__init_2__pOO(this, l_hashMap, l_httpServletRequest);
+    WeblisketSession__init_b_2__pOO(this, l_hashMap, l_httpServletRequest);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END WeblisketSession__new_2__pOO;
+END WeblisketSession__new_b_2__pOO;
 PROCEDURE (VAR this: WeblisketSessionDesc) m_getId_0__p_rT*(): Object, EXTENSIBLE;
 BEGIN
         RETURN jm_getId_0__h__cHttpSession(this.f_session);

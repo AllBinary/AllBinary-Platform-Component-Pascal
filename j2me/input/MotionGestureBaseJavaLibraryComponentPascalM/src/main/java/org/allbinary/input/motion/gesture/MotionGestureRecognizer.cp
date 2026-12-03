@@ -69,7 +69,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_movedMotionGesturesHandler := l_motionGesturesHandler;
         l_scrolledMotionGesturesHandler := l_motionGesturesHandler;
-        jtbrk_N70350 := FALSE; jtcont_N70350 := FALSE;
+        jtbrk_N70350 := FALSE; jtcont_N70350 := FALSE; jres_N70350 := NIL;
         jtry_N70350(); jres_N70350 := jr_takeExc();
         IF jres_N70350 # NIL THEN
             jexc_N70350 := jr_excObj(jres_N70350);

@@ -122,7 +122,7 @@ PROCEDURE (VAR this: CustomUriTransformViewDesc) m_view_0__p_rT*(): Object, EXTE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73869;
 BEGIN
-        jtbrk_N73869 := FALSE; jtcont_N73869 := FALSE;
+        jtbrk_N73869 := FALSE; jtcont_N73869 := FALSE; jres_N73869 := NIL;
         jtry_N73869(); jres_N73869 := jr_takeExc();
         IF jres_N73869 # NIL THEN
             jexc_N73869 := jr_excObj(jres_N73869);

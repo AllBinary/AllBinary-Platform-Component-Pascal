@@ -87,7 +87,7 @@ PROCEDURE (VAR this: GenericBodyCustomizerViewDesc) m_view_0__p_rT*(): Object, E
             jretv := StringEscapeUtils__s_unescapeHtml3_1__hT(l_result); jret := TRUE; RETURN;
   END jtry_N73871;
 BEGIN
-        jtbrk_N73871 := FALSE; jtcont_N73871 := FALSE;
+        jtbrk_N73871 := FALSE; jtcont_N73871 := FALSE; jres_N73871 := NIL;
         jtry_N73871(); jres_N73871 := jr_takeExc();
         IF jres_N73871 # NIL THEN
             jexc_N73871 := jr_excObj(jres_N73871);

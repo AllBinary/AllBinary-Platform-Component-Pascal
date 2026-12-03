@@ -260,7 +260,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional: BOO
 BEGIN
         l_METHOD_NAME := jr_str("GameMidlet::destroyApp");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N104214 := FALSE; jtcont_N104214 := FALSE;
+        jtbrk_N104214 := FALSE; jtcont_N104214 := FALSE; jres_N104214 := NIL;
         jtry_N104214(); jres_N104214 := jr_takeExc();
         IF jres_N104214 # NIL THEN
             jexc_N104214 := jr_excObj(jres_N104214);
@@ -319,7 +319,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_startApp_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N104793;
 BEGIN
-        jtbrk_N104793 := FALSE; jtcont_N104793 := FALSE;
+        jtbrk_N104793 := FALSE; jtcont_N104793 := FALSE; jres_N104793 := NIL;
         jtry_N104793(); jres_N104793 := jr_takeExc();
         IF jres_N104793 # NIL THEN
             jexc_N104793 := jr_excObj(jres_N104793);
@@ -749,7 +749,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N105468;
 BEGIN
-        jtbrk_N105468 := FALSE; jtcont_N105468 := FALSE;
+        jtbrk_N105468 := FALSE; jtcont_N105468 := FALSE; jres_N105468 := NIL;
         jtry_N105468(); jres_N105468 := jr_takeExc();
         IF jres_N105468 # NIL THEN
             jexc_N105468 := jr_excObj(jres_N105468);

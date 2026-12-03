@@ -105,7 +105,7 @@ PROCEDURE (VAR this: InventoryHelperDesc) m_viewSummary_0__p_rT*(): Object, EXTE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N73719;
 BEGIN
-        jtbrk_N73719 := FALSE; jtcont_N73719 := FALSE;
+        jtbrk_N73719 := FALSE; jtcont_N73719 := FALSE; jres_N73719 := NIL;
         jtry_N73719(); jres_N73719 := jr_takeExc();
         IF jres_N73719 # NIL THEN
             jexc_N73719 := jr_excObj(jres_N73719);
@@ -165,7 +165,7 @@ PROCEDURE (VAR this: InventoryHelperDesc) m_search_0__p_rT*(): Object, EXTENSIBL
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N74221;
 BEGIN
-        jtbrk_N74221 := FALSE; jtcont_N74221 := FALSE;
+        jtbrk_N74221 := FALSE; jtcont_N74221 := FALSE; jres_N74221 := NIL;
         jtry_N74221(); jres_N74221 := jr_takeExc();
         IF jres_N74221 # NIL THEN
             jexc_N74221 := jr_excObj(jres_N74221);

@@ -60,11 +60,11 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_insert_2__pTO_rV*(l_userName: Objec
     l_itemInterface: Object;
     l_i: INTEGER;
     l_e: Object;
-    jres_N80847: Object;
-    jexc_N80847: Object;
-    jtbrk_N80847: BOOLEAN;
-    jtcont_N80847: BOOLEAN;
-  PROCEDURE jtry_N80847();
+    jres_N80859: Object;
+    jexc_N80859: Object;
+    jtbrk_N80859: BOOLEAN;
+    jtcont_N80859: BOOLEAN;
+  PROCEDURE jtry_N80859();
   BEGIN
             l_basket := jm_getBasket_0__h__cOrderInterface(l_order);
             IF jr_exc # NIL THEN RETURN END;
@@ -185,24 +185,24 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_insert_2__pTO_rV*(l_userName: Objec
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80847;
+  END jtry_N80859;
 BEGIN
         l_vector := BasicArrayListD__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N80847 := FALSE; jtcont_N80847 := FALSE;
-        jtry_N80847(); jres_N80847 := jr_takeExc();
-        IF jres_N80847 # NIL THEN
-            jexc_N80847 := jr_excObj(jres_N80847);
+        jtbrk_N80859 := FALSE; jtcont_N80859 := FALSE; jres_N80859 := NIL;
+        jtry_N80859(); jres_N80859 := jr_takeExc();
+        IF jres_N80859 # NIL THEN
+            jexc_N80859 := jr_excObj(jres_N80859);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N80847) THEN
-                l_e := jexc_N80847;
+            IF jisa_Exception(jexc_N80859) THEN
+                l_e := jexc_N80859;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Command Failed: "), jm_toString_0__h__cBasicArrayList(l_vector)), this.jself, OrderItemsEntity__uget_INSERT(this.jself), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N80847);
+                jr_throw(jres_N80859);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -213,11 +213,11 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_setStatus_3__pTTT_rV*(l_orderId: Ob
     l_whereHashMap: Object;
     l_updateHashMap: Object;
     l_e: Object;
-    jres_N83373: Object;
-    jexc_N83373: Object;
-    jtbrk_N83373: BOOLEAN;
-    jtcont_N83373: BOOLEAN;
-  PROCEDURE jtry_N83373();
+    jres_N83385: Object;
+    jexc_N83385: Object;
+    jtbrk_N83385: BOOLEAN;
+    jtcont_N83385: BOOLEAN;
+  PROCEDURE jtry_N83385();
   BEGIN
             l_whereHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;
@@ -231,22 +231,22 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_setStatus_3__pTTT_rV*(l_orderId: Ob
             IF jr_exc # NIL THEN RETURN END;
             OrderItemsEntity__super_updateWhere_2__hOO(this.jself, l_whereHashMap, l_updateHashMap);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N83373;
+  END jtry_N83385;
 BEGIN
-        jtbrk_N83373 := FALSE; jtcont_N83373 := FALSE;
-        jtry_N83373(); jres_N83373 := jr_takeExc();
-        IF jres_N83373 # NIL THEN
-            jexc_N83373 := jr_excObj(jres_N83373);
+        jtbrk_N83385 := FALSE; jtcont_N83385 := FALSE; jres_N83385 := NIL;
+        jtry_N83385(); jres_N83385 := jr_takeExc();
+        IF jres_N83385 # NIL THEN
+            jexc_N83385 := jr_excObj(jres_N83385);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N83373) THEN
-                l_e := jexc_N83373;
+            IF jisa_Exception(jexc_N83385) THEN
+                l_e := jexc_N83385;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("setStatus"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N83373);
+                jr_throw(jres_N83385);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -259,13 +259,13 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_isEverythingShipped_1__pT_rZ*(l_ord
     l_status: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N83897: Object;
-    jexc_N83897: Object;
-    jtbrk_N83897: BOOLEAN;
-    jtcont_N83897: BOOLEAN;
+    jres_N83909: Object;
+    jexc_N83909: Object;
+    jtbrk_N83909: BOOLEAN;
+    jtcont_N83909: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N83897();
+  PROCEDURE jtry_N83909();
   BEGIN
             l_itemStatusVector := OrderItemsEntity__super_getColumnWhere_3__hTTT(this.jself, OrderHistoryData__sget_STATUS(), OrderData__sget_ID(), l_orderId);
             IF jr_exc # NIL THEN RETURN END;
@@ -284,15 +284,15 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_isEverythingShipped_1__pT_rZ*(l_ord
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N83897;
+  END jtry_N83909;
 BEGIN
-        jtbrk_N83897 := FALSE; jtcont_N83897 := FALSE;
-        jtry_N83897(); jres_N83897 := jr_takeExc();
-        IF jres_N83897 # NIL THEN
-            jexc_N83897 := jr_excObj(jres_N83897);
+        jtbrk_N83909 := FALSE; jtcont_N83909 := FALSE; jres_N83909 := NIL;
+        jtry_N83909(); jres_N83909 := jr_takeExc();
+        IF jres_N83909 # NIL THEN
+            jexc_N83909 := jr_excObj(jres_N83909);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N83897) THEN
-                l_e := jexc_N83897;
+            IF jisa_Exception(jexc_N83909) THEN
+                l_e := jexc_N83909;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isEverythingShipped"), l_e);
                 IF jr_exc # NIL THEN RETURN FALSE END;
@@ -300,7 +300,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N83897);
+                jr_throw(jres_N83909);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;
@@ -321,13 +321,13 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_getBasketReview_1__pT_rO*(l_orderId
     l_item: Object;
     l_i: INTEGER;
     l_e: Object;
-    jres_N84460: Object;
-    jexc_N84460: Object;
-    jtbrk_N84460: BOOLEAN;
-    jtcont_N84460: BOOLEAN;
+    jres_N84472: Object;
+    jexc_N84472: Object;
+    jtbrk_N84472: BOOLEAN;
+    jtcont_N84472: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N84460();
+  PROCEDURE jtry_N84472();
   BEGIN
             l_basketReview := BasketReview__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -379,15 +379,15 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m_getBasketReview_1__pT_rO*(l_orderId
                 jretv := NIL; jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84460;
+  END jtry_N84472;
 BEGIN
-        jtbrk_N84460 := FALSE; jtcont_N84460 := FALSE;
-        jtry_N84460(); jres_N84460 := jr_takeExc();
-        IF jres_N84460 # NIL THEN
-            jexc_N84460 := jr_excObj(jres_N84460);
+        jtbrk_N84472 := FALSE; jtcont_N84472 := FALSE; jres_N84472 := NIL;
+        jtry_N84472(); jres_N84472 := jr_takeExc();
+        IF jres_N84472 # NIL THEN
+            jexc_N84472 := jr_excObj(jres_N84472);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N84460) THEN
-                l_e := jexc_N84460;
+            IF jisa_Exception(jexc_N84472) THEN
+                l_e := jexc_N84472;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getBasketReview"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -395,7 +395,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N84460);
+                jr_throw(jres_N84472);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

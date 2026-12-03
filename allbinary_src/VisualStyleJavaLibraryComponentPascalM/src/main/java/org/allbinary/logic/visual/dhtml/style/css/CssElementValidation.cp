@@ -81,7 +81,7 @@ PROCEDURE (VAR this: CssElementValidationDesc) m_isValid_0__p_rO*(): Object, EXT
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N71012;
 BEGIN
-        jtbrk_N71012 := FALSE; jtcont_N71012 := FALSE;
+        jtbrk_N71012 := FALSE; jtcont_N71012 := FALSE; jres_N71012 := NIL;
         jtry_N71012(); jres_N71012 := jr_takeExc();
         IF jres_N71012 # NIL THEN
             jexc_N71012 := jr_excObj(jres_N71012);
@@ -124,7 +124,7 @@ PROCEDURE (VAR this: CssElementValidationDesc) m_validationInfo_0__p_rT*(): Obje
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N71530;
 BEGIN
-        jtbrk_N71530 := FALSE; jtcont_N71530 := FALSE;
+        jtbrk_N71530 := FALSE; jtcont_N71530 := FALSE; jres_N71530 := NIL;
         jtry_N71530(); jres_N71530 := jr_takeExc();
         IF jres_N71530 # NIL THEN
             jexc_N71530 := jr_excObj(jres_N71530);

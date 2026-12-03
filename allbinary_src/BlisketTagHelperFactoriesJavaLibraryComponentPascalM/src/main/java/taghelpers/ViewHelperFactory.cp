@@ -52,7 +52,7 @@ PROCEDURE (VAR this: ViewHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: 
             jretv := ViewHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69498;
 BEGIN
-        jtbrk_N69498 := FALSE; jtcont_N69498 := FALSE;
+        jtbrk_N69498 := FALSE; jtcont_N69498 := FALSE; jres_N69498 := NIL;
         jtry_N69498(); jres_N69498 := jr_takeExc();
         IF jres_N69498 # NIL THEN
             jexc_N69498 := jr_excObj(jres_N69498);

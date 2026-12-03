@@ -66,7 +66,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbeHttpRequestInfo__new_1__pO;
-PROCEDURE AbeHttpRequestInfo__init_1__pO*(this: AbeHttpRequestInfo; l_httpServletRequest: Object);
+PROCEDURE AbeHttpRequestInfo__init_b_1__pO*(this: AbeHttpRequestInfo; l_httpServletRequest: Object);
   VAR
     l_stringUtil: Object;
     l_enumuration: Object;
@@ -106,17 +106,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_remotePort := Integer__s_toString_1__hU(jm_getRemotePort_0__h__cHttpServletRequest(l_httpServletRequest));
         IF jr_exc # NIL THEN RETURN END;
-END AbeHttpRequestInfo__init_1__pO;
-PROCEDURE AbeHttpRequestInfo__new_1__pO*(l_httpServletRequest: Object): Object;
+END AbeHttpRequestInfo__init_b_1__pO;
+PROCEDURE AbeHttpRequestInfo__new_b_1__pO*(l_httpServletRequest: Object): Object;
   VAR this: AbeHttpRequestInfo;
 BEGIN
     AbeHttpRequestInfo__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AbeHttpRequestInfo__init_1__pO(this, l_httpServletRequest);
+    AbeHttpRequestInfo__init_b_1__pO(this, l_httpServletRequest);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AbeHttpRequestInfo__new_1__pO;
+END AbeHttpRequestInfo__new_b_1__pO;
 PROCEDURE (VAR this: AbeHttpRequestInfoDesc) m_toHashMap_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_hashMap: Object;

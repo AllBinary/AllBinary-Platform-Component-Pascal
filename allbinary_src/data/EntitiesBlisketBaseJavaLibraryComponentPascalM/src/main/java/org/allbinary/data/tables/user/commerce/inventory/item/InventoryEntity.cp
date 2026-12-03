@@ -64,7 +64,7 @@ PROCEDURE (VAR this: InventoryEntityDesc) m_insert_1__pO_rV*(l_values: Object), 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76851;
 BEGIN
-        jtbrk_N76851 := FALSE; jtcont_N76851 := FALSE;
+        jtbrk_N76851 := FALSE; jtcont_N76851 := FALSE; jres_N76851 := NIL;
         jtry_N76851(); jres_N76851 := jr_takeExc();
         IF jres_N76851 # NIL THEN
             jexc_N76851 := jr_excObj(jres_N76851);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: InventoryEntityDesc) m_delete_1__pT_rV*(l_value: Object), E
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77208;
 BEGIN
-        jtbrk_N77208 := FALSE; jtcont_N77208 := FALSE;
+        jtbrk_N77208 := FALSE; jtcont_N77208 := FALSE; jres_N77208 := NIL;
         jtry_N77208(); jres_N77208 := jr_takeExc();
         IF jres_N77208 # NIL THEN
             jexc_N77208 := jr_excObj(jres_N77208);

@@ -102,7 +102,7 @@ PROCEDURE (VAR this: ContextUriResolverDesc) m_resolve_2__pTT_rO*(l_href: Object
             jretv := StreamSource__new_1__hO(jm_getInputStream_1__hO__cCryptFileReader(CryptFileReader__new_2__hTT(jgetf_UNCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()), jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h())), l_fileAbPath)); jret := TRUE; RETURN;
   END jtry_N69807;
 BEGIN
-        jtbrk_N69807 := FALSE; jtcont_N69807 := FALSE;
+        jtbrk_N69807 := FALSE; jtcont_N69807 := FALSE; jres_N69807 := NIL;
         jtry_N69807(); jres_N69807 := jr_takeExc();
         IF jres_N69807 # NIL THEN
             jexc_N69807 := jr_excObj(jres_N69807);
@@ -138,7 +138,7 @@ PROCEDURE (VAR this: ContextUriResolverDesc) m_toString_0__p_rT*(): Object, EXTE
             jretv := jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0__h(), jgetf_INSTALLPATH__cFREEBLISKET_PATH_GLOBALS(FREEBLISKET_PATH_GLOBALS__s_getInstance_0__h())), jgetf_IMPORT_URL__cURIResolverStrings(this.f_uriResolverStrings)); jret := TRUE; RETURN;
   END jtry_N71028;
 BEGIN
-        jtbrk_N71028 := FALSE; jtcont_N71028 := FALSE;
+        jtbrk_N71028 := FALSE; jtcont_N71028 := FALSE; jres_N71028 := NIL;
         jtry_N71028(); jres_N71028 := jr_takeExc();
         IF jres_N71028 # NIL THEN
             jexc_N71028 := jr_excObj(jres_N71028);

@@ -83,7 +83,7 @@ PROCEDURE (VAR this: UserNameOrderHistoryViewDesc) m_view_0__p_rT*(): Object, EX
             jretv := UserNameOrderHistoryView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N78533;
 BEGIN
-        jtbrk_N78533 := FALSE; jtcont_N78533 := FALSE;
+        jtbrk_N78533 := FALSE; jtcont_N78533 := FALSE; jres_N78533 := NIL;
         jtry_N78533(); jres_N78533 := jr_takeExc();
         IF jres_N78533 # NIL THEN
             jexc_N78533 := jr_excObj(jres_N78533);
@@ -167,7 +167,7 @@ PROCEDURE (VAR this: UserNameOrderHistoryViewDesc) m_toXmlNode_1__pO_rO*(l_docum
             jretv := l_node; jret := TRUE; RETURN;
   END jtry_N78780;
 BEGIN
-        jtbrk_N78780 := FALSE; jtcont_N78780 := FALSE;
+        jtbrk_N78780 := FALSE; jtcont_N78780 := FALSE; jres_N78780 := NIL;
         jtry_N78780(); jres_N78780 := jr_takeExc();
         IF jres_N78780 # NIL THEN
             jexc_N78780 := jr_excObj(jres_N78780);

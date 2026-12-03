@@ -46,7 +46,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_instance := jr_str("ColorDeltaFactory");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68164 := FALSE; jtcont_N68164 := FALSE;
+        jtbrk_N68164 := FALSE; jtcont_N68164 := FALSE; jres_N68164 := NIL;
         jtry_N68164(); jres_N68164 := jr_takeExc();
         IF jres_N68164 # NIL THEN
             jexc_N68164 := jr_excObj(jres_N68164);

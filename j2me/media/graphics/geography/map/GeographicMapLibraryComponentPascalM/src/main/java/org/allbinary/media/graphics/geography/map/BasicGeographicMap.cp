@@ -179,7 +179,7 @@ BEGIN
         l_i_row := jm_abs_1__hI__cMathUtil(this.f_mathUtil, jr_idiv(l_y, jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer)));
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_i_column) & (jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer) > l_i_row)) THEN
-            jtbrk_N71946 := FALSE; jtcont_N71946 := FALSE;
+            jtbrk_N71946 := FALSE; jtcont_N71946 := FALSE; jres_N71946 := NIL;
             jtry_N71946(); jres_N71946 := jr_takeExc();
             IF jres_N71946 # NIL THEN
                 jexc_N71946 := jr_excObj(jres_N71946);

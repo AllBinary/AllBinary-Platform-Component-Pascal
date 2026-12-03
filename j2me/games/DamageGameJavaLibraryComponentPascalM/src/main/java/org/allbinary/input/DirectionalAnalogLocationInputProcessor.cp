@@ -72,7 +72,7 @@ BEGIN
     DirectionalAnalogLocationInputProcessor__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_inputProcessorArray := l_inputProcessorArray;
-        jtbrk_N71689 := FALSE; jtcont_N71689 := FALSE;
+        jtbrk_N71689 := FALSE; jtcont_N71689 := FALSE; jres_N71689 := NIL;
         jtry_N71689(); jres_N71689 := jr_takeExc();
         IF jres_N71689 # NIL THEN
             jexc_N71689 := jr_excObj(jres_N71689);
@@ -154,7 +154,7 @@ PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m_process_2__p
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72311;
 BEGIN
-        jtbrk_N72311 := FALSE; jtcont_N72311 := FALSE;
+        jtbrk_N72311 := FALSE; jtcont_N72311 := FALSE; jres_N72311 := NIL;
         jtry_N72311(); jres_N72311 := jr_takeExc();
         IF jres_N72311 # NIL THEN
             jexc_N72311 := jr_excObj(jres_N72311);

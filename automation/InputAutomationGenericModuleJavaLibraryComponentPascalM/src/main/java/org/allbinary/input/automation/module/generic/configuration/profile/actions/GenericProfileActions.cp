@@ -79,7 +79,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GenericProfileActions__new_3__pOOT;
-PROCEDURE GenericProfileActions__init_3__pOOT*(this: GenericProfileActions; l_genericProfileActionsJPanel: Object; l_fileInputStream: Object; l_name: Object);
+PROCEDURE GenericProfileActions__init_b_3__pOOT*(this: GenericProfileActions; l_genericProfileActionsJPanel: Object; l_fileInputStream: Object; l_name: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -91,17 +91,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         GenericProfileActions__u_fileInit_1__hO(this, l_fileInputStream);
         IF jr_exc # NIL THEN RETURN END;
-END GenericProfileActions__init_3__pOOT;
-PROCEDURE GenericProfileActions__new_3__pOOT*(l_genericProfileActionsJPanel: Object; l_fileInputStream: Object; l_name: Object): Object;
+END GenericProfileActions__init_b_3__pOOT;
+PROCEDURE GenericProfileActions__new_b_3__pOOT*(l_genericProfileActionsJPanel: Object; l_fileInputStream: Object; l_name: Object): Object;
   VAR this: GenericProfileActions;
 BEGIN
     GenericProfileActions__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GenericProfileActions__init_3__pOOT(this, l_genericProfileActionsJPanel, l_fileInputStream, l_name);
+    GenericProfileActions__init_b_3__pOOT(this, l_genericProfileActionsJPanel, l_fileInputStream, l_name);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END GenericProfileActions__new_3__pOOT;
+END GenericProfileActions__new_b_3__pOOT;
 PROCEDURE (VAR this: GenericProfileActionsDesc) m_init_1__pO_rV*(l_genericProfileActionsJPanel: Object), EXTENSIBLE;
 BEGIN
         GenericProfileActions__u_setGenericProfileActionsJPanel_1__hO(this.jself, l_genericProfileActionsJPanel);

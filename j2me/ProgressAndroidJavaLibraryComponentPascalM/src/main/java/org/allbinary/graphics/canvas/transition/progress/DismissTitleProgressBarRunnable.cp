@@ -55,7 +55,7 @@ PROCEDURE (VAR this: DismissTitleProgressBarRunnableDesc) m_run_0__p_rV*(), EXTE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80769;
 BEGIN
-        jtbrk_N80769 := FALSE; jtcont_N80769 := FALSE;
+        jtbrk_N80769 := FALSE; jtcont_N80769 := FALSE; jres_N80769 := NIL;
         jtry_N80769(); jres_N80769 := jr_takeExc();
         IF jres_N80769 # NIL THEN
             jexc_N80769 := jr_excObj(jres_N80769);

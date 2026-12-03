@@ -67,7 +67,7 @@ PROCEDURE (VAR this: DynamicRaceTracksPathPrinterDesc) m_printAllPaths_3__pOOI_r
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70856;
 BEGIN
-        jtbrk_N70856 := FALSE; jtcont_N70856 := FALSE;
+        jtbrk_N70856 := FALSE; jtcont_N70856 := FALSE; jres_N70856 := NIL;
         jtry_N70856(); jres_N70856 := jr_takeExc();
         IF jres_N70856 # NIL THEN
             jexc_N70856 := jr_excObj(jres_N70856);

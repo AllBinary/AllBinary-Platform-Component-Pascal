@@ -62,7 +62,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FtpConfigurationView__new_1__pO;
-PROCEDURE FtpConfigurationView__init_1__pO*(this: FtpConfigurationView; l_ftpConfigurationInterface: Object);
+PROCEDURE FtpConfigurationView__init_b_1__pO*(this: FtpConfigurationView; l_ftpConfigurationInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -70,17 +70,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         FtpConfigurationView__u_setFtpConfigurationInterface_1__hO(this, l_ftpConfigurationInterface);
         IF jr_exc # NIL THEN RETURN END;
-END FtpConfigurationView__init_1__pO;
-PROCEDURE FtpConfigurationView__new_1__pO*(l_ftpConfigurationInterface: Object): Object;
+END FtpConfigurationView__init_b_1__pO;
+PROCEDURE FtpConfigurationView__new_b_1__pO*(l_ftpConfigurationInterface: Object): Object;
   VAR this: FtpConfigurationView;
 BEGIN
     FtpConfigurationView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    FtpConfigurationView__init_1__pO(this, l_ftpConfigurationInterface);
+    FtpConfigurationView__init_b_1__pO(this, l_ftpConfigurationInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END FtpConfigurationView__new_1__pO;
+END FtpConfigurationView__new_b_1__pO;
 PROCEDURE (VAR this: FtpConfigurationViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Object, EXTENSIBLE;
   VAR
     l_ftpConfigurationMapping: Object;

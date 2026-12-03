@@ -57,7 +57,7 @@ PROCEDURE (VAR this: PageViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := PageView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N69975;
 BEGIN
-        jtbrk_N69975 := FALSE; jtcont_N69975 := FALSE;
+        jtbrk_N69975 := FALSE; jtcont_N69975 := FALSE; jres_N69975 := NIL;
         jtry_N69975(); jres_N69975 := jr_takeExc();
         IF jres_N69975 # NIL THEN
             jexc_N69975 := jr_excObj(jres_N69975);

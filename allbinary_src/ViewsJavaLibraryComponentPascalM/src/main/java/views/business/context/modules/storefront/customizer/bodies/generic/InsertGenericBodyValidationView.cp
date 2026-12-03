@@ -76,7 +76,7 @@ PROCEDURE (VAR this: InsertGenericBodyValidationViewDesc) m_isValid_0__p_rO*(): 
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72681;
 BEGIN
-        jtbrk_N72681 := FALSE; jtcont_N72681 := FALSE;
+        jtbrk_N72681 := FALSE; jtcont_N72681 := FALSE; jres_N72681 := NIL;
         jtry_N72681(); jres_N72681 := jr_takeExc();
         IF jres_N72681 # NIL THEN
             jexc_N72681 := jr_excObj(jres_N72681);
@@ -117,7 +117,7 @@ PROCEDURE (VAR this: InsertGenericBodyValidationViewDesc) m_validationInfo_0__p_
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73176;
 BEGIN
-        jtbrk_N73176 := FALSE; jtcont_N73176 := FALSE;
+        jtbrk_N73176 := FALSE; jtcont_N73176 := FALSE; jres_N73176 := NIL;
         jtry_N73176(); jres_N73176 := jr_takeExc();
         IF jres_N73176 # NIL THEN
             jexc_N73176 := jr_excObj(jres_N73176);
@@ -163,7 +163,7 @@ PROCEDURE (VAR this: InsertGenericBodyValidationViewDesc) m_view_0__p_rT*(): Obj
             jretv := jm_generate_2__hUO__cStoreCustomizerComponentUtil(StoreCustomizerComponentUtil__s_getInstance_0__h(), this.f_abeClientInformation, InsertGenericBodyValidationView__u_getTransformInfoInterface_0__h(this.jself)); jret := TRUE; RETURN;
   END jtry_N73558;
 BEGIN
-        jtbrk_N73558 := FALSE; jtcont_N73558 := FALSE;
+        jtbrk_N73558 := FALSE; jtcont_N73558 := FALSE; jres_N73558 := NIL;
         jtry_N73558(); jres_N73558 := jr_takeExc();
         IF jres_N73558 # NIL THEN
             jexc_N73558 := jr_excObj(jres_N73558);

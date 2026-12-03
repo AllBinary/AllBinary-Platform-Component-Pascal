@@ -197,7 +197,7 @@ PROCEDURE (VAR this: VectorCenterGeneratorDesc) m_getInstance_1__pO_rV*(l_pointV
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72460;
 BEGIN
-        jtbrk_N72460 := FALSE; jtcont_N72460 := FALSE;
+        jtbrk_N72460 := FALSE; jtcont_N72460 := FALSE; jres_N72460 := NIL;
         jtry_N72460(); jres_N72460 := jr_takeExc();
         IF jres_N72460 # NIL THEN
             jexc_N72460 := jr_excObj(jres_N72460);

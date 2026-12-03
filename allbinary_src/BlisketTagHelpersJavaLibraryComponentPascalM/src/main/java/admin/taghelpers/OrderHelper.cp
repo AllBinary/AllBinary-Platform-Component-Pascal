@@ -148,7 +148,7 @@ PROCEDURE (VAR this: OrderHelperDesc) m_setPaymentGateway_0__p_rO*(): Object, EX
                     IF jr_exc # NIL THEN RETURN END;
   END jtry_N77779;
 BEGIN
-        jtbrk_N76565 := FALSE; jtcont_N76565 := FALSE;
+        jtbrk_N76565 := FALSE; jtcont_N76565 := FALSE; jres_N76565 := NIL;
         jtry_N76565(); jres_N76565 := jr_takeExc();
         IF jres_N76565 # NIL THEN
             jexc_N76565 := jr_excObj(jres_N76565);
@@ -160,7 +160,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
                 jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Failed to set PaymentGateway for Order: "));
                 IF jr_exc # NIL THEN RETURN NIL END;
-                jtbrk_N77779 := FALSE; jtcont_N77779 := FALSE;
+                jtbrk_N77779 := FALSE; jtcont_N77779 := FALSE; jres_N77779 := NIL;
                 jtry_N77779(); jres_N77779 := jr_takeExc();
                 IF jres_N77779 # NIL THEN
                     jexc_N77779 := jr_excObj(jres_N77779);
@@ -230,7 +230,7 @@ PROCEDURE (VAR this: OrderHelperDesc) m_process_0__p_rT*(): Object, EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
   END jtry_N78560;
 BEGIN
-        jtbrk_N78158 := FALSE; jtcont_N78158 := FALSE;
+        jtbrk_N78158 := FALSE; jtcont_N78158 := FALSE; jres_N78158 := NIL;
         jtry_N78158(); jres_N78158 := jr_takeExc();
         IF jres_N78158 # NIL THEN
             jexc_N78158 := jr_excObj(jres_N78158);
@@ -241,7 +241,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Failed to Process Order: "));
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N78560 := FALSE; jtcont_N78560 := FALSE;
+            jtbrk_N78560 := FALSE; jtcont_N78560 := FALSE; jres_N78560 := NIL;
             jtry_N78560(); jres_N78560 := jr_takeExc();
             IF jres_N78560 # NIL THEN
                 jexc_N78560 := jr_excObj(jres_N78560);

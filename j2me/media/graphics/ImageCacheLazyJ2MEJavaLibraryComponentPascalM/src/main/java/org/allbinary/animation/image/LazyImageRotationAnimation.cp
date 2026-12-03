@@ -85,7 +85,7 @@ PROCEDURE (VAR this: LazyImageRotationAnimationDesc) m_setRealAnimation_0__p_rV*
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77351;
 BEGIN
-        jtbrk_N77351 := FALSE; jtcont_N77351 := FALSE;
+        jtbrk_N77351 := FALSE; jtcont_N77351 := FALSE; jres_N77351 := NIL;
         jtry_N77351(); jres_N77351 := jr_takeExc();
         IF jres_N77351 # NIL THEN
             jexc_N77351 := jr_excObj(jres_N77351);
@@ -298,7 +298,7 @@ PROCEDURE (VAR this: LazyImageRotationAnimationDesc) m_paintXY_3__pOII_rV*(l_gra
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80350;
 BEGIN
-        jtbrk_N80350 := FALSE; jtcont_N80350 := FALSE;
+        jtbrk_N80350 := FALSE; jtcont_N80350 := FALSE; jres_N80350 := NIL;
         jtry_N80350(); jres_N80350 := jr_takeExc();
         IF jres_N80350 # NIL THEN
             jexc_N80350 := jr_excObj(jres_N80350);
@@ -327,7 +327,7 @@ PROCEDURE (VAR this: LazyImageRotationAnimationDesc) m_paintThreedXYZ_4__pOIII_r
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80620;
 BEGIN
-        jtbrk_N80620 := FALSE; jtcont_N80620 := FALSE;
+        jtbrk_N80620 := FALSE; jtcont_N80620 := FALSE; jres_N80620 := NIL;
         jtry_N80620(); jres_N80620 := jr_takeExc();
         IF jres_N80620 # NIL THEN
             jexc_N80620 := jr_excObj(jres_N80620);
@@ -419,7 +419,7 @@ PROCEDURE (VAR this: ActualRotationAnimationDesc) m_paintXY_3__pOII_rV*(l_graphi
                     IF jr_exc # NIL THEN RETURN END;
   END jtry_N76402;
 BEGIN
-                jtbrk_N76402 := FALSE; jtcont_N76402 := FALSE;
+                jtbrk_N76402 := FALSE; jtcont_N76402 := FALSE; jres_N76402 := NIL;
                 jtry_N76402(); jres_N76402 := jr_takeExc();
                 IF jres_N76402 # NIL THEN
                     jexc_N76402 := jr_excObj(jres_N76402);
@@ -453,7 +453,7 @@ PROCEDURE (VAR this: ActualRotationAnimationDesc) m_paintThreedXYZ_4__pOIII_rV*(
                     IF jr_exc # NIL THEN RETURN END;
   END jtry_N76755;
 BEGIN
-                jtbrk_N76755 := FALSE; jtcont_N76755 := FALSE;
+                jtbrk_N76755 := FALSE; jtcont_N76755 := FALSE; jres_N76755 := NIL;
                 jtry_N76755(); jres_N76755 := jr_takeExc();
                 IF jres_N76755 # NIL THEN
                     jexc_N76755 := jr_excObj(jres_N76755);

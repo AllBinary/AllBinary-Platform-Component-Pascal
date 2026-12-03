@@ -61,7 +61,7 @@ PROCEDURE (VAR this: LazyProgressCanvasDesc) m_end_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80256;
 BEGIN
-        jtbrk_N80256 := FALSE; jtcont_N80256 := FALSE;
+        jtbrk_N80256 := FALSE; jtcont_N80256 := FALSE; jres_N80256 := NIL;
         jtry_N80256(); jres_N80256 := jr_takeExc();
         IF jres_N80256 # NIL THEN
             jexc_N80256 := jr_excObj(jres_N80256);

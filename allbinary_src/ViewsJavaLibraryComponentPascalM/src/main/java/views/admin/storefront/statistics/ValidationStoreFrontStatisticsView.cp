@@ -55,7 +55,7 @@ PROCEDURE (VAR this: ValidationStoreFrontStatisticsViewDesc) m_isValid_0__p_rO*(
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N72435;
 BEGIN
-        jtbrk_N72435 := FALSE; jtcont_N72435 := FALSE;
+        jtbrk_N72435 := FALSE; jtcont_N72435 := FALSE; jres_N72435 := NIL;
         jtry_N72435(); jres_N72435 := jr_takeExc();
         IF jres_N72435 # NIL THEN
             jexc_N72435 := jr_excObj(jres_N72435);
@@ -96,7 +96,7 @@ PROCEDURE (VAR this: ValidationStoreFrontStatisticsViewDesc) m_validationInfo_0_
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N72704;
 BEGIN
-        jtbrk_N72704 := FALSE; jtcont_N72704 := FALSE;
+        jtbrk_N72704 := FALSE; jtcont_N72704 := FALSE; jres_N72704 := NIL;
         jtry_N72704(); jres_N72704 := jr_takeExc();
         IF jres_N72704 # NIL THEN
             jexc_N72704 := jr_excObj(jres_N72704);

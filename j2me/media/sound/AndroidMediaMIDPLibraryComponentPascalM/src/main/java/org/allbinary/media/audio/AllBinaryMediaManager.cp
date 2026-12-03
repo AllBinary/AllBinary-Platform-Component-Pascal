@@ -174,7 +174,7 @@ BEGIN
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
         IF jm_isFeature_1__hO__cFeatures(Features__s_getInstance_0__h(), jgetf_SOUND__cGameFeatureFactory(GameFeatureFactory__s_getInstance_0__h())) THEN
-            jtbrk_N78310 := FALSE; jtcont_N78310 := FALSE;
+            jtbrk_N78310 := FALSE; jtcont_N78310 := FALSE; jres_N78310 := NIL;
             jtry_N78310(); jres_N78310 := jr_takeExc();
             IF jres_N78310 # NIL THEN
                 jexc_N78310 := jr_excObj(jres_N78310);

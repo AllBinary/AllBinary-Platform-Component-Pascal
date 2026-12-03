@@ -48,7 +48,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         TransformStoreDocument__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70518 := FALSE; jtcont_N70518 := FALSE;
+        jtbrk_N70518 := FALSE; jtcont_N70518 := FALSE; jres_N70518 := NIL;
         jtry_N70518(); jres_N70518 := jr_takeExc();
         IF jres_N70518 # NIL THEN
             jexc_N70518 := jr_excObj(jres_N70518);
@@ -98,7 +98,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         TransformStoreDocument__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71143 := FALSE; jtcont_N71143 := FALSE;
+        jtbrk_N71143 := FALSE; jtcont_N71143 := FALSE; jres_N71143 := NIL;
         jtry_N71143(); jres_N71143 := jr_takeExc();
         IF jres_N71143 # NIL THEN
             jexc_N71143 := jr_excObj(jres_N71143);

@@ -7,9 +7,13 @@
 # this project are joined into one module jprogram.cp by ComponentPascalProgramGenerator (Oberon2ProgramGenerator and
 # OberonProgramGenerator underneath: it resolves the calls by the kinds of their arguments, binds every method to the
 # root record Object and writes the accessors and type tests). Ofront+ (-C88: Component Pascal, 64 bit) checks it and
-# translates it to C, which gcc compiles to an object file (no executable is linked). Ofront+ prints "err <n>" lines
+# translates it to C (a main module), which gcc compiles and links with the Ofront+ library. Ofront+ prints "err <n>" lines
 # and exits 1 on an error. A class, method or field the program does not have fails the module (Oberon missing class /
 # unresolved / ambiguous).
+# The program (generator -clinits -prune: only the files the project classes reach) runs the static initializer of
+# every class of this project: an exception one leaves is printed ("Component Pascal static initializer X left
+# exception ...") and dropped, and "Component Pascal static initializers run: N (K left an exception)" must be printed;
+# a crash, a hang (120 s), a runtime part that is not converted (HALT) or a missing count line fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # OFRONT_HOME (default C:/ofrontplus/Target/Win64): the symbol files and C headers; GCC: the C compiler (default the
@@ -108,7 +112,9 @@ short_tree="$(mktemp -d /tmp/cpXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xss64m "$generator" . jprogram.cp)" || { echo "$generated"; exit 1; }
+# The classes of this project: the program runs the static initializer of each (jclinitAll)
+grep -h -o -E '^\(\*j(class|interface) [A-Za-z0-9_]+' -r --include='*.cp' "$source_dir" | sed 's/^.* //' | sort -u > clinits.txt
+generated="$(java -Xss64m "$generator" . jprogram.cp -clinits=clinits.txt -prune)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^\(\*j(class|interface) [A-Za-z0-9_]+" -r --include='*.cp' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -120,7 +126,7 @@ ofront_home_w="$(cygpath -w "$ofront_home")"
 gcc_exe="$(cygpath -u "${GCC:-C:/AIOGnuCOBOL/mingw64/bin/gcc.exe}")"
 mkdir -p c
 cp jprogram.cp c/
-(cd c && OBERON=".;$ofront_home_w\Lib\Sym;$ofront_home_w\Sym" "$compiler" "${compiler_flags[@]}" jprogram.cp < /dev/null > ../ofront.log 2>&1)
+(cd c && OBERON=".;$ofront_home_w\Lib\Sym;$ofront_home_w\Sym" "$compiler" "${compiler_flags[@]}" -m jprogram.cp < /dev/null > ../ofront.log 2>&1)
 ofront_exit=$?
 cp ofront.log "$object_dir/"
 compile_errors="$(grep -c -E '^ +[0-9]+:[0-9]+ +err ' ofront.log)"
@@ -133,9 +139,32 @@ if [ "$ofront_exit" != "0" ] || [ "$compile_errors" != "0" ] || [ ! -f c/jprogra
     errors=$((errors + compile_errors + 1))
 else
     echo "Component Pascal Ofront+: jprogram.cp translated, $(wc -l < jprogram.cp) lines"
-    # The C of the program compiled to an object file (no executable)
+    # The C of the program (a main module, -m) compiled and linked with the Ofront+ library, then run: it runs the static
+    # initializer of every class of this project; each exception one leaves is reported and dropped (like Java, where
+    # the class stays unusable) and the count line must be printed (a crash, a hang past the timeout or a runtime part
+    # that is not converted fails)
     if (cd c && "$gcc_exe" -w -fwrapv -c -I "$(cygpath -w "$ofront_home/../../Mod/Lib")" -I "$(cygpath -w "$ofront_home/Lib/Obj")" jprogram.c -o jprogram.o) > gcc.log 2>&1 && cp c/jprogram.o "$object_dir/"; then
         echo "Component Pascal C compiled: jprogram.o"
+        # The Ofront+ entry: crt1.c's WinMain calls the module's _main (as Examples/Bin/build.bat links a program)
+        if (cd c && "$gcc_exe" -w -nostartfiles "$(cygpath -w "$ofront_home/../../Mod/Lib/crt1.c")" -Wl,-eWinMain jprogram.o "$(cygpath -w "$ofront_home/Lib/Ofront.a")" -o allbinary_componentpascal_clinits.exe) > link.log 2>&1; then
+            (cd c && timeout 120 stdbuf -oL ./allbinary_componentpascal_clinits.exe < /dev/null) > run.log 2>&1
+            run_status=$?
+            tr -d '\r' < run.log > run_lf.log
+            cp run_lf.log "$object_dir/clinits_run.log"
+            grep -E '^Component Pascal static initializer(s run:)? ' run_lf.log
+            if ! grep -q -E '^Component Pascal static initializers run: [0-9]+ \([0-9]+ left an exception\)' run_lf.log; then
+                tail -20 run_lf.log
+                echo "Component Pascal static initializers: no count line (run exit $run_status)"
+                errors=$((errors + 1))
+            elif grep -q -E 'runtime: not converted|^HALT\(' run_lf.log; then
+                grep -E 'runtime: not converted|^HALT\(' run_lf.log | sort | uniq -c | head -20
+                echo "Component Pascal static initializers: a runtime part that is not converted ran"
+                errors=$((errors + 1))
+            fi
+        else
+            head -40 link.log
+            errors=$((errors + 1))
+        fi
     else
         head -40 gcc.log
         errors=$((errors + 1))

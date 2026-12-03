@@ -143,7 +143,7 @@ BEGIN
         IF (l_image = NullImage__sget_NULL_IMAGE()) THEN
             l_inputStream := jm_getResourceAsStream_1__hT__cResourceUtil(l_resourceUtil, jcast_String(l_key));
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N77285 := FALSE; jtcont_N77285 := FALSE;
+            jtbrk_N77285 := FALSE; jtcont_N77285 := FALSE; jres_N77285 := NIL;
             jtry_N77285(); jres_N77285 := jr_takeExc();
             IF jres_N77285 # NIL THEN
                 jexc_N77285 := jr_excObj(jres_N77285);

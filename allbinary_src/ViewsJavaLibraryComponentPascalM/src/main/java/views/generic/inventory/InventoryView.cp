@@ -92,7 +92,7 @@ PROCEDURE (VAR this: InventoryViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object
             jretv := l_inventoryNode; jret := TRUE; RETURN;
   END jtry_N77406;
 BEGIN
-        jtbrk_N77406 := FALSE; jtcont_N77406 := FALSE;
+        jtbrk_N77406 := FALSE; jtcont_N77406 := FALSE; jres_N77406 := NIL;
         jtry_N77406(); jres_N77406 := jr_takeExc();
         IF jres_N77406 # NIL THEN
             jexc_N77406 := jr_excObj(jres_N77406);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: InventoryViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := InventoryView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N78487;
 BEGIN
-        jtbrk_N78487 := FALSE; jtcont_N78487 := FALSE;
+        jtbrk_N78487 := FALSE; jtcont_N78487 := FALSE; jres_N78487 := NIL;
         jtry_N78487(); jres_N78487 := jr_takeExc();
         IF jres_N78487 # NIL THEN
             jexc_N78487 := jr_excObj(jres_N78487);

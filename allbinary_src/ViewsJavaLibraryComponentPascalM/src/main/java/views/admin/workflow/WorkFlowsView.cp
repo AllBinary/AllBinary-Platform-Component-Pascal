@@ -62,7 +62,7 @@ PROCEDURE (VAR this: WorkFlowsViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := WorkFlowsView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N73244;
 BEGIN
-        jtbrk_N73244 := FALSE; jtcont_N73244 := FALSE;
+        jtbrk_N73244 := FALSE; jtcont_N73244 := FALSE; jres_N73244 := NIL;
         jtry_N73244(); jres_N73244 := jr_takeExc();
         IF jres_N73244 # NIL THEN
             jexc_N73244 := jr_excObj(jres_N73244);
@@ -115,7 +115,7 @@ PROCEDURE (VAR this: WorkFlowsViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object
             jretv := l_node; jret := TRUE; RETURN;
   END jtry_N73491;
 BEGIN
-        jtbrk_N73491 := FALSE; jtcont_N73491 := FALSE;
+        jtbrk_N73491 := FALSE; jtcont_N73491 := FALSE; jres_N73491 := NIL;
         jtry_N73491(); jres_N73491 := jr_takeExc();
         IF jres_N73491 # NIL THEN
             jexc_N73491 := jr_excObj(jres_N73491);

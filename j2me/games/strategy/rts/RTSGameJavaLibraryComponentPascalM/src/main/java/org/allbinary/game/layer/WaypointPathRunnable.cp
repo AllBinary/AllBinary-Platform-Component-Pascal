@@ -69,7 +69,7 @@ PROCEDURE (VAR this: WaypointPathRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72084;
 BEGIN
-        jtbrk_N72084 := FALSE; jtcont_N72084 := FALSE;
+        jtbrk_N72084 := FALSE; jtcont_N72084 := FALSE; jres_N72084 := NIL;
         jtry_N72084(); jres_N72084 := jr_takeExc();
         IF jres_N72084 # NIL THEN
             jexc_N72084 := jr_excObj(jres_N72084);

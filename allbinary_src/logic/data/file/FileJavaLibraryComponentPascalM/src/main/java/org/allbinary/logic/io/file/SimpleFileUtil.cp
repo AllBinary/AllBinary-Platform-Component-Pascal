@@ -124,7 +124,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_byteArray := jgetf_NULL_BYTE_ARRAY__cNullUtil(this.f_nullUtil);
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70838 := FALSE; jtcont_N70838 := FALSE;
+        jtbrk_N70838 := FALSE; jtcont_N70838 := FALSE; jres_N70838 := NIL;
         jtry_N70838(); jres_N70838 := jr_takeExc();
         IF jres_N70838 # NIL THEN
             jexc_N70838 := jr_excObj(jres_N70838);

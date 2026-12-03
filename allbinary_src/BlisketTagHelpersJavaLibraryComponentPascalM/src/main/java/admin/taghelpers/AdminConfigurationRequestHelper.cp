@@ -79,7 +79,7 @@ PROCEDURE (VAR this: AdminConfigurationRequestHelperDesc) m_insert_0__p_rT*(): O
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N69309;
 BEGIN
-        jtbrk_N69309 := FALSE; jtcont_N69309 := FALSE;
+        jtbrk_N69309 := FALSE; jtcont_N69309 := FALSE; jres_N69309 := NIL;
         jtry_N69309(); jres_N69309 := jr_takeExc();
         IF jres_N69309 # NIL THEN
             jexc_N69309 := jr_excObj(jres_N69309);
@@ -126,7 +126,7 @@ PROCEDURE (VAR this: AdminConfigurationRequestHelperDesc) m_delete_0__p_rT*(): O
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N69891;
 BEGIN
-        jtbrk_N69891 := FALSE; jtcont_N69891 := FALSE;
+        jtbrk_N69891 := FALSE; jtcont_N69891 := FALSE; jres_N69891 := NIL;
         jtry_N69891(); jres_N69891 := jr_takeExc();
         IF jres_N69891 # NIL THEN
             jexc_N69891 := jr_excObj(jres_N69891);
@@ -176,7 +176,7 @@ PROCEDURE (VAR this: AdminConfigurationRequestHelperDesc) m_update_0__p_rT*(): O
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N70274;
 BEGIN
-        jtbrk_N70274 := FALSE; jtcont_N70274 := FALSE;
+        jtbrk_N70274 := FALSE; jtcont_N70274 := FALSE; jres_N70274 := NIL;
         jtry_N70274(); jres_N70274 := jr_takeExc();
         IF jres_N70274 # NIL THEN
             jexc_N70274 := jr_excObj(jres_N70274);

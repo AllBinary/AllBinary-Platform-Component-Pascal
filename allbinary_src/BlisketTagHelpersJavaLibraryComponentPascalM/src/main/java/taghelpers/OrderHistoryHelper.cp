@@ -123,7 +123,7 @@ PROCEDURE (VAR this: OrderHistoryHelperDesc) m_setOrderStatus_0__p_rT*(): Object
             jretv := jr_str("Error Setting Order Status"); jret := TRUE; RETURN;
   END jtry_N75180;
 BEGIN
-        jtbrk_N75180 := FALSE; jtcont_N75180 := FALSE;
+        jtbrk_N75180 := FALSE; jtcont_N75180 := FALSE; jres_N75180 := NIL;
         jtry_N75180(); jres_N75180 := jr_takeExc();
         IF jres_N75180 # NIL THEN
             jexc_N75180 := jr_excObj(jres_N75180);

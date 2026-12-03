@@ -61,7 +61,7 @@ PROCEDURE (VAR this: XmlValidationTransformTagDesc) m_isValid_0__p_rZ*(): BOOLEA
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N70026;
 BEGIN
-        jtbrk_N70026 := FALSE; jtcont_N70026 := FALSE;
+        jtbrk_N70026 := FALSE; jtcont_N70026 := FALSE; jres_N70026 := NIL;
         jtry_N70026(); jres_N70026 := jr_takeExc();
         IF jres_N70026 # NIL THEN
             jexc_N70026 := jr_excObj(jres_N70026);
@@ -109,7 +109,7 @@ PROCEDURE (VAR this: XmlValidationTransformTagDesc) m_doStartTag_0__p_rI*(): INT
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70457;
 BEGIN
-        jtbrk_N70457 := FALSE; jtcont_N70457 := FALSE;
+        jtbrk_N70457 := FALSE; jtcont_N70457 := FALSE; jres_N70457 := NIL;
         jtry_N70457(); jres_N70457 := jr_takeExc();
         IF jres_N70457 # NIL THEN
             jexc_N70457 := jr_excObj(jres_N70457);

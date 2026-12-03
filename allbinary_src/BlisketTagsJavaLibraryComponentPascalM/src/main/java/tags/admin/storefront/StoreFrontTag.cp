@@ -94,7 +94,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67766;
 BEGIN
-        jtbrk_N67766 := FALSE; jtcont_N67766 := FALSE;
+        jtbrk_N67766 := FALSE; jtcont_N67766 := FALSE; jres_N67766 := NIL;
         jtry_N67766(); jres_N67766 := jr_takeExc();
         IF jres_N67766 # NIL THEN
             jexc_N67766 := jr_excObj(jres_N67766);

@@ -83,7 +83,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m_start_0__p_rV*(), EXTENSIBLE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N83536;
 BEGIN
-        jtbrk_N83536 := FALSE; jtcont_N83536 := FALSE;
+        jtbrk_N83536 := FALSE; jtcont_N83536 := FALSE; jres_N83536 := NIL;
         jtry_N83536(); jres_N83536 := jr_takeExc();
         IF jres_N83536 # NIL THEN
             jexc_N83536 := jr_excObj(jres_N83536);
@@ -116,7 +116,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m_end_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N83812;
 BEGIN
-        jtbrk_N83812 := FALSE; jtcont_N83812 := FALSE;
+        jtbrk_N83812 := FALSE; jtcont_N83812 := FALSE; jres_N83812 := NIL;
         jtry_N83812(); jres_N83812 := jr_takeExc();
         IF jres_N83812 # NIL THEN
             jexc_N83812 := jr_excObj(jres_N83812);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m_addPortion_3__pITI_rV*(l_val
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84088;
 BEGIN
-        jtbrk_N84088 := FALSE; jtcont_N84088 := FALSE;
+        jtbrk_N84088 := FALSE; jtcont_N84088 := FALSE; jres_N84088 := NIL;
         jtry_N84088(); jres_N84088 := jr_takeExc();
         IF jres_N84088 # NIL THEN
             jexc_N84088 := jr_excObj(jres_N84088);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m_addNormalPortion_2__pIT_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84390;
 BEGIN
-        jtbrk_N84390 := FALSE; jtcont_N84390 := FALSE;
+        jtbrk_N84390 := FALSE; jtcont_N84390 := FALSE; jres_N84390 := NIL;
         jtry_N84390(); jres_N84390 := jr_takeExc();
         IF jres_N84390 # NIL THEN
             jexc_N84390 := jr_excObj(jres_N84390);
@@ -211,7 +211,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m_setValue_1__pI_rV*(l_value: 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84671;
 BEGIN
-        jtbrk_N84671 := FALSE; jtcont_N84671 := FALSE;
+        jtbrk_N84671 := FALSE; jtcont_N84671 := FALSE; jres_N84671 := NIL;
         jtry_N84671(); jres_N84671 := jr_takeExc();
         IF jres_N84671 # NIL THEN
             jexc_N84671 := jr_excObj(jres_N84671);
@@ -295,7 +295,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N81319 := FALSE; jtcont_N81319 := FALSE;
+            jtbrk_N81319 := FALSE; jtcont_N81319 := FALSE; jres_N81319 := NIL;
             jtry_N81319(); jres_N81319 := jr_takeExc();
             IF jres_N81319 # NIL THEN
                 jexc_N81319 := jr_excObj(jres_N81319);
@@ -373,7 +373,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N81789 := FALSE; jtcont_N81789 := FALSE;
+            jtbrk_N81789 := FALSE; jtcont_N81789 := FALSE; jres_N81789 := NIL;
             jtry_N81789(); jres_N81789 := jr_takeExc();
             IF jres_N81789 # NIL THEN
                 jexc_N81789 := jr_excObj(jres_N81789);
@@ -451,7 +451,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N82311 := FALSE; jtcont_N82311 := FALSE;
+            jtbrk_N82311 := FALSE; jtcont_N82311 := FALSE; jres_N82311 := NIL;
             jtry_N82311(); jres_N82311 := jr_takeExc();
             IF jres_N82311 # NIL THEN
                 jexc_N82311 := jr_excObj(jres_N82311);
@@ -526,7 +526,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N82785 := FALSE; jtcont_N82785 := FALSE;
+            jtbrk_N82785 := FALSE; jtcont_N82785 := FALSE; jres_N82785 := NIL;
             jtry_N82785(); jres_N82785 := jr_takeExc();
             IF jres_N82785 # NIL THEN
                 jexc_N82785 := jr_excObj(jres_N82785);

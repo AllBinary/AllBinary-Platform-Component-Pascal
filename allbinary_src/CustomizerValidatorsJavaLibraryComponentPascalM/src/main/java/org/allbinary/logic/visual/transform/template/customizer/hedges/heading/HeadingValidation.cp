@@ -75,7 +75,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HeadingValidation__new_1__pO;
-PROCEDURE HeadingValidation__init_1__pO*(this: HeadingValidation; l_hashMap: Object);
+PROCEDURE HeadingValidation__init_b_1__pO*(this: HeadingValidation; l_hashMap: Object);
 BEGIN
     Validation__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -83,17 +83,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         HeadingValidation__u_getFormData_1__hO(this, l_hashMap);
         IF jr_exc # NIL THEN RETURN END;
-END HeadingValidation__init_1__pO;
-PROCEDURE HeadingValidation__new_1__pO*(l_hashMap: Object): Object;
+END HeadingValidation__init_b_1__pO;
+PROCEDURE HeadingValidation__new_b_1__pO*(l_hashMap: Object): Object;
   VAR this: HeadingValidation;
 BEGIN
     HeadingValidation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HeadingValidation__init_1__pO(this, l_hashMap);
+    HeadingValidation__init_b_1__pO(this, l_hashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END HeadingValidation__new_1__pO;
+END HeadingValidation__new_b_1__pO;
 PROCEDURE (VAR this: HeadingValidationDesc) m_getFormData_1__pO_rV*(l_hashMap: Object), EXTENSIBLE;
 BEGIN
         this.f_title := TitleValidation__new_1__hO(l_hashMap);
@@ -146,7 +146,7 @@ PROCEDURE (VAR this: HeadingValidationDesc) m_isValid_0__p_rO*(): Object, EXTENS
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N72524;
 BEGIN
-        jtbrk_N72524 := FALSE; jtcont_N72524 := FALSE;
+        jtbrk_N72524 := FALSE; jtcont_N72524 := FALSE; jres_N72524 := NIL;
         jtry_N72524(); jres_N72524 := jr_takeExc();
         IF jres_N72524 # NIL THEN
             jexc_N72524 := jr_excObj(jres_N72524);
@@ -208,7 +208,7 @@ PROCEDURE (VAR this: HeadingValidationDesc) m_validationInfo_0__p_rT*(): Object,
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73408;
 BEGIN
-        jtbrk_N73408 := FALSE; jtcont_N73408 := FALSE;
+        jtbrk_N73408 := FALSE; jtcont_N73408 := FALSE; jres_N73408 := NIL;
         jtry_N73408(); jres_N73408 := jr_takeExc();
         IF jres_N73408 # NIL THEN
             jexc_N73408 := jr_excObj(jres_N73408);

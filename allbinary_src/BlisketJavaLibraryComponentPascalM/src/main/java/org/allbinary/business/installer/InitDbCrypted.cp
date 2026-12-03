@@ -64,13 +64,13 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m_addUsers_0__p_rO*(): Object, EXTENSIBL
     l_LOGDBUSER: Object;
     l_LOGDBPASSWORD: Object;
     l_e: Object;
-    jres_N78077: Object;
-    jexc_N78077: Object;
-    jtbrk_N78077: BOOLEAN;
-    jtcont_N78077: BOOLEAN;
+    jres_N78208: Object;
+    jexc_N78208: Object;
+    jtbrk_N78208: BOOLEAN;
+    jtcont_N78208: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N78077();
+  PROCEDURE jtry_N78208();
   BEGIN
             jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, this.f_METHOD_ADD_USERS);
             IF jr_exc # NIL THEN RETURN END;
@@ -147,20 +147,20 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m_addUsers_0__p_rO*(): Object, EXTENSIBL
             jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jgetf_END__cCommonStrings(this.f_commonStrings), this.jself, this.f_METHOD_ADD_USERS);
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N78077;
+  END jtry_N78208;
 BEGIN
-        jtbrk_N78077 := FALSE; jtcont_N78077 := FALSE;
-        jtry_N78077(); jres_N78077 := jr_takeExc();
-        IF jres_N78077 # NIL THEN
-            jexc_N78077 := jr_excObj(jres_N78077);
+        jtbrk_N78208 := FALSE; jtcont_N78208 := FALSE; jres_N78208 := NIL;
+        jtry_N78208(); jres_N78208 := jr_takeExc();
+        IF jres_N78208 # NIL THEN
+            jexc_N78208 := jr_excObj(jres_N78208);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N78077) THEN
-                l_e := jexc_N78077;
+            IF jisa_Exception(jexc_N78208) THEN
+                l_e := jexc_N78208;
             jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, this.f_METHOD_ADD_USERS, l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN TRUE;
             ELSE
-                jr_throw(jres_N78077);
+                jr_throw(jres_N78208);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -178,13 +178,13 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m_addDatabases_0__p_rO*(): Object, EXTEN
     l_file: Object;
     l_idOutData: Object;
     l_e: Object;
-    jres_N79918: Object;
-    jexc_N79918: Object;
-    jtbrk_N79918: BOOLEAN;
-    jtcont_N79918: BOOLEAN;
+    jres_N80049: Object;
+    jexc_N80049: Object;
+    jtbrk_N80049: BOOLEAN;
+    jtcont_N80049: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N79918();
+  PROCEDURE jtry_N80049();
   BEGIN
             jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, this.f_METHOD_ADD_DATABASES);
             IF jr_exc # NIL THEN RETURN END;
@@ -247,20 +247,20 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m_addDatabases_0__p_rO*(): Object, EXTEN
             jm_writeBytes_1__hT__cAbDataOutputStream(l_idOutData, jm_toString_0__h__cStringMaker(this.f_sqlCommandLog));
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N79918;
+  END jtry_N80049;
 BEGIN
-        jtbrk_N79918 := FALSE; jtcont_N79918 := FALSE;
-        jtry_N79918(); jres_N79918 := jr_takeExc();
-        IF jres_N79918 # NIL THEN
-            jexc_N79918 := jr_excObj(jres_N79918);
+        jtbrk_N80049 := FALSE; jtcont_N80049 := FALSE; jres_N80049 := NIL;
+        jtry_N80049(); jres_N80049 := jr_takeExc();
+        IF jres_N80049 # NIL THEN
+            jexc_N80049 := jr_excObj(jres_N80049);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N79918) THEN
-                l_e := jexc_N79918;
+            IF jisa_Exception(jexc_N80049) THEN
+                l_e := jexc_N80049;
             jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, this.f_METHOD_ADD_DATABASES, l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN TRUE;
             ELSE
-                jr_throw(jres_N79918);
+                jr_throw(jres_N80049);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -272,13 +272,13 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m_addTables_0__p_rO*(): Object, EXTENSIB
   VAR
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N81349: Object;
-    jexc_N81349: Object;
-    jtbrk_N81349: BOOLEAN;
-    jtcont_N81349: BOOLEAN;
+    jres_N81480: Object;
+    jexc_N81480: Object;
+    jtbrk_N81480: BOOLEAN;
+    jtcont_N81480: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N81349();
+  PROCEDURE jtry_N81480();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -319,20 +319,20 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m_addTables_0__p_rO*(): Object, EXTENSIB
             jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jr_concat(jr_strO(InitDbCrypted__uget_ADD_TABLES_RESULTS_LABEL(this.jself)), jm_toString_0__h__cStringMaker(l_stringBuffer)), this.jself, this.f_METHOD_ADD_TABLES);
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N81349;
+  END jtry_N81480;
 BEGIN
-        jtbrk_N81349 := FALSE; jtcont_N81349 := FALSE;
-        jtry_N81349(); jres_N81349 := jr_takeExc();
-        IF jres_N81349 # NIL THEN
-            jexc_N81349 := jr_excObj(jres_N81349);
+        jtbrk_N81480 := FALSE; jtcont_N81480 := FALSE; jres_N81480 := NIL;
+        jtry_N81480(); jres_N81480 := jr_takeExc();
+        IF jres_N81480 # NIL THEN
+            jexc_N81480 := jr_excObj(jres_N81480);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N81349) THEN
-                l_e := jexc_N81349;
+            IF jisa_Exception(jexc_N81480) THEN
+                l_e := jexc_N81480;
             jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, this.f_METHOD_ADD_TABLES, l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N81349);
+                jr_throw(jres_N81480);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

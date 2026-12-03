@@ -61,7 +61,7 @@ PROCEDURE (VAR this: StoreFrontsEntityDesc) m_insert_1__pO_rV*(l_values: Object)
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76200;
 BEGIN
-        jtbrk_N76200 := FALSE; jtcont_N76200 := FALSE;
+        jtbrk_N76200 := FALSE; jtcont_N76200 := FALSE; jres_N76200 := NIL;
         jtry_N76200(); jres_N76200 := jr_takeExc();
         IF jres_N76200 # NIL THEN
             jexc_N76200 := jr_excObj(jres_N76200);
@@ -98,7 +98,7 @@ PROCEDURE (VAR this: StoreFrontsEntityDesc) m_delete_1__pT_rV*(l_value: Object),
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76557;
 BEGIN
-        jtbrk_N76557 := FALSE; jtcont_N76557 := FALSE;
+        jtbrk_N76557 := FALSE; jtcont_N76557 := FALSE; jres_N76557 := NIL;
         jtry_N76557(); jres_N76557 := jr_takeExc();
         IF jres_N76557 # NIL THEN
             jexc_N76557 := jr_excObj(jres_N76557);

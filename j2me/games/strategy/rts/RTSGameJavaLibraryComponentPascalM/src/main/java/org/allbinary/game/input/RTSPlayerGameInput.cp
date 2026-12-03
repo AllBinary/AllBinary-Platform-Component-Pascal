@@ -105,7 +105,7 @@ PROCEDURE (VAR this: RTSPlayerGameInputDesc) m_onDisplayChangeEvent_1__pO_rV*(l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N97848;
 BEGIN
-        jtbrk_N97848 := FALSE; jtcont_N97848 := FALSE;
+        jtbrk_N97848 := FALSE; jtcont_N97848 := FALSE; jres_N97848 := NIL;
         jtry_N97848(); jres_N97848 := jr_takeExc();
         IF jres_N97848 # NIL THEN
             jexc_N97848 := jr_excObj(jres_N97848);
@@ -206,7 +206,7 @@ PROCEDURE (VAR this: RTSPlayerGameInputDesc) m_processInput_1__pO_rV*(l_layerMan
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N99077;
 BEGIN
-        jtbrk_N99077 := FALSE; jtcont_N99077 := FALSE;
+        jtbrk_N99077 := FALSE; jtcont_N99077 := FALSE; jres_N99077 := NIL;
         jtry_N99077(); jres_N99077 := jr_takeExc();
         IF jres_N99077 # NIL THEN
             jexc_N99077 := jr_excObj(jres_N99077);

@@ -72,7 +72,7 @@ PROCEDURE (VAR this: WorkFlowWrapperDesc) m_getName_0__p_rT*(): Object, EXTENSIB
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N69749;
 BEGIN
-        jtbrk_N69749 := FALSE; jtcont_N69749 := FALSE;
+        jtbrk_N69749 := FALSE; jtcont_N69749 := FALSE; jres_N69749 := NIL;
         jtry_N69749(); jres_N69749 := jr_takeExc();
         IF jres_N69749 # NIL THEN
             jexc_N69749 := jr_excObj(jres_N69749);
@@ -121,7 +121,7 @@ PROCEDURE (VAR this: WorkFlowWrapperDesc) m_getStoreName_0__p_rT*(): Object, EXT
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70195;
 BEGIN
-        jtbrk_N70195 := FALSE; jtcont_N70195 := FALSE;
+        jtbrk_N70195 := FALSE; jtcont_N70195 := FALSE; jres_N70195 := NIL;
         jtry_N70195(); jres_N70195 := jr_takeExc();
         IF jres_N70195 # NIL THEN
             jexc_N70195 := jr_excObj(jres_N70195);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: WorkFlowWrapperDesc) m_process_0__p_rO*(): Object, EXTENSIB
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70641;
 BEGIN
-        jtbrk_N70641 := FALSE; jtcont_N70641 := FALSE;
+        jtbrk_N70641 := FALSE; jtcont_N70641 := FALSE; jres_N70641 := NIL;
         jtry_N70641(); jres_N70641 := jr_takeExc();
         IF jres_N70641 # NIL THEN
             jexc_N70641 := jr_excObj(jres_N70641);

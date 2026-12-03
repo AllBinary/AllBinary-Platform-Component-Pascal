@@ -170,7 +170,7 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_initCapabilities_1__pO_rV*(l_gl: 
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N75117 := FALSE; jtcont_N75117 := FALSE;
+            jtbrk_N75117 := FALSE; jtcont_N75117 := FALSE; jres_N75117 := NIL;
             jtry_N75117(); jres_N75117 := jr_takeExc();
             IF jres_N75117 # NIL THEN
                 jexc_N75117 := jr_excObj(jres_N75117);
@@ -318,7 +318,7 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_initCapabilities_1__pO_rV*(l_gl: 
 BEGIN
         l_METHOD_NAME := jr_str("initGLCapabilities");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N74704 := FALSE; jtcont_N74704 := FALSE;
+        jtbrk_N74704 := FALSE; jtcont_N74704 := FALSE; jres_N74704 := NIL;
         jtry_N74704(); jres_N74704 := jr_takeExc();
         IF jres_N74704 # NIL THEN
             jexc_N74704 := jr_excObj(jres_N74704);
@@ -498,7 +498,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" GL_EXTENSIONS: "));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N79581 := FALSE; jtcont_N79581 := FALSE;
+        jtbrk_N79581 := FALSE; jtcont_N79581 := FALSE; jres_N79581 := NIL;
         jtry_N79581(); jres_N79581 := jr_takeExc();
         IF jres_N79581 # NIL THEN
             jexc_N79581 := jr_excObj(jres_N79581);

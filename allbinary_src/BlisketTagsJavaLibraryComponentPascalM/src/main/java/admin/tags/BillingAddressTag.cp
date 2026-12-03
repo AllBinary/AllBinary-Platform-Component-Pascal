@@ -74,7 +74,7 @@ PROCEDURE (VAR this: BillingAddressTagDesc) m_set_0__p_rT*(): Object, EXTENSIBLE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70440;
 BEGIN
-        jtbrk_N70440 := FALSE; jtcont_N70440 := FALSE;
+        jtbrk_N70440 := FALSE; jtcont_N70440 := FALSE; jres_N70440 := NIL;
         jtry_N70440(); jres_N70440 := jr_takeExc();
         IF jres_N70440 # NIL THEN
             jexc_N70440 := jr_excObj(jres_N70440);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: BillingAddressTagDesc) m_setToShippingAddress_0__p_rT*(): O
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70977;
 BEGIN
-        jtbrk_N70977 := FALSE; jtcont_N70977 := FALSE;
+        jtbrk_N70977 := FALSE; jtcont_N70977 := FALSE; jres_N70977 := NIL;
         jtry_N70977(); jres_N70977 := jr_takeExc();
         IF jres_N70977 # NIL THEN
             jexc_N70977 := jr_excObj(jres_N70977);
@@ -188,7 +188,7 @@ PROCEDURE (VAR this: BillingAddressTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EX
             jretv := BillingAddressTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N71514;
 BEGIN
-        jtbrk_N71514 := FALSE; jtcont_N71514 := FALSE;
+        jtbrk_N71514 := FALSE; jtcont_N71514 := FALSE; jres_N71514 := NIL;
         jtry_N71514(); jres_N71514 := jr_takeExc();
         IF jres_N71514 # NIL THEN
             jexc_N71514 := jr_excObj(jres_N71514);

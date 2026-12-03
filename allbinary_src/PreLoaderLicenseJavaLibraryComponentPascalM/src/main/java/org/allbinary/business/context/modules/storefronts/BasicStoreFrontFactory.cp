@@ -68,7 +68,7 @@ PROCEDURE (VAR this: BasicStoreFrontFactoryDesc) m_getInstance_1__pT_rO*(l_store
             jretv := jm_getStoreFrontInterface_1__hT__cBasicStoreFrontsEntity(l_storeFronts, l_storeName); jret := TRUE; RETURN;
   END jtry_N71183;
 BEGIN
-        jtbrk_N71183 := FALSE; jtcont_N71183 := FALSE;
+        jtbrk_N71183 := FALSE; jtcont_N71183 := FALSE; jres_N71183 := NIL;
         jtry_N71183(); jres_N71183 := jr_takeExc();
         IF jres_N71183 # NIL THEN
             jexc_N71183 := jr_excObj(jres_N71183);

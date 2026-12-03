@@ -64,7 +64,7 @@ PROCEDURE (VAR this: DownloadItemsEntityDesc) m_insert_1__pO_rV*(l_values: Objec
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75465;
 BEGIN
-        jtbrk_N75465 := FALSE; jtcont_N75465 := FALSE;
+        jtbrk_N75465 := FALSE; jtcont_N75465 := FALSE; jres_N75465 := NIL;
         jtry_N75465(); jres_N75465 := jr_takeExc();
         IF jres_N75465 # NIL THEN
             jexc_N75465 := jr_excObj(jres_N75465);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: DownloadItemsEntityDesc) m_delete_1__pT_rV*(l_value: Object
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75822;
 BEGIN
-        jtbrk_N75822 := FALSE; jtcont_N75822 := FALSE;
+        jtbrk_N75822 := FALSE; jtcont_N75822 := FALSE; jres_N75822 := NIL;
         jtry_N75822(); jres_N75822 := jr_takeExc();
         IF jres_N75822 # NIL THEN
             jexc_N75822 := jr_excObj(jres_N75822);

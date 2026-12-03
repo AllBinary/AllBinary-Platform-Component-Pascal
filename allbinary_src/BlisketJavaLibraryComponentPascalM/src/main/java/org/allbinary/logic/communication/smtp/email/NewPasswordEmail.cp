@@ -87,7 +87,7 @@ PROCEDURE (VAR this: NewPasswordEmailDesc) m_notifyStoreAdmin_0__p_rV*(), EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71179;
 BEGIN
-        jtbrk_N71179 := FALSE; jtcont_N71179 := FALSE;
+        jtbrk_N71179 := FALSE; jtcont_N71179 := FALSE; jres_N71179 := NIL;
         jtry_N71179(); jres_N71179 := jr_takeExc();
         IF jres_N71179 # NIL THEN
             jexc_N71179 := jr_excObj(jres_N71179);
@@ -139,7 +139,7 @@ PROCEDURE (VAR this: NewPasswordEmailDesc) m_notifyUser_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71840;
 BEGIN
-        jtbrk_N71840 := FALSE; jtcont_N71840 := FALSE;
+        jtbrk_N71840 := FALSE; jtcont_N71840 := FALSE; jres_N71840 := NIL;
         jtry_N71840(); jres_N71840 := jr_takeExc();
         IF jres_N71840 # NIL THEN
             jexc_N71840 := jr_excObj(jres_N71840);

@@ -82,7 +82,7 @@ PROCEDURE DomDocumentHelper__s_create_0__p*(): Object;
 BEGIN
     DomDocumentHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70422 := FALSE; jtcont_N70422 := FALSE;
+        jtbrk_N70422 := FALSE; jtcont_N70422 := FALSE; jres_N70422 := NIL;
         jtry_N70422(); jres_N70422 := jr_takeExc();
         IF jres_N70422 # NIL THEN
             jexc_N70422 := jr_excObj(jres_N70422);
@@ -124,7 +124,7 @@ PROCEDURE DomDocumentHelper__s_create_1__pO*(l_inputStream: Object): Object;
 BEGIN
     DomDocumentHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70646 := FALSE; jtcont_N70646 := FALSE;
+        jtbrk_N70646 := FALSE; jtcont_N70646 := FALSE; jres_N70646 := NIL;
         jtry_N70646(); jres_N70646 := jr_takeExc();
         IF jres_N70646 # NIL THEN
             jexc_N70646 := jr_excObj(jres_N70646);
@@ -167,7 +167,7 @@ PROCEDURE DomDocumentHelper__s_create_1__pT*(l_xmlString: Object): Object;
 BEGIN
     DomDocumentHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70921 := FALSE; jtcont_N70921 := FALSE;
+        jtbrk_N70921 := FALSE; jtcont_N70921 := FALSE; jres_N70921 := NIL;
         jtry_N70921(); jres_N70921 := jr_takeExc();
         IF jres_N70921 # NIL THEN
             jexc_N70921 := jr_excObj(jres_N70921);

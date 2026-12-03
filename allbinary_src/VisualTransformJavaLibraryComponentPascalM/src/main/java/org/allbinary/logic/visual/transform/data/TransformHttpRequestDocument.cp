@@ -77,7 +77,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     TransformHttpRequestDocument__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72752 := FALSE; jtcont_N72752 := FALSE;
+        jtbrk_N72752 := FALSE; jtcont_N72752 := FALSE; jres_N72752 := NIL;
         jtry_N72752(); jres_N72752 := jr_takeExc();
         IF jres_N72752 # NIL THEN
             jexc_N72752 := jr_excObj(jres_N72752);
@@ -144,7 +144,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     TransformHttpRequestDocument__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73547 := FALSE; jtcont_N73547 := FALSE;
+        jtbrk_N73547 := FALSE; jtcont_N73547 := FALSE; jres_N73547 := NIL;
         jtry_N73547(); jres_N73547 := jr_takeExc();
         IF jres_N73547 # NIL THEN
             jexc_N73547 := jr_excObj(jres_N73547);

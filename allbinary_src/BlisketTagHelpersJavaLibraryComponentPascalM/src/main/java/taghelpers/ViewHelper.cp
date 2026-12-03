@@ -69,7 +69,7 @@ PROCEDURE (VAR this: ViewHelperDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := jm_view_0__h__cTransformInterface(this.f_componentInterface); jret := TRUE; RETURN;
   END jtry_N72582;
 BEGIN
-        jtbrk_N72582 := FALSE; jtcont_N72582 := FALSE;
+        jtbrk_N72582 := FALSE; jtcont_N72582 := FALSE; jres_N72582 := NIL;
         jtry_N72582(); jres_N72582 := jr_takeExc();
         IF jres_N72582 # NIL THEN
             jexc_N72582 := jr_excObj(jres_N72582);
@@ -116,7 +116,7 @@ PROCEDURE (VAR this: ViewHelperDesc) m_toXmlDoc_0__p_rO*(): Object, EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72941;
 BEGIN
-        jtbrk_N72941 := FALSE; jtcont_N72941 := FALSE;
+        jtbrk_N72941 := FALSE; jtcont_N72941 := FALSE; jres_N72941 := NIL;
         jtry_N72941(); jres_N72941 := jr_takeExc();
         IF jres_N72941 # NIL THEN
             jexc_N72941 := jr_excObj(jres_N72941);

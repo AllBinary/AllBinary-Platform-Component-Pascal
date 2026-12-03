@@ -53,7 +53,7 @@ PROCEDURE IdGeneratorEntityFactory__s_getInstance_0__p*(): Object;
 BEGIN
     IdGeneratorEntityFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70827 := FALSE; jtcont_N70827 := FALSE;
+        jtbrk_N70827 := FALSE; jtcont_N70827 := FALSE; jres_N70827 := NIL;
         jtry_N70827(); jres_N70827 := jr_takeExc();
         IF jres_N70827 # NIL THEN
             jexc_N70827 := jr_excObj(jres_N70827);

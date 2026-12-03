@@ -114,7 +114,7 @@ PROCEDURE (VAR this: GuiLogDesc) m_put_4__pTOTO_rT*(l_specialMessage: Object; l_
             jretv := l_data; jret := TRUE; RETURN;
   END jtry_N69086;
 BEGIN
-        jtbrk_N69086 := FALSE; jtcont_N69086 := FALSE;
+        jtbrk_N69086 := FALSE; jtcont_N69086 := FALSE; jres_N69086 := NIL;
         jtry_N69086(); jres_N69086 := jr_takeExc();
         IF jres_N69086 # NIL THEN
             jexc_N69086 := jr_excObj(jres_N69086);
@@ -159,7 +159,7 @@ PROCEDURE (VAR this: GuiLogDesc) m_put_4__pTTTO_rT*(l_specialMessage: Object; l_
             jretv := l_data; jret := TRUE; RETURN;
   END jtry_N69605;
 BEGIN
-        jtbrk_N69605 := FALSE; jtcont_N69605 := FALSE;
+        jtbrk_N69605 := FALSE; jtcont_N69605 := FALSE; jres_N69605 := NIL;
         jtry_N69605(); jres_N69605 := jr_takeExc();
         IF jres_N69605 # NIL THEN
             jexc_N69605 := jr_excObj(jres_N69605);

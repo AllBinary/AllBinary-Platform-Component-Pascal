@@ -95,7 +95,7 @@ PROCEDURE (VAR this: AddTaxValidationViewDesc) m_isValid_0__p_rO*(): Object, EXT
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N77033;
 BEGIN
-        jtbrk_N77033 := FALSE; jtcont_N77033 := FALSE;
+        jtbrk_N77033 := FALSE; jtcont_N77033 := FALSE; jres_N77033 := NIL;
         jtry_N77033(); jres_N77033 := jr_takeExc();
         IF jres_N77033 # NIL THEN
             jexc_N77033 := jr_excObj(jres_N77033);
@@ -175,7 +175,7 @@ PROCEDURE (VAR this: AddTaxValidationViewDesc) m_validationInfo_0__p_rT*(): Obje
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N78023;
 BEGIN
-        jtbrk_N78023 := FALSE; jtcont_N78023 := FALSE;
+        jtbrk_N78023 := FALSE; jtcont_N78023 := FALSE; jres_N78023 := NIL;
         jtry_N78023(); jres_N78023 := jr_takeExc();
         IF jres_N78023 # NIL THEN
             jexc_N78023 := jr_excObj(jres_N78023);

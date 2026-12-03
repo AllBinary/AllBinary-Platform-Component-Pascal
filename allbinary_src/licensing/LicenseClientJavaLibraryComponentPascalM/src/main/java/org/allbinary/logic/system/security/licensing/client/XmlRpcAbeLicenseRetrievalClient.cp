@@ -49,13 +49,13 @@ PROCEDURE (VAR this: XmlRpcAbeLicenseRetrievalClientDesc) m_get_2__pOO_rO*(l_any
     l_resultHashtable: Object;
     l_abeLicenseInterface: Object;
     l_e: Object;
-    jres_N72357: Object;
-    jexc_N72357: Object;
-    jtbrk_N72357: BOOLEAN;
-    jtcont_N72357: BOOLEAN;
+    jres_N72386: Object;
+    jexc_N72386: Object;
+    jtbrk_N72386: BOOLEAN;
+    jtcont_N72386: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72357();
+  PROCEDURE jtry_N72386();
   BEGIN
             l_server := jm_getLicenseServer_1__hI__cAbeClientInformationInterface(XmlRpcAbeLicenseRetrievalClient__u_getClientInfo_0__h(this.jself), XmlRpcAbeLicenseRetrievalClient__u_getServer_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
@@ -104,15 +104,15 @@ PROCEDURE (VAR this: XmlRpcAbeLicenseRetrievalClientDesc) m_get_2__pOO_rO*(l_any
             jr_setget(XmlRpcAbeLicenseRetrievalClient__uget_isOnline(this.jself), TRUE);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_abeLicenseInterface; jret := TRUE; RETURN;
-  END jtry_N72357;
+  END jtry_N72386;
 BEGIN
-        jtbrk_N72357 := FALSE; jtcont_N72357 := FALSE;
-        jtry_N72357(); jres_N72357 := jr_takeExc();
-        IF jres_N72357 # NIL THEN
-            jexc_N72357 := jr_excObj(jres_N72357);
+        jtbrk_N72386 := FALSE; jtcont_N72386 := FALSE; jres_N72386 := NIL;
+        jtry_N72386(); jres_N72386 := jr_takeExc();
+        IF jres_N72386 # NIL THEN
+            jexc_N72386 := jr_excObj(jres_N72386);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_IOException(jexc_N72357) THEN
-                l_e := jexc_N72357;
+            IF jisa_IOException(jexc_N72386) THEN
+                l_e := jexc_N72386;
             jm_put_4__hUOTU__cLogUtil(this.f_logUtil, XmlRpcAbeLicenseRetrievalClient__uget_EXCEPTION_IN_CLIENT(this.jself), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_strO(XmlRpcAbeLicenseRetrievalClient__uget_TRYING_OTHER_SERVERS(this.jself)), jm_getStackTrace_1__hU__cExceptionUtil(ExceptionUtil__s_getInstance_0__h(), l_e)), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings));
@@ -126,18 +126,18 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            ELSIF jisa_XmlRpcException(jexc_N72357) THEN
-                l_e := jexc_N72357;
+            ELSIF jisa_XmlRpcException(jexc_N72386) THEN
+                l_e := jexc_N72386;
             jm_put_4__hUOTU__cLogUtil(this.f_logUtil, XmlRpcAbeLicenseRetrievalClient__uget_SERVER_REPORTED_ERROR(this.jself), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcAbeLicenseRetrievalClient__u_tryAnother_1__hO(this.jself, l_anyType);
-            ELSIF jisa_Exception(jexc_N72357) THEN
-                l_e := jexc_N72357;
+            ELSIF jisa_Exception(jexc_N72386) THEN
+                l_e := jexc_N72386;
             jm_put_4__hUOTU__cLogUtil(this.f_logUtil, XmlRpcAbeLicenseRetrievalClient__uget_UNKNOWN_ERROR(this.jself), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcAbeLicenseRetrievalClient__u_tryAnother_1__hO(this.jself, l_anyType);
             ELSE
-                jr_throw(jres_N72357);
+                jr_throw(jres_N72386);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

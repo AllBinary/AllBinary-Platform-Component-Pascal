@@ -78,7 +78,7 @@ PROCEDURE (VAR this: BasicTextEmailTagDesc) m_send_0__p_rT*(): Object, EXTENSIBL
             jretv := jr_str("Email Sent"); jret := TRUE; RETURN;
   END jtry_N72015;
 BEGIN
-        jtbrk_N72015 := FALSE; jtcont_N72015 := FALSE;
+        jtbrk_N72015 := FALSE; jtcont_N72015 := FALSE; jres_N72015 := NIL;
         jtry_N72015(); jres_N72015 := jr_takeExc();
         IF jres_N72015 # NIL THEN
             jexc_N72015 := jr_excObj(jres_N72015);
@@ -118,7 +118,7 @@ PROCEDURE (VAR this: BasicTextEmailTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EX
             jretv := BasicTextEmailTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N72551;
 BEGIN
-        jtbrk_N72551 := FALSE; jtcont_N72551 := FALSE;
+        jtbrk_N72551 := FALSE; jtcont_N72551 := FALSE; jres_N72551 := NIL;
         jtry_N72551(); jres_N72551 := jr_takeExc();
         IF jres_N72551 # NIL THEN
             jexc_N72551 := jr_excObj(jres_N72551);

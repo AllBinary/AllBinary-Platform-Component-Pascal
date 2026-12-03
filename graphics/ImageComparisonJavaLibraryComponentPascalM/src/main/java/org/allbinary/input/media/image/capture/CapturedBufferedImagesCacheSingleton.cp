@@ -46,7 +46,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_instance := jr_str("CapturedBufferedImagesCacheSingleton");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68141 := FALSE; jtcont_N68141 := FALSE;
+        jtbrk_N68141 := FALSE; jtcont_N68141 := FALSE; jres_N68141 := NIL;
         jtry_N68141(); jres_N68141 := jr_takeExc();
         IF jres_N68141 # NIL THEN
             jexc_N68141 := jr_excObj(jres_N68141);

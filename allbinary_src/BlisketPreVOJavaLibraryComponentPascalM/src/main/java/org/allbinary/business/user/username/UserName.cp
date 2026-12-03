@@ -84,7 +84,7 @@ PROCEDURE (VAR this: UserNameDesc) m_isValid_0__p_rO*(): Object, EXTENSIBLE;
             jretv := UserName__u_isValid_1__hT(this.jself, this.f_userName); jret := TRUE; RETURN;
   END jtry_N69713;
 BEGIN
-        jtbrk_N69713 := FALSE; jtcont_N69713 := FALSE;
+        jtbrk_N69713 := FALSE; jtcont_N69713 := FALSE; jres_N69713 := NIL;
         jtry_N69713(); jres_N69713 := jr_takeExc();
         IF jres_N69713 # NIL THEN
             jexc_N69713 := jr_excObj(jres_N69713);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: UserNameDesc) m_isValid_1__pT_rO*(l_aUserName: Object): Obj
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N70040 := FALSE; jtcont_N70040 := FALSE;
+        jtbrk_N70040 := FALSE; jtcont_N70040 := FALSE; jres_N70040 := NIL;
         jtry_N70040(); jres_N70040 := jr_takeExc();
         IF jres_N70040 # NIL THEN
             jexc_N70040 := jr_excObj(jres_N70040);

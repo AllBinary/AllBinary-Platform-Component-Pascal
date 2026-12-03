@@ -76,7 +76,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TransformInfoHttp__new_3__pOOO;
-PROCEDURE TransformInfoHttp__init_3__pOOO*(this: TransformInfoHttp; l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object);
+PROCEDURE TransformInfoHttp__init_b_3__pOOO*(this: TransformInfoHttp; l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object);
 BEGIN
         TransformInfo__init_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
@@ -91,17 +91,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         TransformInfoHttp__u_set_1__hO(this, l_databaseHashMap);
         IF jr_exc # NIL THEN RETURN END;
-END TransformInfoHttp__init_3__pOOO;
-PROCEDURE TransformInfoHttp__new_3__pOOO*(l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object;
+END TransformInfoHttp__init_b_3__pOOO;
+PROCEDURE TransformInfoHttp__new_b_3__pOOO*(l_databaseHashMap: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object;
   VAR this: TransformInfoHttp;
 BEGIN
     TransformInfoHttp__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TransformInfoHttp__init_3__pOOO(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
+    TransformInfoHttp__init_b_3__pOOO(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TransformInfoHttp__new_3__pOOO;
+END TransformInfoHttp__new_b_3__pOOO;
 PROCEDURE TransformInfoHttp__init_2__pOO*(this: TransformInfoHttp; l_propertiesHashMap: Object; l_pageContext: Object);
 BEGIN
         TransformInfo__init_0__h(this);

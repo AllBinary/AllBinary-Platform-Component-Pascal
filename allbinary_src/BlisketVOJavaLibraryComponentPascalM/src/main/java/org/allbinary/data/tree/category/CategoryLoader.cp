@@ -51,19 +51,19 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_getDoc_1__pO_rO*(l_categoryInterface:
     l_document: Object;
     l_e2: Object;
     l_e: Object;
-    jres_N73832: Object;
-    jexc_N73832: Object;
-    jtbrk_N73832: BOOLEAN;
-    jtcont_N73832: BOOLEAN;
-    jres_N74464: Object;
-    jexc_N74464: Object;
-    jtbrk_N74464: BOOLEAN;
-    jtcont_N74464: BOOLEAN;
+    jres_N73957: Object;
+    jexc_N73957: Object;
+    jtbrk_N73957: BOOLEAN;
+    jtcont_N73957: BOOLEAN;
+    jres_N74589: Object;
+    jexc_N74589: Object;
+    jtbrk_N74589: BOOLEAN;
+    jtcont_N74589: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE ^ jtry_N73832();
-  PROCEDURE ^ jtry_N74464();
-  PROCEDURE jtry_N73832();
+  PROCEDURE ^ jtry_N73957();
+  PROCEDURE ^ jtry_N74589();
+  PROCEDURE jtry_N73957();
   BEGIN
             IF (jm_getPath_1__hO__cCategoryPropertiesInterface(jm_getProperties_0__h__cCategoryInterface(l_categoryInterface), jm_getHierarchy_0__h__cCategoryInterface(l_categoryInterface)) # NIL) THEN
                 IF (jm_getLevel_0__h__cCategoryHierarchyInterface(jm_getHierarchy_0__h__cCategoryInterface(l_categoryInterface)) = 1) THEN
@@ -95,32 +95,32 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_getDoc_1__pO_rO*(l_categoryInterface:
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73832;
-  PROCEDURE jtry_N74464();
+  END jtry_N73957;
+  PROCEDURE jtry_N74589();
   BEGIN
                     jm_log_0__h__cCategoryInterface(l_categoryInterface);
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74464;
+  END jtry_N74589;
 BEGIN
-        jtbrk_N73832 := FALSE; jtcont_N73832 := FALSE;
-        jtry_N73832(); jres_N73832 := jr_takeExc();
-        IF jres_N73832 # NIL THEN
-            jexc_N73832 := jr_excObj(jres_N73832);
+        jtbrk_N73957 := FALSE; jtcont_N73957 := FALSE; jres_N73957 := NIL;
+        jtry_N73957(); jres_N73957 := jr_takeExc();
+        IF jres_N73957 # NIL THEN
+            jexc_N73957 := jr_excObj(jres_N73957);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N73832) THEN
-                l_e := jexc_N73832;
+            IF jisa_Exception(jexc_N73957) THEN
+                l_e := jexc_N73957;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
-                jtbrk_N74464 := FALSE; jtcont_N74464 := FALSE;
-                jtry_N74464(); jres_N74464 := jr_takeExc();
-                IF jres_N74464 # NIL THEN
-                    jexc_N74464 := jr_excObj(jres_N74464);
+                jtbrk_N74589 := FALSE; jtcont_N74589 := FALSE; jres_N74589 := NIL;
+                jtry_N74589(); jres_N74589 := jr_takeExc();
+                IF jres_N74589 # NIL THEN
+                    jexc_N74589 := jr_excObj(jres_N74589);
                     IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N74464) THEN
-                        l_e2 := jexc_N74464;
+            IF jisa_Exception(jexc_N74589) THEN
+                        l_e2 := jexc_N74589;
                     jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Could Not Log Category"), this.jself, jr_str("getDoc"), l_e);
                     IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                        jr_throw(jres_N74464);
+                        jr_throw(jres_N74589);
                         IF jr_exc # NIL THEN RETURN NIL END;
                     END;
                     IF jr_exc # NIL THEN RETURN NIL END;
@@ -131,7 +131,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N73832);
+                jr_throw(jres_N73957);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -144,28 +144,28 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_get_1__pO_rO*(l_categoryInterface: Ob
     l_document: Object;
     l_categoryNode: Object;
     l_e: Object;
-    jres_N74721: Object;
-    jexc_N74721: Object;
-    jtbrk_N74721: BOOLEAN;
-    jtcont_N74721: BOOLEAN;
+    jres_N74846: Object;
+    jexc_N74846: Object;
+    jtbrk_N74846: BOOLEAN;
+    jtcont_N74846: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N74721();
+  PROCEDURE jtry_N74846();
   BEGIN
             l_document := CategoryLoader__u_getDoc_1__hO(this.jself, l_categoryInterface);
             IF jr_exc # NIL THEN RETURN END;
             l_categoryNode := DomSearchHelper__s_getNode_2__hTU(jgetf_NAME__cCategoryData(CategoryData__s_getInstance_0__h()), jm_getChildNodes_0__h__cDocument(l_document));
             IF jr_exc # NIL THEN RETURN END;
             jretv := CategoryLoader__u_addProperties_2__hOU(this.jself, l_categoryInterface, jm_getChildNodes_0__h__cNode(l_categoryNode)); jret := TRUE; RETURN;
-  END jtry_N74721;
+  END jtry_N74846;
 BEGIN
-        jtbrk_N74721 := FALSE; jtcont_N74721 := FALSE;
-        jtry_N74721(); jres_N74721 := jr_takeExc();
-        IF jres_N74721 # NIL THEN
-            jexc_N74721 := jr_excObj(jres_N74721);
+        jtbrk_N74846 := FALSE; jtcont_N74846 := FALSE; jres_N74846 := NIL;
+        jtry_N74846(); jres_N74846 := jr_takeExc();
+        IF jres_N74846 # NIL THEN
+            jexc_N74846 := jr_excObj(jres_N74846);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N74721) THEN
-                l_e := jexc_N74721;
+            IF jisa_Exception(jexc_N74846) THEN
+                l_e := jexc_N74846;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -173,7 +173,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N74721);
+                jr_throw(jres_N74846);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -186,28 +186,28 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_get_1__pO_rO*(l_document: Object): Ob
     l_categoryNode: Object;
     l_loadedCategoryInterface: Object;
     l_e: Object;
-    jres_N75142: Object;
-    jexc_N75142: Object;
-    jtbrk_N75142: BOOLEAN;
-    jtcont_N75142: BOOLEAN;
+    jres_N75267: Object;
+    jexc_N75267: Object;
+    jtbrk_N75267: BOOLEAN;
+    jtcont_N75267: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75142();
+  PROCEDURE jtry_N75267();
   BEGIN
             l_categoryNode := DomSearchHelper__s_getNode_2__hTU(jgetf_NAME__cCategoryData(CategoryData__s_getInstance_0__h()), jm_getChildNodes_0__h__cDocument(l_document));
             IF jr_exc # NIL THEN RETURN END;
             l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO__cCategoryFactoryInterface(this.f_categoryFactoryInterface, l_categoryNode);
             IF jr_exc # NIL THEN RETURN END;
             jretv := CategoryLoader__u_addProperties_2__hOU(this.jself, l_loadedCategoryInterface, jm_getChildNodes_0__h__cNode(l_categoryNode)); jret := TRUE; RETURN;
-  END jtry_N75142;
+  END jtry_N75267;
 BEGIN
-        jtbrk_N75142 := FALSE; jtcont_N75142 := FALSE;
-        jtry_N75142(); jres_N75142 := jr_takeExc();
-        IF jres_N75142 # NIL THEN
-            jexc_N75142 := jr_excObj(jres_N75142);
+        jtbrk_N75267 := FALSE; jtcont_N75267 := FALSE; jres_N75267 := NIL;
+        jtry_N75267(); jres_N75267 := jr_takeExc();
+        IF jres_N75267 # NIL THEN
+            jexc_N75267 := jr_excObj(jres_N75267);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75142) THEN
-                l_e := jexc_N75142;
+            IF jisa_Exception(jexc_N75267) THEN
+                l_e := jexc_N75267;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -215,7 +215,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N75142);
+                jr_throw(jres_N75267);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -227,26 +227,26 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_getAll_1__pO_rO*(l_categoryInterface:
   VAR
     l_document: Object;
     l_e: Object;
-    jres_N75571: Object;
-    jexc_N75571: Object;
-    jtbrk_N75571: BOOLEAN;
-    jtcont_N75571: BOOLEAN;
+    jres_N75696: Object;
+    jexc_N75696: Object;
+    jtbrk_N75696: BOOLEAN;
+    jtcont_N75696: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75571();
+  PROCEDURE jtry_N75696();
   BEGIN
             l_document := CategoryLoader__u_getDoc_1__hO(this.jself, l_categoryInterface);
             IF jr_exc # NIL THEN RETURN END;
             jretv := CategoryLoader__u_getAll_1__hO(this.jself, l_document); jret := TRUE; RETURN;
-  END jtry_N75571;
+  END jtry_N75696;
 BEGIN
-        jtbrk_N75571 := FALSE; jtcont_N75571 := FALSE;
-        jtry_N75571(); jres_N75571 := jr_takeExc();
-        IF jres_N75571 # NIL THEN
-            jexc_N75571 := jr_excObj(jres_N75571);
+        jtbrk_N75696 := FALSE; jtcont_N75696 := FALSE; jres_N75696 := NIL;
+        jtry_N75696(); jres_N75696 := jr_takeExc();
+        IF jres_N75696 # NIL THEN
+            jexc_N75696 := jr_excObj(jres_N75696);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75571) THEN
-                l_e := jexc_N75571;
+            IF jisa_Exception(jexc_N75696) THEN
+                l_e := jexc_N75696;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -254,7 +254,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N75571);
+                jr_throw(jres_N75696);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -267,28 +267,28 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_getAll_1__pO_rO*(l_document: Object):
     l_categoryNode: Object;
     l_loadedCategoryInterface: Object;
     l_e: Object;
-    jres_N75890: Object;
-    jexc_N75890: Object;
-    jtbrk_N75890: BOOLEAN;
-    jtcont_N75890: BOOLEAN;
+    jres_N76015: Object;
+    jexc_N76015: Object;
+    jtbrk_N76015: BOOLEAN;
+    jtcont_N76015: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75890();
+  PROCEDURE jtry_N76015();
   BEGIN
             l_categoryNode := DomSearchHelper__s_getNode_2__hTU(jgetf_NAME__cCategoryData(CategoryData__s_getInstance_0__h()), jm_getChildNodes_0__h__cDocument(l_document));
             IF jr_exc # NIL THEN RETURN END;
             l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO__cCategoryFactoryInterface(this.f_categoryFactoryInterface, l_categoryNode);
             IF jr_exc # NIL THEN RETURN END;
             jretv := CategoryLoader__u_addProperties_2__hOU(this.jself, l_loadedCategoryInterface, jm_getChildNodes_0__h__cNode(l_categoryNode)); jret := TRUE; RETURN;
-  END jtry_N75890;
+  END jtry_N76015;
 BEGIN
-        jtbrk_N75890 := FALSE; jtcont_N75890 := FALSE;
-        jtry_N75890(); jres_N75890 := jr_takeExc();
-        IF jres_N75890 # NIL THEN
-            jexc_N75890 := jr_excObj(jres_N75890);
+        jtbrk_N76015 := FALSE; jtcont_N76015 := FALSE; jres_N76015 := NIL;
+        jtry_N76015(); jres_N76015 := jr_takeExc();
+        IF jres_N76015 # NIL THEN
+            jexc_N76015 := jr_excObj(jres_N76015);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75890) THEN
-                l_e := jexc_N75890;
+            IF jisa_Exception(jexc_N76015) THEN
+                l_e := jexc_N76015;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -296,7 +296,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N75890);
+                jr_throw(jres_N76015);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -310,13 +310,13 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_getAll_2__pOO_rO*(l_parentCategoryInt
     l_categoryInterface: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N76319: Object;
-    jexc_N76319: Object;
-    jtbrk_N76319: BOOLEAN;
-    jtcont_N76319: BOOLEAN;
+    jres_N76444: Object;
+    jexc_N76444: Object;
+    jtbrk_N76444: BOOLEAN;
+    jtcont_N76444: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N76319();
+  PROCEDURE jtry_N76444();
   BEGIN
             IF (l_categoryNodeList # NIL) THEN
                 l_index := 0;
@@ -337,15 +337,15 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_getAll_2__pOO_rO*(l_parentCategoryInt
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_parentCategoryInterface; jret := TRUE; RETURN;
-  END jtry_N76319;
+  END jtry_N76444;
 BEGIN
-        jtbrk_N76319 := FALSE; jtcont_N76319 := FALSE;
-        jtry_N76319(); jres_N76319 := jr_takeExc();
-        IF jres_N76319 # NIL THEN
-            jexc_N76319 := jr_excObj(jres_N76319);
+        jtbrk_N76444 := FALSE; jtcont_N76444 := FALSE; jres_N76444 := NIL;
+        jtry_N76444(); jres_N76444 := jr_takeExc();
+        IF jres_N76444 # NIL THEN
+            jexc_N76444 := jr_excObj(jres_N76444);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N76319) THEN
-                l_e := jexc_N76319;
+            IF jisa_Exception(jexc_N76444) THEN
+                l_e := jexc_N76444;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -353,7 +353,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N76319);
+                jr_throw(jres_N76444);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -367,13 +367,13 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_addProperties_2__pOO_rO*(l_loadedCate
     l_categoryPropertiesInterface: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N76975: Object;
-    jexc_N76975: Object;
-    jtbrk_N76975: BOOLEAN;
-    jtcont_N76975: BOOLEAN;
+    jres_N77100: Object;
+    jexc_N77100: Object;
+    jtbrk_N77100: BOOLEAN;
+    jtcont_N77100: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N76975();
+  PROCEDURE jtry_N77100();
   BEGIN
             IF (l_categoryNodeList # NIL) THEN
                 l_index := 0;
@@ -394,15 +394,15 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m_addProperties_2__pOO_rO*(l_loadedCate
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_loadedCategoryInterface; jret := TRUE; RETURN;
-  END jtry_N76975;
+  END jtry_N77100;
 BEGIN
-        jtbrk_N76975 := FALSE; jtcont_N76975 := FALSE;
-        jtry_N76975(); jres_N76975 := jr_takeExc();
-        IF jres_N76975 # NIL THEN
-            jexc_N76975 := jr_excObj(jres_N76975);
+        jtbrk_N77100 := FALSE; jtcont_N77100 := FALSE; jres_N77100 := NIL;
+        jtry_N77100(); jres_N77100 := jr_takeExc();
+        IF jres_N77100 # NIL THEN
+            jexc_N77100 := jr_excObj(jres_N77100);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N76975) THEN
-                l_e := jexc_N76975;
+            IF jisa_Exception(jexc_N77100) THEN
+                l_e := jexc_N77100;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -410,7 +410,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N76975);
+                jr_throw(jres_N77100);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

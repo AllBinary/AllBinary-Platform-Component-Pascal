@@ -109,7 +109,7 @@ PROCEDURE (VAR this: PlayerCompositeDesc) m_prefetch_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80722;
 BEGIN
-        jtbrk_N80722 := FALSE; jtcont_N80722 := FALSE;
+        jtbrk_N80722 := FALSE; jtcont_N80722 := FALSE; jres_N80722 := NIL;
         jtry_N80722(); jres_N80722 := jr_takeExc();
         IF jres_N80722 # NIL THEN
             jexc_N80722 := jr_excObj(jres_N80722);
@@ -138,7 +138,7 @@ PROCEDURE (VAR this: PlayerCompositeDesc) m_realize_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80872;
 BEGIN
-        jtbrk_N80872 := FALSE; jtcont_N80872 := FALSE;
+        jtbrk_N80872 := FALSE; jtcont_N80872 := FALSE; jres_N80872 := NIL;
         jtry_N80872(); jres_N80872 := jr_takeExc();
         IF jres_N80872 # NIL THEN
             jexc_N80872 := jr_excObj(jres_N80872);
@@ -178,7 +178,7 @@ PROCEDURE (VAR this: PlayerCompositeDesc) m_setMediaTime_1__pJ_rJ*(l_now: LONGIN
             jretv := jm_setMediaTime_1__hJ__cPlayer(this.f_player, l_now); jret := TRUE; RETURN;
   END jtry_N81146;
 BEGIN
-        jtbrk_N81146 := FALSE; jtcont_N81146 := FALSE;
+        jtbrk_N81146 := FALSE; jtcont_N81146 := FALSE; jres_N81146 := NIL;
         jtry_N81146(); jres_N81146 := jr_takeExc();
         IF jres_N81146 # NIL THEN
             jexc_N81146 := jr_excObj(jres_N81146);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: PlayerCompositeDesc) m_start_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81391;
 BEGIN
-        jtbrk_N81391 := FALSE; jtcont_N81391 := FALSE;
+        jtbrk_N81391 := FALSE; jtcont_N81391 := FALSE; jres_N81391 := NIL;
         jtry_N81391(); jres_N81391 := jr_takeExc();
         IF jres_N81391 # NIL THEN
             jexc_N81391 := jr_excObj(jres_N81391);
@@ -242,7 +242,7 @@ PROCEDURE (VAR this: PlayerCompositeDesc) m_stop_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81612;
 BEGIN
-        jtbrk_N81612 := FALSE; jtcont_N81612 := FALSE;
+        jtbrk_N81612 := FALSE; jtcont_N81612 := FALSE; jres_N81612 := NIL;
         jtry_N81612(); jres_N81612 := jr_takeExc();
         IF jres_N81612 # NIL THEN
             jexc_N81612 := jr_excObj(jres_N81612);

@@ -88,7 +88,7 @@ PROCEDURE (VAR this: MiniBasketViewDesc) m_toXmlNode_1__pO_rO*(l_document: Objec
             jretv := l_basketNode; jret := TRUE; RETURN;
   END jtry_N72476;
 BEGIN
-        jtbrk_N72476 := FALSE; jtcont_N72476 := FALSE;
+        jtbrk_N72476 := FALSE; jtcont_N72476 := FALSE; jres_N72476 := NIL;
         jtry_N72476(); jres_N72476 := jr_takeExc();
         IF jres_N72476 # NIL THEN
             jexc_N72476 := jr_excObj(jres_N72476);
@@ -132,7 +132,7 @@ PROCEDURE (VAR this: MiniBasketViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := MiniBasketView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N73485;
 BEGIN
-        jtbrk_N73485 := FALSE; jtcont_N73485 := FALSE;
+        jtbrk_N73485 := FALSE; jtcont_N73485 := FALSE; jres_N73485 := NIL;
         jtry_N73485(); jres_N73485 := jr_takeExc();
         IF jres_N73485 # NIL THEN
             jexc_N73485 := jr_excObj(jres_N73485);

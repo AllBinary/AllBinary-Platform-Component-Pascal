@@ -179,7 +179,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_copy_4__pAOIOO_rV*(l_imageArray: J
     jtcont_N82265: BOOLEAN;
   PROCEDURE jtry_N82265();
   BEGIN
-            l_image2 := Image__s_createImage_2__hUU(jm_width_0__h__cImage(l_image3), jm_height_0__h__cImage(l_image3));
+            l_image2 := Image__s_createImageWH_2__hUU(jm_width_0__h__cImage(l_image3), jm_height_0__h__cImage(l_image3));
             IF jr_exc # NIL THEN RETURN END;
             l_graphics := jm_getGraphics_0__h__cImage(l_image2);
             IF jr_exc # NIL THEN RETURN END;
@@ -188,7 +188,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_copy_4__pAOIOO_rV*(l_imageArray: J
             l_imageArray.a[l_index] := l_image2;
   END jtry_N82265;
 BEGIN
-        jtbrk_N82265 := FALSE; jtcont_N82265 := FALSE;
+        jtbrk_N82265 := FALSE; jtcont_N82265 := FALSE; jres_N82265 := NIL;
         jtry_N82265(); jres_N82265 := jr_takeExc();
         IF jres_N82265 # NIL THEN
             jexc_N82265 := jr_excObj(jres_N82265);

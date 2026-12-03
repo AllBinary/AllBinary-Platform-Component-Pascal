@@ -103,7 +103,7 @@ PROCEDURE (VAR this: InitDbDesc) m_getHostName_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N68067;
 BEGIN
-        jtbrk_N68067 := FALSE; jtcont_N68067 := FALSE;
+        jtbrk_N68067 := FALSE; jtcont_N68067 := FALSE; jres_N68067 := NIL;
         jtry_N68067(); jres_N68067 := jr_takeExc();
         IF jres_N68067 # NIL THEN
             jexc_N68067 := jr_excObj(jres_N68067);
@@ -143,7 +143,7 @@ PROCEDURE (VAR this: InitDbDesc) m_addUsers_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N68336;
 BEGIN
-        jtbrk_N68336 := FALSE; jtcont_N68336 := FALSE;
+        jtbrk_N68336 := FALSE; jtcont_N68336 := FALSE; jres_N68336 := NIL;
         jtry_N68336(); jres_N68336 := jr_takeExc();
         IF jres_N68336 # NIL THEN
             jexc_N68336 := jr_excObj(jres_N68336);
@@ -183,7 +183,7 @@ PROCEDURE (VAR this: InitDbDesc) m_addDatabases_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N68610;
 BEGIN
-        jtbrk_N68610 := FALSE; jtcont_N68610 := FALSE;
+        jtbrk_N68610 := FALSE; jtcont_N68610 := FALSE; jres_N68610 := NIL;
         jtry_N68610(); jres_N68610 := jr_takeExc();
         IF jres_N68610 # NIL THEN
             jexc_N68610 := jr_excObj(jres_N68610);
@@ -223,7 +223,7 @@ PROCEDURE (VAR this: InitDbDesc) m_addTables_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N68884;
 BEGIN
-        jtbrk_N68884 := FALSE; jtcont_N68884 := FALSE;
+        jtbrk_N68884 := FALSE; jtcont_N68884 := FALSE; jres_N68884 := NIL;
         jtry_N68884(); jres_N68884 := jr_takeExc();
         IF jres_N68884 # NIL THEN
             jexc_N68884 := jr_excObj(jres_N68884);
@@ -263,7 +263,7 @@ PROCEDURE (VAR this: InitDbDesc) m_useTemporaryMainPath_0__p_rZ*(): BOOLEAN, EXT
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N69158;
 BEGIN
-        jtbrk_N69158 := FALSE; jtcont_N69158 := FALSE;
+        jtbrk_N69158 := FALSE; jtcont_N69158 := FALSE; jres_N69158 := NIL;
         jtry_N69158(); jres_N69158 := jr_takeExc();
         IF jres_N69158 # NIL THEN
             jexc_N69158 := jr_excObj(jres_N69158);
@@ -303,7 +303,7 @@ PROCEDURE (VAR this: InitDbDesc) m_useNormalMainPath_0__p_rZ*(): BOOLEAN, EXTENS
             jretv := jm_booleanValue_0__h__cBoolean(l_result); jret := TRUE; RETURN;
   END jtry_N69432;
 BEGIN
-        jtbrk_N69432 := FALSE; jtcont_N69432 := FALSE;
+        jtbrk_N69432 := FALSE; jtcont_N69432 := FALSE; jres_N69432 := NIL;
         jtry_N69432(); jres_N69432 := jr_takeExc();
         IF jres_N69432 # NIL THEN
             jexc_N69432 := jr_excObj(jres_N69432);

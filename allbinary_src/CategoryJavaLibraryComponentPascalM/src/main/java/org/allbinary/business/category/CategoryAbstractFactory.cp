@@ -81,7 +81,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m_getInstance_1__pT_rO*(l_cate
             jretv := jcast_CategoryInterface(Category__new_1__hO(l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N72359;
 BEGIN
-        jtbrk_N72359 := FALSE; jtcont_N72359 := FALSE;
+        jtbrk_N72359 := FALSE; jtcont_N72359 := FALSE; jres_N72359 := NIL;
         jtry_N72359(); jres_N72359 := jr_takeExc();
         IF jres_N72359 # NIL THEN
             jexc_N72359 := jr_excObj(jres_N72359);
@@ -125,7 +125,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m_getInstance_3__pOOT_rO*(l_ro
             jretv := jcast_CategoryInterface(Category__new_3__hOOO(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N72799;
 BEGIN
-        jtbrk_N72799 := FALSE; jtcont_N72799 := FALSE;
+        jtbrk_N72799 := FALSE; jtcont_N72799 := FALSE; jres_N72799 := NIL;
         jtry_N72799(); jres_N72799 := jr_takeExc();
         IF jres_N72799 # NIL THEN
             jexc_N72799 := jr_excObj(jres_N72799);
@@ -169,7 +169,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m_getInstance_1__pO_rO*(l_node
             jretv := jcast_CategoryInterface(Category__new_1__hO(l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N73289;
 BEGIN
-        jtbrk_N73289 := FALSE; jtcont_N73289 := FALSE;
+        jtbrk_N73289 := FALSE; jtcont_N73289 := FALSE; jres_N73289 := NIL;
         jtry_N73289(); jres_N73289 := jr_takeExc();
         IF jres_N73289 # NIL THEN
             jexc_N73289 := jr_excObj(jres_N73289);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m_getInstance_3__pOOO_rO*(l_ro
             jretv := jcast_CategoryInterface(Category__new_3__hOOO(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N73725;
 BEGIN
-        jtbrk_N73725 := FALSE; jtcont_N73725 := FALSE;
+        jtbrk_N73725 := FALSE; jtcont_N73725 := FALSE; jres_N73725 := NIL;
         jtry_N73725(); jres_N73725 := jr_takeExc();
         IF jres_N73725 # NIL THEN
             jexc_N73725 := jr_excObj(jres_N73725);
@@ -257,7 +257,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m_getInstance_3__pOOO_rO*(l_ro
             jretv := jcast_CategoryInterface(Category__new_3__hOOO(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry_N74212;
 BEGIN
-        jtbrk_N74212 := FALSE; jtcont_N74212 := FALSE;
+        jtbrk_N74212 := FALSE; jtcont_N74212 := FALSE; jres_N74212 := NIL;
         jtry_N74212(); jres_N74212 := jr_takeExc();
         IF jres_N74212 # NIL THEN
             jexc_N74212 := jr_excObj(jres_N74212);

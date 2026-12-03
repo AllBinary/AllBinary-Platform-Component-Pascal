@@ -113,7 +113,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         IF (l_image = NullImage__sget_NULL_IMAGE()) THEN
             l_inputStream := NIL;
-            jtbrk_N77397 := FALSE; jtcont_N77397 := FALSE;
+            jtbrk_N77397 := FALSE; jtcont_N77397 := FALSE; jres_N77397 := NIL;
             jtry_N77397(); jres_N77397 := jr_takeExc();
             IF jres_N77397 # NIL THEN
                 jexc_N77397 := jr_excObj(jres_N77397);

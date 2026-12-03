@@ -61,7 +61,7 @@ PROCEDURE (VAR this: AdvertisementAreaViewDesc) m_toXmlNode_1__pO_rO*(l_document
             jretv := NIL; jret := TRUE; RETURN;
   END jtry_N72229;
 BEGIN
-        jtbrk_N72229 := FALSE; jtcont_N72229 := FALSE;
+        jtbrk_N72229 := FALSE; jtcont_N72229 := FALSE; jres_N72229 := NIL;
         jtry_N72229(); jres_N72229 := jr_takeExc();
         IF jres_N72229 # NIL THEN
             jexc_N72229 := jr_excObj(jres_N72229);
@@ -105,7 +105,7 @@ PROCEDURE (VAR this: AdvertisementAreaViewDesc) m_view_0__p_rT*(): Object, EXTEN
             jretv := AdvertisementAreaView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N72658;
 BEGIN
-        jtbrk_N72658 := FALSE; jtcont_N72658 := FALSE;
+        jtbrk_N72658 := FALSE; jtcont_N72658 := FALSE; jres_N72658 := NIL;
         jtry_N72658(); jres_N72658 := jr_takeExc();
         IF jres_N72658 # NIL THEN
             jexc_N72658 := jr_excObj(jres_N72658);

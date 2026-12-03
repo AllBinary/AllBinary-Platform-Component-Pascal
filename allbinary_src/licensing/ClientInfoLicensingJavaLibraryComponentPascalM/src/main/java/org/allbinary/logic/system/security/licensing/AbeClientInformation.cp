@@ -75,7 +75,7 @@ PROCEDURE (VAR this: AbeClientInformationDesc) m_init_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69277;
 BEGIN
-        jtbrk_N69277 := FALSE; jtcont_N69277 := FALSE;
+        jtbrk_N69277 := FALSE; jtcont_N69277 := FALSE; jres_N69277 := NIL;
         jtry_N69277(); jres_N69277 := jr_takeExc();
         IF jres_N69277 # NIL THEN
             jexc_N69277 := jr_excObj(jres_N69277);

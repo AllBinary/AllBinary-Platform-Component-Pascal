@@ -69,19 +69,19 @@ PROCEDURE (VAR this: AddFileValidationViewDesc) m_isValid_0__p_rO*(): Object, EX
     l_licenseObject: Object;
     l_fileObject: Object;
     l_downloadableItemValidation: Object;
-    jres_N80286: Object;
-    jexc_N80286: Object;
-    jtbrk_N80286: BOOLEAN;
-    jtcont_N80286: BOOLEAN;
-    jres_N80658: Object;
-    jexc_N80658: Object;
-    jtbrk_N80658: BOOLEAN;
-    jtcont_N80658: BOOLEAN;
+    jres_N80411: Object;
+    jexc_N80411: Object;
+    jtbrk_N80411: BOOLEAN;
+    jtcont_N80411: BOOLEAN;
+    jres_N80783: Object;
+    jexc_N80783: Object;
+    jtbrk_N80783: BOOLEAN;
+    jtcont_N80783: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE ^ jtry_N80286();
-  PROCEDURE ^ jtry_N80658();
-  PROCEDURE jtry_N80286();
+  PROCEDURE ^ jtry_N80411();
+  PROCEDURE ^ jtry_N80783();
+  PROCEDURE jtry_N80411();
   BEGIN
             l_command := jcast_String(jm_get_1__hT__cHashMap(AddFileValidationView__u_getRequestHashMap_0__h(this.jself), GLOBALS2__sget_ADMINCOMMAND()));
             IF jr_exc # NIL THEN RETURN END;
@@ -94,20 +94,20 @@ PROCEDURE (VAR this: AddFileValidationViewDesc) m_isValid_0__p_rO*(): Object, EX
                 jretv := FALSE; jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N80658 := FALSE; jtcont_N80658 := FALSE;
-            jtry_N80658(); jres_N80658 := jr_takeExc();
-            IF jres_N80658 # NIL THEN
-                jexc_N80658 := jr_excObj(jres_N80658);
+            jtbrk_N80783 := FALSE; jtcont_N80783 := FALSE; jres_N80783 := NIL;
+            jtry_N80783(); jres_N80783 := jr_takeExc();
+            IF jres_N80783 # NIL THEN
+                jexc_N80783 := jr_excObj(jres_N80783);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_MoneyException(jexc_N80658) THEN
-                    l_e := jexc_N80658;
+            IF jisa_MoneyException(jexc_N80783) THEN
+                    l_e := jexc_N80783;
                 IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                     jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Existing Item With MoneyException"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N80658);
+                    jr_throw(jres_N80783);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -254,22 +254,22 @@ PROCEDURE (VAR this: AddFileValidationViewDesc) m_isValid_0__p_rO*(): Object, EX
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N80286;
-  PROCEDURE jtry_N80658();
+  END jtry_N80411;
+  PROCEDURE jtry_N80783();
   BEGIN
                 l_inventoryEntity := jm_getInventoryEntityInstance_0__h__cInventoryEntityFactory(InventoryEntityFactory__s_getInstance_0__h());
                 IF jr_exc # NIL THEN RETURN END;
                 this.f_itemInterface := jm_getItem_1__hU__cInventoryEntity(l_inventoryEntity, this.f_id);
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80658;
+  END jtry_N80783;
 BEGIN
-        jtbrk_N80286 := FALSE; jtcont_N80286 := FALSE;
-        jtry_N80286(); jres_N80286 := jr_takeExc();
-        IF jres_N80286 # NIL THEN
-            jexc_N80286 := jr_excObj(jres_N80286);
+        jtbrk_N80411 := FALSE; jtcont_N80411 := FALSE; jres_N80411 := NIL;
+        jtry_N80411(); jres_N80411 := jr_takeExc();
+        IF jres_N80411 # NIL THEN
+            jexc_N80411 := jr_excObj(jres_N80411);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N80286) THEN
-                l_e := jexc_N80286;
+            IF jisa_Exception(jexc_N80411) THEN
+                l_e := jexc_N80411;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Exception in validation"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -277,7 +277,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N80286);
+                jr_throw(jres_N80411);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -313,13 +313,13 @@ PROCEDURE (VAR this: AddFileValidationViewDesc) m_validationInfo_0__p_rT*(): Obj
     l_downloadableItemValidation: Object;
     l_log: Object;
     l_e: Object;
-    jres_N84234: Object;
-    jexc_N84234: Object;
-    jtbrk_N84234: BOOLEAN;
-    jtcont_N84234: BOOLEAN;
+    jres_N84359: Object;
+    jexc_N84359: Object;
+    jtbrk_N84359: BOOLEAN;
+    jtcont_N84359: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N84234();
+  PROCEDURE jtry_N84359();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -437,15 +437,15 @@ PROCEDURE (VAR this: AddFileValidationViewDesc) m_validationInfo_0__p_rT*(): Obj
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N84234;
+  END jtry_N84359;
 BEGIN
-        jtbrk_N84234 := FALSE; jtcont_N84234 := FALSE;
-        jtry_N84234(); jres_N84234 := jr_takeExc();
-        IF jres_N84234 # NIL THEN
-            jexc_N84234 := jr_excObj(jres_N84234);
+        jtbrk_N84359 := FALSE; jtcont_N84359 := FALSE; jres_N84359 := NIL;
+        jtry_N84359(); jres_N84359 := jr_takeExc();
+        IF jres_N84359 # NIL THEN
+            jexc_N84359 := jr_excObj(jres_N84359);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N84234) THEN
-                l_e := jexc_N84234;
+            IF jisa_Exception(jexc_N84359) THEN
+                l_e := jexc_N84359;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -453,7 +453,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jr_str("Error Getting Validation Info");
             ELSE
-                jr_throw(jres_N84234);
+                jr_throw(jres_N84359);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

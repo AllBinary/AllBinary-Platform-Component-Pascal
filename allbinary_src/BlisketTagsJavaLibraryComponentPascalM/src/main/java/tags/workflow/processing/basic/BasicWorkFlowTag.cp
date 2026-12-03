@@ -64,7 +64,7 @@ PROCEDURE (VAR this: BasicWorkFlowTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXT
             jretv := BasicWorkFlowTag__super_doStartTag_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N69036;
 BEGIN
-        jtbrk_N69036 := FALSE; jtcont_N69036 := FALSE;
+        jtbrk_N69036 := FALSE; jtcont_N69036 := FALSE; jres_N69036 := NIL;
         jtry_N69036(); jres_N69036 := jr_takeExc();
         IF jres_N69036 # NIL THEN
             jexc_N69036 := jr_excObj(jres_N69036);

@@ -89,7 +89,7 @@ PROCEDURE (VAR this: BasicNeededTouchButtonsBuilderDesc) m_getList_0__p_rO*(): O
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N69496;
 BEGIN
-        jtbrk_N69496 := FALSE; jtcont_N69496 := FALSE;
+        jtbrk_N69496 := FALSE; jtcont_N69496 := FALSE; jres_N69496 := NIL;
         jtry_N69496(); jres_N69496 := jr_takeExc();
         IF jres_N69496 # NIL THEN
             jexc_N69496 := jr_excObj(jres_N69496);

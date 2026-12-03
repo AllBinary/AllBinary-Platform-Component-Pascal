@@ -63,7 +63,7 @@ PROCEDURE (VAR this: SingleKeyPressGameKeyFromMotionGestureEventListenerDesc) m_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68943;
 BEGIN
-        jtbrk_N68943 := FALSE; jtcont_N68943 := FALSE;
+        jtbrk_N68943 := FALSE; jtcont_N68943 := FALSE; jres_N68943 := NIL;
         jtry_N68943(); jres_N68943 := jr_takeExc();
         IF jres_N68943 # NIL THEN
             jexc_N68943 := jr_excObj(jres_N68943);

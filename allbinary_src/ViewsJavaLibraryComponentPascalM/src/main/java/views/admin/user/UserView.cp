@@ -60,7 +60,7 @@ PROCEDURE (VAR this: UserViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := UserView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N70603;
 BEGIN
-        jtbrk_N70603 := FALSE; jtcont_N70603 := FALSE;
+        jtbrk_N70603 := FALSE; jtcont_N70603 := FALSE; jres_N70603 := NIL;
         jtry_N70603(); jres_N70603 := jr_takeExc();
         IF jres_N70603 # NIL THEN
             jexc_N70603 := jr_excObj(jres_N70603);

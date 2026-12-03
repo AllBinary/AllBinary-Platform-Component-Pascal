@@ -133,7 +133,7 @@ PROCEDURE (VAR this: InitInfoEntityDesc) m_get_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74786;
 BEGIN
-        jtbrk_N74786 := FALSE; jtcont_N74786 := FALSE;
+        jtbrk_N74786 := FALSE; jtcont_N74786 := FALSE; jres_N74786 := NIL;
         jtry_N74786(); jres_N74786 := jr_takeExc();
         IF jres_N74786 # NIL THEN
             jexc_N74786 := jr_excObj(jres_N74786);
@@ -187,7 +187,7 @@ PROCEDURE (VAR this: InitInfoEntityDesc) m_is_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75342;
 BEGIN
-        jtbrk_N75342 := FALSE; jtcont_N75342 := FALSE;
+        jtbrk_N75342 := FALSE; jtcont_N75342 := FALSE; jres_N75342 := NIL;
         jtry_N75342(); jres_N75342 := jr_takeExc();
         IF jres_N75342 # NIL THEN
             jexc_N75342 := jr_excObj(jres_N75342);
@@ -238,7 +238,7 @@ PROCEDURE (VAR this: InitInfoEntityDesc) m_add_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75942;
 BEGIN
-        jtbrk_N75942 := FALSE; jtcont_N75942 := FALSE;
+        jtbrk_N75942 := FALSE; jtcont_N75942 := FALSE; jres_N75942 := NIL;
         jtry_N75942(); jres_N75942 := jr_takeExc();
         IF jres_N75942 # NIL THEN
             jexc_N75942 := jr_excObj(jres_N75942);

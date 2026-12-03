@@ -68,7 +68,7 @@ PROCEDURE (VAR this: RootContextViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := jm_view_0__h__cTransformInterface(l_componentInterface); jret := TRUE; RETURN;
   END jtry_N71214;
 BEGIN
-        jtbrk_N71214 := FALSE; jtcont_N71214 := FALSE;
+        jtbrk_N71214 := FALSE; jtcont_N71214 := FALSE; jres_N71214 := NIL;
         jtry_N71214(); jres_N71214 := jr_takeExc();
         IF jres_N71214 # NIL THEN
             jexc_N71214 := jr_excObj(jres_N71214);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: RootContextViewDesc) m_getName_0__p_rT*(): Object, EXTENSIB
             jretv := l_viewName; jret := TRUE; RETURN;
   END jtry_N71700;
 BEGIN
-        jtbrk_N71700 := FALSE; jtcont_N71700 := FALSE;
+        jtbrk_N71700 := FALSE; jtcont_N71700 := FALSE; jres_N71700 := NIL;
         jtry_N71700(); jres_N71700 := jr_takeExc();
         IF jres_N71700 # NIL THEN
             jexc_N71700 := jr_excObj(jres_N71700);

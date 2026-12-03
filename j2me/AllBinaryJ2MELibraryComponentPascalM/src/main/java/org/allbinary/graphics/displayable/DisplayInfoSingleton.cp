@@ -345,7 +345,7 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_process_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84500;
 BEGIN
-        jtbrk_N84500 := FALSE; jtcont_N84500 := FALSE;
+        jtbrk_N84500 := FALSE; jtcont_N84500 := FALSE; jres_N84500 := NIL;
         jtry_N84500(); jres_N84500 := jr_takeExc();
         IF jres_N84500 # NIL THEN
             jexc_N84500 := jr_excObj(jres_N84500);
@@ -383,7 +383,7 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_processForced_0__p_rV*(), EXTEN
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N84708;
 BEGIN
-        jtbrk_N84708 := FALSE; jtcont_N84708 := FALSE;
+        jtbrk_N84708 := FALSE; jtcont_N84708 := FALSE; jres_N84708 := NIL;
         jtry_N84708(); jres_N84708 := jr_takeExc();
         IF jres_N84708 # NIL THEN
             jexc_N84708 := jr_excObj(jres_N84708);

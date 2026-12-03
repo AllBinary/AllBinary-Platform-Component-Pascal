@@ -83,7 +83,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InputAutomationModuleConfigurations__new_2__pOO;
-PROCEDURE InputAutomationModuleConfigurations__init_2__pOO*(this: InputAutomationModuleConfigurations; l_abeClientInformation: Object; l_document: Object);
+PROCEDURE InputAutomationModuleConfigurations__init_b_2__pOO*(this: InputAutomationModuleConfigurations; l_abeClientInformation: Object; l_document: Object);
   VAR
     l_nameNodeList: Object;
     l_node: Object;
@@ -109,17 +109,17 @@ BEGIN
             l_index := l_index + 1;
         END;
         IF jr_exc # NIL THEN RETURN END;
-END InputAutomationModuleConfigurations__init_2__pOO;
-PROCEDURE InputAutomationModuleConfigurations__new_2__pOO*(l_abeClientInformation: Object; l_document: Object): Object;
+END InputAutomationModuleConfigurations__init_b_2__pOO;
+PROCEDURE InputAutomationModuleConfigurations__new_b_2__pOO*(l_abeClientInformation: Object; l_document: Object): Object;
   VAR this: InputAutomationModuleConfigurations;
 BEGIN
     InputAutomationModuleConfigurations__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    InputAutomationModuleConfigurations__init_2__pOO(this, l_abeClientInformation, l_document);
+    InputAutomationModuleConfigurations__init_b_2__pOO(this, l_abeClientInformation, l_document);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END InputAutomationModuleConfigurations__new_2__pOO;
+END InputAutomationModuleConfigurations__new_b_2__pOO;
 PROCEDURE InputAutomationModuleConfigurations__init_1__pO*(this: InputAutomationModuleConfigurations; l_inputAutomationModuleConfigurationList: Object);
   VAR
     l_size: INTEGER;

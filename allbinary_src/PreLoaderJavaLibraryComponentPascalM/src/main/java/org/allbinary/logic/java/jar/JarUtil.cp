@@ -48,11 +48,11 @@ PROCEDURE (VAR this: JarUtilDesc) m_show_0__p_rV*(), EXTENSIBLE;
     l_newcache: JIntArray;
     l_tmp: JIntArray;
     l_ex: Object;
-    jres_N67269: Object;
-    jexc_N67269: Object;
-    jtbrk_N67269: BOOLEAN;
-    jtcont_N67269: BOOLEAN;
-  PROCEDURE jtry_N67269();
+    jres_N67298: Object;
+    jexc_N67298: Object;
+    jtbrk_N67298: BOOLEAN;
+    jtcont_N67298: BOOLEAN;
+  PROCEDURE jtry_N67298();
   BEGIN
             l_conn := jm_openConnection_0__h__cURL(this.f_jarURL);
             IF jr_exc # NIL THEN RETURN END;
@@ -94,23 +94,23 @@ PROCEDURE (VAR this: JarUtilDesc) m_show_0__p_rV*(), EXTENSIBLE;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             END;
-  END jtry_N67269;
+  END jtry_N67298;
 BEGIN
         l_cache := jr_newIntArray(1024);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67269 := FALSE; jtcont_N67269 := FALSE;
-        jtry_N67269(); jres_N67269 := jr_takeExc();
-        IF jres_N67269 # NIL THEN
-            jexc_N67269 := jr_excObj(jres_N67269);
+        jtbrk_N67298 := FALSE; jtcont_N67298 := FALSE; jres_N67298 := NIL;
+        jtry_N67298(); jres_N67298 := jr_takeExc();
+        IF jres_N67298 # NIL THEN
+            jexc_N67298 := jr_excObj(jres_N67298);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_IOException(jexc_N67269) THEN
-                l_ex := jexc_N67269;
+            IF jisa_IOException(jexc_N67298) THEN
+                l_ex := jexc_N67298;
             jm_println_1__hU__cPrintStream(System__sget_err(), l_ex);
             IF jr_exc # NIL THEN RETURN END;
             jm_printStackTrace_0__h(l_ex);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N67269);
+                jr_throw(jres_N67298);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

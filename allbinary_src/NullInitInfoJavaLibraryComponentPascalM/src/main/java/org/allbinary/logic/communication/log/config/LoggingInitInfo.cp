@@ -58,7 +58,7 @@ PROCEDURE LoggingInitInfo__s_write_0__p*();
 BEGIN
     LoggingInitInfo__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N66928 := FALSE; jtcont_N66928 := FALSE;
+        jtbrk_N66928 := FALSE; jtcont_N66928 := FALSE; jres_N66928 := NIL;
         jtry_N66928(); jres_N66928 := jr_takeExc();
         IF jres_N66928 # NIL THEN
             jexc_N66928 := jr_excObj(jres_N66928);
@@ -87,7 +87,7 @@ PROCEDURE LoggingInitInfo__s_read_0__p*();
 BEGIN
     LoggingInitInfo__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67063 := FALSE; jtcont_N67063 := FALSE;
+        jtbrk_N67063 := FALSE; jtcont_N67063 := FALSE; jres_N67063 := NIL;
         jtry_N67063(); jres_N67063 := jr_takeExc();
         IF jres_N67063 # NIL THEN
             jexc_N67063 := jr_excObj(jres_N67063);
@@ -141,7 +141,7 @@ PROCEDURE (VAR this: LoggingInitInfoDesc) m_isValid_0__p_rZ*(): BOOLEAN, EXTENSI
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N67422;
 BEGIN
-        jtbrk_N67422 := FALSE; jtcont_N67422 := FALSE;
+        jtbrk_N67422 := FALSE; jtcont_N67422 := FALSE; jres_N67422 := NIL;
         jtry_N67422(); jres_N67422 := jr_takeExc();
         IF jres_N67422 # NIL THEN
             jexc_N67422 := jr_excObj(jres_N67422);
@@ -227,7 +227,7 @@ PROCEDURE (VAR this: LoggingInitInfoDesc) m_toString_0__p_rT*(): Object, EXTENSI
             jretv := NIL; jret := TRUE; RETURN;
   END jtry_N68187;
 BEGIN
-        jtbrk_N68187 := FALSE; jtcont_N68187 := FALSE;
+        jtbrk_N68187 := FALSE; jtcont_N68187 := FALSE; jres_N68187 := NIL;
         jtry_N68187(); jres_N68187 := jr_takeExc();
         IF jres_N68187 # NIL THEN
             jexc_N68187 := jr_excObj(jres_N68187);

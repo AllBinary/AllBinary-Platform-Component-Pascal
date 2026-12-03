@@ -120,7 +120,7 @@ PROCEDURE (VAR this: TouchButtonsPaintableCompositeDesc) m_onCompleteMotionGestu
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70269;
 BEGIN
-        jtbrk_N70269 := FALSE; jtcont_N70269 := FALSE;
+        jtbrk_N70269 := FALSE; jtcont_N70269 := FALSE; jres_N70269 := NIL;
         jtry_N70269(); jres_N70269 := jr_takeExc();
         IF jres_N70269 # NIL THEN
             jexc_N70269 := jr_excObj(jres_N70269);

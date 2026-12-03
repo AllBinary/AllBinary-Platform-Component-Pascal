@@ -210,31 +210,31 @@ PROCEDURE (VAR this: RotationImageJPanel_1Desc) m_run_0__p_rV*(), EXTENSIBLE;
     l_logUtil: Object;
     l_angleAsString: Object;
     l_e: Object;
-    jres_N72128: Object;
-    jexc_N72128: Object;
-    jtbrk_N72128: BOOLEAN;
-    jtcont_N72128: BOOLEAN;
-  PROCEDURE jtry_N72128();
+    jres_N72140: Object;
+    jexc_N72140: Object;
+    jtbrk_N72140: BOOLEAN;
+    jtcont_N72140: BOOLEAN;
+  PROCEDURE jtry_N72140();
   BEGIN
                     l_angleAsString := jcast_String(jm_getSelectedItem_0__h__cJComboBox(jgetf_totalAngleJComboBox(this.f_jouter_RotationImageJPanel_1)));
                     IF jr_exc # NIL THEN RETURN END;
                     jm_process_3__hOTO__cImageArrayRotationUtil(ImageArrayRotationUtil__s_getInstance_0__h(), jm_getImageProcessorInput_0__h(this.f_jouter_RotationImageJPanel_1), l_angleAsString, this.f_jouter_RotationImageJPanel_1);
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72128;
+  END jtry_N72140;
 BEGIN
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N72128 := FALSE; jtcont_N72128 := FALSE;
-                jtry_N72128(); jres_N72128 := jr_takeExc();
-                IF jres_N72128 # NIL THEN
-                    jexc_N72128 := jr_excObj(jres_N72128);
+                jtbrk_N72140 := FALSE; jtcont_N72140 := FALSE; jres_N72140 := NIL;
+                jtry_N72140(); jres_N72140 := jr_takeExc();
+                IF jres_N72140 # NIL THEN
+                    jexc_N72140 := jr_excObj(jres_N72140);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N72128) THEN
-                        l_e := jexc_N72128;
+                    IF jisa_Exception(jexc_N72140) THEN
+                        l_e := jexc_N72140;
                     jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(RotationImageJPanel_1__uget_commonStrings(this.jself)), this.jself, jgetf_RUN__cCommonStrings(RotationImageJPanel_1__uget_commonStrings(this.jself)), l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N72128);
+                        jr_throw(jres_N72140);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;

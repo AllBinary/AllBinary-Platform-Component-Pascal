@@ -88,7 +88,7 @@ PROCEDURE (VAR this: AbFileUploadFactoryDesc) m_getFileItemStreamList_1__pO_rO*(
             jretv := l_items; jret := TRUE; RETURN;
   END jtry_N77910;
 BEGIN
-        jtbrk_N77910 := FALSE; jtcont_N77910 := FALSE;
+        jtbrk_N77910 := FALSE; jtcont_N77910 := FALSE; jres_N77910 := NIL;
         jtry_N77910(); jres_N77910 := jr_takeExc();
         IF jres_N77910 # NIL THEN
             jexc_N77910 := jr_excObj(jres_N77910);
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: AbFileUploadFactoryDesc) m_getFileItemList_1__pO_rO*(l_http
             jretv := jm_parseRequest_1__hO__cAbFileUpload(l_abFileUpload, l_httpServletRequest); jret := TRUE; RETURN;
   END jtry_N78594;
 BEGIN
-        jtbrk_N78594 := FALSE; jtcont_N78594 := FALSE;
+        jtbrk_N78594 := FALSE; jtcont_N78594 := FALSE; jres_N78594 := NIL;
         jtry_N78594(); jres_N78594 := jr_takeExc();
         IF jres_N78594 # NIL THEN
             jexc_N78594 := jr_excObj(jres_N78594);

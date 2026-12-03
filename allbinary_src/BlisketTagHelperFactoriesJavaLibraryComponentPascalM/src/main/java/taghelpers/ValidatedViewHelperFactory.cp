@@ -52,7 +52,7 @@ PROCEDURE (VAR this: ValidatedViewHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_
             jretv := ValidationViewHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69677;
 BEGIN
-        jtbrk_N69677 := FALSE; jtcont_N69677 := FALSE;
+        jtbrk_N69677 := FALSE; jtcont_N69677 := FALSE; jres_N69677 := NIL;
         jtry_N69677(); jres_N69677 := jr_takeExc();
         IF jres_N69677 # NIL THEN
             jexc_N69677 := jr_excObj(jres_N69677);

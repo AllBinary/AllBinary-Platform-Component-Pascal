@@ -64,7 +64,7 @@ PROCEDURE (VAR this: BasketTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67707;
 BEGIN
-        jtbrk_N67707 := FALSE; jtcont_N67707 := FALSE;
+        jtbrk_N67707 := FALSE; jtcont_N67707 := FALSE; jres_N67707 := NIL;
         jtry_N67707(); jres_N67707 := jr_takeExc();
         IF jres_N67707 # NIL THEN
             jexc_N67707 := jr_excObj(jres_N67707);

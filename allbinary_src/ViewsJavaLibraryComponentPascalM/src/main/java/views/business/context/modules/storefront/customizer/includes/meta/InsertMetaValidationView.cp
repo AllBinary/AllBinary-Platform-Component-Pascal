@@ -61,7 +61,7 @@ PROCEDURE (VAR this: InsertMetaValidationViewDesc) m_isValid_0__p_rO*(): Object,
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72265;
 BEGIN
-        jtbrk_N72265 := FALSE; jtcont_N72265 := FALSE;
+        jtbrk_N72265 := FALSE; jtcont_N72265 := FALSE; jres_N72265 := NIL;
         jtry_N72265(); jres_N72265 := jr_takeExc();
         IF jres_N72265 # NIL THEN
             jexc_N72265 := jr_excObj(jres_N72265);
@@ -100,7 +100,7 @@ PROCEDURE (VAR this: InsertMetaValidationViewDesc) m_validationInfo_0__p_rT*(): 
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N72595;
 BEGIN
-        jtbrk_N72595 := FALSE; jtcont_N72595 := FALSE;
+        jtbrk_N72595 := FALSE; jtcont_N72595 := FALSE; jres_N72595 := NIL;
         jtry_N72595(); jres_N72595 := jr_takeExc();
         IF jres_N72595 # NIL THEN
             jexc_N72595 := jr_excObj(jres_N72595);

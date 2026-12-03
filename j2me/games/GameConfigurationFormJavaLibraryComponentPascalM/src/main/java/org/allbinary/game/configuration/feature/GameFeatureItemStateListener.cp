@@ -109,7 +109,7 @@ PROCEDURE (VAR this: GameFeatureItemStateListenerDesc) m_itemStateChanged_1__pO_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N80845;
 BEGIN
-        jtbrk_N80845 := FALSE; jtcont_N80845 := FALSE;
+        jtbrk_N80845 := FALSE; jtcont_N80845 := FALSE; jres_N80845 := NIL;
         jtry_N80845(); jres_N80845 := jr_takeExc();
         IF jres_N80845 # NIL THEN
             jexc_N80845 := jr_excObj(jres_N80845);

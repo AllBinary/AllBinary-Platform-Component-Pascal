@@ -93,7 +93,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_points := Points__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N79300 := FALSE; jtcont_N79300 := FALSE;
+        jtbrk_N79300 := FALSE; jtcont_N79300 := FALSE; jres_N79300 := NIL;
         jtry_N79300(); jres_N79300 := jr_takeExc();
         IF jres_N79300 # NIL THEN
             jexc_N79300 := jr_excObj(jres_N79300);
@@ -437,7 +437,7 @@ PROCEDURE (VAR this: LinesGraphicItemDesc) m_paint_5__pOOOII_rV*(l_g: Object; l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N83744;
 BEGIN
-        jtbrk_N83744 := FALSE; jtcont_N83744 := FALSE;
+        jtbrk_N83744 := FALSE; jtcont_N83744 := FALSE; jres_N83744 := NIL;
         jtry_N83744(); jres_N83744 := jr_takeExc();
         IF jres_N83744 # NIL THEN
             jexc_N83744 := jr_excObj(jres_N83744);
@@ -511,7 +511,7 @@ PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseClicked_3__pOII_rV*(l_mouseEve
             this.f_currentMousePoint := l_mousePoint;
   END jtry_N85419;
 BEGIN
-        jtbrk_N85419 := FALSE; jtcont_N85419 := FALSE;
+        jtbrk_N85419 := FALSE; jtcont_N85419 := FALSE; jres_N85419 := NIL;
         jtry_N85419(); jres_N85419 := jr_takeExc();
         IF jres_N85419 # NIL THEN
             jexc_N85419 := jr_excObj(jres_N85419);
@@ -560,7 +560,7 @@ PROCEDURE (VAR this: LinesGraphicItemDesc) m_mouseMoved_3__pOII_rV*(l_mouseEvent
             this.f_currentMousePoint := l_point;
   END jtry_N86399;
 BEGIN
-        jtbrk_N86399 := FALSE; jtcont_N86399 := FALSE;
+        jtbrk_N86399 := FALSE; jtcont_N86399 := FALSE; jres_N86399 := NIL;
         jtry_N86399(); jres_N86399 := jr_takeExc();
         IF jres_N86399 # NIL THEN
             jexc_N86399 := jr_excObj(jres_N86399);
@@ -609,7 +609,7 @@ PROCEDURE (VAR this: LinesGraphicItemDesc) m_keyPressed_1__pO_rV*(l_keyEvent: Ob
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N86814;
 BEGIN
-        jtbrk_N86814 := FALSE; jtcont_N86814 := FALSE;
+        jtbrk_N86814 := FALSE; jtcont_N86814 := FALSE; jres_N86814 := NIL;
         jtry_N86814(); jres_N86814 := jr_takeExc();
         IF jres_N86814 # NIL THEN
             jexc_N86814 := jr_excObj(jres_N86814);

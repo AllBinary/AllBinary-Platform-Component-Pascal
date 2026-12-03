@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BasketRequestHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_
             jretv := BasketRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N70037;
 BEGIN
-        jtbrk_N70037 := FALSE; jtcont_N70037 := FALSE;
+        jtbrk_N70037 := FALSE; jtcont_N70037 := FALSE; jres_N70037 := NIL;
         jtry_N70037(); jres_N70037 := jr_takeExc();
         IF jres_N70037 # NIL THEN
             jexc_N70037 := jr_excObj(jres_N70037);

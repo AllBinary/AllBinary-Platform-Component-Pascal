@@ -86,11 +86,11 @@ PROCEDURE (VAR this: HtmlSelectDesc) m_addOptions_1__pT_rV*(l_fileName: Object),
     l_lineReader: Object;
     l_option: Object;
     l_e: Object;
-    jres_N71583: Object;
-    jexc_N71583: Object;
-    jtbrk_N71583: BOOLEAN;
-    jtcont_N71583: BOOLEAN;
-  PROCEDURE jtry_N71583();
+    jres_N71589: Object;
+    jexc_N71589: Object;
+    jtbrk_N71589: BOOLEAN;
+    jtcont_N71589: BOOLEAN;
+  PROCEDURE jtry_N71589();
   BEGIN
             l_lineReader := LineReader__new_1__hT(l_fileName);
             IF jr_exc # NIL THEN RETURN END;
@@ -102,19 +102,19 @@ PROCEDURE (VAR this: HtmlSelectDesc) m_addOptions_1__pT_rV*(l_fileName: Object),
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71583;
+  END jtry_N71589;
 BEGIN
-        jtbrk_N71583 := FALSE; jtcont_N71583 := FALSE;
-        jtry_N71583(); jres_N71583 := jr_takeExc();
-        IF jres_N71583 # NIL THEN
-            jexc_N71583 := jr_excObj(jres_N71583);
+        jtbrk_N71589 := FALSE; jtcont_N71589 := FALSE; jres_N71589 := NIL;
+        jtry_N71589(); jres_N71589 := jr_takeExc();
+        IF jres_N71589 # NIL THEN
+            jexc_N71589 := jr_excObj(jres_N71589);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71583) THEN
-                l_e := jexc_N71583;
+            IF jisa_Exception(jexc_N71589) THEN
+                l_e := jexc_N71589;
             HtmlSelect__u_addOption_1__hT(this.jself, jr_str("Error"));
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71583);
+                jr_throw(jres_N71589);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

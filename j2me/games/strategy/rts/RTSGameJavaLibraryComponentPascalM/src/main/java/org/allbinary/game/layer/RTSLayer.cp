@@ -258,7 +258,7 @@ PROCEDURE (VAR this: RTSLayerDesc) m_processTick_1__pO_rV*(l_allBinaryLayerManag
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N91191;
 BEGIN
-        jtbrk_N91191 := FALSE; jtcont_N91191 := FALSE;
+        jtbrk_N91191 := FALSE; jtcont_N91191 := FALSE; jres_N91191 := NIL;
         jtry_N91191(); jres_N91191 := jr_takeExc();
         IF jres_N91191 # NIL THEN
             jexc_N91191 := jr_excObj(jres_N91191);

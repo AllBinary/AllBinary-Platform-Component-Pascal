@@ -60,7 +60,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreCategoryPropertiesFactory__new_2__pOO;
-PROCEDURE RootStoreCategoryPropertiesFactory__init_2__pOO*(this: RootStoreCategoryPropertiesFactory; l_transformInfoInterface: Object; l_node: Object);
+PROCEDURE RootStoreCategoryPropertiesFactory__init_b_2__pOO*(this: RootStoreCategoryPropertiesFactory; l_transformInfoInterface: Object; l_node: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -68,18 +68,18 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_categoryPropertiesInterface := jcast_CategoryPropertiesInterface(RootStoreCategoryProperties__new_2__hOO(l_transformInfoInterface, l_node));
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreCategoryPropertiesFactory__init_2__pOO;
-PROCEDURE RootStoreCategoryPropertiesFactory__new_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
+END RootStoreCategoryPropertiesFactory__init_b_2__pOO;
+PROCEDURE RootStoreCategoryPropertiesFactory__new_b_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
   VAR this: RootStoreCategoryPropertiesFactory;
 BEGIN
     RootStoreCategoryPropertiesFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreCategoryPropertiesFactory__init_2__pOO(this, l_transformInfoInterface, l_node);
+    RootStoreCategoryPropertiesFactory__init_b_2__pOO(this, l_transformInfoInterface, l_node);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreCategoryPropertiesFactory__new_2__pOO;
-PROCEDURE RootStoreCategoryPropertiesFactory__init_2__pOO*(this: RootStoreCategoryPropertiesFactory; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
+END RootStoreCategoryPropertiesFactory__new_b_2__pOO;
+PROCEDURE RootStoreCategoryPropertiesFactory__init_c_2__pOO*(this: RootStoreCategoryPropertiesFactory; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -87,17 +87,17 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_categoryPropertiesInterface := jcast_CategoryPropertiesInterface(RootStoreCategoryProperties__new_2__hOO(l_transformInfoInterface, l_categoryPropertiesHashMap));
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreCategoryPropertiesFactory__init_2__pOO;
-PROCEDURE RootStoreCategoryPropertiesFactory__new_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
+END RootStoreCategoryPropertiesFactory__init_c_2__pOO;
+PROCEDURE RootStoreCategoryPropertiesFactory__new_c_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreCategoryPropertiesFactory;
 BEGIN
     RootStoreCategoryPropertiesFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreCategoryPropertiesFactory__init_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+    RootStoreCategoryPropertiesFactory__init_c_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreCategoryPropertiesFactory__new_2__pOO;
+END RootStoreCategoryPropertiesFactory__new_c_2__pOO;
 PROCEDURE (VAR this: RootStoreCategoryPropertiesFactoryDesc) m_getInstance_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_commonStrings: Object;
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: RootStoreCategoryPropertiesFactoryDesc) m_getInstance_0__p_
             jretv := jcast_CategoryPropertiesInterface(this.f_categoryPropertiesInterface); jret := TRUE; RETURN;
   END jtry_N72315;
 BEGIN
-        jtbrk_N72315 := FALSE; jtcont_N72315 := FALSE;
+        jtbrk_N72315 := FALSE; jtcont_N72315 := FALSE; jres_N72315 := NIL;
         jtry_N72315(); jres_N72315 := jr_takeExc();
         IF jres_N72315 # NIL THEN
             jexc_N72315 := jr_excObj(jres_N72315);

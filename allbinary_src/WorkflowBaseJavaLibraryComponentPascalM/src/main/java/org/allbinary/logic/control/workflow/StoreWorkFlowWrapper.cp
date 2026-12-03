@@ -63,7 +63,7 @@ PROCEDURE (VAR this: StoreWorkFlowWrapperDesc) m_getStoreName_0__p_rT*(): Object
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N69634;
 BEGIN
-        jtbrk_N69634 := FALSE; jtcont_N69634 := FALSE;
+        jtbrk_N69634 := FALSE; jtcont_N69634 := FALSE; jres_N69634 := NIL;
         jtry_N69634(); jres_N69634 := jr_takeExc();
         IF jres_N69634 # NIL THEN
             jexc_N69634 := jr_excObj(jres_N69634);

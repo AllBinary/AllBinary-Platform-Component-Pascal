@@ -184,7 +184,7 @@ PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_paint_1__pO_rV
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78569;
 BEGIN
-        jtbrk_N78569 := FALSE; jtcont_N78569 := FALSE;
+        jtbrk_N78569 := FALSE; jtcont_N78569 := FALSE; jres_N78569 := NIL;
         jtry_N78569(); jres_N78569 := jr_takeExc();
         IF jres_N78569 # NIL THEN
             jexc_N78569 := jr_excObj(jres_N78569);

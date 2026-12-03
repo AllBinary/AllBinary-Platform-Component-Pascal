@@ -88,7 +88,7 @@ PROCEDURE ScrollSelectionForm__s_createForm_6__pTAOOIOO*(l_title: Object; l_item
 BEGIN
     ScrollSelectionForm__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N81564 := FALSE; jtcont_N81564 := FALSE;
+        jtbrk_N81564 := FALSE; jtcont_N81564 := FALSE; jres_N81564 := NIL;
         jtry_N81564(); jres_N81564 := jr_takeExc();
         IF jres_N81564 # NIL THEN
             jexc_N81564 := jr_excObj(jres_N81564);

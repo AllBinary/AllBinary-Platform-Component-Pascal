@@ -107,7 +107,7 @@ PROCEDURE (VAR this: ScreenCaptureImagesWorkerDesc) m_run_0__p_rV*(), EXTENSIBLE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70974;
 BEGIN
-        jtbrk_N70974 := FALSE; jtcont_N70974 := FALSE;
+        jtbrk_N70974 := FALSE; jtcont_N70974 := FALSE; jres_N70974 := NIL;
         jtry_N70974(); jres_N70974 := jr_takeExc();
         IF jres_N70974 # NIL THEN
             jexc_N70974 := jr_excObj(jres_N70974);

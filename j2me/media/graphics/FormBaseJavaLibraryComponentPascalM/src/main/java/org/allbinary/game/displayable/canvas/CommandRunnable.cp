@@ -68,7 +68,7 @@ PROCEDURE (VAR this: CommandRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N79430;
 BEGIN
-        jtbrk_N79430 := FALSE; jtcont_N79430 := FALSE;
+        jtbrk_N79430 := FALSE; jtcont_N79430 := FALSE; jres_N79430 := NIL;
         jtry_N79430(); jres_N79430 := jr_takeExc();
         IF jres_N79430 # NIL THEN
             jexc_N79430 := jr_excObj(jres_N79430);

@@ -98,7 +98,7 @@ PROCEDURE (VAR this: StoreTagWorkFlowFactoryDesc) m_getInstance_3__pOOO_rO*(l_ab
             jretv := jcast_StoreWorkFlowInterface(jm_getInstance_4__hOTAOAO__cAbeFactory(AbeFactory__s_getInstance_0__h(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)); jret := TRUE; RETURN;
   END jtry_N70423;
 BEGIN
-        jtbrk_N70423 := FALSE; jtcont_N70423 := FALSE;
+        jtbrk_N70423 := FALSE; jtcont_N70423 := FALSE; jres_N70423 := NIL;
         jtry_N70423(); jres_N70423 := jr_takeExc();
         IF jres_N70423 # NIL THEN
             jexc_N70423 := jr_excObj(jres_N70423);

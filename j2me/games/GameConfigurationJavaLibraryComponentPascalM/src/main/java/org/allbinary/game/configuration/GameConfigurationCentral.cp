@@ -150,7 +150,7 @@ PROCEDURE (VAR this: GameConfigurationCentralDesc) m_load_1__pO_rV*(l_abeClientI
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72752 := FALSE; jtcont_N72752 := FALSE;
+        jtbrk_N72752 := FALSE; jtcont_N72752 := FALSE; jres_N72752 := NIL;
         jtry_N72752(); jres_N72752 := jr_takeExc();
         IF jres_N72752 # NIL THEN
             jexc_N72752 := jr_excObj(jres_N72752);

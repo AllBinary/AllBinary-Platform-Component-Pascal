@@ -82,7 +82,7 @@ PROCEDURE (VAR this: UpgradeDowngradeTouchButtonsBuilderDesc) m_getList_0__p_rO*
             jretv := l_list; jret := TRUE; RETURN;
   END jtry_N69459;
 BEGIN
-        jtbrk_N69459 := FALSE; jtcont_N69459 := FALSE;
+        jtbrk_N69459 := FALSE; jtcont_N69459 := FALSE; jres_N69459 := NIL;
         jtry_N69459(); jres_N69459 := jr_takeExc();
         IF jres_N69459 # NIL THEN
             jexc_N69459 := jr_excObj(jres_N69459);

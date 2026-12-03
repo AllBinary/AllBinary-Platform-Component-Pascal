@@ -42,7 +42,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AuthenticationHelper__new_2__pOO;
-PROCEDURE AuthenticationHelper__init_2__pOO*(this: AuthenticationHelper; l_hashMap: Object; l_httpServletRequest: Object);
+PROCEDURE AuthenticationHelper__init_b_2__pOO*(this: AuthenticationHelper; l_hashMap: Object; l_httpServletRequest: Object);
 BEGIN
     TagHelper__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -57,17 +57,17 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-END AuthenticationHelper__init_2__pOO;
-PROCEDURE AuthenticationHelper__new_2__pOO*(l_hashMap: Object; l_httpServletRequest: Object): Object;
+END AuthenticationHelper__init_b_2__pOO;
+PROCEDURE AuthenticationHelper__new_b_2__pOO*(l_hashMap: Object; l_httpServletRequest: Object): Object;
   VAR this: AuthenticationHelper;
 BEGIN
     AuthenticationHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AuthenticationHelper__init_2__pOO(this, l_hashMap, l_httpServletRequest);
+    AuthenticationHelper__init_b_2__pOO(this, l_hashMap, l_httpServletRequest);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AuthenticationHelper__new_2__pOO;
+END AuthenticationHelper__new_b_2__pOO;
 PROCEDURE (VAR this: AuthenticationHelperDesc) m_getFormData_0__p_rV*(), EXTENSIBLE;
 BEGIN
         this.f_authenticated := jm_getAuthentication_0__h__cWeblisketSession(this.f_weblisketSession);
@@ -84,26 +84,26 @@ END m_getFormData_0__p_rV;
 PROCEDURE (VAR this: AuthenticationHelperDesc) m_invalidateSession_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N74001: Object;
-    jexc_N74001: Object;
-    jtbrk_N74001: BOOLEAN;
-    jtcont_N74001: BOOLEAN;
+    jres_N74039: Object;
+    jexc_N74039: Object;
+    jtbrk_N74039: BOOLEAN;
+    jtcont_N74039: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N74001();
+  PROCEDURE jtry_N74039();
   BEGIN
             jm_clear_0__h__cWeblisketSession(this.f_weblisketSession);
             IF jr_exc # NIL THEN RETURN END;
             jretv := Integer__new_1__hU(TagSupport__sget_EVAL_BODY_INCLUDE()); jret := TRUE; RETURN;
-  END jtry_N74001;
+  END jtry_N74039;
 BEGIN
-        jtbrk_N74001 := FALSE; jtcont_N74001 := FALSE;
-        jtry_N74001(); jres_N74001 := jr_takeExc();
-        IF jres_N74001 # NIL THEN
-            jexc_N74001 := jr_excObj(jres_N74001);
+        jtbrk_N74039 := FALSE; jtcont_N74039 := FALSE; jres_N74039 := NIL;
+        jtry_N74039(); jres_N74039 := jr_takeExc();
+        IF jres_N74039 # NIL THEN
+            jexc_N74039 := jr_excObj(jres_N74039);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N74001) THEN
-                l_e := jexc_N74001;
+            IF jisa_Exception(jexc_N74039) THEN
+                l_e := jexc_N74039;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("invalidateSession()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -111,7 +111,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N74001);
+                jr_throw(jres_N74039);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -225,28 +225,28 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_validRole_0__p_rT*(): Object, E
     l_stringBuffer: Object;
     l_error: Object;
     l_e: Object;
-    jres_N75746: Object;
-    jexc_N75746: Object;
-    jtbrk_N75746: BOOLEAN;
-    jtcont_N75746: BOOLEAN;
+    jres_N75784: Object;
+    jexc_N75784: Object;
+    jtbrk_N75784: BOOLEAN;
+    jtcont_N75784: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75746();
+  PROCEDURE jtry_N75784();
   BEGIN
             l_stringBuffer := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Trying New login<p/>"));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N75746;
+  END jtry_N75784;
 BEGIN
-        jtbrk_N75746 := FALSE; jtcont_N75746 := FALSE;
-        jtry_N75746(); jres_N75746 := jr_takeExc();
-        IF jres_N75746 # NIL THEN
-            jexc_N75746 := jr_excObj(jres_N75746);
+        jtbrk_N75784 := FALSE; jtcont_N75784 := FALSE; jres_N75784 := NIL;
+        jtry_N75784(); jres_N75784 := jr_takeExc();
+        IF jres_N75784 # NIL THEN
+            jexc_N75784 := jr_excObj(jres_N75784);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75746) THEN
-                l_e := jexc_N75746;
+            IF jisa_Exception(jexc_N75784) THEN
+                l_e := jexc_N75784;
             l_error := jr_str("Failed to set valid role");
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -256,7 +256,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N75746);
+                jr_throw(jres_N75784);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -269,13 +269,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_invalidRole_0__p_rT*(): Object,
     l_stringBuffer: Object;
     l_error: Object;
     l_e: Object;
-    jres_N76073: Object;
-    jexc_N76073: Object;
-    jtbrk_N76073: BOOLEAN;
-    jtcont_N76073: BOOLEAN;
+    jres_N76111: Object;
+    jexc_N76111: Object;
+    jtbrk_N76111: BOOLEAN;
+    jtcont_N76111: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N76073();
+  PROCEDURE jtry_N76111();
   BEGIN
             jm_setAuthenticated_1__hZ__cWeblisketSession(this.f_weblisketSession, FALSE);
             IF jr_exc # NIL THEN RETURN END;
@@ -286,15 +286,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_invalidRole_0__p_rT*(): Object,
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Trying New login<p/>"));
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N76073;
+  END jtry_N76111;
 BEGIN
-        jtbrk_N76073 := FALSE; jtcont_N76073 := FALSE;
-        jtry_N76073(); jres_N76073 := jr_takeExc();
-        IF jres_N76073 # NIL THEN
-            jexc_N76073 := jr_excObj(jres_N76073);
+        jtbrk_N76111 := FALSE; jtcont_N76111 := FALSE; jres_N76111 := NIL;
+        jtry_N76111(); jres_N76111 := jr_takeExc();
+        IF jres_N76111 # NIL THEN
+            jexc_N76111 := jr_excObj(jres_N76111);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N76073) THEN
-                l_e := jexc_N76073;
+            IF jisa_Exception(jexc_N76111) THEN
+                l_e := jexc_N76111;
             l_error := jr_str("Failed to set role invalid");
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -304,7 +304,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N76073);
+                jr_throw(jres_N76111);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -332,13 +332,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_isAuthenticationSessionValid_1_
     l_userInterface: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N76562: Object;
-    jexc_N76562: Object;
-    jtbrk_N76562: BOOLEAN;
-    jtcont_N76562: BOOLEAN;
+    jres_N76600: Object;
+    jexc_N76600: Object;
+    jtbrk_N76600: BOOLEAN;
+    jtcont_N76600: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N76562();
+  PROCEDURE jtry_N76600();
   BEGIN
             IF (this.f_role # NIL) THEN
                 IF AuthenticationHelper__u_isAuthenticated_0__h(this.jself) THEN
@@ -386,15 +386,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_isAuthenticationSessionValid_1_
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry_N76562;
+  END jtry_N76600;
 BEGIN
-        jtbrk_N76562 := FALSE; jtcont_N76562 := FALSE;
-        jtry_N76562(); jres_N76562 := jr_takeExc();
-        IF jres_N76562 # NIL THEN
-            jexc_N76562 := jr_excObj(jres_N76562);
+        jtbrk_N76600 := FALSE; jtcont_N76600 := FALSE; jres_N76600 := NIL;
+        jtry_N76600(); jres_N76600 := jr_takeExc();
+        IF jres_N76600 # NIL THEN
+            jexc_N76600 := jr_excObj(jres_N76600);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N76562) THEN
-                l_e := jexc_N76562;
+            IF jisa_Exception(jexc_N76600) THEN
+                l_e := jexc_N76600;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("isAuthenticatedSessionValid()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -402,7 +402,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N76562);
+                jr_throw(jres_N76600);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -427,13 +427,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_processIfNewLogin_2__pTT_rO*(l_
     l_userEntityInterface: Object;
     l_userInterface: Object;
     l_e: Object;
-    jres_N77789: Object;
-    jexc_N77789: Object;
-    jtbrk_N77789: BOOLEAN;
-    jtcont_N77789: BOOLEAN;
+    jres_N77827: Object;
+    jexc_N77827: Object;
+    jtbrk_N77827: BOOLEAN;
+    jtcont_N77827: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N77789();
+  PROCEDURE jtry_N77827();
   BEGIN
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Starting: "), l_userName), this.jself, jr_str("processIfNewLogin()"));
@@ -465,15 +465,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_processIfNewLogin_2__pTT_rO*(l_
             AuthenticationHelper__u_nextAttempt_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry_N77789;
+  END jtry_N77827;
 BEGIN
-        jtbrk_N77789 := FALSE; jtcont_N77789 := FALSE;
-        jtry_N77789(); jres_N77789 := jr_takeExc();
-        IF jres_N77789 # NIL THEN
-            jexc_N77789 := jr_excObj(jres_N77789);
+        jtbrk_N77827 := FALSE; jtcont_N77827 := FALSE; jres_N77827 := NIL;
+        jtry_N77827(); jres_N77827 := jr_takeExc();
+        IF jres_N77827 # NIL THEN
+            jexc_N77827 := jr_excObj(jres_N77827);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N77789) THEN
-                l_e := jexc_N77789;
+            IF jisa_Exception(jexc_N77827) THEN
+                l_e := jexc_N77827;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("processIfNewLogin()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -481,7 +481,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N77789);
+                jr_throw(jres_N77827);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -492,13 +492,13 @@ END m_processIfNewLogin_2__pTT_rO;
 PROCEDURE (VAR this: AuthenticationHelperDesc) m_processInvalidation_0__p_rO*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N78723: Object;
-    jexc_N78723: Object;
-    jtbrk_N78723: BOOLEAN;
-    jtcont_N78723: BOOLEAN;
+    jres_N78761: Object;
+    jexc_N78761: Object;
+    jtbrk_N78761: BOOLEAN;
+    jtcont_N78761: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N78723();
+  PROCEDURE jtry_N78761();
   BEGIN
             IF jm_getFromString_1__hT__cBooleanUtil(BooleanUtil__s_getInstance_0__h(), this.f_timeout) THEN
                 AuthenticationHelper__u_invalidateSession_0__h(this.jself);
@@ -511,15 +511,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_processInvalidation_0__p_rO*():
                 IF jr_exc # NIL THEN RETURN END;
                 jretv := FALSE; jret := TRUE; RETURN;
             END;
-  END jtry_N78723;
+  END jtry_N78761;
 BEGIN
-        jtbrk_N78723 := FALSE; jtcont_N78723 := FALSE;
-        jtry_N78723(); jres_N78723 := jr_takeExc();
-        IF jres_N78723 # NIL THEN
-            jexc_N78723 := jr_excObj(jres_N78723);
+        jtbrk_N78761 := FALSE; jtcont_N78761 := FALSE; jres_N78761 := NIL;
+        jtry_N78761(); jres_N78761 := jr_takeExc();
+        IF jres_N78761 # NIL THEN
+            jexc_N78761 := jr_excObj(jres_N78761);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N78723) THEN
-                l_e := jexc_N78723;
+            IF jisa_Exception(jexc_N78761) THEN
+                l_e := jexc_N78761;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("processInvalidation()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -527,7 +527,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N78723);
+                jr_throw(jres_N78761);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -542,13 +542,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_outputSessionInfo_0__p_rT*(): O
     l_stringBuffer: Object;
     l_lastAccess: LONGINT;
     l_e: Object;
-    jres_N79098: Object;
-    jexc_N79098: Object;
-    jtbrk_N79098: BOOLEAN;
-    jtcont_N79098: BOOLEAN;
+    jres_N79136: Object;
+    jexc_N79136: Object;
+    jtbrk_N79136: BOOLEAN;
+    jtcont_N79136: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N79098();
+  PROCEDURE jtry_N79136();
   BEGIN
             l_calendar := Calendar__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -599,18 +599,18 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m_outputSessionInfo_0__p_rT*(): O
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N79098;
+  END jtry_N79136;
 BEGIN
-        jtbrk_N79098 := FALSE; jtcont_N79098 := FALSE;
-        jtry_N79098(); jres_N79098 := jr_takeExc();
-        IF jres_N79098 # NIL THEN
-            jexc_N79098 := jr_excObj(jres_N79098);
+        jtbrk_N79136 := FALSE; jtcont_N79136 := FALSE; jres_N79136 := NIL;
+        jtry_N79136(); jres_N79136 := jr_takeExc();
+        IF jres_N79136 # NIL THEN
+            jexc_N79136 := jr_excObj(jres_N79136);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N79098) THEN
-                l_e := jexc_N79098;
+            IF jisa_Exception(jexc_N79136) THEN
+                l_e := jexc_N79136;
             RETURN jr_str("Error");
             ELSE
-                jr_throw(jres_N79098);
+                jr_throw(jres_N79136);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

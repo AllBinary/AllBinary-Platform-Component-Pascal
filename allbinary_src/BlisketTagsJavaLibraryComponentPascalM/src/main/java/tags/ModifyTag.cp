@@ -67,7 +67,7 @@ PROCEDURE (VAR this: ModifyTagDesc) m_insert_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70002;
 BEGIN
-        jtbrk_N70002 := FALSE; jtcont_N70002 := FALSE;
+        jtbrk_N70002 := FALSE; jtcont_N70002 := FALSE; jres_N70002 := NIL;
         jtry_N70002(); jres_N70002 := jr_takeExc();
         IF jres_N70002 # NIL THEN
             jexc_N70002 := jr_excObj(jres_N70002);
@@ -115,7 +115,7 @@ PROCEDURE (VAR this: ModifyTagDesc) m_delete_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70433;
 BEGIN
-        jtbrk_N70433 := FALSE; jtcont_N70433 := FALSE;
+        jtbrk_N70433 := FALSE; jtcont_N70433 := FALSE; jres_N70433 := NIL;
         jtry_N70433(); jres_N70433 := jr_takeExc();
         IF jres_N70433 # NIL THEN
             jexc_N70433 := jr_excObj(jres_N70433);
@@ -163,7 +163,7 @@ PROCEDURE (VAR this: ModifyTagDesc) m_update_0__p_rT*(): Object, EXTENSIBLE;
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70876;
 BEGIN
-        jtbrk_N70876 := FALSE; jtcont_N70876 := FALSE;
+        jtbrk_N70876 := FALSE; jtcont_N70876 := FALSE; jres_N70876 := NIL;
         jtry_N70876(); jres_N70876 := jr_takeExc();
         IF jres_N70876 # NIL THEN
             jexc_N70876 := jr_excObj(jres_N70876);
@@ -258,7 +258,7 @@ PROCEDURE (VAR this: ModifyTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIBLE
             jretv := this.f_EVAL_BODY_INCLUDE; jret := TRUE; RETURN;
   END jtry_N71307;
 BEGIN
-        jtbrk_N71307 := FALSE; jtcont_N71307 := FALSE;
+        jtbrk_N71307 := FALSE; jtcont_N71307 := FALSE; jres_N71307 := NIL;
         jtry_N71307(); jres_N71307 := jr_takeExc();
         IF jres_N71307 # NIL THEN
             jexc_N71307 := jr_excObj(jres_N71307);

@@ -60,7 +60,7 @@ PROCEDURE (VAR this: ThemeCustomizerViewDesc) m_view_0__p_rT*(): Object, EXTENSI
             jretv := ThemeCustomizerView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N70169;
 BEGIN
-        jtbrk_N70169 := FALSE; jtcont_N70169 := FALSE;
+        jtbrk_N70169 := FALSE; jtcont_N70169 := FALSE; jres_N70169 := NIL;
         jtry_N70169(); jres_N70169 := jr_takeExc();
         IF jres_N70169 # NIL THEN
             jexc_N70169 := jr_excObj(jres_N70169);

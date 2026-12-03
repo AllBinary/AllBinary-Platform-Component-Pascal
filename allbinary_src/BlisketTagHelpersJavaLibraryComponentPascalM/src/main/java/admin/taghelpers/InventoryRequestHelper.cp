@@ -82,7 +82,7 @@ PROCEDURE (VAR this: InventoryRequestHelperDesc) m_insert_0__p_rT*(): Object, EX
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72457;
 BEGIN
-        jtbrk_N72457 := FALSE; jtcont_N72457 := FALSE;
+        jtbrk_N72457 := FALSE; jtcont_N72457 := FALSE; jres_N72457 := NIL;
         jtry_N72457(); jres_N72457 := jr_takeExc();
         IF jres_N72457 # NIL THEN
             jexc_N72457 := jr_excObj(jres_N72457);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: InventoryRequestHelperDesc) m_delete_0__p_rT*(): Object, EX
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72991;
 BEGIN
-        jtbrk_N72991 := FALSE; jtcont_N72991 := FALSE;
+        jtbrk_N72991 := FALSE; jtcont_N72991 := FALSE; jres_N72991 := NIL;
         jtry_N72991(); jres_N72991 := jr_takeExc();
         IF jres_N72991 # NIL THEN
             jexc_N72991 := jr_excObj(jres_N72991);
@@ -201,7 +201,7 @@ PROCEDURE (VAR this: InventoryRequestHelperDesc) m_update_0__p_rT*(): Object, EX
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N73768;
 BEGIN
-        jtbrk_N73768 := FALSE; jtcont_N73768 := FALSE;
+        jtbrk_N73768 := FALSE; jtcont_N73768 := FALSE; jres_N73768 := NIL;
         jtry_N73768(); jres_N73768 := jr_takeExc();
         IF jres_N73768 # NIL THEN
             jexc_N73768 := jr_excObj(jres_N73768);

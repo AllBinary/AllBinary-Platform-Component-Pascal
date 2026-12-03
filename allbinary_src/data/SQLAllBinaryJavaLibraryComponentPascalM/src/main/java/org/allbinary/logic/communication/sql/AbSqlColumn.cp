@@ -125,7 +125,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_sqlStatement := jm_toString_0__h__cStringMaker(l_stringBuffer);
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71998 := FALSE; jtcont_N71998 := FALSE;
+        jtbrk_N71998 := FALSE; jtcont_N71998 := FALSE; jres_N71998 := NIL;
         jtry_N71998(); jres_N71998 := jr_takeExc();
         IF jres_N71998 # NIL THEN
             jexc_N71998 := jr_excObj(jres_N71998);
@@ -205,7 +205,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_sqlStatement := jm_toString_0__h__cStringMaker(l_stringBuffer);
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N73165 := FALSE; jtcont_N73165 := FALSE;
+        jtbrk_N73165 := FALSE; jtcont_N73165 := FALSE; jres_N73165 := NIL;
         jtry_N73165(); jres_N73165 := jr_takeExc();
         IF jres_N73165 # NIL THEN
             jexc_N73165 := jr_excObj(jres_N73165);
@@ -297,7 +297,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         
         
-        jtbrk_N74433 := FALSE; jtcont_N74433 := FALSE;
+        jtbrk_N74433 := FALSE; jtcont_N74433 := FALSE; jres_N74433 := NIL;
         jtry_N74433(); jres_N74433 := jr_takeExc();
         IF jres_N74433 # NIL THEN
             jexc_N74433 := jr_excObj(jres_N74433);

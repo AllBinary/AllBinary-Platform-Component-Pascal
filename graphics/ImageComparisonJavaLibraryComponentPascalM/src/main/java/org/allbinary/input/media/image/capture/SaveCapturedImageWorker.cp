@@ -102,7 +102,7 @@ PROCEDURE (VAR this: SaveCapturedImageWorkerDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71748;
 BEGIN
-        jtbrk_N71748 := FALSE; jtcont_N71748 := FALSE;
+        jtbrk_N71748 := FALSE; jtcont_N71748 := FALSE; jres_N71748 := NIL;
         jtry_N71748(); jres_N71748 := jr_takeExc();
         IF jres_N71748 # NIL THEN
             jexc_N71748 := jr_excObj(jres_N71748);

@@ -93,7 +93,7 @@ PROCEDURE (VAR this: ShippingHelperDesc) m_setShippingType_0__p_rT*(): Object, E
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N71907;
 BEGIN
-        jtbrk_N71907 := FALSE; jtcont_N71907 := FALSE;
+        jtbrk_N71907 := FALSE; jtcont_N71907 := FALSE; jres_N71907 := NIL;
         jtry_N71907(); jres_N71907 := jr_takeExc();
         IF jres_N71907 # NIL THEN
             jexc_N71907 := jr_excObj(jres_N71907);

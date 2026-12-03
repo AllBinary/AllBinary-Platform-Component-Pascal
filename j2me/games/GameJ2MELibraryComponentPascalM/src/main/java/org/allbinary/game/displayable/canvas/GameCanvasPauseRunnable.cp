@@ -65,7 +65,7 @@ PROCEDURE (VAR this: GameCanvasPauseRunnableDesc) m_processLoopSleep_0__p_rV*(),
             END;
   END jtry_N83185;
 BEGIN
-        jtbrk_N83185 := FALSE; jtcont_N83185 := FALSE;
+        jtbrk_N83185 := FALSE; jtcont_N83185 := FALSE; jres_N83185 := NIL;
         jtry_N83185(); jres_N83185 := jr_takeExc();
         IF jres_N83185 # NIL THEN
             jexc_N83185 := jr_excObj(jres_N83185);

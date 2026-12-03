@@ -119,7 +119,7 @@ PROCEDURE (VAR this: RotateJDialogDesc) m_jButton1ActionPerformed_1__pO_rV*(l_ev
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81148;
 BEGIN
-        jtbrk_N81148 := FALSE; jtcont_N81148 := FALSE;
+        jtbrk_N81148 := FALSE; jtcont_N81148 := FALSE; jres_N81148 := NIL;
         jtry_N81148(); jres_N81148 := jr_takeExc();
         IF jres_N81148 # NIL THEN
             jexc_N81148 := jr_excObj(jres_N81148);

@@ -237,7 +237,7 @@ PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m_processInput_1__pO_rV*(l_la
             END;
   END jtry_N83122;
 BEGIN
-        jtbrk_N83122 := FALSE; jtcont_N83122 := FALSE;
+        jtbrk_N83122 := FALSE; jtcont_N83122 := FALSE; jres_N83122 := NIL;
         jtry_N83122(); jres_N83122 := jr_takeExc();
         IF jres_N83122 # NIL THEN
             jexc_N83122 := jr_excObj(jres_N83122);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BasicOptionItemsRequestHelperFactoryDesc) m_getInstance_2__
             jretv := BasicOptionItemsRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69292;
 BEGIN
-        jtbrk_N69292 := FALSE; jtcont_N69292 := FALSE;
+        jtbrk_N69292 := FALSE; jtcont_N69292 := FALSE; jres_N69292 := NIL;
         jtry_N69292(); jres_N69292 := jr_takeExc();
         IF jres_N69292 # NIL THEN
             jexc_N69292 := jr_excObj(jres_N69292);

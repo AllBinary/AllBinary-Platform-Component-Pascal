@@ -65,11 +65,11 @@ PROCEDURE (VAR this: WebCommandProcessorDesc) m_process_3__pOOO_rV*(l_midletComm
     l_intent: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N78194: Object;
-    jexc_N78194: Object;
-    jtbrk_N78194: BOOLEAN;
-    jtcont_N78194: BOOLEAN;
-  PROCEDURE jtry_N78194();
+    jres_N78223: Object;
+    jexc_N78223: Object;
+    jtbrk_N78223: BOOLEAN;
+    jtcont_N78223: BOOLEAN;
+  PROCEDURE jtry_N78223();
   BEGIN
             l_context := jcast_Context(jm_getContext_0__h__cAboutCommandProcessor(this.f_aboutCommandProcessor));
             IF jr_exc # NIL THEN RETURN END;
@@ -81,21 +81,21 @@ PROCEDURE (VAR this: WebCommandProcessorDesc) m_process_3__pOOO_rV*(l_midletComm
             IF jr_exc # NIL THEN RETURN END;
             jm_startActivity_1__hO__cContext(l_context, l_intent);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78194;
+  END jtry_N78223;
 BEGIN
-        jtbrk_N78194 := FALSE; jtcont_N78194 := FALSE;
-        jtry_N78194(); jres_N78194 := jr_takeExc();
-        IF jres_N78194 # NIL THEN
-            jexc_N78194 := jr_excObj(jres_N78194);
+        jtbrk_N78223 := FALSE; jtcont_N78223 := FALSE; jres_N78223 := NIL;
+        jtry_N78223(); jres_N78223 := jr_takeExc();
+        IF jres_N78223 # NIL THEN
+            jexc_N78223 := jr_excObj(jres_N78223);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_ClassNotFoundException(jexc_N78194) THEN
-                l_e := jexc_N78194;
+            IF jisa_ClassNotFoundException(jexc_N78223) THEN
+                l_e := jexc_N78223;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("process"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78194);
+                jr_throw(jres_N78223);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

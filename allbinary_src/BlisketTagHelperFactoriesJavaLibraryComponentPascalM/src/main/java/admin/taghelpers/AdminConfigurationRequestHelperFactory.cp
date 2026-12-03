@@ -52,7 +52,7 @@ PROCEDURE (VAR this: AdminConfigurationRequestHelperFactoryDesc) m_getInstance_2
             jretv := AdminConfigurationRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69071;
 BEGIN
-        jtbrk_N69071 := FALSE; jtcont_N69071 := FALSE;
+        jtbrk_N69071 := FALSE; jtcont_N69071 := FALSE; jres_N69071 := NIL;
         jtry_N69071(); jres_N69071 := jr_takeExc();
         IF jres_N69071 # NIL THEN
             jexc_N69071 := jr_excObj(jres_N69071);

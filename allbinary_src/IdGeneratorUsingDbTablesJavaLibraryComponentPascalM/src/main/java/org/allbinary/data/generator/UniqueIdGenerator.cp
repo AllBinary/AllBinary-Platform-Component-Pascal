@@ -52,11 +52,11 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m_initialize_1__pI_rV*(l_value: INTE
     l_vector: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N75309: Object;
-    jexc_N75309: Object;
-    jtbrk_N75309: BOOLEAN;
-    jtcont_N75309: BOOLEAN;
-  PROCEDURE jtry_N75309();
+    jres_N75321: Object;
+    jexc_N75321: Object;
+    jtbrk_N75321: BOOLEAN;
+    jtcont_N75321: BOOLEAN;
+  PROCEDURE jtry_N75321();
   BEGIN
             l_vector := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -66,15 +66,15 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m_initialize_1__pI_rV*(l_value: INTE
             IF jr_exc # NIL THEN RETURN END;
             jm_insert_1__hO__cIdGeneratorEntity(this.f_idGeneratorEntity, l_vector);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75309;
+  END jtry_N75321;
 BEGIN
-        jtbrk_N75309 := FALSE; jtcont_N75309 := FALSE;
-        jtry_N75309(); jres_N75309 := jr_takeExc();
-        IF jres_N75309 # NIL THEN
-            jexc_N75309 := jr_excObj(jres_N75309);
+        jtbrk_N75321 := FALSE; jtcont_N75321 := FALSE; jres_N75321 := NIL;
+        jtry_N75321(); jres_N75321 := jr_takeExc();
+        IF jres_N75321 # NIL THEN
+            jexc_N75321 := jr_excObj(jres_N75321);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75309) THEN
-                l_e := jexc_N75309;
+            IF jisa_Exception(jexc_N75321) THEN
+                l_e := jexc_N75321;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
@@ -83,7 +83,7 @@ BEGIN
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N75309);
+                jr_throw(jres_N75321);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -99,13 +99,13 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m_getNext_0__p_rT*(): Object, EXTENS
     l_newValue: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N75831: Object;
-    jexc_N75831: Object;
-    jtbrk_N75831: BOOLEAN;
-    jtcont_N75831: BOOLEAN;
+    jres_N75843: Object;
+    jexc_N75843: Object;
+    jtbrk_N75843: BOOLEAN;
+    jtcont_N75843: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75831();
+  PROCEDURE jtry_N75843();
   BEGIN
             l_idLong := jm_get_1__hT__cIdGeneratorEntity(this.f_idGeneratorEntity, this.f_name);
             IF jr_exc # NIL THEN RETURN END;
@@ -114,15 +114,15 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m_getNext_0__p_rT*(): Object, EXTENS
             jm_update_2__hTO__cIdGeneratorEntity(this.f_idGeneratorEntity, this.f_name, l_newValue);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cLong(l_idLong); jret := TRUE; RETURN;
-  END jtry_N75831;
+  END jtry_N75843;
 BEGIN
-        jtbrk_N75831 := FALSE; jtcont_N75831 := FALSE;
-        jtry_N75831(); jres_N75831 := jr_takeExc();
-        IF jres_N75831 # NIL THEN
-            jexc_N75831 := jr_excObj(jres_N75831);
+        jtbrk_N75843 := FALSE; jtcont_N75843 := FALSE; jres_N75843 := NIL;
+        jtry_N75843(); jres_N75843 := jr_takeExc();
+        IF jres_N75843 # NIL THEN
+            jexc_N75843 := jr_excObj(jres_N75843);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75831) THEN
-                l_e := jexc_N75831;
+            IF jisa_Exception(jexc_N75843) THEN
+                l_e := jexc_N75843;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -132,7 +132,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jr_str("Error");
             ELSE
-                jr_throw(jres_N75831);
+                jr_throw(jres_N75843);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

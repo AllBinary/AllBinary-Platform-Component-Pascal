@@ -50,7 +50,7 @@ PROCEDURE ForcedLogUtil__s_log_2__pTO*(l_message: Object; l_anyType: Object);
 BEGIN
     ForcedLogUtil__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N66595 := FALSE; jtcont_N66595 := FALSE;
+        jtbrk_N66595 := FALSE; jtcont_N66595 := FALSE; jres_N66595 := NIL;
         jtry_N66595(); jres_N66595 := jr_takeExc();
         IF jres_N66595 # NIL THEN
             jexc_N66595 := jr_excObj(jres_N66595);

@@ -89,7 +89,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_drop_0__p_rT*(): Object, EXTEN
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N74659;
 BEGIN
-        jtbrk_N74659 := FALSE; jtcont_N74659 := FALSE;
+        jtbrk_N74659 := FALSE; jtcont_N74659 := FALSE; jres_N74659 := NIL;
         jtry_N74659(); jres_N74659 := jr_takeExc();
         IF jres_N74659 # NIL THEN
             jexc_N74659 := jr_excObj(jres_N74659);
@@ -136,7 +136,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_create_0__p_rT*(): Object, EXT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N75110;
 BEGIN
-        jtbrk_N75110 := FALSE; jtcont_N75110 := FALSE;
+        jtbrk_N75110 := FALSE; jtcont_N75110 := FALSE; jres_N75110 := NIL;
         jtry_N75110(); jres_N75110 := jr_takeExc();
         IF jres_N75110 # NIL THEN
             jexc_N75110 := jr_excObj(jres_N75110);
@@ -186,7 +186,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_restore_0__p_rT*(): Object, EX
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N75531;
 BEGIN
-        jtbrk_N75531 := FALSE; jtcont_N75531 := FALSE;
+        jtbrk_N75531 := FALSE; jtcont_N75531 := FALSE; jres_N75531 := NIL;
         jtry_N75531(); jres_N75531 := jr_takeExc();
         IF jres_N75531 # NIL THEN
             jexc_N75531 := jr_excObj(jres_N75531);
@@ -236,7 +236,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_backup_0__p_rT*(): Object, EXT
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N76029;
 BEGIN
-        jtbrk_N76029 := FALSE; jtcont_N76029 := FALSE;
+        jtbrk_N76029 := FALSE; jtcont_N76029 := FALSE; jres_N76029 := NIL;
         jtry_N76029(); jres_N76029 := jr_takeExc();
         IF jres_N76029 # NIL THEN
             jexc_N76029 := jr_excObj(jres_N76029);
@@ -285,7 +285,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_insert_0__p_rT*(): Object, EXT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N76519;
 BEGIN
-        jtbrk_N76519 := FALSE; jtcont_N76519 := FALSE;
+        jtbrk_N76519 := FALSE; jtcont_N76519 := FALSE; jres_N76519 := NIL;
         jtry_N76519(); jres_N76519 := jr_takeExc();
         IF jres_N76519 # NIL THEN
             jexc_N76519 := jr_excObj(jres_N76519);
@@ -334,7 +334,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_update_0__p_rT*(): Object, EXT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N76974;
 BEGIN
-        jtbrk_N76974 := FALSE; jtcont_N76974 := FALSE;
+        jtbrk_N76974 := FALSE; jtcont_N76974 := FALSE; jres_N76974 := NIL;
         jtry_N76974(); jres_N76974 := jr_takeExc();
         IF jres_N76974 # NIL THEN
             jexc_N76974 := jr_excObj(jres_N76974);
@@ -383,7 +383,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_setToBillingAddress_0__p_rT*()
             jretv := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()); jret := TRUE; RETURN;
   END jtry_N77425;
 BEGIN
-        jtbrk_N77425 := FALSE; jtcont_N77425 := FALSE;
+        jtbrk_N77425 := FALSE; jtcont_N77425 := FALSE; jres_N77425 := NIL;
         jtry_N77425(); jres_N77425 := jr_takeExc();
         IF jres_N77425 # NIL THEN
             jexc_N77425 := jr_excObj(jres_N77425);
@@ -432,7 +432,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_delete_0__p_rT*(): Object, EXT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N77882;
 BEGIN
-        jtbrk_N77882 := FALSE; jtcont_N77882 := FALSE;
+        jtbrk_N77882 := FALSE; jtcont_N77882 := FALSE; jres_N77882 := NIL;
         jtry_N77882(); jres_N77882 := jr_takeExc();
         IF jres_N77882 # NIL THEN
             jexc_N77882 := jr_excObj(jres_N77882);
@@ -481,7 +481,7 @@ PROCEDURE (VAR this: ShippingAddressHelperDesc) m_set_0__p_rT*(): Object, EXTENS
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N78360;
 BEGIN
-        jtbrk_N78360 := FALSE; jtcont_N78360 := FALSE;
+        jtbrk_N78360 := FALSE; jtcont_N78360 := FALSE; jres_N78360 := NIL;
         jtry_N78360(); jres_N78360 := jr_takeExc();
         IF jres_N78360 # NIL THEN
             jexc_N78360 := jr_excObj(jres_N78360);

@@ -56,13 +56,13 @@ PROCEDURE (VAR this: DomHelperDesc) m_createDocument_0__p_rO*(): Object, EXTENSI
     l_builder: Object;
     l_document: Object;
     l_e: Object;
-    jres_N70662: Object;
-    jexc_N70662: Object;
-    jtbrk_N70662: BOOLEAN;
-    jtcont_N70662: BOOLEAN;
+    jres_N70674: Object;
+    jexc_N70674: Object;
+    jtbrk_N70674: BOOLEAN;
+    jtcont_N70674: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70662();
+  PROCEDURE jtry_N70674();
   BEGIN
             l_factory := DocumentBuilderFactory__s_newInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -71,18 +71,18 @@ PROCEDURE (VAR this: DomHelperDesc) m_createDocument_0__p_rO*(): Object, EXTENSI
             l_document := jm_newDocument_0__h__cDocumentBuilder(l_builder);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_document; jret := TRUE; RETURN;
-  END jtry_N70662;
+  END jtry_N70674;
 BEGIN
-        jtbrk_N70662 := FALSE; jtcont_N70662 := FALSE;
-        jtry_N70662(); jres_N70662 := jr_takeExc();
-        IF jres_N70662 # NIL THEN
-            jexc_N70662 := jr_excObj(jres_N70662);
+        jtbrk_N70674 := FALSE; jtcont_N70674 := FALSE; jres_N70674 := NIL;
+        jtry_N70674(); jres_N70674 := jr_takeExc();
+        IF jres_N70674 # NIL THEN
+            jexc_N70674 := jr_excObj(jres_N70674);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70662) THEN
-                l_e := jexc_N70662;
+            IF jisa_Exception(jexc_N70674) THEN
+                l_e := jexc_N70674;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N70662);
+                jr_throw(jres_N70674);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -96,13 +96,13 @@ PROCEDURE (VAR this: DomHelperDesc) m_createDocument_1__pO_rO*(l_xmlFile: Object
     l_builder: Object;
     l_document: Object;
     l_e: Object;
-    jres_N70882: Object;
-    jexc_N70882: Object;
-    jtbrk_N70882: BOOLEAN;
-    jtcont_N70882: BOOLEAN;
+    jres_N70894: Object;
+    jexc_N70894: Object;
+    jtbrk_N70894: BOOLEAN;
+    jtcont_N70894: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70882();
+  PROCEDURE jtry_N70894();
   BEGIN
             l_factory := DocumentBuilderFactory__s_newInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -111,19 +111,19 @@ PROCEDURE (VAR this: DomHelperDesc) m_createDocument_1__pO_rO*(l_xmlFile: Object
             l_document := jm_parse_1__hO__cDocumentBuilder(l_builder, l_xmlFile);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_document; jret := TRUE; RETURN;
-  END jtry_N70882;
+  END jtry_N70894;
 BEGIN
-        jtbrk_N70882 := FALSE; jtcont_N70882 := FALSE;
-        jtry_N70882(); jres_N70882 := jr_takeExc();
-        IF jres_N70882 # NIL THEN
-            jexc_N70882 := jr_excObj(jres_N70882);
+        jtbrk_N70894 := FALSE; jtcont_N70894 := FALSE; jres_N70894 := NIL;
+        jtry_N70894(); jres_N70894 := jr_takeExc();
+        IF jres_N70894 # NIL THEN
+            jexc_N70894 := jr_excObj(jres_N70894);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70882) THEN
-                l_e := jexc_N70882;
+            IF jisa_Exception(jexc_N70894) THEN
+                l_e := jexc_N70894;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N70882);
+                jr_throw(jres_N70894);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -139,13 +139,13 @@ PROCEDURE (VAR this: DomHelperDesc) m_toString_1__pO_rT*(l_document: Object): Ob
     l_copyTransformerFactory: Object;
     l_copyTransformer: Object;
     l_e: Object;
-    jres_N71149: Object;
-    jexc_N71149: Object;
-    jtbrk_N71149: BOOLEAN;
-    jtcont_N71149: BOOLEAN;
+    jres_N71161: Object;
+    jexc_N71161: Object;
+    jtbrk_N71161: BOOLEAN;
+    jtcont_N71161: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71149();
+  PROCEDURE jtry_N71161();
   BEGIN
             l_domSource := DOMSource__new_1__hO(l_document);
             IF jr_exc # NIL THEN RETURN END;
@@ -160,19 +160,19 @@ PROCEDURE (VAR this: DomHelperDesc) m_toString_1__pO_rT*(l_document: Object): Ob
             jm_transform_2__hOO__cTransformer(l_copyTransformer, l_domSource, l_streamResult);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cByteArrayOutputStream(l_byteArrayOutputStream); jret := TRUE; RETURN;
-  END jtry_N71149;
+  END jtry_N71161;
 BEGIN
-        jtbrk_N71149 := FALSE; jtcont_N71149 := FALSE;
-        jtry_N71149(); jres_N71149 := jr_takeExc();
-        IF jres_N71149 # NIL THEN
-            jexc_N71149 := jr_excObj(jres_N71149);
+        jtbrk_N71161 := FALSE; jtcont_N71161 := FALSE; jres_N71161 := NIL;
+        jtry_N71161(); jres_N71161 := jr_takeExc();
+        IF jres_N71161 # NIL THEN
+            jexc_N71161 := jr_excObj(jres_N71161);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71149) THEN
-                l_e := jexc_N71149;
+            IF jisa_Exception(jexc_N71161) THEN
+                l_e := jexc_N71161;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N71149);
+                jr_throw(jres_N71161);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -187,11 +187,11 @@ PROCEDURE (VAR this: DomHelperDesc) m_save_2__pOO_rV*(l_file: Object; l_document
     l_domSource: Object;
     l_streamResult: Object;
     l_e: Object;
-    jres_N71548: Object;
-    jexc_N71548: Object;
-    jtbrk_N71548: BOOLEAN;
-    jtcont_N71548: BOOLEAN;
-  PROCEDURE jtry_N71548();
+    jres_N71560: Object;
+    jexc_N71560: Object;
+    jtbrk_N71560: BOOLEAN;
+    jtcont_N71560: BOOLEAN;
+  PROCEDURE jtry_N71560();
   BEGIN
             l_copyTransformerFactory := TransformerFactory__s_newInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -205,19 +205,19 @@ PROCEDURE (VAR this: DomHelperDesc) m_save_2__pOO_rV*(l_file: Object; l_document
             IF jr_exc # NIL THEN RETURN END;
             jm_transform_2__hOO__cTransformer(l_copyTransformer, l_domSource, l_streamResult);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71548;
+  END jtry_N71560;
 BEGIN
-        jtbrk_N71548 := FALSE; jtcont_N71548 := FALSE;
-        jtry_N71548(); jres_N71548 := jr_takeExc();
-        IF jres_N71548 # NIL THEN
-            jexc_N71548 := jr_excObj(jres_N71548);
+        jtbrk_N71560 := FALSE; jtcont_N71560 := FALSE; jres_N71560 := NIL;
+        jtry_N71560(); jres_N71560 := jr_takeExc();
+        IF jres_N71560 # NIL THEN
+            jexc_N71560 := jr_excObj(jres_N71560);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71548) THEN
-                l_e := jexc_N71548;
+            IF jisa_Exception(jexc_N71560) THEN
+                l_e := jexc_N71560;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71548);
+                jr_throw(jres_N71560);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

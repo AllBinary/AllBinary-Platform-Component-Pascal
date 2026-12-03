@@ -121,26 +121,26 @@ END m_addDomNodeInterfaces_0__p_rV;
 PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N78438: Object;
-    jexc_N78438: Object;
-    jtbrk_N78438: BOOLEAN;
-    jtcont_N78438: BOOLEAN;
+    jres_N78476: Object;
+    jexc_N78476: Object;
+    jtbrk_N78476: BOOLEAN;
+    jtcont_N78476: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N78438();
+  PROCEDURE jtry_N78476();
   BEGIN
             DateRangeOrderHistoryView__u_addDomNodeInterfaces_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
             jretv := DateRangeOrderHistoryView__super_view_0__h(this.jself); jret := TRUE; RETURN;
-  END jtry_N78438;
+  END jtry_N78476;
 BEGIN
-        jtbrk_N78438 := FALSE; jtcont_N78438 := FALSE;
-        jtry_N78438(); jres_N78438 := jr_takeExc();
-        IF jres_N78438 # NIL THEN
-            jexc_N78438 := jr_excObj(jres_N78438);
+        jtbrk_N78476 := FALSE; jtcont_N78476 := FALSE; jres_N78476 := NIL;
+        jtry_N78476(); jres_N78476 := jr_takeExc();
+        IF jres_N78476 # NIL THEN
+            jexc_N78476 := jr_excObj(jres_N78476);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N78438) THEN
-                l_e := jexc_N78438;
+            IF jisa_Exception(jexc_N78476) THEN
+                l_e := jexc_N78476;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("view()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -149,7 +149,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N78438);
+                jr_throw(jres_N78476);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -166,13 +166,13 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_toXmlNode_1__pO_rO*(l_docu
     l_orderHistory: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N78685: Object;
-    jexc_N78685: Object;
-    jtbrk_N78685: BOOLEAN;
-    jtcont_N78685: BOOLEAN;
+    jres_N78723: Object;
+    jexc_N78723: Object;
+    jtbrk_N78723: BOOLEAN;
+    jtcont_N78723: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N78685();
+  PROCEDURE jtry_N78723();
   BEGIN
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 l_stringBuffer := StringMaker__new_0__h();
@@ -316,15 +316,15 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_toXmlNode_1__pO_rO*(l_docu
             jm_appendChild_1__hO__cNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOTT(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_node; jret := TRUE; RETURN;
-  END jtry_N78685;
+  END jtry_N78723;
 BEGIN
-        jtbrk_N78685 := FALSE; jtcont_N78685 := FALSE;
-        jtry_N78685(); jres_N78685 := jr_takeExc();
-        IF jres_N78685 # NIL THEN
-            jexc_N78685 := jr_excObj(jres_N78685);
+        jtbrk_N78723 := FALSE; jtcont_N78723 := FALSE; jres_N78723 := NIL;
+        jtry_N78723(); jres_N78723 := jr_takeExc();
+        IF jres_N78723 # NIL THEN
+            jexc_N78723 := jr_excObj(jres_N78723);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N78685) THEN
-                l_e := jexc_N78685;
+            IF jisa_Exception(jexc_N78723) THEN
+                l_e := jexc_N78723;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("toXmlNode"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -332,7 +332,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr_throw(jres_N78685);
+                jr_throw(jres_N78723);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -354,13 +354,13 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_isValid_0__p_rO*(): Object
     l_time: Object;
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N82265: Object;
-    jexc_N82265: Object;
-    jtbrk_N82265: BOOLEAN;
-    jtcont_N82265: BOOLEAN;
+    jres_N82303: Object;
+    jexc_N82303: Object;
+    jtbrk_N82303: BOOLEAN;
+    jtcont_N82303: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N82265();
+  PROCEDURE jtry_N82303();
   BEGIN
             l_isValid := TRUE;
             IF ((this.f_dateType = NIL) OR (((jm_compareTo_1__hT__cString(this.f_dateType, OrderHistoryData__sget_TYPELONG()) # 0) & (jm_compareTo_1__hT__cString(this.f_dateType, OrderHistoryData__sget_TYPECAESAR()) # 0)))) THEN
@@ -448,15 +448,15 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_isValid_0__p_rO*(): Object
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_isValid; jret := TRUE; RETURN;
-  END jtry_N82265;
+  END jtry_N82303;
 BEGIN
-        jtbrk_N82265 := FALSE; jtcont_N82265 := FALSE;
-        jtry_N82265(); jres_N82265 := jr_takeExc();
-        IF jres_N82265 # NIL THEN
-            jexc_N82265 := jr_excObj(jres_N82265);
+        jtbrk_N82303 := FALSE; jtcont_N82303 := FALSE; jres_N82303 := NIL;
+        jtry_N82303(); jres_N82303 := jr_takeExc();
+        IF jres_N82303 # NIL THEN
+            jexc_N82303 := jr_excObj(jres_N82303);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N82265) THEN
-                l_e := jexc_N82265;
+            IF jisa_Exception(jexc_N82303) THEN
+                l_e := jexc_N82303;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEW__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Exception in validation"), this.jself, jgetf_IS_VALID__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -464,7 +464,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N82265);
+                jr_throw(jres_N82303);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -486,13 +486,13 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_validationInfo_0__p_rT*():
   VAR
     l_result: Object;
     l_e: Object;
-    jres_N84948: Object;
-    jexc_N84948: Object;
-    jtbrk_N84948: BOOLEAN;
-    jtcont_N84948: BOOLEAN;
+    jres_N84986: Object;
+    jexc_N84986: Object;
+    jtbrk_N84986: BOOLEAN;
+    jtcont_N84986: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N84948();
+  PROCEDURE jtry_N84986();
   BEGIN
             l_result := StringMaker__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -512,15 +512,15 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m_validationInfo_0__p_rT*():
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_result); jret := TRUE; RETURN;
-  END jtry_N84948;
+  END jtry_N84986;
 BEGIN
-        jtbrk_N84948 := FALSE; jtcont_N84948 := FALSE;
-        jtry_N84948(); jres_N84948 := jr_takeExc();
-        IF jres_N84948 # NIL THEN
-            jexc_N84948 := jr_excObj(jres_N84948);
+        jtbrk_N84986 := FALSE; jtcont_N84986 := FALSE; jres_N84986 := NIL;
+        jtry_N84986(); jres_N84986 := jr_takeExc();
+        IF jres_N84986 # NIL THEN
+            jexc_N84986 := jr_excObj(jres_N84986);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N84948) THEN
-                l_e := jexc_N84948;
+            IF jisa_Exception(jexc_N84986) THEN
+                l_e := jexc_N84986;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to generate validation error info"), this.jself, jr_str("validationInfo()"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -528,7 +528,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jr_str("Error Getting Validation Info");
             ELSE
-                jr_throw(jres_N84948);
+                jr_throw(jres_N84986);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

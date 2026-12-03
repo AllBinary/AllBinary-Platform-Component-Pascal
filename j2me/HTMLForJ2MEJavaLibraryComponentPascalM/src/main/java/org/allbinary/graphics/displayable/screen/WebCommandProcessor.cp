@@ -70,7 +70,7 @@ PROCEDURE (VAR this: WebCommandProcessorDesc) m_process_3__pOOO_rV*(l_midletComm
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N77462;
 BEGIN
-        jtbrk_N77462 := FALSE; jtcont_N77462 := FALSE;
+        jtbrk_N77462 := FALSE; jtcont_N77462 := FALSE; jres_N77462 := NIL;
         jtry_N77462(); jres_N77462 := jr_takeExc();
         IF jres_N77462 # NIL THEN
             jexc_N77462 := jr_excObj(jres_N77462);

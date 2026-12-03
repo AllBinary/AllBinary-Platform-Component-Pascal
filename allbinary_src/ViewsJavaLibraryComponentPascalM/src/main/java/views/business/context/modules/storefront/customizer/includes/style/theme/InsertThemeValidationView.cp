@@ -93,7 +93,7 @@ PROCEDURE (VAR this: InsertThemeValidationViewDesc) m_isValid_0__p_rO*(): Object
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N73133;
 BEGIN
-        jtbrk_N73133 := FALSE; jtcont_N73133 := FALSE;
+        jtbrk_N73133 := FALSE; jtcont_N73133 := FALSE; jres_N73133 := NIL;
         jtry_N73133(); jres_N73133 := jr_takeExc();
         IF jres_N73133 # NIL THEN
             jexc_N73133 := jr_excObj(jres_N73133);
@@ -132,7 +132,7 @@ PROCEDURE (VAR this: InsertThemeValidationViewDesc) m_validationInfo_0__p_rT*():
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N73842;
 BEGIN
-        jtbrk_N73842 := FALSE; jtcont_N73842 := FALSE;
+        jtbrk_N73842 := FALSE; jtcont_N73842 := FALSE; jres_N73842 := NIL;
         jtry_N73842(); jres_N73842 := jr_takeExc();
         IF jres_N73842 # NIL THEN
             jexc_N73842 := jr_excObj(jres_N73842);
@@ -178,7 +178,7 @@ PROCEDURE (VAR this: InsertThemeValidationViewDesc) m_view_0__p_rT*(): Object, E
             jretv := jm_generate_2__hUO__cStoreCustomizerComponentUtil(StoreCustomizerComponentUtil__s_getInstance_0__h(), this.f_abeClientInformation, InsertThemeValidationView__u_getTransformInfoInterface_0__h(this.jself)); jret := TRUE; RETURN;
   END jtry_N74186;
 BEGIN
-        jtbrk_N74186 := FALSE; jtcont_N74186 := FALSE;
+        jtbrk_N74186 := FALSE; jtcont_N74186 := FALSE; jres_N74186 := NIL;
         jtry_N74186(); jres_N74186 := jr_takeExc();
         IF jres_N74186 # NIL THEN
             jexc_N74186 := jr_excObj(jres_N74186);

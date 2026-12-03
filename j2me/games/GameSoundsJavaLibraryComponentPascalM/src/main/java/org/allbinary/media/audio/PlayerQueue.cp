@@ -64,7 +64,7 @@ PROCEDURE (VAR this: PlayerQueueDesc) m_add_1__pO_rV*(l_sound: Object), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67863;
 BEGIN
-        jtbrk_N67863 := FALSE; jtcont_N67863 := FALSE;
+        jtbrk_N67863 := FALSE; jtcont_N67863 := FALSE; jres_N67863 := NIL;
         jtry_N67863(); jres_N67863 := jr_takeExc();
         IF jres_N67863 # NIL THEN
             jexc_N67863 := jr_excObj(jres_N67863);
@@ -117,7 +117,7 @@ PROCEDURE (VAR this: PlayerQueueDesc) m_process_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
 BEGIN
         l_sound := NoSound__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN FALSE END;
-        jtbrk_N68141 := FALSE; jtcont_N68141 := FALSE;
+        jtbrk_N68141 := FALSE; jtcont_N68141 := FALSE; jres_N68141 := NIL;
         jtry_N68141(); jres_N68141 := jr_takeExc();
         IF jres_N68141 # NIL THEN
             jexc_N68141 := jr_excObj(jres_N68141);

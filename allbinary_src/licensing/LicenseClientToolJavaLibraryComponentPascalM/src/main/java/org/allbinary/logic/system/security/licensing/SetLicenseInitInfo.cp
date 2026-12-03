@@ -76,11 +76,11 @@ PROCEDURE (VAR this: SetLicenseInitInfoDesc) m_createNewLicenseInitInfo_1__pO_rV
     l_reader: Object;
     l_lineNumberReader: Object;
     l_e: Object;
-    jres_N70962: Object;
-    jexc_N70962: Object;
-    jtbrk_N70962: BOOLEAN;
-    jtcont_N70962: BOOLEAN;
-  PROCEDURE jtry_N70962();
+    jres_N71337: Object;
+    jexc_N71337: Object;
+    jtbrk_N71337: BOOLEAN;
+    jtcont_N71337: BOOLEAN;
+  PROCEDURE jtry_N71337();
   BEGIN
             IF (l_licenceServerVector = NIL) THEN
                 jr_throw(Exception__new_1__hT(jr_str("null BasicArrayList Passed - Just Make Empty if you want")));
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: SetLicenseInitInfoDesc) m_createNewLicenseInitInfo_1__pO_rV
             IF jr_exc # NIL THEN RETURN END;
             WHILE jm_ready_0__h__cLineNumberReader(l_lineNumberReader) DO
                 IF jr_exc # NIL THEN RETURN END;
-                jm_addServer_1__hU__cLicenseInitInfo(l_licenseInitInfo, jm_readLine_0__h__cLineNumberReader(l_lineNumberReader));
+                jm_addServer_1__hT__cLicenseInitInfo(l_licenseInitInfo, jm_readLine_0__h__cLineNumberReader(l_lineNumberReader));
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -109,21 +109,21 @@ PROCEDURE (VAR this: SetLicenseInitInfoDesc) m_createNewLicenseInitInfo_1__pO_rV
             IF jr_exc # NIL THEN RETURN END;
             jm_read_0__h__cLicenseInitInfoUtil(LicenseInitInfoUtil__s_getInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70962;
+  END jtry_N71337;
 BEGIN
-        jtbrk_N70962 := FALSE; jtcont_N70962 := FALSE;
-        jtry_N70962(); jres_N70962 := jr_takeExc();
-        IF jres_N70962 # NIL THEN
-            jexc_N70962 := jr_excObj(jres_N70962);
+        jtbrk_N71337 := FALSE; jtcont_N71337 := FALSE; jres_N71337 := NIL;
+        jtry_N71337(); jres_N71337 := jr_takeExc();
+        IF jres_N71337 # NIL THEN
+            jexc_N71337 := jr_excObj(jres_N71337);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N70962) THEN
-                l_e := jexc_N70962;
+            IF jisa_Exception(jexc_N71337) THEN
+                l_e := jexc_N71337;
             jm_print_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_str("Error: "), jr_strO(l_e)));
             IF jr_exc # NIL THEN RETURN END;
             jm_printStackTrace_0__h(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N70962);
+                jr_throw(jres_N71337);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

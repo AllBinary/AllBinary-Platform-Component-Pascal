@@ -109,7 +109,7 @@ PROCEDURE (VAR this: OrderStatusEmailDesc) m_notifyStoreAdmin_0__p_rV*(), EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75084;
 BEGIN
-        jtbrk_N75084 := FALSE; jtcont_N75084 := FALSE;
+        jtbrk_N75084 := FALSE; jtcont_N75084 := FALSE; jres_N75084 := NIL;
         jtry_N75084(); jres_N75084 := jr_takeExc();
         IF jres_N75084 # NIL THEN
             jexc_N75084 := jr_excObj(jres_N75084);
@@ -164,7 +164,7 @@ PROCEDURE (VAR this: OrderStatusEmailDesc) m_notifyUser_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76090;
 BEGIN
-        jtbrk_N76090 := FALSE; jtcont_N76090 := FALSE;
+        jtbrk_N76090 := FALSE; jtcont_N76090 := FALSE; jres_N76090 := NIL;
         jtry_N76090(); jres_N76090 := jr_takeExc();
         IF jres_N76090 # NIL THEN
             jexc_N76090 := jr_excObj(jres_N76090);

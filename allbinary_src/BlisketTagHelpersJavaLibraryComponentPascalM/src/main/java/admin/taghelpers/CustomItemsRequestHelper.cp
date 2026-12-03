@@ -95,13 +95,13 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m_insert_0__p_rT*(): Object, 
     l_success: Object;
     l_error: Object;
     l_e: Object;
-    jres_N74396: Object;
-    jexc_N74396: Object;
-    jtbrk_N74396: BOOLEAN;
-    jtcont_N74396: BOOLEAN;
+    jres_N74434: Object;
+    jexc_N74434: Object;
+    jtbrk_N74434: BOOLEAN;
+    jtcont_N74434: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N74396();
+  PROCEDURE jtry_N74434();
   BEGIN
             l_calendar := Calendar__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -129,15 +129,15 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m_insert_0__p_rT*(): Object, 
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_success; jret := TRUE; RETURN;
-  END jtry_N74396;
+  END jtry_N74434;
 BEGIN
-        jtbrk_N74396 := FALSE; jtcont_N74396 := FALSE;
-        jtry_N74396(); jres_N74396 := jr_takeExc();
-        IF jres_N74396 # NIL THEN
-            jexc_N74396 := jr_excObj(jres_N74396);
+        jtbrk_N74434 := FALSE; jtcont_N74434 := FALSE; jres_N74434 := NIL;
+        jtry_N74434(); jres_N74434 := jr_takeExc();
+        IF jres_N74434 # NIL THEN
+            jexc_N74434 := jr_excObj(jres_N74434);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N74396) THEN
-                l_e := jexc_N74396;
+            IF jisa_Exception(jexc_N74434) THEN
+                l_e := jexc_N74434;
             l_error := jr_concat(jr_concat(jr_str("Failed to insert "), this.f_id), jr_str(" into items table"));
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -147,7 +147,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N74396);
+                jr_throw(jres_N74434);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -160,13 +160,13 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m_delete_0__p_rT*(): Object, 
     l_success: Object;
     l_error: Object;
     l_e: Object;
-    jres_N75203: Object;
-    jexc_N75203: Object;
-    jtbrk_N75203: BOOLEAN;
-    jtcont_N75203: BOOLEAN;
+    jres_N75241: Object;
+    jexc_N75241: Object;
+    jtbrk_N75241: BOOLEAN;
+    jtcont_N75241: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75203();
+  PROCEDURE jtry_N75241();
   BEGIN
             jm_delete_1__hT__cCustomItemsEntity(jm_getCustomItemsEntityInstance_0__h__cCustomItemsEntityFactory(CustomItemsEntityFactory__s_getInstance_0__h()), this.f_id);
             IF jr_exc # NIL THEN RETURN END;
@@ -178,15 +178,15 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m_delete_0__p_rT*(): Object, 
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_success; jret := TRUE; RETURN;
-  END jtry_N75203;
+  END jtry_N75241;
 BEGIN
-        jtbrk_N75203 := FALSE; jtcont_N75203 := FALSE;
-        jtry_N75203(); jres_N75203 := jr_takeExc();
-        IF jres_N75203 # NIL THEN
-            jexc_N75203 := jr_excObj(jres_N75203);
+        jtbrk_N75241 := FALSE; jtcont_N75241 := FALSE; jres_N75241 := NIL;
+        jtry_N75241(); jres_N75241 := jr_takeExc();
+        IF jres_N75241 # NIL THEN
+            jexc_N75241 := jr_excObj(jres_N75241);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75203) THEN
-                l_e := jexc_N75203;
+            IF jisa_Exception(jexc_N75241) THEN
+                l_e := jexc_N75241;
             l_error := jr_str("Failed to delete");
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -196,7 +196,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N75203);
+                jr_throw(jres_N75241);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -210,13 +210,13 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m_update_0__p_rT*(): Object, 
     l_values: Object;
     l_error: Object;
     l_e: Object;
-    jres_N75636: Object;
-    jexc_N75636: Object;
-    jtbrk_N75636: BOOLEAN;
-    jtcont_N75636: BOOLEAN;
+    jres_N75674: Object;
+    jexc_N75674: Object;
+    jtbrk_N75674: BOOLEAN;
+    jtcont_N75674: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N75636();
+  PROCEDURE jtry_N75674();
   BEGIN
             l_success := jr_str("Update Pricing Successful");
             IF jr_exc # NIL THEN RETURN END;
@@ -230,15 +230,15 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m_update_0__p_rT*(): Object, 
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_success; jret := TRUE; RETURN;
-  END jtry_N75636;
+  END jtry_N75674;
 BEGIN
-        jtbrk_N75636 := FALSE; jtcont_N75636 := FALSE;
-        jtry_N75636(); jres_N75636 := jr_takeExc();
-        IF jres_N75636 # NIL THEN
-            jexc_N75636 := jr_excObj(jres_N75636);
+        jtbrk_N75674 := FALSE; jtcont_N75674 := FALSE; jres_N75674 := NIL;
+        jtry_N75674(); jres_N75674 := jr_takeExc();
+        IF jres_N75674 # NIL THEN
+            jexc_N75674 := jr_excObj(jres_N75674);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N75636) THEN
-                l_e := jexc_N75636;
+            IF jisa_Exception(jexc_N75674) THEN
+                l_e := jexc_N75674;
             l_error := jr_concat(jr_str("Failed to update: "), this.f_id);
             IF jr_exc # NIL THEN RETURN NIL END;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
@@ -248,7 +248,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_error;
             ELSE
-                jr_throw(jres_N75636);
+                jr_throw(jres_N75674);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

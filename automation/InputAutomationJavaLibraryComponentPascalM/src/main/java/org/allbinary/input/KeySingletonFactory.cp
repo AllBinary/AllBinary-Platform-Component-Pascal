@@ -55,7 +55,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_STATIC_BLOCK := jr_str("Static Block");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73955 := FALSE; jtcont_N73955 := FALSE;
+        jtbrk_N73955 := FALSE; jtcont_N73955 := FALSE; jres_N73955 := NIL;
         jtry_N73955(); jres_N73955 := jr_takeExc();
         IF jres_N73955 # NIL THEN
             jexc_N73955 := jr_excObj(jres_N73955);

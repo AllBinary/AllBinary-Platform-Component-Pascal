@@ -63,7 +63,7 @@ PROCEDURE (VAR this: TouchJ2MEDesc) m_pointerDragged_2__pII_rV*(l_x: INTEGER; l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68702;
 BEGIN
-        jtbrk_N68702 := FALSE; jtcont_N68702 := FALSE;
+        jtbrk_N68702 := FALSE; jtcont_N68702 := FALSE; jres_N68702 := NIL;
         jtry_N68702(); jres_N68702 := jr_takeExc();
         IF jres_N68702 # NIL THEN
             jexc_N68702 := jr_excObj(jres_N68702);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: TouchJ2MEDesc) m_pointerPressed_2__pII_rV*(l_x: INTEGER; l_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68959;
 BEGIN
-        jtbrk_N68959 := FALSE; jtcont_N68959 := FALSE;
+        jtbrk_N68959 := FALSE; jtcont_N68959 := FALSE; jres_N68959 := NIL;
         jtry_N68959(); jres_N68959 := jr_takeExc();
         IF jres_N68959 # NIL THEN
             jexc_N68959 := jr_excObj(jres_N68959);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: TouchJ2MEDesc) m_pointerReleased_2__pII_rV*(l_x: INTEGER; l
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69216;
 BEGIN
-        jtbrk_N69216 := FALSE; jtcont_N69216 := FALSE;
+        jtbrk_N69216 := FALSE; jtcont_N69216 := FALSE; jres_N69216 := NIL;
         jtry_N69216(); jres_N69216 := jr_takeExc();
         IF jres_N69216 # NIL THEN
             jexc_N69216 := jr_excObj(jres_N69216);

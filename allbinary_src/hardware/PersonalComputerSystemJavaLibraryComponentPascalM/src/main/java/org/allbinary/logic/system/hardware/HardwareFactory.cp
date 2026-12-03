@@ -73,7 +73,7 @@ PROCEDURE HardwareFactory__s_getInstance_1__pO*(l_os: Object): Object;
 BEGIN
     HardwareFactory__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68440 := FALSE; jtcont_N68440 := FALSE;
+        jtbrk_N68440 := FALSE; jtcont_N68440 := FALSE; jres_N68440 := NIL;
         jtry_N68440(); jres_N68440 := jr_takeExc();
         IF jres_N68440 # NIL THEN
             jexc_N68440 := jr_excObj(jres_N68440);

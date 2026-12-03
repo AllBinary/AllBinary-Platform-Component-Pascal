@@ -47,7 +47,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AuthenticationRequestHelper__new_2__pOO;
-PROCEDURE AuthenticationRequestHelper__init_2__pOO*(this: AuthenticationRequestHelper; l_hashMap: Object; l_httpServletRequest: Object);
+PROCEDURE AuthenticationRequestHelper__init_b_2__pOO*(this: AuthenticationRequestHelper; l_hashMap: Object; l_httpServletRequest: Object);
 BEGIN
     TagHelper__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -56,17 +56,17 @@ BEGIN
         this.f_weblisketSession := WeblisketSession__new_2__hOO(l_hashMap, l_httpServletRequest);
         IF jr_exc # NIL THEN RETURN END;
         this.f_request := l_httpServletRequest;
-END AuthenticationRequestHelper__init_2__pOO;
-PROCEDURE AuthenticationRequestHelper__new_2__pOO*(l_hashMap: Object; l_httpServletRequest: Object): Object;
+END AuthenticationRequestHelper__init_b_2__pOO;
+PROCEDURE AuthenticationRequestHelper__new_b_2__pOO*(l_hashMap: Object; l_httpServletRequest: Object): Object;
   VAR this: AuthenticationRequestHelper;
 BEGIN
     AuthenticationRequestHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AuthenticationRequestHelper__init_2__pOO(this, l_hashMap, l_httpServletRequest);
+    AuthenticationRequestHelper__init_b_2__pOO(this, l_hashMap, l_httpServletRequest);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AuthenticationRequestHelper__new_2__pOO;
+END AuthenticationRequestHelper__new_b_2__pOO;
 PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m_generateNewPassword_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_startIndex: INTEGER;
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m_newPassword_0__p_rO*(): 
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N73943;
 BEGIN
-        jtbrk_N73943 := FALSE; jtcont_N73943 := FALSE;
+        jtbrk_N73943 := FALSE; jtcont_N73943 := FALSE; jres_N73943 := NIL;
         jtry_N73943(); jres_N73943 := jr_takeExc();
         IF jres_N73943 # NIL THEN
             jexc_N73943 := jr_excObj(jres_N73943);
@@ -255,7 +255,7 @@ PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m_changePassword_0__p_rO*(
             jretv := FALSE; jret := TRUE; RETURN;
   END jtry_N75111;
 BEGIN
-        jtbrk_N75111 := FALSE; jtcont_N75111 := FALSE;
+        jtbrk_N75111 := FALSE; jtcont_N75111 := FALSE; jres_N75111 := NIL;
         jtry_N75111(); jres_N75111 := jr_takeExc();
         IF jres_N75111 # NIL THEN
             jexc_N75111 := jr_excObj(jres_N75111);
@@ -348,7 +348,7 @@ PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m_isRoleValid_3__pTTO_rO*(
             jretv := FALSE; jret := TRUE; RETURN;
   END jtry_N76713;
 BEGIN
-        jtbrk_N76713 := FALSE; jtcont_N76713 := FALSE;
+        jtbrk_N76713 := FALSE; jtcont_N76713 := FALSE; jres_N76713 := NIL;
         jtry_N76713(); jres_N76713 := jr_takeExc();
         IF jres_N76713 # NIL THEN
             jexc_N76713 := jr_excObj(jres_N76713);

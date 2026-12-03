@@ -104,7 +104,7 @@ PROCEDURE (VAR this: AcceptableResponseGeneratorDesc) m_get_1__pO_rT*(l_httpServ
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68500 := FALSE; jtcont_N68500 := FALSE;
+        jtbrk_N68500 := FALSE; jtcont_N68500 := FALSE; jres_N68500 := NIL;
         jtry_N68500(); jres_N68500 := jr_takeExc();
         IF jres_N68500 # NIL THEN
             jexc_N68500 := jr_excObj(jres_N68500);

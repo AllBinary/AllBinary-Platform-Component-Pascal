@@ -127,7 +127,7 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmapGL_4__pOTIO_rO*(l_gl: 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N81759;
 BEGIN
-        jtbrk_N81759 := FALSE; jtcont_N81759 := FALSE;
+        jtbrk_N81759 := FALSE; jtcont_N81759 := FALSE; jres_N81759 := NIL;
         jtry_N81759(); jres_N81759 := jr_takeExc();
         IF jres_N81759 # NIL THEN
             jexc_N81759 := jr_excObj(jres_N81759);
@@ -225,7 +225,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_cellsPerRow7 := (this.f_CELLS_PER_ROW * 7);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_image := Image__s_createImage_2__hUU(TrueTypeFontUtil__uget_textureSize(this.jself), TrueTypeFontUtil__uget_textureSize(this.jself));
+        l_image := Image__s_createImageWH_2__hUU(TrueTypeFontUtil__uget_textureSize(this.jself), TrueTypeFontUtil__uget_textureSize(this.jself));
         IF jr_exc # NIL THEN RETURN NIL END;
         l_graphics := jm_getGraphics_0__h__cImage(l_image);
         IF jr_exc # NIL THEN RETURN NIL END;

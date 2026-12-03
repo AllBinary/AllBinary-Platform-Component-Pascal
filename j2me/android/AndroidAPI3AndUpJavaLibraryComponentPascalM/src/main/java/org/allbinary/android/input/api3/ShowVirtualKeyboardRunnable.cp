@@ -68,7 +68,7 @@ PROCEDURE (VAR this: ShowVirtualKeyboardRunnableDesc) m_run_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N67719;
 BEGIN
-        jtbrk_N67719 := FALSE; jtcont_N67719 := FALSE;
+        jtbrk_N67719 := FALSE; jtcont_N67719 := FALSE; jres_N67719 := NIL;
         jtry_N67719(); jres_N67719 := jr_takeExc();
         IF jres_N67719 # NIL THEN
             jexc_N67719 := jr_excObj(jres_N67719);

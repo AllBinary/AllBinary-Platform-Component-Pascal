@@ -325,7 +325,7 @@ PROCEDURE Replace__s_main_1__pAT*(l_args: JObjArray);
 BEGIN
     Replace__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N75866 := FALSE; jtcont_N75866 := FALSE;
+        jtbrk_N75866 := FALSE; jtcont_N75866 := FALSE; jres_N75866 := NIL;
         jtry_N75866(); jres_N75866 := jr_takeExc();
         IF jres_N75866 # NIL THEN
             jexc_N75866 := jr_excObj(jres_N75866);

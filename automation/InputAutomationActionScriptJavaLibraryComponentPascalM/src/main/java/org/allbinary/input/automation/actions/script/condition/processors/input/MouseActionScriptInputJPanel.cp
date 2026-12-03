@@ -321,7 +321,7 @@ PROCEDURE (VAR this: MouseActionScriptInputJPanelDesc) m_okJButtonActionPerforme
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78091;
 BEGIN
-        jtbrk_N78091 := FALSE; jtcont_N78091 := FALSE;
+        jtbrk_N78091 := FALSE; jtcont_N78091 := FALSE; jres_N78091 := NIL;
         jtry_N78091(); jres_N78091 := jr_takeExc();
         IF jres_N78091 # NIL THEN
             jexc_N78091 := jr_excObj(jres_N78091);

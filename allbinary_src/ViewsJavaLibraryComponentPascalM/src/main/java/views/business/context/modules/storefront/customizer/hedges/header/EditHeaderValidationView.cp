@@ -57,7 +57,7 @@ PROCEDURE (VAR this: EditHeaderValidationViewDesc) m_isValid_0__p_rO*(): Object,
             jretv := l_isValid; jret := TRUE; RETURN;
   END jtry_N72437;
 BEGIN
-        jtbrk_N72437 := FALSE; jtcont_N72437 := FALSE;
+        jtbrk_N72437 := FALSE; jtcont_N72437 := FALSE; jres_N72437 := NIL;
         jtry_N72437(); jres_N72437 := jr_takeExc();
         IF jres_N72437 # NIL THEN
             jexc_N72437 := jr_excObj(jres_N72437);
@@ -98,7 +98,7 @@ PROCEDURE (VAR this: EditHeaderValidationViewDesc) m_validationInfo_0__p_rT*(): 
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N72782;
 BEGIN
-        jtbrk_N72782 := FALSE; jtcont_N72782 := FALSE;
+        jtbrk_N72782 := FALSE; jtcont_N72782 := FALSE; jres_N72782 := NIL;
         jtry_N72782(); jres_N72782 := jr_takeExc();
         IF jres_N72782 # NIL THEN
             jexc_N72782 := jr_excObj(jres_N72782);

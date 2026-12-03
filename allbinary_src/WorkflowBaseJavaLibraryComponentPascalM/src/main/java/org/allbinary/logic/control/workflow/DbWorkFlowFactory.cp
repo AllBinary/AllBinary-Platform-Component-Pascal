@@ -80,7 +80,7 @@ PROCEDURE (VAR this: DbWorkFlowFactoryDesc) m_getInstance_2__pOO_rO*(l_abeClient
             jretv := jcast_WorkFlowInterface(WorkFlowWrapper__new_1__hO(l_anyType)); jret := TRUE; RETURN;
   END jtry_N70404;
 BEGIN
-        jtbrk_N70404 := FALSE; jtcont_N70404 := FALSE;
+        jtbrk_N70404 := FALSE; jtcont_N70404 := FALSE; jres_N70404 := NIL;
         jtry_N70404(); jres_N70404 := jr_takeExc();
         IF jres_N70404 # NIL THEN
             jexc_N70404 := jr_excObj(jres_N70404);

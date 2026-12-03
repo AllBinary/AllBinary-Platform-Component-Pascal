@@ -195,7 +195,7 @@ PROCEDURE (VAR this: PreGameSelectionRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
   END jtry_N85710;
 BEGIN
-            jtbrk_N85710 := FALSE; jtcont_N85710 := FALSE;
+            jtbrk_N85710 := FALSE; jtcont_N85710 := FALSE; jres_N85710 := NIL;
             jtry_N85710(); jres_N85710 := jr_takeExc();
             IF jres_N85710 # NIL THEN
                 jexc_N85710 := jr_excObj(jres_N85710);

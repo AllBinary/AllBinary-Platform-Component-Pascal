@@ -70,7 +70,7 @@ PROCEDURE (VAR this: PaymentProcessorComponentDesc) m_view_0__p_rT*(): Object, E
             jretv := PaymentProcessorComponent__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N70304;
 BEGIN
-        jtbrk_N70304 := FALSE; jtcont_N70304 := FALSE;
+        jtbrk_N70304 := FALSE; jtcont_N70304 := FALSE; jres_N70304 := NIL;
         jtry_N70304(); jres_N70304 := jr_takeExc();
         IF jres_N70304 # NIL THEN
             jexc_N70304 := jr_excObj(jres_N70304);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: InitHelperFactoryDesc) m_getInstance_2__pOO_rO*(l_hashMap: 
             jretv := InitHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69061;
 BEGIN
-        jtbrk_N69061 := FALSE; jtcont_N69061 := FALSE;
+        jtbrk_N69061 := FALSE; jtcont_N69061 := FALSE; jres_N69061 := NIL;
         jtry_N69061(); jres_N69061 := jr_takeExc();
         IF jres_N69061 # NIL THEN
             jexc_N69061 := jr_excObj(jres_N69061);

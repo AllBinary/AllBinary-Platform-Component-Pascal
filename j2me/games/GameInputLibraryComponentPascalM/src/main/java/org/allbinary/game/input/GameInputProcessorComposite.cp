@@ -58,7 +58,7 @@ PROCEDURE (VAR this: GameInputProcessorCompositeDesc) m_update_0__p_rV*(), EXTEN
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68326;
 BEGIN
-        jtbrk_N68326 := FALSE; jtcont_N68326 := FALSE;
+        jtbrk_N68326 := FALSE; jtcont_N68326 := FALSE; jres_N68326 := NIL;
         jtry_N68326(); jres_N68326 := jr_takeExc();
         IF jres_N68326 # NIL THEN
             jexc_N68326 := jr_excObj(jres_N68326);

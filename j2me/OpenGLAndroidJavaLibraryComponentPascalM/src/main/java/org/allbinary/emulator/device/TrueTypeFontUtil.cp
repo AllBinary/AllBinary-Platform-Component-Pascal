@@ -66,11 +66,11 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_saveFontAtlasAsFile_0__p_rV*(), EXT
     l_fos: Object;
     l_bitmap: Object;
     l_e: Object;
-    jres_N84505: Object;
-    jexc_N84505: Object;
-    jtbrk_N84505: BOOLEAN;
-    jtcont_N84505: BOOLEAN;
-  PROCEDURE jtry_N84505();
+    jres_N84659: Object;
+    jexc_N84659: Object;
+    jtbrk_N84659: BOOLEAN;
+    jtcont_N84659: BOOLEAN;
+  PROCEDURE jtry_N84659();
   BEGIN
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -86,21 +86,21 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_saveFontAtlasAsFile_0__p_rV*(), EXT
             IF jr_exc # NIL THEN RETURN END;
             jm_compress_3__hUIO__cBitmap(l_bitmap, jgetf_PNG(Bitmap__sget_CompressFormat()), 100, l_fos);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84505;
+  END jtry_N84659;
 BEGIN
-        jtbrk_N84505 := FALSE; jtcont_N84505 := FALSE;
-        jtry_N84505(); jres_N84505 := jr_takeExc();
-        IF jres_N84505 # NIL THEN
-            jexc_N84505 := jr_excObj(jres_N84505);
+        jtbrk_N84659 := FALSE; jtcont_N84659 := FALSE; jres_N84659 := NIL;
+        jtry_N84659(); jres_N84659 := jr_takeExc();
+        IF jres_N84659 # NIL THEN
+            jexc_N84659 := jr_excObj(jres_N84659);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N84505) THEN
-                l_e := jexc_N84505;
+            IF jisa_Exception(jexc_N84659) THEN
+                l_e := jexc_N84659;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N84505);
+                jr_throw(jres_N84659);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

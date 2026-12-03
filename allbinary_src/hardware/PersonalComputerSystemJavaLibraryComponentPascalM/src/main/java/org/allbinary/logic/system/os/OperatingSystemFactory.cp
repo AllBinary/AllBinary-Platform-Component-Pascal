@@ -129,7 +129,7 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0_
             jretv := this.f_genericOperatingSystem; jret := TRUE; RETURN;
   END jtry_N70280;
 BEGIN
-        jtbrk_N70280 := FALSE; jtcont_N70280 := FALSE;
+        jtbrk_N70280 := FALSE; jtcont_N70280 := FALSE; jres_N70280 := NIL;
         jtry_N70280(); jres_N70280 := jr_takeExc();
         IF jres_N70280 # NIL THEN
             jexc_N70280 := jr_excObj(jres_N70280);

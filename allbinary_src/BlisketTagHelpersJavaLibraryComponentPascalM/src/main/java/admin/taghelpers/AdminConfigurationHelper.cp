@@ -61,7 +61,7 @@ PROCEDURE (VAR this: AdminConfigurationHelperDesc) m_create_0__p_rT*(): Object, 
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N68865;
 BEGIN
-        jtbrk_N68865 := FALSE; jtcont_N68865 := FALSE;
+        jtbrk_N68865 := FALSE; jtcont_N68865 := FALSE; jres_N68865 := NIL;
         jtry_N68865(); jres_N68865 := jr_takeExc();
         IF jres_N68865 # NIL THEN
             jexc_N68865 := jr_excObj(jres_N68865);
@@ -108,7 +108,7 @@ PROCEDURE (VAR this: AdminConfigurationHelperDesc) m_drop_0__p_rT*(): Object, EX
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N69248;
 BEGIN
-        jtbrk_N69248 := FALSE; jtcont_N69248 := FALSE;
+        jtbrk_N69248 := FALSE; jtcont_N69248 := FALSE; jres_N69248 := NIL;
         jtry_N69248(); jres_N69248 := jr_takeExc();
         IF jres_N69248 # NIL THEN
             jexc_N69248 := jr_excObj(jres_N69248);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: AdminConfigurationHelperDesc) m_restore_0__p_rT*(): Object,
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N69661;
 BEGIN
-        jtbrk_N69661 := FALSE; jtcont_N69661 := FALSE;
+        jtbrk_N69661 := FALSE; jtcont_N69661 := FALSE; jres_N69661 := NIL;
         jtry_N69661(); jres_N69661 := jr_takeExc();
         IF jres_N69661 # NIL THEN
             jexc_N69661 := jr_excObj(jres_N69661);
@@ -197,7 +197,7 @@ PROCEDURE (VAR this: AdminConfigurationHelperDesc) m_backup_0__p_rT*(): Object, 
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N69941;
 BEGIN
-        jtbrk_N69941 := FALSE; jtcont_N69941 := FALSE;
+        jtbrk_N69941 := FALSE; jtcont_N69941 := FALSE; jres_N69941 := NIL;
         jtry_N69941(); jres_N69941 := jr_takeExc();
         IF jres_N69941 # NIL THEN
             jexc_N69941 := jr_excObj(jres_N69941);

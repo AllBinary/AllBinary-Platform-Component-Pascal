@@ -52,13 +52,13 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_3__pOOO_rO*(l_xsltStreamSource: 
     l_transformerFactory: Object;
     l_transformer: Object;
     l_e: Object;
-    jres_N69643: Object;
-    jexc_N69643: Object;
-    jtbrk_N69643: BOOLEAN;
-    jtcont_N69643: BOOLEAN;
+    jres_N69655: Object;
+    jexc_N69655: Object;
+    jtbrk_N69655: BOOLEAN;
+    jtcont_N69655: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N69643();
+  PROCEDURE jtry_N69655();
   BEGIN
             l_transformerFactory := TransformerFactory__s_newInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -67,19 +67,19 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_3__pOOO_rO*(l_xsltStreamSource: 
             jm_transform_2__hOO__cTransformer(l_transformer, l_xmlStreamSource, l_streamResult);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_getOutputStream_0__h__cStreamResult(l_streamResult); jret := TRUE; RETURN;
-  END jtry_N69643;
+  END jtry_N69655;
 BEGIN
-        jtbrk_N69643 := FALSE; jtcont_N69643 := FALSE;
-        jtry_N69643(); jres_N69643 := jr_takeExc();
-        IF jres_N69643 # NIL THEN
-            jexc_N69643 := jr_excObj(jres_N69643);
+        jtbrk_N69655 := FALSE; jtcont_N69655 := FALSE; jres_N69655 := NIL;
+        jtry_N69655(); jres_N69655 := jr_takeExc();
+        IF jres_N69655 # NIL THEN
+            jexc_N69655 := jr_excObj(jres_N69655);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N69643) THEN
-                l_e := jexc_N69643;
+            IF jisa_Exception(jexc_N69655) THEN
+                l_e := jexc_N69655;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N69643);
+                jr_throw(jres_N69655);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -92,13 +92,13 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_4__pOOOO_rO*(l_resolver: Object;
     l_tFactory: Object;
     l_transformer: Object;
     l_e: Object;
-    jres_N69996: Object;
-    jexc_N69996: Object;
-    jtbrk_N69996: BOOLEAN;
-    jtcont_N69996: BOOLEAN;
+    jres_N70008: Object;
+    jexc_N70008: Object;
+    jtbrk_N70008: BOOLEAN;
+    jtcont_N70008: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N69996();
+  PROCEDURE jtry_N70008();
   BEGIN
             l_tFactory := TransformerFactory__s_newInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -109,19 +109,19 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_4__pOOOO_rO*(l_resolver: Object;
             jm_transform_2__hOO__cTransformer(l_transformer, l_xmlStreamSource, l_streamResult);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_getOutputStream_0__h__cStreamResult(l_streamResult); jret := TRUE; RETURN;
-  END jtry_N69996;
+  END jtry_N70008;
 BEGIN
-        jtbrk_N69996 := FALSE; jtcont_N69996 := FALSE;
-        jtry_N69996(); jres_N69996 := jr_takeExc();
-        IF jres_N69996 # NIL THEN
-            jexc_N69996 := jr_excObj(jres_N69996);
+        jtbrk_N70008 := FALSE; jtcont_N70008 := FALSE; jres_N70008 := NIL;
+        jtry_N70008(); jres_N70008 := jr_takeExc();
+        IF jres_N70008 # NIL THEN
+            jexc_N70008 := jr_excObj(jres_N70008);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N69996) THEN
-                l_e := jexc_N69996;
+            IF jisa_Exception(jexc_N70008) THEN
+                l_e := jexc_N70008;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N69996);
+                jr_throw(jres_N70008);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -134,13 +134,13 @@ PROCEDURE (VAR this: XslHelperDesc) m_translateTemplate_2__pOO_rT*(l_templates: 
     l_outputStream: Object;
     l_streamResult: Object;
     l_e: Object;
-    jres_N70408: Object;
-    jexc_N70408: Object;
-    jtbrk_N70408: BOOLEAN;
-    jtcont_N70408: BOOLEAN;
+    jres_N70420: Object;
+    jexc_N70420: Object;
+    jtbrk_N70420: BOOLEAN;
+    jtcont_N70420: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70408();
+  PROCEDURE jtry_N70420();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -149,19 +149,19 @@ PROCEDURE (VAR this: XslHelperDesc) m_translateTemplate_2__pOO_rT*(l_templates: 
             jm_transform_2__hOO(jm_newTransformer_0__h__cTemplates(l_templates), l_xmlStreamSource, l_streamResult);
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h(jm_getOutputStream_0__h__cStreamResult(l_streamResult)); jret := TRUE; RETURN;
-  END jtry_N70408;
+  END jtry_N70420;
 BEGIN
-        jtbrk_N70408 := FALSE; jtcont_N70408 := FALSE;
-        jtry_N70408(); jres_N70408 := jr_takeExc();
-        IF jres_N70408 # NIL THEN
-            jexc_N70408 := jr_excObj(jres_N70408);
+        jtbrk_N70420 := FALSE; jtcont_N70420 := FALSE; jres_N70420 := NIL;
+        jtry_N70420(); jres_N70420 := jr_takeExc();
+        IF jres_N70420 # NIL THEN
+            jexc_N70420 := jr_excObj(jres_N70420);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70408) THEN
-                l_e := jexc_N70408;
+            IF jisa_Exception(jexc_N70420) THEN
+                l_e := jexc_N70420;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N70408);
+                jr_throw(jres_N70420);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -173,30 +173,30 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_2__pOO_rT*(l_xsltStreamSource: O
   VAR
     l_outputStream: Object;
     l_e: Object;
-    jres_N70732: Object;
-    jexc_N70732: Object;
-    jtbrk_N70732: BOOLEAN;
-    jtcont_N70732: BOOLEAN;
+    jres_N70744: Object;
+    jexc_N70744: Object;
+    jtbrk_N70744: BOOLEAN;
+    jtcont_N70744: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70732();
+  PROCEDURE jtry_N70744();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cOutputStream(XslHelper__u_translate_3__hOOO(this.jself, l_xsltStreamSource, StreamSource__new_1__hO(StringBufferInputStream__new_1__hT(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1__hO(l_outputStream))); jret := TRUE; RETURN;
-  END jtry_N70732;
+  END jtry_N70744;
 BEGIN
-        jtbrk_N70732 := FALSE; jtcont_N70732 := FALSE;
-        jtry_N70732(); jres_N70732 := jr_takeExc();
-        IF jres_N70732 # NIL THEN
-            jexc_N70732 := jr_excObj(jres_N70732);
+        jtbrk_N70744 := FALSE; jtcont_N70744 := FALSE; jres_N70744 := NIL;
+        jtry_N70744(); jres_N70744 := jr_takeExc();
+        IF jres_N70744 # NIL THEN
+            jexc_N70744 := jr_excObj(jres_N70744);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70732) THEN
-                l_e := jexc_N70732;
+            IF jisa_Exception(jexc_N70744) THEN
+                l_e := jexc_N70744;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N70732);
+                jr_throw(jres_N70744);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -208,30 +208,30 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_2__pOO_rT*(l_xsltStreamSource: O
   VAR
     l_outputStream: Object;
     l_e: Object;
-    jres_N71038: Object;
-    jexc_N71038: Object;
-    jtbrk_N71038: BOOLEAN;
-    jtcont_N71038: BOOLEAN;
+    jres_N71050: Object;
+    jexc_N71050: Object;
+    jtbrk_N71050: BOOLEAN;
+    jtcont_N71050: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71038();
+  PROCEDURE jtry_N71050();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cOutputStream(XslHelper__u_translate_3__hOOO(this.jself, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1__hO(l_outputStream))); jret := TRUE; RETURN;
-  END jtry_N71038;
+  END jtry_N71050;
 BEGIN
-        jtbrk_N71038 := FALSE; jtcont_N71038 := FALSE;
-        jtry_N71038(); jres_N71038 := jr_takeExc();
-        IF jres_N71038 # NIL THEN
-            jexc_N71038 := jr_excObj(jres_N71038);
+        jtbrk_N71050 := FALSE; jtcont_N71050 := FALSE; jres_N71050 := NIL;
+        jtry_N71050(); jres_N71050 := jr_takeExc();
+        IF jres_N71050 # NIL THEN
+            jexc_N71050 := jr_excObj(jres_N71050);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71038) THEN
-                l_e := jexc_N71038;
+            IF jisa_Exception(jexc_N71050) THEN
+                l_e := jexc_N71050;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N71038);
+                jr_throw(jres_N71050);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -243,30 +243,30 @@ PROCEDURE (VAR this: XslHelperDesc) m_translate_3__pOOO_rT*(l_resolver: Object; 
   VAR
     l_outputStream: Object;
     l_e: Object;
-    jres_N71295: Object;
-    jexc_N71295: Object;
-    jtbrk_N71295: BOOLEAN;
-    jtcont_N71295: BOOLEAN;
+    jres_N71307: Object;
+    jexc_N71307: Object;
+    jtbrk_N71307: BOOLEAN;
+    jtcont_N71307: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71295();
+  PROCEDURE jtry_N71307();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cOutputStream(XslHelper__u_translate_4__hOOOO(this.jself, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1__hO(l_outputStream))); jret := TRUE; RETURN;
-  END jtry_N71295;
+  END jtry_N71307;
 BEGIN
-        jtbrk_N71295 := FALSE; jtcont_N71295 := FALSE;
-        jtry_N71295(); jres_N71295 := jr_takeExc();
-        IF jres_N71295 # NIL THEN
-            jexc_N71295 := jr_excObj(jres_N71295);
+        jtbrk_N71307 := FALSE; jtcont_N71307 := FALSE; jres_N71307 := NIL;
+        jtry_N71307(); jres_N71307 := jr_takeExc();
+        IF jres_N71307 # NIL THEN
+            jexc_N71307 := jr_excObj(jres_N71307);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N71295) THEN
-                l_e := jexc_N71295;
+            IF jisa_Exception(jexc_N71307) THEN
+                l_e := jexc_N71307;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N71295);
+                jr_throw(jres_N71307);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -277,29 +277,29 @@ END m_translate_3__pOOO_rT;
 PROCEDURE (VAR this: XslHelperDesc) m_export_3__pOTO_rV*(l_outputFile: Object; l_xsltFilePath: Object; l_xmlDocument: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N71584: Object;
-    jexc_N71584: Object;
-    jtbrk_N71584: BOOLEAN;
-    jtcont_N71584: BOOLEAN;
-  PROCEDURE jtry_N71584();
+    jres_N71596: Object;
+    jexc_N71596: Object;
+    jtbrk_N71596: BOOLEAN;
+    jtcont_N71596: BOOLEAN;
+  PROCEDURE jtry_N71596();
   BEGIN
             jm_createNewFile_0__h__cFile(l_outputFile);
             IF jr_exc # NIL THEN RETURN END;
             XslHelper__u_translate_3__hOOO(this.jself, StreamSource__new_1__hT(l_xsltFilePath), StreamSource__new_1__hO(StringBufferInputStream__new_1__hT(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1__hO(l_outputFile));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71584;
+  END jtry_N71596;
 BEGIN
-        jtbrk_N71584 := FALSE; jtcont_N71584 := FALSE;
-        jtry_N71584(); jres_N71584 := jr_takeExc();
-        IF jres_N71584 # NIL THEN
-            jexc_N71584 := jr_excObj(jres_N71584);
+        jtbrk_N71596 := FALSE; jtcont_N71596 := FALSE; jres_N71596 := NIL;
+        jtry_N71596(); jres_N71596 := jr_takeExc();
+        IF jres_N71596 # NIL THEN
+            jexc_N71596 := jr_excObj(jres_N71596);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71584) THEN
-                l_e := jexc_N71584;
+            IF jisa_Exception(jexc_N71596) THEN
+                l_e := jexc_N71596;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71584);
+                jr_throw(jres_N71596);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

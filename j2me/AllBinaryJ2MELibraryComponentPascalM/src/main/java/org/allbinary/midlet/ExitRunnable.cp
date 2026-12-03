@@ -82,7 +82,7 @@ PROCEDURE (VAR this: ExitRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
   END jtry_N77145;
 BEGIN
-        jtbrk_N76779 := FALSE; jtcont_N76779 := FALSE;
+        jtbrk_N76779 := FALSE; jtcont_N76779 := FALSE; jres_N76779 := NIL;
         jtry_N76779(); jres_N76779 := jr_takeExc();
         IF jres_N76779 # NIL THEN
             jexc_N76779 := jr_excObj(jres_N76779);
@@ -91,7 +91,7 @@ BEGIN
                 l_e := jexc_N76779;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N77145 := FALSE; jtcont_N77145 := FALSE;
+            jtbrk_N77145 := FALSE; jtcont_N77145 := FALSE; jres_N77145 := NIL;
             jtry_N77145(); jres_N77145 := jr_takeExc();
             IF jres_N77145 # NIL THEN
                 jexc_N77145 := jr_excObj(jres_N77145);

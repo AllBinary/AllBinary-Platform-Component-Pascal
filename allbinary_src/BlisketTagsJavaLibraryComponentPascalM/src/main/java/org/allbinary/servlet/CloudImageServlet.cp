@@ -49,11 +49,11 @@ PROCEDURE (VAR this: CloudImageServletDesc) m_processRequest_2__pOO_rV*(l_reques
     l_outputStream: Object;
     l_byteArray: JIntArray;
     l_e: Object;
-    jres_N73122: Object;
-    jexc_N73122: Object;
-    jtbrk_N73122: BOOLEAN;
-    jtcont_N73122: BOOLEAN;
-  PROCEDURE jtry_N73122();
+    jres_N73247: Object;
+    jexc_N73247: Object;
+    jtbrk_N73247: BOOLEAN;
+    jtcont_N73247: BOOLEAN;
+  PROCEDURE jtry_N73247();
   BEGIN
             jm_init_1__hO__cBlisketServletUtil(BlisketServletUtil__s_getInstance_0__h(), l_request);
             IF jr_exc # NIL THEN RETURN END;
@@ -71,16 +71,16 @@ PROCEDURE (VAR this: CloudImageServletDesc) m_processRequest_2__pOO_rV*(l_reques
             IF jr_exc # NIL THEN RETURN END;
             jm_write_1__hAB(jm_getOutputStream_0__h__cHttpServletResponse(l_response), l_byteArray);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73122;
+  END jtry_N73247;
 BEGIN
         l_inputStream := NIL;
-        jtbrk_N73122 := FALSE; jtcont_N73122 := FALSE;
-        jtry_N73122(); jres_N73122 := jr_takeExc();
-        IF jres_N73122 # NIL THEN
-            jexc_N73122 := jr_excObj(jres_N73122);
+        jtbrk_N73247 := FALSE; jtcont_N73247 := FALSE; jres_N73247 := NIL;
+        jtry_N73247(); jres_N73247 := jr_takeExc();
+        IF jres_N73247 # NIL THEN
+            jexc_N73247 := jr_excObj(jres_N73247);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73122) THEN
-                l_e := jexc_N73122;
+            IF jisa_Exception(jexc_N73247) THEN
+                l_e := jexc_N73247;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("processRequest()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
@@ -94,7 +94,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N73122);
+                jr_throw(jres_N73247);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

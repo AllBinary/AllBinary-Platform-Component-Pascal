@@ -64,7 +64,7 @@ PROCEDURE (VAR this: CustomItemsHelperDesc) m_create_0__p_rT*(): Object, EXTENSI
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N70572;
 BEGIN
-        jtbrk_N70572 := FALSE; jtcont_N70572 := FALSE;
+        jtbrk_N70572 := FALSE; jtcont_N70572 := FALSE; jres_N70572 := NIL;
         jtry_N70572(); jres_N70572 := jr_takeExc();
         IF jres_N70572 # NIL THEN
             jexc_N70572 := jr_excObj(jres_N70572);
@@ -111,7 +111,7 @@ PROCEDURE (VAR this: CustomItemsHelperDesc) m_drop_0__p_rT*(): Object, EXTENSIBL
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N70983;
 BEGIN
-        jtbrk_N70983 := FALSE; jtcont_N70983 := FALSE;
+        jtbrk_N70983 := FALSE; jtcont_N70983 := FALSE; jres_N70983 := NIL;
         jtry_N70983(); jres_N70983 := jr_takeExc();
         IF jres_N70983 # NIL THEN
             jexc_N70983 := jr_excObj(jres_N70983);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: CustomItemsHelperDesc) m_restore_0__p_rT*(): Object, EXTENS
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71424;
 BEGIN
-        jtbrk_N71424 := FALSE; jtcont_N71424 := FALSE;
+        jtbrk_N71424 := FALSE; jtcont_N71424 := FALSE; jres_N71424 := NIL;
         jtry_N71424(); jres_N71424 := jr_takeExc();
         IF jres_N71424 # NIL THEN
             jexc_N71424 := jr_excObj(jres_N71424);
@@ -211,7 +211,7 @@ PROCEDURE (VAR this: CustomItemsHelperDesc) m_backup_0__p_rT*(): Object, EXTENSI
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71910;
 BEGIN
-        jtbrk_N71910 := FALSE; jtcont_N71910 := FALSE;
+        jtbrk_N71910 := FALSE; jtcont_N71910 := FALSE; jres_N71910 := NIL;
         jtry_N71910(); jres_N71910 := jr_takeExc();
         IF jres_N71910 # NIL THEN
             jexc_N71910 := jr_excObj(jres_N71910);

@@ -57,31 +57,31 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m_saveWithBatik_2__pOO_rV*(l_file
   VAR
     l_batikPNGImageWriter: Object;
     l_fileOutputStream: Object;
-    jres_N71078: Object;
-    jexc_N71078: Object;
-    jtbrk_N71078: BOOLEAN;
-    jtcont_N71078: BOOLEAN;
-  PROCEDURE jtry_N71078();
+    jres_N71229: Object;
+    jexc_N71229: Object;
+    jtbrk_N71229: BOOLEAN;
+    jtcont_N71229: BOOLEAN;
+  PROCEDURE jtry_N71229();
   BEGIN
             jm_writeImage_2__hOO__cPNGImageWriter(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71078;
+  END jtry_N71229;
 BEGIN
         l_batikPNGImageWriter := PNGImageWriter__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
         l_fileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71078 := FALSE; jtcont_N71078 := FALSE;
-        jtry_N71078(); jres_N71078 := jr_takeExc();
-        IF jres_N71078 # NIL THEN
-            jexc_N71078 := jr_excObj(jres_N71078);
+        jtbrk_N71229 := FALSE; jtcont_N71229 := FALSE; jres_N71229 := NIL;
+        jtry_N71229(); jres_N71229 := jr_takeExc();
+        IF jres_N71229 # NIL THEN
+            jexc_N71229 := jr_excObj(jres_N71229);
             IF jr_exc # NIL THEN RETURN END;
             IF TRUE THEN
             jm_flush_0__h__cAbFileOutputStream(l_fileOutputStream);
             IF jr_exc # NIL THEN RETURN END;
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_fileOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N71078);
+                jr_throw(jres_N71229);
                 IF jr_exc # NIL THEN RETURN END;
             END;
         END;
@@ -105,23 +105,23 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m_saveWithImageIO_2__pOO_rV*(l_fi
     l_e2: Object;
     l_iter: Object;
     l_iwp: Object;
-    jres_N71543: Object;
-    jexc_N71543: Object;
-    jtbrk_N71543: BOOLEAN;
-    jtcont_N71543: BOOLEAN;
-    jres_N71551: Object;
-    jexc_N71551: Object;
-    jtbrk_N71551: BOOLEAN;
-    jtcont_N71551: BOOLEAN;
-    jres_N71603: Object;
-    jexc_N71603: Object;
-    jtbrk_N71603: BOOLEAN;
-    jtcont_N71603: BOOLEAN;
+    jres_N71694: Object;
+    jexc_N71694: Object;
+    jtbrk_N71694: BOOLEAN;
+    jtcont_N71694: BOOLEAN;
+    jres_N71702: Object;
+    jexc_N71702: Object;
+    jtbrk_N71702: BOOLEAN;
+    jtcont_N71702: BOOLEAN;
+    jres_N71754: Object;
+    jexc_N71754: Object;
+    jtbrk_N71754: BOOLEAN;
+    jtcont_N71754: BOOLEAN;
     jret: BOOLEAN;
-  PROCEDURE ^ jtry_N71543();
-  PROCEDURE ^ jtry_N71551();
-  PROCEDURE ^ jtry_N71603();
-  PROCEDURE jtry_N71543();
+  PROCEDURE ^ jtry_N71694();
+  PROCEDURE ^ jtry_N71702();
+  PROCEDURE ^ jtry_N71754();
+  PROCEDURE jtry_N71694();
   BEGIN
             l_iter := ImageIO__s_getImageWritersByFormatName_1__hT(jr_str("jpeg"));
             IF jr_exc # NIL THEN RETURN END;
@@ -147,23 +147,23 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m_saveWithImageIO_2__pOO_rV*(l_fi
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_concat(jr_str("Wrote Image: "), jm_getAbsolutePath_0__h__cFile(l_file)), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71543;
-  PROCEDURE jtry_N71551();
+  END jtry_N71694;
+  PROCEDURE jtry_N71702();
   BEGIN
                 IF (l_ios # NIL) THEN
                     jm_flush_0__h__cImageOutputStream(l_ios);
                     IF jr_exc # NIL THEN RETURN END;
-                    jtbrk_N71603 := FALSE; jtcont_N71603 := FALSE;
-                    jtry_N71603(); jres_N71603 := jr_takeExc();
-                    IF jres_N71603 # NIL THEN
-                        jexc_N71603 := jr_excObj(jres_N71603);
+                    jtbrk_N71754 := FALSE; jtcont_N71754 := FALSE; jres_N71754 := NIL;
+                    jtry_N71754(); jres_N71754 := jr_takeExc();
+                    IF jres_N71754 # NIL THEN
+                        jexc_N71754 := jr_excObj(jres_N71754);
                         IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71603) THEN
-                            l_e := jexc_N71603;
+            IF jisa_Exception(jexc_N71754) THEN
+                            l_e := jexc_N71754;
                         jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(ImagePersistanceUtil__uget_commonStrings(this.jself)), l_ios, jgetf_CLOSE__cCommonStrings(ImagePersistanceUtil__uget_commonStrings(this.jself)), l_e);
                         IF jr_exc # NIL THEN RETURN END;
             ELSE
-                            jr_throw(jres_N71603);
+                            jr_throw(jres_N71754);
                             IF jr_exc # NIL THEN RETURN END;
                         END;
                         IF jr_exc # NIL THEN RETURN END;
@@ -175,8 +175,8 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m_saveWithImageIO_2__pOO_rV*(l_fi
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71551;
-  PROCEDURE jtry_N71603();
+  END jtry_N71702;
+  PROCEDURE jtry_N71754();
   BEGIN
                         IF (l_ios # NIL) THEN
                             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cImageOutputStream(l_ios), l_ios, jgetf_CLOSE__cCommonStrings(this.f_commonStrings));
@@ -185,51 +185,51 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m_saveWithImageIO_2__pOO_rV*(l_fi
                             IF jr_exc # NIL THEN RETURN END;
                         END;
                         IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71603;
+  END jtry_N71754;
 BEGIN
         l_writer := NIL;
         l_ios := NIL;
-        jtbrk_N71543 := FALSE; jtcont_N71543 := FALSE;
-        jtry_N71543(); jres_N71543 := jr_takeExc();
-        IF jres_N71543 # NIL THEN
-            jexc_N71543 := jr_excObj(jres_N71543);
+        jtbrk_N71694 := FALSE; jtcont_N71694 := FALSE; jres_N71694 := NIL;
+        jtry_N71694(); jres_N71694 := jr_takeExc();
+        IF jres_N71694 # NIL THEN
+            jexc_N71694 := jr_excObj(jres_N71694);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71543) THEN
-                l_e := jexc_N71543;
+            IF jisa_Exception(jexc_N71694) THEN
+                l_e := jexc_N71694;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-            jtbrk_N71551 := FALSE; jtcont_N71551 := FALSE;
-            jtry_N71551(); jres_N71551 := jr_takeExc();
-            IF jres_N71551 # NIL THEN
-                jexc_N71551 := jr_excObj(jres_N71551);
+            jtbrk_N71702 := FALSE; jtcont_N71702 := FALSE; jres_N71702 := NIL;
+            jtry_N71702(); jres_N71702 := jr_takeExc();
+            IF jres_N71702 # NIL THEN
+                jexc_N71702 := jr_excObj(jres_N71702);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_IOException(jexc_N71551) THEN
-                    l_e2 := jexc_N71551;
+            IF jisa_IOException(jexc_N71702) THEN
+                    l_e2 := jexc_N71702;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings), l_e2);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N71551);
+                    jr_throw(jres_N71702);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             END;
-                jr_throw(jres_N71543);
+                jr_throw(jres_N71694);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
-            jtbrk_N71551 := FALSE; jtcont_N71551 := FALSE;
-            jtry_N71551(); jres_N71551 := jr_takeExc();
-            IF jres_N71551 # NIL THEN
-                jexc_N71551 := jr_excObj(jres_N71551);
+            jtbrk_N71702 := FALSE; jtcont_N71702 := FALSE; jres_N71702 := NIL;
+            jtry_N71702(); jres_N71702 := jr_takeExc();
+            IF jres_N71702 # NIL THEN
+                jexc_N71702 := jr_excObj(jres_N71702);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_IOException(jexc_N71551) THEN
-                    l_e2 := jexc_N71551;
+            IF jisa_IOException(jexc_N71702) THEN
+                    l_e2 := jexc_N71702;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings), l_e2);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N71551);
+                    jr_throw(jres_N71702);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

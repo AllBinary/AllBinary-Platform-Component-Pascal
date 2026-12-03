@@ -306,7 +306,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_getImageArray_1__pAO_rAO*(l_origin
             jretv := l_newImageArray; jret := TRUE; RETURN;
   END jtry_N78506;
 BEGIN
-        jtbrk_N78506 := FALSE; jtcont_N78506 := FALSE;
+        jtbrk_N78506 := FALSE; jtcont_N78506 := FALSE; jres_N78506 := NIL;
         jtry_N78506(); jres_N78506 := jr_takeExc();
         IF jres_N78506 # NIL THEN
             jexc_N78506 := jr_excObj(jres_N78506);

@@ -70,7 +70,7 @@ PROCEDURE (VAR this: ShippingAddressViewDesc) m_toXmlNode_1__pO_rO*(l_document: 
             jretv := l_formNode; jret := TRUE; RETURN;
   END jtry_N72551;
 BEGIN
-        jtbrk_N72551 := FALSE; jtcont_N72551 := FALSE;
+        jtbrk_N72551 := FALSE; jtcont_N72551 := FALSE; jres_N72551 := NIL;
         jtry_N72551(); jres_N72551 := jr_takeExc();
         IF jres_N72551 # NIL THEN
             jexc_N72551 := jr_excObj(jres_N72551);
@@ -116,7 +116,7 @@ PROCEDURE (VAR this: ShippingAddressViewDesc) m_view_0__p_rT*(): Object, EXTENSI
             jretv := ShippingAddressView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N73015;
 BEGIN
-        jtbrk_N73015 := FALSE; jtcont_N73015 := FALSE;
+        jtbrk_N73015 := FALSE; jtcont_N73015 := FALSE; jres_N73015 := NIL;
         jtry_N73015(); jres_N73015 := jr_takeExc();
         IF jres_N73015 # NIL THEN
             jexc_N73015 := jr_excObj(jres_N73015);

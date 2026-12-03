@@ -216,7 +216,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m_onDisplayChangeEvent_1__pO_rV*(l_displayC
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N105242;
 BEGIN
-        jtbrk_N105242 := FALSE; jtcont_N105242 := FALSE;
+        jtbrk_N105242 := FALSE; jtcont_N105242 := FALSE; jres_N105242 := NIL;
         jtry_N105242(); jres_N105242 := jr_takeExc();
         IF jres_N105242 # NIL THEN
             jexc_N105242 := jr_excObj(jres_N105242);
@@ -288,7 +288,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_add_1__hO__cBasicArrayList(l_commandList, jgetf_DISPLAY__cHighScoreCommands(HighScoreCommands__s_getInstance_0__h()));
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N106272 := FALSE; jtcont_N106272 := FALSE;
+            jtbrk_N106272 := FALSE; jtcont_N106272 := FALSE; jres_N106272 := NIL;
             jtry_N106272(); jres_N106272 := jr_takeExc();
             IF jres_N106272 # NIL THEN
                 jexc_N106272 := jr_excObj(jres_N106272);
@@ -468,7 +468,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m_addGameKeyEvent_2__pIZ_rV*(l_keyCode: INT
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N109444;
 BEGIN
-        jtbrk_N109444 := FALSE; jtcont_N109444 := FALSE;
+        jtbrk_N109444 := FALSE; jtcont_N109444 := FALSE; jres_N109444 := NIL;
         jtry_N109444(); jres_N109444 := jr_takeExc();
         IF jres_N109444 # NIL THEN
             jexc_N109444 := jr_excObj(jres_N109444);
@@ -509,7 +509,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m_removeGameKeyEvent_2__pIZ_rV*(l_keyCode: 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N109993;
 BEGIN
-        jtbrk_N109993 := FALSE; jtcont_N109993 := FALSE;
+        jtbrk_N109993 := FALSE; jtcont_N109993 := FALSE; jres_N109993 := NIL;
         jtry_N109993(); jres_N109993 := jr_takeExc();
         IF jres_N109993 # NIL THEN
             jexc_N109993 := jr_excObj(jres_N109993);
@@ -967,7 +967,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m_run_0__p_rV*(), EXTENSIBLE;
 BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START_RUNNABLE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N116368 := FALSE; jtcont_N116368 := FALSE;
+        jtbrk_N116368 := FALSE; jtcont_N116368 := FALSE; jres_N116368 := NIL;
         jtry_N116368(); jres_N116368 := jr_takeExc();
         IF jres_N116368 # NIL THEN
             jexc_N116368 := jr_excObj(jres_N116368);
@@ -1026,7 +1026,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m_setRunning_1__pZ_rV*(l_running: BOOLEAN),
 BEGIN
         DemoCanvas__super_setRunning_1__hZ(this.jself, l_running);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N117793 := FALSE; jtcont_N117793 := FALSE;
+        jtbrk_N117793 := FALSE; jtcont_N117793 := FALSE; jres_N117793 := NIL;
         jtry_N117793(); jres_N117793 := jr_takeExc();
         IF jres_N117793 # NIL THEN
             jexc_N117793 := jr_excObj(jres_N117793);

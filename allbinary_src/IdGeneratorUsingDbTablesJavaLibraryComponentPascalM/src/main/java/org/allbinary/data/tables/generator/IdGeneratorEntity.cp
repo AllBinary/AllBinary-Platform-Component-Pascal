@@ -89,7 +89,7 @@ PROCEDURE (VAR this: IdGeneratorEntityDesc) m_insert_1__pO_rV*(l_values: Object)
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74795;
 BEGIN
-        jtbrk_N74795 := FALSE; jtcont_N74795 := FALSE;
+        jtbrk_N74795 := FALSE; jtcont_N74795 := FALSE; jres_N74795 := NIL;
         jtry_N74795(); jres_N74795 := jr_takeExc();
         IF jres_N74795 # NIL THEN
             jexc_N74795 := jr_excObj(jres_N74795);
@@ -120,7 +120,7 @@ PROCEDURE (VAR this: IdGeneratorEntityDesc) m_delete_1__pT_rV*(l_value: Object),
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75032;
 BEGIN
-        jtbrk_N75032 := FALSE; jtcont_N75032 := FALSE;
+        jtbrk_N75032 := FALSE; jtcont_N75032 := FALSE; jres_N75032 := NIL;
         jtry_N75032(); jres_N75032 := jr_takeExc();
         IF jres_N75032 # NIL THEN
             jexc_N75032 := jr_excObj(jres_N75032);

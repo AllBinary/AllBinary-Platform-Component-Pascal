@@ -92,11 +92,11 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_init_0__p_rV*(), EXTENSIBLE;
     l_iconBufferedImage: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N74021: Object;
-    jexc_N74021: Object;
-    jtbrk_N74021: BOOLEAN;
-    jtcont_N74021: BOOLEAN;
-  PROCEDURE jtry_N74021();
+    jres_N74033: Object;
+    jexc_N74033: Object;
+    jtbrk_N74033: BOOLEAN;
+    jtcont_N74033: BOOLEAN;
+  PROCEDURE jtry_N74033();
   BEGIN
             l_imageProcessorInput := ImageUnifierJPanel__u_getImageProcessorInput_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
@@ -131,19 +131,19 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_init_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             ImageUnifierJPanel__u_updateOnPropertiesChange_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74021;
+  END jtry_N74033;
 BEGIN
-        jtbrk_N74021 := FALSE; jtcont_N74021 := FALSE;
-        jtry_N74021(); jres_N74021 := jr_takeExc();
-        IF jres_N74021 # NIL THEN
-            jexc_N74021 := jr_excObj(jres_N74021);
+        jtbrk_N74033 := FALSE; jtcont_N74033 := FALSE; jres_N74033 := NIL;
+        jtry_N74033(); jres_N74033 := jr_takeExc();
+        IF jres_N74033 # NIL THEN
+            jexc_N74033 := jr_excObj(jres_N74033);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74021) THEN
-                l_e := jexc_N74021;
+            IF jisa_Exception(jexc_N74033) THEN
+                l_e := jexc_N74033;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N74021);
+                jr_throw(jres_N74033);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -160,11 +160,11 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_updateImage_0__p_rV*(), EXTENSIBL
     l_averageRatio: REAL;
     l_averageRatioString: Object;
     l_e: Object;
-    jres_N74969: Object;
-    jexc_N74969: Object;
-    jtbrk_N74969: BOOLEAN;
-    jtcont_N74969: BOOLEAN;
-  PROCEDURE jtry_N74969();
+    jres_N74981: Object;
+    jexc_N74981: Object;
+    jtbrk_N74981: BOOLEAN;
+    jtcont_N74981: BOOLEAN;
+  PROCEDURE jtry_N74981();
   BEGIN
             l_bufferedImageArray := jm_getBufferedImageArray_0__h__cImageProcessorInput(ImageUnifierJPanel__u_getImageProcessorInput_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
@@ -205,19 +205,19 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_updateImage_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
             ImageUnifierJPanel__u_updateImage_1__hAO(this.jself, l_tempBufferedImageArray);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74969;
+  END jtry_N74981;
 BEGIN
-        jtbrk_N74969 := FALSE; jtcont_N74969 := FALSE;
-        jtry_N74969(); jres_N74969 := jr_takeExc();
-        IF jres_N74969 # NIL THEN
-            jexc_N74969 := jr_excObj(jres_N74969);
+        jtbrk_N74981 := FALSE; jtcont_N74981 := FALSE; jres_N74981 := NIL;
+        jtry_N74981(); jres_N74981 := jr_takeExc();
+        IF jres_N74981 # NIL THEN
+            jexc_N74981 := jr_excObj(jres_N74981);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74969) THEN
-                l_e := jexc_N74969;
+            IF jisa_Exception(jexc_N74981) THEN
+                l_e := jexc_N74981;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateImage"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N74969);
+                jr_throw(jres_N74981);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -234,11 +234,11 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_updateImageWithFudgedImages_0__p_
     l_averageRatio: REAL;
     l_fudgedBufferedImageArray: JObjArray;
     l_e: Object;
-    jres_N76047: Object;
-    jexc_N76047: Object;
-    jtbrk_N76047: BOOLEAN;
-    jtcont_N76047: BOOLEAN;
-  PROCEDURE jtry_N76047();
+    jres_N76059: Object;
+    jexc_N76059: Object;
+    jtbrk_N76059: BOOLEAN;
+    jtcont_N76059: BOOLEAN;
+  PROCEDURE jtry_N76059();
   BEGIN
             l_bufferedImageArray := jm_getBufferedImageArray_0__h__cImageProcessorInput(ImageUnifierJPanel__u_getImageProcessorInput_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
@@ -263,19 +263,19 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_updateImageWithFudgedImages_0__p_
             IF jr_exc # NIL THEN RETURN END;
             ImageUnifierJPanel__u_updateImage_1__hAO(this.jself, l_fudgedBufferedImageArray);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76047;
+  END jtry_N76059;
 BEGIN
-        jtbrk_N76047 := FALSE; jtcont_N76047 := FALSE;
-        jtry_N76047(); jres_N76047 := jr_takeExc();
-        IF jres_N76047 # NIL THEN
-            jexc_N76047 := jr_excObj(jres_N76047);
+        jtbrk_N76059 := FALSE; jtcont_N76059 := FALSE; jres_N76059 := NIL;
+        jtry_N76059(); jres_N76059 := jr_takeExc();
+        IF jres_N76059 # NIL THEN
+            jexc_N76059 := jr_excObj(jres_N76059);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N76047) THEN
-                l_e := jexc_N76047;
+            IF jisa_Exception(jexc_N76059) THEN
+                l_e := jexc_N76059;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateImageWithFudgedImages"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N76047);
+                jr_throw(jres_N76059);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -514,11 +514,11 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_jButton1ActionPerformed_1__pO_rV*
     l_extensionIndex: INTEGER;
     l_outputFile: Object;
     l_e: Object;
-    jres_N85626: Object;
-    jexc_N85626: Object;
-    jtbrk_N85626: BOOLEAN;
-    jtcont_N85626: BOOLEAN;
-  PROCEDURE jtry_N85626();
+    jres_N85638: Object;
+    jexc_N85638: Object;
+    jtbrk_N85638: BOOLEAN;
+    jtcont_N85638: BOOLEAN;
+  PROCEDURE jtry_N85638();
   BEGIN
             l_fileArray := jm_getFiles_0__h__cImageProcessorInput(this.f_imageProcessorInput);
             IF jr_exc # NIL THEN RETURN END;
@@ -535,19 +535,19 @@ PROCEDURE (VAR this: ImageUnifierJPanelDesc) m_jButton1ActionPerformed_1__pO_rV*
             IF jr_exc # NIL THEN RETURN END;
             jm_saveWithBatik_2__hOO__cImagePersistanceUtil(ImagePersistanceUtil__s_getInstance_0__h(), FileWrapperUtil__s_wrapFile_1__hO(l_outputFile), this.f_result);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N85626;
+  END jtry_N85638;
 BEGIN
-        jtbrk_N85626 := FALSE; jtcont_N85626 := FALSE;
-        jtry_N85626(); jres_N85626 := jr_takeExc();
-        IF jres_N85626 # NIL THEN
-            jexc_N85626 := jr_excObj(jres_N85626);
+        jtbrk_N85638 := FALSE; jtcont_N85638 := FALSE; jres_N85638 := NIL;
+        jtry_N85638(); jres_N85638 := jr_takeExc();
+        IF jres_N85638 # NIL THEN
+            jexc_N85638 := jr_excObj(jres_N85638);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N85626) THEN
-                l_e := jexc_N85626;
+            IF jisa_Exception(jexc_N85638) THEN
+                l_e := jexc_N85638;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("jButton1ActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N85626);
+                jr_throw(jres_N85638);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

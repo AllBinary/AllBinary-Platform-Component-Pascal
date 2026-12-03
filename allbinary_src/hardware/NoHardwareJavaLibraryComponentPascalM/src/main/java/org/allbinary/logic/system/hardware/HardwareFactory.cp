@@ -64,7 +64,7 @@ PROCEDURE (VAR this: HardwareFactoryDesc) m_getInstance_1__pO_rO*(l_os: Object):
             jretv := this.f_SINGLETON; jret := TRUE; RETURN;
   END jtry_N67171;
 BEGIN
-        jtbrk_N67171 := FALSE; jtcont_N67171 := FALSE;
+        jtbrk_N67171 := FALSE; jtcont_N67171 := FALSE; jres_N67171 := NIL;
         jtry_N67171(); jres_N67171 := jr_takeExc();
         IF jres_N67171 # NIL THEN
             jexc_N67171 := jr_excObj(jres_N67171);

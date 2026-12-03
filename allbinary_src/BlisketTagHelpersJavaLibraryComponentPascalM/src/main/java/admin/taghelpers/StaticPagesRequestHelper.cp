@@ -105,7 +105,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperDesc) m_email_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74797;
 BEGIN
-        jtbrk_N74797 := FALSE; jtcont_N74797 := FALSE;
+        jtbrk_N74797 := FALSE; jtcont_N74797 := FALSE; jres_N74797 := NIL;
         jtry_N74797(); jres_N74797 := jr_takeExc();
         IF jres_N74797 # NIL THEN
             jexc_N74797 := jr_excObj(jres_N74797);
@@ -155,7 +155,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperDesc) m_generateStaticPages_0__p_rT
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N75747;
 BEGIN
-        jtbrk_N75747 := FALSE; jtcont_N75747 := FALSE;
+        jtbrk_N75747 := FALSE; jtcont_N75747 := FALSE; jres_N75747 := NIL;
         jtry_N75747(); jres_N75747 := jr_takeExc();
         IF jres_N75747 # NIL THEN
             jexc_N75747 := jr_excObj(jres_N75747);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperDesc) m_makePublic_0__p_rT*(): Obje
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N76356;
 BEGIN
-        jtbrk_N76356 := FALSE; jtcont_N76356 := FALSE;
+        jtbrk_N76356 := FALSE; jtcont_N76356 := FALSE; jres_N76356 := NIL;
         jtry_N76356(); jres_N76356 := jr_takeExc();
         IF jres_N76356 # NIL THEN
             jexc_N76356 := jr_excObj(jres_N76356);

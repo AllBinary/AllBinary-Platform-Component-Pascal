@@ -52,7 +52,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperFactoryDesc) m_getInstance_2__pOO_r
             jretv := StaticPagesRequestHelper__new_2__hOO(l_hashMap, l_pageContext); jret := TRUE; RETURN;
   END jtry_N69381;
 BEGIN
-        jtbrk_N69381 := FALSE; jtcont_N69381 := FALSE;
+        jtbrk_N69381 := FALSE; jtcont_N69381 := FALSE; jres_N69381 := NIL;
         jtry_N69381(); jres_N69381 := jr_takeExc();
         IF jres_N69381 # NIL THEN
             jexc_N69381 := jr_excObj(jres_N69381);

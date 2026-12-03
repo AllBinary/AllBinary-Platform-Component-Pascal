@@ -52,29 +52,29 @@ END FileFactory__s_getInstance_0__p;
 PROCEDURE (VAR this: FileFactoryDesc) m_isFile_1__pT_rZ*(l_path: Object): BOOLEAN, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N70121: Object;
-    jexc_N70121: Object;
-    jtbrk_N70121: BOOLEAN;
-    jtcont_N70121: BOOLEAN;
+    jres_N70246: Object;
+    jexc_N70246: Object;
+    jtbrk_N70246: BOOLEAN;
+    jtcont_N70246: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N70121();
+  PROCEDURE jtry_N70246();
   BEGIN
             jm_openFileInput_1__hT__cContext(this.f_context, l_path);
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N70121;
+  END jtry_N70246;
 BEGIN
-        jtbrk_N70121 := FALSE; jtcont_N70121 := FALSE;
-        jtry_N70121(); jres_N70121 := jr_takeExc();
-        IF jres_N70121 # NIL THEN
-            jexc_N70121 := jr_excObj(jres_N70121);
+        jtbrk_N70246 := FALSE; jtcont_N70246 := FALSE; jres_N70246 := NIL;
+        jtry_N70246(); jres_N70246 := jr_takeExc();
+        IF jres_N70246 # NIL THEN
+            jexc_N70246 := jr_excObj(jres_N70246);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_FileNotFoundException(jexc_N70121) THEN
-                l_e := jexc_N70121;
+            IF jisa_FileNotFoundException(jexc_N70246) THEN
+                l_e := jexc_N70246;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N70121);
+                jr_throw(jres_N70246);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

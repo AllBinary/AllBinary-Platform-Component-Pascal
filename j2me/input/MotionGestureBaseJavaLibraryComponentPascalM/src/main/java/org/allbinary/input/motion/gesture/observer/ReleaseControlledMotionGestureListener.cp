@@ -130,7 +130,7 @@ PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m_released_1__p
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70085;
 BEGIN
-        jtbrk_N70085 := FALSE; jtcont_N70085 := FALSE;
+        jtbrk_N70085 := FALSE; jtcont_N70085 := FALSE; jres_N70085 := NIL;
         jtry_N70085(); jres_N70085 := jr_takeExc();
         IF jres_N70085 # NIL THEN
             jexc_N70085 := jr_excObj(jres_N70085);

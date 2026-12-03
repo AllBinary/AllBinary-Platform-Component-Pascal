@@ -105,7 +105,7 @@ PROCEDURE (VAR this: InputAutomationModuleBundleActivatorDesc) m_addModules_1__p
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68936;
 BEGIN
-        jtbrk_N68936 := FALSE; jtcont_N68936 := FALSE;
+        jtbrk_N68936 := FALSE; jtcont_N68936 := FALSE; jres_N68936 := NIL;
         jtry_N68936(); jres_N68936 := jr_takeExc();
         IF jres_N68936 # NIL THEN
             jexc_N68936 := jr_excObj(jres_N68936);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: InputAutomationModuleBundleActivatorDesc) m_removeModules_1
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N69503;
 BEGIN
-        jtbrk_N69503 := FALSE; jtcont_N69503 := FALSE;
+        jtbrk_N69503 := FALSE; jtcont_N69503 := FALSE; jres_N69503 := NIL;
         jtry_N69503(); jres_N69503 := jr_takeExc();
         IF jres_N69503 # NIL THEN
             jexc_N69503 := jr_excObj(jres_N69503);

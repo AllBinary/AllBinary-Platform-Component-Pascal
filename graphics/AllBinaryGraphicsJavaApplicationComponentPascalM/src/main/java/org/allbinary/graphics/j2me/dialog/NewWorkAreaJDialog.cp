@@ -77,7 +77,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         NewWorkAreaJDialog__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N77669 := FALSE; jtcont_N77669 := FALSE;
+        jtbrk_N77669 := FALSE; jtcont_N77669 := FALSE; jres_N77669 := NIL;
         jtry_N77669(); jres_N77669 := jr_takeExc();
         IF jres_N77669 # NIL THEN
             jexc_N77669 := jr_excObj(jres_N77669);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: NewWorkAreaJDialogDesc) m_disposeNewDialog_0__p_rV*(), EXTE
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78654;
 BEGIN
-        jtbrk_N78654 := FALSE; jtcont_N78654 := FALSE;
+        jtbrk_N78654 := FALSE; jtcont_N78654 := FALSE; jres_N78654 := NIL;
         jtry_N78654(); jres_N78654 := jr_takeExc();
         IF jres_N78654 # NIL THEN
             jexc_N78654 := jr_excObj(jres_N78654);
@@ -182,7 +182,7 @@ PROCEDURE NewWorkAreaJDialog__s_main_1__pAT*(l_args: JObjArray);
 BEGIN
     NewWorkAreaJDialog__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N79391 := FALSE; jtcont_N79391 := FALSE;
+        jtbrk_N79391 := FALSE; jtcont_N79391 := FALSE; jres_N79391 := NIL;
         jtry_N79391(); jres_N79391 := jr_takeExc();
         IF jres_N79391 # NIL THEN
             jexc_N79391 := jr_excObj(jres_N79391);
@@ -234,7 +234,7 @@ PROCEDURE (VAR this: NewWorkAreaJDialog_1Desc) m_actionPerformed_1__pO_rV*(l_evt
                         IF jr_exc # NIL THEN RETURN END;
   END jtry_N77956;
 BEGIN
-                    jtbrk_N77956 := FALSE; jtcont_N77956 := FALSE;
+                    jtbrk_N77956 := FALSE; jtcont_N77956 := FALSE; jres_N77956 := NIL;
                     jtry_N77956(); jres_N77956 := jr_takeExc();
                     IF jres_N77956 # NIL THEN
                         jexc_N77956 := jr_excObj(jres_N77956);

@@ -92,7 +92,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m_run_0__p_rV*(), EXTENS
 BEGIN
         l_logUtil := LogUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N72453 := FALSE; jtcont_N72453 := FALSE;
+        jtbrk_N72453 := FALSE; jtcont_N72453 := FALSE; jres_N72453 := NIL;
         jtry_N72453(); jres_N72453 := jr_takeExc();
         IF jres_N72453 # NIL THEN
             jexc_N72453 := jr_excObj(jres_N72453);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m_processFirstRunnable_0
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73114;
 BEGIN
-        jtbrk_N73114 := FALSE; jtcont_N73114 := FALSE;
+        jtbrk_N73114 := FALSE; jtcont_N73114 := FALSE; jres_N73114 := NIL;
         jtry_N73114(); jres_N73114 := jr_takeExc();
         IF jres_N73114 # NIL THEN
             jexc_N73114 := jr_excObj(jres_N73114);
@@ -227,7 +227,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m_processSecondRunnable_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N73823;
 BEGIN
-        jtbrk_N73823 := FALSE; jtcont_N73823 := FALSE;
+        jtbrk_N73823 := FALSE; jtcont_N73823 := FALSE; jres_N73823 := NIL;
         jtry_N73823(); jres_N73823 := jr_takeExc();
         IF jres_N73823 # NIL THEN
             jexc_N73823 := jr_excObj(jres_N73823);
@@ -268,7 +268,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m_processEndRunnable_0__
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N74318;
 BEGIN
-        jtbrk_N74318 := FALSE; jtcont_N74318 := FALSE;
+        jtbrk_N74318 := FALSE; jtcont_N74318 := FALSE; jres_N74318 := NIL;
         jtry_N74318(); jres_N74318 := jr_takeExc();
         IF jres_N74318 # NIL THEN
             jexc_N74318 := jr_excObj(jres_N74318);

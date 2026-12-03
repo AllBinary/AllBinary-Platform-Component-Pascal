@@ -108,7 +108,7 @@ PROCEDURE (VAR this: BasketRequestHelperDesc) m_addItemToBasket_0__p_rO*(): Obje
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N73664;
 BEGIN
-        jtbrk_N73664 := FALSE; jtcont_N73664 := FALSE;
+        jtbrk_N73664 := FALSE; jtcont_N73664 := FALSE; jres_N73664 := NIL;
         jtry_N73664(); jres_N73664 := jr_takeExc();
         IF jres_N73664 # NIL THEN
             jexc_N73664 := jr_excObj(jres_N73664);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: BasketRequestHelperDesc) m_removeItemFromBasket_0__p_rO*():
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N74232;
 BEGIN
-        jtbrk_N74232 := FALSE; jtcont_N74232 := FALSE;
+        jtbrk_N74232 := FALSE; jtcont_N74232 := FALSE; jres_N74232 := NIL;
         jtry_N74232(); jres_N74232 := jr_takeExc();
         IF jres_N74232 # NIL THEN
             jexc_N74232 := jr_excObj(jres_N74232);
@@ -206,7 +206,7 @@ PROCEDURE (VAR this: BasketRequestHelperDesc) m_adjustBasket_0__p_rO*(): Object,
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N74683;
 BEGIN
-        jtbrk_N74683 := FALSE; jtcont_N74683 := FALSE;
+        jtbrk_N74683 := FALSE; jtcont_N74683 := FALSE; jres_N74683 := NIL;
         jtry_N74683(); jres_N74683 := jr_takeExc();
         IF jres_N74683 # NIL THEN
             jexc_N74683 := jr_excObj(jres_N74683);

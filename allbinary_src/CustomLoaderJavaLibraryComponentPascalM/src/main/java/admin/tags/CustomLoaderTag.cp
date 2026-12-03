@@ -77,7 +77,7 @@ PROCEDURE (VAR this: CustomLoaderTagDesc) m_setCustomLoaderWebappPath_0__p_rV*()
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72781;
 BEGIN
-        jtbrk_N72781 := FALSE; jtcont_N72781 := FALSE;
+        jtbrk_N72781 := FALSE; jtcont_N72781 := FALSE; jres_N72781 := NIL;
         jtry_N72781(); jres_N72781 := jr_takeExc();
         IF jres_N72781 # NIL THEN
             jexc_N72781 := jr_excObj(jres_N72781);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: CustomLoaderTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTE
             jretv := CustomLoaderTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N73338;
 BEGIN
-        jtbrk_N73338 := FALSE; jtcont_N73338 := FALSE;
+        jtbrk_N73338 := FALSE; jtcont_N73338 := FALSE; jres_N73338 := NIL;
         jtry_N73338(); jres_N73338 := jr_takeExc();
         IF jres_N73338 # NIL THEN
             jexc_N73338 := jr_excObj(jres_N73338);

@@ -52,13 +52,13 @@ PROCEDURE (VAR this: InputAutomationModuleOSGIServiceVisitorDesc) m_visit_1__pO_
     l_inputAutomationModuleInterfaceArray: JObjArray;
     l_index: INTEGER;
     l_e: Object;
-    jres_N68955: Object;
-    jexc_N68955: Object;
-    jtbrk_N68955: BOOLEAN;
-    jtcont_N68955: BOOLEAN;
+    jres_N69068: Object;
+    jexc_N69068: Object;
+    jtbrk_N69068: BOOLEAN;
+    jtcont_N69068: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N68955();
+  PROCEDURE jtry_N69068();
   BEGIN
             l_inputAutomationModuleService := jcast_InputAutomationModuleService(l_osgiServiceInterface);
             IF jr_exc # NIL THEN RETURN END;
@@ -73,20 +73,20 @@ PROCEDURE (VAR this: InputAutomationModuleOSGIServiceVisitorDesc) m_visit_1__pO_
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N68955;
+  END jtry_N69068;
 BEGIN
-        jtbrk_N68955 := FALSE; jtcont_N68955 := FALSE;
-        jtry_N68955(); jres_N68955 := jr_takeExc();
-        IF jres_N68955 # NIL THEN
-            jexc_N68955 := jr_excObj(jres_N68955);
+        jtbrk_N69068 := FALSE; jtcont_N69068 := FALSE; jres_N69068 := NIL;
+        jtry_N69068(); jres_N69068 := jr_takeExc();
+        IF jres_N69068 # NIL THEN
+            jexc_N69068 := jr_excObj(jres_N69068);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N68955) THEN
-                l_e := jexc_N68955;
+            IF jisa_Exception(jexc_N69068) THEN
+                l_e := jexc_N69068;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("visit"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N68955);
+                jr_throw(jres_N69068);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

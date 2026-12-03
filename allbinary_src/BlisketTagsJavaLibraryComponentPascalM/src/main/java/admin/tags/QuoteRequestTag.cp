@@ -74,7 +74,7 @@ PROCEDURE (VAR this: QuoteRequestTagDesc) m_email_0__p_rT*(): Object, EXTENSIBLE
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70584;
 BEGIN
-        jtbrk_N70584 := FALSE; jtcont_N70584 := FALSE;
+        jtbrk_N70584 := FALSE; jtcont_N70584 := FALSE; jres_N70584 := NIL;
         jtry_N70584(); jres_N70584 := jr_takeExc();
         IF jres_N70584 # NIL THEN
             jexc_N70584 := jr_excObj(jres_N70584);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: QuoteRequestTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTE
             jretv := QuoteRequestTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N71118;
 BEGIN
-        jtbrk_N71118 := FALSE; jtcont_N71118 := FALSE;
+        jtbrk_N71118 := FALSE; jtcont_N71118 := FALSE; jres_N71118 := NIL;
         jtry_N71118(); jres_N71118 := jr_takeExc();
         IF jres_N71118 # NIL THEN
             jexc_N71118 := jr_excObj(jres_N71118);

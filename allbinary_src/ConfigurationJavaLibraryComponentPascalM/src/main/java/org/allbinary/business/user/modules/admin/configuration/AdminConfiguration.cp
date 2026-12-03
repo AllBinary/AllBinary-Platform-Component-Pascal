@@ -67,7 +67,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AdminConfiguration__new_1__pO;
-PROCEDURE AdminConfiguration__init_1__pO*(this: AdminConfiguration; l_storeHashMap: Object);
+PROCEDURE AdminConfiguration__init_b_1__pO*(this: AdminConfiguration; l_storeHashMap: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -77,17 +77,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         AdminConfiguration__u_getFormData_1__hO(this, l_storeHashMap);
         IF jr_exc # NIL THEN RETURN END;
-END AdminConfiguration__init_1__pO;
-PROCEDURE AdminConfiguration__new_1__pO*(l_storeHashMap: Object): Object;
+END AdminConfiguration__init_b_1__pO;
+PROCEDURE AdminConfiguration__new_b_1__pO*(l_storeHashMap: Object): Object;
   VAR this: AdminConfiguration;
 BEGIN
     AdminConfiguration__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AdminConfiguration__init_1__pO(this, l_storeHashMap);
+    AdminConfiguration__init_b_1__pO(this, l_storeHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AdminConfiguration__new_1__pO;
+END AdminConfiguration__new_b_1__pO;
 PROCEDURE (VAR this: AdminConfigurationDesc) m_getFormData_1__pO_rV*(l_storeHashMap: Object), EXTENSIBLE;
 BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getFormData"));

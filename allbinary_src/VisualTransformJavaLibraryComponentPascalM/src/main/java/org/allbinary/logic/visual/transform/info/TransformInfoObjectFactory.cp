@@ -107,7 +107,7 @@ PROCEDURE (VAR this: TransformInfoObjectFactoryDesc) m_getInstance_2__pOO_rO*(l_
             jretv := l_anyType; jret := TRUE; RETURN;
   END jtry_N70589;
 BEGIN
-        jtbrk_N70589 := FALSE; jtcont_N70589 := FALSE;
+        jtbrk_N70589 := FALSE; jtcont_N70589 := FALSE; jres_N70589 := NIL;
         jtry_N70589(); jres_N70589 := jr_takeExc();
         IF jres_N70589 # NIL THEN
             jexc_N70589 := jr_excObj(jres_N70589);

@@ -140,7 +140,7 @@ PROCEDURE (VAR this: HighScoresCanvasDesc) m_executeUpdate_0__p_rV*(), EXTENSIBL
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N87333;
 BEGIN
-        jtbrk_N87333 := FALSE; jtcont_N87333 := FALSE;
+        jtbrk_N87333 := FALSE; jtcont_N87333 := FALSE; jres_N87333 := NIL;
         jtry_N87333(); jres_N87333 := jr_takeExc();
         IF jres_N87333 # NIL THEN
             jexc_N87333 := jr_excObj(jres_N87333);
@@ -186,7 +186,7 @@ PROCEDURE (VAR this: HighScoresCanvasDesc) m_setHighScoresArray_1__pAO_rV*(l_hig
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N87560;
 BEGIN
-        jtbrk_N87560 := FALSE; jtcont_N87560 := FALSE;
+        jtbrk_N87560 := FALSE; jtcont_N87560 := FALSE; jres_N87560 := NIL;
         jtry_N87560(); jres_N87560 := jr_takeExc();
         IF jres_N87560 # NIL THEN
             jexc_N87560 := jr_excObj(jres_N87560);

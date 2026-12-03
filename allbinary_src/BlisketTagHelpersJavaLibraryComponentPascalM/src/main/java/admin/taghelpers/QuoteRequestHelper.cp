@@ -95,7 +95,7 @@ PROCEDURE (VAR this: QuoteRequestHelperDesc) m_insert_0__p_rT*(): Object, EXTENS
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N72840;
 BEGIN
-        jtbrk_N72840 := FALSE; jtcont_N72840 := FALSE;
+        jtbrk_N72840 := FALSE; jtcont_N72840 := FALSE; jres_N72840 := NIL;
         jtry_N72840(); jres_N72840 := jr_takeExc();
         IF jres_N72840 # NIL THEN
             jexc_N72840 := jr_excObj(jres_N72840);
@@ -147,7 +147,7 @@ PROCEDURE (VAR this: QuoteRequestHelperDesc) m_update_0__p_rT*(): Object, EXTENS
             jretv := l_success; jret := TRUE; RETURN;
   END jtry_N73316;
 BEGIN
-        jtbrk_N73316 := FALSE; jtcont_N73316 := FALSE;
+        jtbrk_N73316 := FALSE; jtcont_N73316 := FALSE; jres_N73316 := NIL;
         jtry_N73316(); jres_N73316 := jr_takeExc();
         IF jres_N73316 # NIL THEN
             jexc_N73316 := jr_excObj(jres_N73316);

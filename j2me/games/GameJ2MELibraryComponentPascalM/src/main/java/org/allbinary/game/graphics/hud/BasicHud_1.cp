@@ -100,7 +100,7 @@ PROCEDURE (VAR this: BasicHud_1Desc) m_updateMeasurement_1__pO_rV*(l_graphics: O
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71459;
 BEGIN
-        jtbrk_N71459 := FALSE; jtcont_N71459 := FALSE;
+        jtbrk_N71459 := FALSE; jtcont_N71459 := FALSE; jres_N71459 := NIL;
         jtry_N71459(); jres_N71459 := jr_takeExc();
         IF jres_N71459 # NIL THEN
             jexc_N71459 := jr_excObj(jres_N71459);

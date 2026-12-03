@@ -98,7 +98,7 @@ PROCEDURE (VAR this: OpenGLUtilDesc) m_onSurfaceCreated_1__pO_rV*(l_gl: Object),
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N88882;
 BEGIN
-        jtbrk_N88882 := FALSE; jtcont_N88882 := FALSE;
+        jtbrk_N88882 := FALSE; jtcont_N88882 := FALSE; jres_N88882 := NIL;
         jtry_N88882(); jres_N88882 := jr_takeExc();
         IF jres_N88882 # NIL THEN
             jexc_N88882 := jr_excObj(jres_N88882);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: OpenGLUtilDesc) m_onSurfaceCreated_2__pOO_rV*(l_gl: Object;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N89200;
 BEGIN
-        jtbrk_N89200 := FALSE; jtcont_N89200 := FALSE;
+        jtbrk_N89200 := FALSE; jtcont_N89200 := FALSE; jres_N89200 := NIL;
         jtry_N89200(); jres_N89200 := jr_takeExc();
         IF jres_N89200 # NIL THEN
             jexc_N89200 := jr_excObj(jres_N89200);

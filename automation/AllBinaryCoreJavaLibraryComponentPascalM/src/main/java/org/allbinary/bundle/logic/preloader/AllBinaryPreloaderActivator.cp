@@ -73,7 +73,7 @@ PROCEDURE (VAR this: AllBinaryPreloaderActivatorDesc) m_start_1__pO_rV*(l_contex
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71016;
 BEGIN
-        jtbrk_N71016 := FALSE; jtcont_N71016 := FALSE;
+        jtbrk_N71016 := FALSE; jtcont_N71016 := FALSE; jres_N71016 := NIL;
         jtry_N71016(); jres_N71016 := jr_takeExc();
         IF jres_N71016 # NIL THEN
             jexc_N71016 := jr_excObj(jres_N71016);

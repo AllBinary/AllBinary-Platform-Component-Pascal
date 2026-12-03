@@ -47,13 +47,13 @@ PROCEDURE (VAR this: XmlRpcRemoteLogClientDesc) m_get_1__pO_rO*(l_anyType: Objec
     l_hashtable: Object;
     l_result: Object;
     l_e: Object;
-    jres_N71815: Object;
-    jexc_N71815: Object;
-    jtbrk_N71815: BOOLEAN;
-    jtcont_N71815: BOOLEAN;
+    jres_N71844: Object;
+    jexc_N71844: Object;
+    jtbrk_N71844: BOOLEAN;
+    jtcont_N71844: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N71815();
+  PROCEDURE jtry_N71844();
   BEGIN
             l_param := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -78,15 +78,15 @@ PROCEDURE (VAR this: XmlRpcRemoteLogClientDesc) m_get_1__pO_rO*(l_anyType: Objec
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_concat(jr_concat(jgetf_RESULT___cCommonLabels(CommonLabels__s_getInstance_0__h()), jgetf_NEW_LINE__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_toString_0__h__cObject(l_result)));
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_result; jret := TRUE; RETURN;
-  END jtry_N71815;
+  END jtry_N71844;
 BEGIN
-        jtbrk_N71815 := FALSE; jtcont_N71815 := FALSE;
-        jtry_N71815(); jres_N71815 := jr_takeExc();
-        IF jres_N71815 # NIL THEN
-            jexc_N71815 := jr_excObj(jres_N71815);
+        jtbrk_N71844 := FALSE; jtcont_N71844 := FALSE; jres_N71844 := NIL;
+        jtry_N71844(); jres_N71844 := jr_takeExc();
+        IF jres_N71844 # NIL THEN
+            jexc_N71844 := jr_excObj(jres_N71844);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_IOException(jexc_N71815) THEN
-                l_e := jexc_N71815;
+            IF jisa_IOException(jexc_N71844) THEN
+                l_e := jexc_N71844;
             jm_println_1__hT__cPrintStream(System__sget_out(), jr_str("IOException Trying Other Servers"));
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (~jm_startsWith_1__hU(jm_getMessage_0__h(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this.jself))) THEN
@@ -96,14 +96,14 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            ELSIF jisa_XmlRpcException(jexc_N71815) THEN
-                l_e := jexc_N71815;
+            ELSIF jisa_XmlRpcException(jexc_N71844) THEN
+                l_e := jexc_N71844;
             RETURN XmlRpcRemoteLogClient__u_tryAnother_1__hO(this.jself, l_anyType);
-            ELSIF jisa_Exception(jexc_N71815) THEN
-                l_e := jexc_N71815;
+            ELSIF jisa_Exception(jexc_N71844) THEN
+                l_e := jexc_N71844;
             RETURN XmlRpcRemoteLogClient__u_tryAnother_1__hO(this.jself, l_anyType);
             ELSE
-                jr_throw(jres_N71815);
+                jr_throw(jres_N71844);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

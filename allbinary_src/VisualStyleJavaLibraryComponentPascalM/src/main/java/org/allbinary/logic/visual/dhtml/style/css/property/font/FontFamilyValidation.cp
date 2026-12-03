@@ -81,7 +81,7 @@ PROCEDURE (VAR this: FontFamilyValidationDesc) m_isValid_0__p_rO*(): Object, EXT
             jretv := l_valid; jret := TRUE; RETURN;
   END jtry_N70811;
 BEGIN
-        jtbrk_N70811 := FALSE; jtcont_N70811 := FALSE;
+        jtbrk_N70811 := FALSE; jtcont_N70811 := FALSE; jres_N70811 := NIL;
         jtry_N70811(); jres_N70811 := jr_takeExc();
         IF jres_N70811 # NIL THEN
             jexc_N70811 := jr_excObj(jres_N70811);
@@ -122,7 +122,7 @@ PROCEDURE (VAR this: FontFamilyValidationDesc) m_validationInfo_0__p_rT*(): Obje
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
   END jtry_N71340;
 BEGIN
-        jtbrk_N71340 := FALSE; jtcont_N71340 := FALSE;
+        jtbrk_N71340 := FALSE; jtcont_N71340 := FALSE; jres_N71340 := NIL;
         jtry_N71340(); jres_N71340 := jr_takeExc();
         IF jres_N71340 # NIL THEN
             jexc_N71340 := jr_excObj(jres_N71340);

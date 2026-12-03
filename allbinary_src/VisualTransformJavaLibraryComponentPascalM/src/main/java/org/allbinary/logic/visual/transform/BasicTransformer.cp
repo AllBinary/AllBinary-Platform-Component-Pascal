@@ -53,11 +53,11 @@ PROCEDURE (VAR this: BasicTransformerDesc) m_setEncryptedTemplateFileAsInputStre
     l_decrypted: JIntArray;
     l_stringBuffer: Object;
     l_e: Object;
-    jres_N75407: Object;
-    jexc_N75407: Object;
-    jtbrk_N75407: BOOLEAN;
-    jtcont_N75407: BOOLEAN;
-  PROCEDURE jtry_N75407();
+    jres_N75658: Object;
+    jexc_N75658: Object;
+    jtbrk_N75658: BOOLEAN;
+    jtcont_N75658: BOOLEAN;
+  PROCEDURE jtry_N75658();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -78,17 +78,17 @@ PROCEDURE (VAR this: BasicTransformerDesc) m_setEncryptedTemplateFileAsInputStre
             IF jr_exc # NIL THEN RETURN END;
             BasicTransformer__u_setURIResolver_1__hO(this.jself, jcast_URIResolver(BasicUriResolver__new_1__hT(jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()))));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75407;
+  END jtry_N75658;
 BEGIN
         l_outputStream := NIL;
         l_inputStream := NIL;
-        jtbrk_N75407 := FALSE; jtcont_N75407 := FALSE;
-        jtry_N75407(); jres_N75407 := jr_takeExc();
-        IF jres_N75407 # NIL THEN
-            jexc_N75407 := jr_excObj(jres_N75407);
+        jtbrk_N75658 := FALSE; jtcont_N75658 := FALSE; jres_N75658 := NIL;
+        jtry_N75658(); jres_N75658 := jr_takeExc();
+        IF jres_N75658 # NIL THEN
+            jexc_N75658 := jr_excObj(jres_N75658);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75407) THEN
-                l_e := jexc_N75407;
+            IF jisa_Exception(jexc_N75658) THEN
+                l_e := jexc_N75658;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 l_stringBuffer := StringMaker__new_0__h();
                 IF jr_exc # NIL THEN RETURN END;
@@ -111,7 +111,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_close_1__hO__cStreamUtil(this.f_streamUtil, l_inputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N75407);
+                jr_throw(jres_N75658);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -128,11 +128,11 @@ PROCEDURE (VAR this: BasicTransformerDesc) m_setEncryptedTemplateAsInputStream_0
     l_abCrypt: Object;
     l_decrypted: JIntArray;
     l_e: Object;
-    jres_N76550: Object;
-    jexc_N76550: Object;
-    jtbrk_N76550: BOOLEAN;
-    jtcont_N76550: BOOLEAN;
-  PROCEDURE jtry_N76550();
+    jres_N76801: Object;
+    jexc_N76801: Object;
+    jtbrk_N76801: BOOLEAN;
+    jtcont_N76801: BOOLEAN;
+  PROCEDURE jtry_N76801();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -153,17 +153,17 @@ PROCEDURE (VAR this: BasicTransformerDesc) m_setEncryptedTemplateAsInputStream_0
             IF jr_exc # NIL THEN RETURN END;
             BasicTransformer__u_setURIResolver_1__hO(this.jself, jcast_URIResolver(BasicUriResolver__new_1__hT(jgetf_ENCRYPTED_EXTENSION__cTransformInfoTemplateData(TransformInfoTemplateData__s_getInstance_0__h()))));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76550;
+  END jtry_N76801;
 BEGIN
         l_outputStream := NIL;
         l_inputStream := NIL;
-        jtbrk_N76550 := FALSE; jtcont_N76550 := FALSE;
-        jtry_N76550(); jres_N76550 := jr_takeExc();
-        IF jres_N76550 # NIL THEN
-            jexc_N76550 := jr_excObj(jres_N76550);
+        jtbrk_N76801 := FALSE; jtcont_N76801 := FALSE; jres_N76801 := NIL;
+        jtry_N76801(); jres_N76801 := jr_takeExc();
+        IF jres_N76801 # NIL THEN
+            jexc_N76801 := jr_excObj(jres_N76801);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N76550) THEN
-                l_e := jexc_N76550;
+            IF jisa_Exception(jexc_N76801) THEN
+                l_e := jexc_N76801;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_str("Failed to set with template: "), jr_strO(jm_getTemplateFilePath_0__h__cTransformInfoInterface(BasicTransformer__u_getTransformInfoInterface_0__h(this.jself)))), this.jself, jr_str("setEncryptedTemplateFileAsInputStream()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
@@ -176,7 +176,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_close_1__hO__cStreamUtil(this.f_streamUtil, l_inputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N76550);
+                jr_throw(jres_N76801);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -198,12 +198,12 @@ PROCEDURE (VAR this: BasicTransformerDesc) m_setTemplateAsInputStream_0__p_rV*()
     l_file: Object;
     l_encFile: Object;
     l_e: Object;
-    jres_N77514: Object;
-    jexc_N77514: Object;
-    jtbrk_N77514: BOOLEAN;
-    jtcont_N77514: BOOLEAN;
+    jres_N77765: Object;
+    jexc_N77765: Object;
+    jtbrk_N77765: BOOLEAN;
+    jtcont_N77765: BOOLEAN;
     jret: BOOLEAN;
-  PROCEDURE jtry_N77514();
+  PROCEDURE jtry_N77765();
   BEGIN
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_log_0__h__cTransformInfoInterface(BasicTransformer__u_getTransformInfoInterface_0__h(this.jself)), this.jself, jr_str("setTemplateAsInputStream()"));
@@ -319,17 +319,17 @@ PROCEDURE (VAR this: BasicTransformerDesc) m_setTemplateAsInputStream_0__p_rV*()
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77514;
+  END jtry_N77765;
 BEGIN
         l_inputStream := NIL;
         l_outputStream := NIL;
-        jtbrk_N77514 := FALSE; jtcont_N77514 := FALSE;
-        jtry_N77514(); jres_N77514 := jr_takeExc();
-        IF jres_N77514 # NIL THEN
-            jexc_N77514 := jr_excObj(jres_N77514);
+        jtbrk_N77765 := FALSE; jtcont_N77765 := FALSE; jres_N77765 := NIL;
+        jtry_N77765(); jres_N77765 := jr_takeExc();
+        IF jres_N77765 # NIL THEN
+            jexc_N77765 := jr_excObj(jres_N77765);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N77514) THEN
-                l_e := jexc_N77514;
+            IF jisa_Exception(jexc_N77765) THEN
+                l_e := jexc_N77765;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Failed to get Template Data"), this.jself, jr_str("setTemplateAsInputStream()"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
@@ -342,7 +342,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_close_1__hO__cStreamUtil(this.f_streamUtil, l_inputStream);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N77514);
+                jr_throw(jres_N77765);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

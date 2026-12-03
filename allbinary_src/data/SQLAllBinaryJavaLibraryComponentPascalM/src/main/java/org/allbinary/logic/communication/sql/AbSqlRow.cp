@@ -172,7 +172,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SET__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73148 := FALSE; jtcont_N73148 := FALSE;
+        jtbrk_N73148 := FALSE; jtcont_N73148 := FALSE; jres_N73148 := NIL;
         jtry_N73148(); jres_N73148 := jr_takeExc();
         IF jres_N73148 # NIL THEN
             jexc_N73148 := jr_excObj(jres_N73148);
@@ -306,7 +306,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SET__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N74732 := FALSE; jtcont_N74732 := FALSE;
+        jtbrk_N74732 := FALSE; jtcont_N74732 := FALSE; jres_N74732 := NIL;
         jtry_N74732(); jres_N74732 := jr_takeExc();
         IF jres_N74732 # NIL THEN
             jexc_N74732 := jr_excObj(jres_N74732);
@@ -367,7 +367,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_CLOSE_QUOTE__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N77087 := FALSE; jtcont_N77087 := FALSE;
+        jtbrk_N77087 := FALSE; jtcont_N77087 := FALSE; jres_N77087 := NIL;
         jtry_N77087(); jres_N77087 := jr_takeExc();
         IF jres_N77087 # NIL THEN
             jexc_N77087 := jr_excObj(jres_N77087);
@@ -453,7 +453,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_WHERE__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N77759 := FALSE; jtcont_N77759 := FALSE;
+        jtbrk_N77759 := FALSE; jtcont_N77759 := FALSE; jres_N77759 := NIL;
         jtry_N77759(); jres_N77759 := jr_takeExc();
         IF jres_N77759 # NIL THEN
             jexc_N77759 := jr_excObj(jres_N77759);
@@ -526,7 +526,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_VALUES__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N78973 := FALSE; jtcont_N78973 := FALSE;
+        jtbrk_N78973 := FALSE; jtcont_N78973 := FALSE; jres_N78973 := NIL;
         jtry_N78973(); jres_N78973 := jr_takeExc();
         IF jres_N78973 # NIL THEN
             jexc_N78973 := jr_excObj(jres_N78973);
@@ -653,7 +653,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_WHERE__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N80149 := FALSE; jtcont_N80149 := FALSE;
+        jtbrk_N80149 := FALSE; jtcont_N80149 := FALSE; jres_N80149 := NIL;
         jtry_N80149(); jres_N80149 := jr_takeExc();
         IF jres_N80149 # NIL THEN
             jexc_N80149 := jr_excObj(jres_N80149);
@@ -791,7 +791,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_WHERE__cSqlStrings(this.f_sqlStrings));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N82195 := FALSE; jtcont_N82195 := FALSE;
+        jtbrk_N82195 := FALSE; jtcont_N82195 := FALSE; jres_N82195 := NIL;
         jtry_N82195(); jres_N82195 := jr_takeExc();
         IF jres_N82195 # NIL THEN
             jexc_N82195 := jr_excObj(jres_N82195);
@@ -883,7 +883,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, AbSqlRow__u_getTableName_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N84158 := FALSE; jtcont_N84158 := FALSE;
+        jtbrk_N84158 := FALSE; jtcont_N84158 := FALSE; jres_N84158 := NIL;
         jtry_N84158(); jres_N84158 := jr_takeExc();
         IF jres_N84158 # NIL THEN
             jexc_N84158 := jr_excObj(jres_N84158);
@@ -1036,7 +1036,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, AbSqlRow__u_getTableName_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N85364 := FALSE; jtcont_N85364 := FALSE;
+        jtbrk_N85364 := FALSE; jtcont_N85364 := FALSE; jres_N85364 := NIL;
         jtry_N85364(); jres_N85364 := jr_takeExc();
         IF jres_N85364 # NIL THEN
             jexc_N85364 := jr_excObj(jres_N85364);
@@ -1156,7 +1156,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, AbSqlRow__u_getTableName_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N87731 := FALSE; jtcont_N87731 := FALSE;
+        jtbrk_N87731 := FALSE; jtcont_N87731 := FALSE; jres_N87731 := NIL;
         jtry_N87731(); jres_N87731 := jr_takeExc();
         IF jres_N87731 # NIL THEN
             jexc_N87731 := jr_excObj(jres_N87731);

@@ -52,40 +52,40 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreThemeCategoryProperties__new_2__pOO;
-PROCEDURE RootStoreThemeCategoryProperties__init_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_node: Object);
+PROCEDURE RootStoreThemeCategoryProperties__init_b_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_node: Object);
 BEGIN
         RootStoreCategoryProperties__init_2__hOO(this, l_transformInfoInterface, l_node);
         IF jr_exc # NIL THEN RETURN END;
         RootStoreThemeCategoryProperties__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryProperties__init_2__pOO;
-PROCEDURE RootStoreThemeCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
+END RootStoreThemeCategoryProperties__init_b_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__new_b_2__pOO*(l_transformInfoInterface: Object; l_node: Object): Object;
   VAR this: RootStoreThemeCategoryProperties;
 BEGIN
     RootStoreThemeCategoryProperties__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_node);
+    RootStoreThemeCategoryProperties__init_b_2__pOO(this, l_transformInfoInterface, l_node);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryProperties__new_2__pOO;
-PROCEDURE RootStoreThemeCategoryProperties__init_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
+END RootStoreThemeCategoryProperties__new_b_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__init_c_2__pOO*(this: RootStoreThemeCategoryProperties; l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object);
 BEGIN
         RootStoreCategoryProperties__init_2__hOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
         IF jr_exc # NIL THEN RETURN END;
         RootStoreThemeCategoryProperties__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryProperties__init_2__pOO;
-PROCEDURE RootStoreThemeCategoryProperties__new_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
+END RootStoreThemeCategoryProperties__init_c_2__pOO;
+PROCEDURE RootStoreThemeCategoryProperties__new_c_2__pOO*(l_transformInfoInterface: Object; l_categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreThemeCategoryProperties;
 BEGIN
     RootStoreThemeCategoryProperties__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryProperties__init_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+    RootStoreThemeCategoryProperties__init_c_2__pOO(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryProperties__new_2__pOO;
+END RootStoreThemeCategoryProperties__new_c_2__pOO;
 PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesDesc) m_initPath_0__p_rV*(), EXTENSIBLE;
   VAR
     l_transformInfoHttpStoreInterface: Object;

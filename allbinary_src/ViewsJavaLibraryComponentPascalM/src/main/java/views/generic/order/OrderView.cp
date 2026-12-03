@@ -86,7 +86,7 @@ PROCEDURE (VAR this: OrderViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): O
             jretv := l_node; jret := TRUE; RETURN;
   END jtry_N74578;
 BEGIN
-        jtbrk_N74578 := FALSE; jtcont_N74578 := FALSE;
+        jtbrk_N74578 := FALSE; jtcont_N74578 := FALSE; jres_N74578 := NIL;
         jtry_N74578(); jres_N74578 := jr_takeExc();
         IF jres_N74578 # NIL THEN
             jexc_N74578 := jr_excObj(jres_N74578);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: OrderViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := OrderView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N75075;
 BEGIN
-        jtbrk_N75075 := FALSE; jtcont_N75075 := FALSE;
+        jtbrk_N75075 := FALSE; jtcont_N75075 := FALSE; jres_N75075 := NIL;
         jtry_N75075(); jres_N75075 := jr_takeExc();
         IF jres_N75075 # NIL THEN
             jexc_N75075 := jr_excObj(jres_N75075);

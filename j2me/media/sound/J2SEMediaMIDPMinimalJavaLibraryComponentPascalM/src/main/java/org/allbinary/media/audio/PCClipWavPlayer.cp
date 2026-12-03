@@ -55,7 +55,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_clip := NullClip__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N84419 := FALSE; jtcont_N84419 := FALSE;
+        jtbrk_N84419 := FALSE; jtcont_N84419 := FALSE; jres_N84419 := NIL;
         jtry_N84419(); jres_N84419 := jr_takeExc();
         IF jres_N84419 # NIL THEN
             jexc_N84419 := jr_excObj(jres_N84419);
@@ -246,7 +246,7 @@ PROCEDURE (VAR this: PCClipWavPlayer_1Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
   END jtry_N84873;
 BEGIN
-                jtbrk_N84873 := FALSE; jtcont_N84873 := FALSE;
+                jtbrk_N84873 := FALSE; jtcont_N84873 := FALSE; jres_N84873 := NIL;
                 jtry_N84873(); jres_N84873 := jr_takeExc();
                 IF jres_N84873 # NIL THEN
                     jexc_N84873 := jr_excObj(jres_N84873);
@@ -300,7 +300,7 @@ PROCEDURE (VAR this: PCClipWavPlayer_2Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
   END jtry_N85285;
 BEGIN
-                jtbrk_N85285 := FALSE; jtcont_N85285 := FALSE;
+                jtbrk_N85285 := FALSE; jtcont_N85285 := FALSE; jres_N85285 := NIL;
                 jtry_N85285(); jres_N85285 := jr_takeExc();
                 IF jres_N85285 # NIL THEN
                     jexc_N85285 := jr_excObj(jres_N85285);
@@ -354,7 +354,7 @@ PROCEDURE (VAR this: PCClipWavPlayer_3Desc) m_run_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
   END jtry_N85867;
 BEGIN
-                jtbrk_N85867 := FALSE; jtcont_N85867 := FALSE;
+                jtbrk_N85867 := FALSE; jtcont_N85867 := FALSE; jres_N85867 := NIL;
                 jtry_N85867(); jres_N85867 := jr_takeExc();
                 IF jres_N85867 # NIL THEN
                     jexc_N85867 := jr_excObj(jres_N85867);

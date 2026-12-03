@@ -51,24 +51,24 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END EmailServerConfigurationView__new_1__pO;
-PROCEDURE EmailServerConfigurationView__init_1__pO*(this: EmailServerConfigurationView; l_emailServerConfigurationInterface: Object);
+PROCEDURE EmailServerConfigurationView__init_b_1__pO*(this: EmailServerConfigurationView; l_emailServerConfigurationInterface: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     EmailServerConfigurationView__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_emailServerConfigurationInterface := l_emailServerConfigurationInterface;
-END EmailServerConfigurationView__init_1__pO;
-PROCEDURE EmailServerConfigurationView__new_1__pO*(l_emailServerConfigurationInterface: Object): Object;
+END EmailServerConfigurationView__init_b_1__pO;
+PROCEDURE EmailServerConfigurationView__new_b_1__pO*(l_emailServerConfigurationInterface: Object): Object;
   VAR this: EmailServerConfigurationView;
 BEGIN
     EmailServerConfigurationView__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    EmailServerConfigurationView__init_1__pO(this, l_emailServerConfigurationInterface);
+    EmailServerConfigurationView__init_b_1__pO(this, l_emailServerConfigurationInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END EmailServerConfigurationView__new_1__pO;
+END EmailServerConfigurationView__new_b_1__pO;
 PROCEDURE (VAR this: EmailServerConfigurationViewDesc) m_getEmailConfigurationInterface_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
         RETURN this.f_emailServerConfigurationInterface;

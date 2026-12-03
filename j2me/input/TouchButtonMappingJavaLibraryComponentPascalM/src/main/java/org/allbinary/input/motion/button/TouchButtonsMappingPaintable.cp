@@ -63,7 +63,7 @@ PROCEDURE (VAR this: TouchButtonsMappingPaintableDesc) m_init_0__p_rV*(), EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70030;
 BEGIN
-        jtbrk_N70030 := FALSE; jtcont_N70030 := FALSE;
+        jtbrk_N70030 := FALSE; jtcont_N70030 := FALSE; jres_N70030 := NIL;
         jtry_N70030(); jres_N70030 := jr_takeExc();
         IF jres_N70030 # NIL THEN
             jexc_N70030 := jr_excObj(jres_N70030);

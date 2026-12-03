@@ -79,7 +79,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TransformInfoHttpStore__new_3__pOOO;
-PROCEDURE TransformInfoHttpStore__init_3__pOOO*(this: TransformInfoHttpStore; l_storeFrontInterface: Object; l_propertiesHashMap: Object; l_pageContext: Object);
+PROCEDURE TransformInfoHttpStore__init_b_3__pOOO*(this: TransformInfoHttpStore; l_storeFrontInterface: Object; l_propertiesHashMap: Object; l_pageContext: Object);
 BEGIN
         TransformInfoHttp__init_2__hOO(this, l_propertiesHashMap, l_pageContext);
         IF jr_exc # NIL THEN RETURN END;
@@ -92,17 +92,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         TransformInfoHttpStore__u_setStoreName_1__hT(this, jm_getName_0__h__cStoreFrontInterface(l_storeFrontInterface));
         IF jr_exc # NIL THEN RETURN END;
-END TransformInfoHttpStore__init_3__pOOO;
-PROCEDURE TransformInfoHttpStore__new_3__pOOO*(l_storeFrontInterface: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object;
+END TransformInfoHttpStore__init_b_3__pOOO;
+PROCEDURE TransformInfoHttpStore__new_b_3__pOOO*(l_storeFrontInterface: Object; l_propertiesHashMap: Object; l_pageContext: Object): Object;
   VAR this: TransformInfoHttpStore;
 BEGIN
     TransformInfoHttpStore__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TransformInfoHttpStore__init_3__pOOO(this, l_storeFrontInterface, l_propertiesHashMap, l_pageContext);
+    TransformInfoHttpStore__init_b_3__pOOO(this, l_storeFrontInterface, l_propertiesHashMap, l_pageContext);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TransformInfoHttpStore__new_3__pOOO;
+END TransformInfoHttpStore__new_b_3__pOOO;
 PROCEDURE (VAR this: TransformInfoHttpStoreDesc) m_getPath_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_stringBuffer: Object;

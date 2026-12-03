@@ -70,7 +70,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m_insert_1__pO_rV*(l_values: Object), E
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N75924;
 BEGIN
-        jtbrk_N75924 := FALSE; jtcont_N75924 := FALSE;
+        jtbrk_N75924 := FALSE; jtcont_N75924 := FALSE; jres_N75924 := NIL;
         jtry_N75924(); jres_N75924 := jr_takeExc();
         IF jres_N75924 # NIL THEN
             jexc_N75924 := jr_excObj(jres_N75924);
@@ -114,7 +114,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m_delete_2__pTT_rV*(l_name: Object; l_s
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76288;
 BEGIN
-        jtbrk_N76288 := FALSE; jtcont_N76288 := FALSE;
+        jtbrk_N76288 := FALSE; jtcont_N76288 := FALSE; jres_N76288 := NIL;
         jtry_N76288(); jres_N76288 := jr_takeExc();
         IF jres_N76288 # NIL THEN
             jexc_N76288 := jr_excObj(jres_N76288);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m_get_2__pTT_rO*(l_name: Object; l_stor
             jretv := jcast_WorkFlowInterface(jm_getInstance_2__hOO__cDbWorkFlowFactory(DbWorkFlowFactory__s_getInstance_0__h(), this.f_abeClientInformation, l_hashMap)); jret := TRUE; RETURN;
   END jtry_N76866;
 BEGIN
-        jtbrk_N76866 := FALSE; jtcont_N76866 := FALSE;
+        jtbrk_N76866 := FALSE; jtcont_N76866 := FALSE; jres_N76866 := NIL;
         jtry_N76866(); jres_N76866 := jr_takeExc();
         IF jres_N76866 # NIL THEN
             jexc_N76866 := jr_excObj(jres_N76866);
@@ -232,7 +232,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m_get_1__pT_rO*(l_storeName: Object): O
             jretv := l_workFlowsVector; jret := TRUE; RETURN;
   END jtry_N77598;
 BEGIN
-        jtbrk_N77598 := FALSE; jtcont_N77598 := FALSE;
+        jtbrk_N77598 := FALSE; jtcont_N77598 := FALSE; jres_N77598 := NIL;
         jtry_N77598(); jres_N77598 := jr_takeExc();
         IF jres_N77598 # NIL THEN
             jexc_N77598 := jr_excObj(jres_N77598);
@@ -274,7 +274,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m_update_1__pO_rV*(l_updatedValues: Obj
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78304;
 BEGIN
-        jtbrk_N78304 := FALSE; jtcont_N78304 := FALSE;
+        jtbrk_N78304 := FALSE; jtcont_N78304 := FALSE; jres_N78304 := NIL;
         jtry_N78304(); jres_N78304 := jr_takeExc();
         IF jres_N78304 # NIL THEN
             jexc_N78304 := jr_excObj(jres_N78304);

@@ -69,7 +69,7 @@ PROCEDURE (VAR this: StoreTagWorkFlowHelperDesc) m_process_0__p_rO*(): Object, E
             jretv := jm_process_0__h__cStoreWorkFlowInterface(this.f_storeWorkFlowInterface); jret := TRUE; RETURN;
   END jtry_N70350;
 BEGIN
-        jtbrk_N70350 := FALSE; jtcont_N70350 := FALSE;
+        jtbrk_N70350 := FALSE; jtcont_N70350 := FALSE; jres_N70350 := NIL;
         jtry_N70350(); jres_N70350 := jr_takeExc();
         IF jres_N70350 # NIL THEN
             jexc_N70350 := jr_excObj(jres_N70350);

@@ -60,7 +60,7 @@ PROCEDURE (VAR this: MetaViewDesc) m_toXmlNode_1__pO_rO*(l_document: Object): Ob
             jretv := jm_toXmlNode_1__hO__cMetasValidation(this.f_metasValidation, l_document); jret := TRUE; RETURN;
   END jtry_N72591;
 BEGIN
-        jtbrk_N72591 := FALSE; jtcont_N72591 := FALSE;
+        jtbrk_N72591 := FALSE; jtcont_N72591 := FALSE; jres_N72591 := NIL;
         jtry_N72591(); jres_N72591 := jr_takeExc();
         IF jres_N72591 # NIL THEN
             jexc_N72591 := jr_excObj(jres_N72591);
@@ -99,7 +99,7 @@ PROCEDURE (VAR this: MetaViewDesc) m_view_0__p_rT*(): Object, EXTENSIBLE;
             jretv := MetaView__super_view_0__h(this.jself); jret := TRUE; RETURN;
   END jtry_N72862;
 BEGIN
-        jtbrk_N72862 := FALSE; jtcont_N72862 := FALSE;
+        jtbrk_N72862 := FALSE; jtcont_N72862 := FALSE; jres_N72862 := NIL;
         jtry_N72862(); jres_N72862 := jr_takeExc();
         IF jres_N72862 # NIL THEN
             jexc_N72862 := jr_excObj(jres_N72862);

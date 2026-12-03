@@ -96,17 +96,17 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_addHighScore_1__pO_rV*(l_newHi
     l_e: Object;
     l_highScoreBytes: JIntArray;
     l_recordId: INTEGER;
-    jres_N75958: Object;
-    jexc_N75958: Object;
-    jtbrk_N75958: BOOLEAN;
-    jtcont_N75958: BOOLEAN;
-    jres_N75966: Object;
-    jexc_N75966: Object;
-    jtbrk_N75966: BOOLEAN;
-    jtcont_N75966: BOOLEAN;
-  PROCEDURE ^ jtry_N75958();
-  PROCEDURE ^ jtry_N75966();
-  PROCEDURE jtry_N75958();
+    jres_N75964: Object;
+    jexc_N75964: Object;
+    jtbrk_N75964: BOOLEAN;
+    jtcont_N75964: BOOLEAN;
+    jres_N75972: Object;
+    jexc_N75972: Object;
+    jtbrk_N75972: BOOLEAN;
+    jtcont_N75972: BOOLEAN;
+  PROCEDURE ^ jtry_N75964();
+  PROCEDURE ^ jtry_N75972();
+  PROCEDURE jtry_N75964();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendlong_1__hJ__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Adding HighScore: ")), jm_getScore_0__h__cHighScore(l_newHighScore))), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
@@ -125,8 +125,8 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_addHighScore_1__pO_rV*(l_newHi
             IF jr_exc # NIL THEN RETURN END;
             RecordStoreHighScores__u_load_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75958;
-  PROCEDURE jtry_N75966();
+  END jtry_N75964;
+  PROCEDURE jtry_N75972();
   BEGIN
                 IF (l_recordStore # NIL) THEN
                     PreLogUtil__s_put_3__hTOT(jr_str("Closing RecordStore"), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings));
@@ -135,59 +135,59 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_addHighScore_1__pO_rV*(l_newHi
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75966;
+  END jtry_N75972;
 BEGIN
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N75958 := FALSE; jtcont_N75958 := FALSE;
-        jtry_N75958(); jres_N75958 := jr_takeExc();
-        IF jres_N75958 # NIL THEN
-            jexc_N75958 := jr_excObj(jres_N75958);
+        jtbrk_N75964 := FALSE; jtcont_N75964 := FALSE; jres_N75964 := NIL;
+        jtry_N75964(); jres_N75964 := jr_takeExc();
+        IF jres_N75964 # NIL THEN
+            jexc_N75964 := jr_excObj(jres_N75964);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N75958) THEN
-                l_e := jexc_N75958;
+            IF jisa_RecordStoreException(jexc_N75964) THEN
+                l_e := jexc_N75964;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            ELSIF jisa_IOException(jexc_N75958) THEN
-                l_e := jexc_N75958;
+            ELSIF jisa_IOException(jexc_N75964) THEN
+                l_e := jexc_N75964;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            ELSIF jisa_Exception(jexc_N75958) THEN
-                l_e := jexc_N75958;
+            ELSIF jisa_Exception(jexc_N75964) THEN
+                l_e := jexc_N75964;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-            jtbrk_N75966 := FALSE; jtcont_N75966 := FALSE;
-            jtry_N75966(); jres_N75966 := jr_takeExc();
-            IF jres_N75966 # NIL THEN
-                jexc_N75966 := jr_excObj(jres_N75966);
+            jtbrk_N75972 := FALSE; jtcont_N75972 := FALSE; jres_N75972 := NIL;
+            jtry_N75972(); jres_N75972 := jr_takeExc();
+            IF jres_N75972 # NIL THEN
+                jexc_N75972 := jr_excObj(jres_N75972);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N75966) THEN
-                    l_e := jexc_N75966;
+            IF jisa_RecordStoreException(jexc_N75972) THEN
+                    l_e := jexc_N75972;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N75966);
+                    jr_throw(jres_N75972);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             END;
-                jr_throw(jres_N75958);
+                jr_throw(jres_N75964);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
-            jtbrk_N75966 := FALSE; jtcont_N75966 := FALSE;
-            jtry_N75966(); jres_N75966 := jr_takeExc();
-            IF jres_N75966 # NIL THEN
-                jexc_N75966 := jr_excObj(jres_N75966);
+            jtbrk_N75972 := FALSE; jtcont_N75972 := FALSE; jres_N75972 := NIL;
+            jtry_N75972(); jres_N75972 := jr_takeExc();
+            IF jres_N75972 # NIL THEN
+                jexc_N75972 := jr_excObj(jres_N75972);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N75966) THEN
-                    l_e := jexc_N75966;
+            IF jisa_RecordStoreException(jexc_N75972) THEN
+                    l_e := jexc_N75972;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N75966);
+                    jr_throw(jres_N75972);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -207,17 +207,17 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_removeLowestHighScore_0__p_rV*
     l_name: Object;
     l_nextScore: LONGINT;
     l_nextCurrentHighScore: Object;
-    jres_N77040: Object;
-    jexc_N77040: Object;
-    jtbrk_N77040: BOOLEAN;
-    jtcont_N77040: BOOLEAN;
-    jres_N77048: Object;
-    jexc_N77048: Object;
-    jtbrk_N77048: BOOLEAN;
-    jtcont_N77048: BOOLEAN;
-  PROCEDURE ^ jtry_N77040();
-  PROCEDURE ^ jtry_N77048();
-  PROCEDURE jtry_N77040();
+    jres_N77046: Object;
+    jexc_N77046: Object;
+    jtbrk_N77046: BOOLEAN;
+    jtcont_N77046: BOOLEAN;
+    jres_N77054: Object;
+    jexc_N77054: Object;
+    jtbrk_N77054: BOOLEAN;
+    jtcont_N77054: BOOLEAN;
+  PROCEDURE ^ jtry_N77046();
+  PROCEDURE ^ jtry_N77054();
+  PROCEDURE jtry_N77046();
   BEGIN
             l_recordStore := RecordStore__s_openRecordStore_2__hOZ(RecordStoreHighScores__u_getRecordId_1__hO(this.jself, this.f_abeClientInformation), TRUE);
             IF jr_exc # NIL THEN RETURN END;
@@ -262,8 +262,8 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_removeLowestHighScore_0__p_rV*
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77040;
-  PROCEDURE jtry_N77048();
+  END jtry_N77046;
+  PROCEDURE jtry_N77054();
   BEGIN
                 IF (l_recordStore # NIL) THEN
                     PreLogUtil__s_put_3__hTOT(jr_str("Closing RecordStore"), this.jself, jr_str("removeLowestHighScore"));
@@ -272,55 +272,55 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_removeLowestHighScore_0__p_rV*
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77048;
+  END jtry_N77054;
 BEGIN
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N77040 := FALSE; jtcont_N77040 := FALSE;
-        jtry_N77040(); jres_N77040 := jr_takeExc();
-        IF jres_N77040 # NIL THEN
-            jexc_N77040 := jr_excObj(jres_N77040);
+        jtbrk_N77046 := FALSE; jtcont_N77046 := FALSE; jres_N77046 := NIL;
+        jtry_N77046(); jres_N77046 := jr_takeExc();
+        IF jres_N77046 # NIL THEN
+            jexc_N77046 := jr_excObj(jres_N77046);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N77040) THEN
-                l_e := jexc_N77040;
+            IF jisa_RecordStoreException(jexc_N77046) THEN
+                l_e := jexc_N77046;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("removeLowestHighScore"), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            ELSIF jisa_Exception(jexc_N77040) THEN
-                l_e := jexc_N77040;
+            ELSIF jisa_Exception(jexc_N77046) THEN
+                l_e := jexc_N77046;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("removeLowestHighScore"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-            jtbrk_N77048 := FALSE; jtcont_N77048 := FALSE;
-            jtry_N77048(); jres_N77048 := jr_takeExc();
-            IF jres_N77048 # NIL THEN
-                jexc_N77048 := jr_excObj(jres_N77048);
+            jtbrk_N77054 := FALSE; jtcont_N77054 := FALSE; jres_N77054 := NIL;
+            jtry_N77054(); jres_N77054 := jr_takeExc();
+            IF jres_N77054 # NIL THEN
+                jexc_N77054 := jr_excObj(jres_N77054);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N77048) THEN
-                    l_e := jexc_N77048;
+            IF jisa_RecordStoreException(jexc_N77054) THEN
+                    l_e := jexc_N77054;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("removeLowestHighScore"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N77048);
+                    jr_throw(jres_N77054);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             END;
-                jr_throw(jres_N77040);
+                jr_throw(jres_N77046);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
-            jtbrk_N77048 := FALSE; jtcont_N77048 := FALSE;
-            jtry_N77048(); jres_N77048 := jr_takeExc();
-            IF jres_N77048 # NIL THEN
-                jexc_N77048 := jr_excObj(jres_N77048);
+            jtbrk_N77054 := FALSE; jtcont_N77054 := FALSE; jres_N77054 := NIL;
+            jtry_N77054(); jres_N77054 := jr_takeExc();
+            IF jres_N77054 # NIL THEN
+                jexc_N77054 := jr_excObj(jres_N77054);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N77048) THEN
-                    l_e := jexc_N77048;
+            IF jisa_RecordStoreException(jexc_N77054) THEN
+                    l_e := jexc_N77054;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("removeLowestHighScore"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N77048);
+                    jr_throw(jres_N77054);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -343,22 +343,22 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_load_0__p_rV*(), EXTENSIBLE;
     l_lastIndex: INTEGER;
     l_highScore: Object;
     l_index: INTEGER;
-    jres_N78603: Object;
-    jexc_N78603: Object;
-    jtbrk_N78603: BOOLEAN;
-    jtcont_N78603: BOOLEAN;
-    jres_N78611: Object;
-    jexc_N78611: Object;
-    jtbrk_N78611: BOOLEAN;
-    jtcont_N78611: BOOLEAN;
-    jres_N79322: Object;
-    jexc_N79322: Object;
-    jtbrk_N79322: BOOLEAN;
-    jtcont_N79322: BOOLEAN;
-  PROCEDURE ^ jtry_N78603();
-  PROCEDURE ^ jtry_N78611();
-  PROCEDURE ^ jtry_N79322();
-  PROCEDURE jtry_N78603();
+    jres_N78609: Object;
+    jexc_N78609: Object;
+    jtbrk_N78609: BOOLEAN;
+    jtcont_N78609: BOOLEAN;
+    jres_N78617: Object;
+    jexc_N78617: Object;
+    jtbrk_N78617: BOOLEAN;
+    jtcont_N78617: BOOLEAN;
+    jres_N79328: Object;
+    jexc_N79328: Object;
+    jtbrk_N79328: BOOLEAN;
+    jtcont_N79328: BOOLEAN;
+  PROCEDURE ^ jtry_N78609();
+  PROCEDURE ^ jtry_N78617();
+  PROCEDURE ^ jtry_N79328();
+  PROCEDURE jtry_N78609();
   BEGIN
             l_recordStore := RecordStore__s_openRecordStore_2__hOZ(RecordStoreHighScores__u_getRecordId_1__hO(this.jself, this.f_abeClientInformation), TRUE);
             IF jr_exc # NIL THEN RETURN END;
@@ -380,19 +380,19 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_load_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                     l_inputStream := DataInputStream__new_1__hO(l_byteArrayInputStream);
                     IF jr_exc # NIL THEN RETURN END;
-                    jtbrk_N79322 := FALSE; jtcont_N79322 := FALSE;
-                    jtry_N79322(); jres_N79322 := jr_takeExc();
-                    IF jres_N79322 # NIL THEN
-                        jexc_N79322 := jr_excObj(jres_N79322);
+                    jtbrk_N79328 := FALSE; jtcont_N79328 := FALSE; jres_N79328 := NIL;
+                    jtry_N79328(); jres_N79328 := jr_takeExc();
+                    IF jres_N79328 # NIL THEN
+                        jexc_N79328 := jr_excObj(jres_N79328);
                         IF jr_exc # NIL THEN RETURN END;
-            IF jisa_EOFException(jexc_N79322) THEN
-                            l_e := jexc_N79322;
+            IF jisa_EOFException(jexc_N79328) THEN
+                            l_e := jexc_N79328;
                         jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("EOF"), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
                         IF jr_exc # NIL THEN RETURN END;
                         jr_throw(l_e);
                         IF jr_exc # NIL THEN RETURN END;
             ELSE
-                            jr_throw(jres_N79322);
+                            jr_throw(jres_N79328);
                             IF jr_exc # NIL THEN RETURN END;
                         END;
                         IF jr_exc # NIL THEN RETURN END;
@@ -401,8 +401,8 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_load_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78603;
-  PROCEDURE jtry_N78611();
+  END jtry_N78609;
+  PROCEDURE jtry_N78617();
   BEGIN
                 IF (l_recordStore # NIL) THEN
                     PreLogUtil__s_put_3__hTOT(jr_str("Closing RecordStore"), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings));
@@ -411,8 +411,8 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_load_0__p_rV*(), EXTENSIBLE;
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78611;
-  PROCEDURE jtry_N79322();
+  END jtry_N78617;
+  PROCEDURE jtry_N79328();
   BEGIN
                         l_name := jm_readUTF_0__h__cDataInputStream(l_inputStream);
                         IF jr_exc # NIL THEN RETURN END;
@@ -440,63 +440,63 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_load_0__p_rV*(), EXTENSIBLE;
                         END;
                         jm_addAt_2__hIO__cBasicArrayList(l_list, l_lastIndex, l_newHighScore);
                         IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79322;
+  END jtry_N79328;
 BEGIN
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N78603 := FALSE; jtcont_N78603 := FALSE;
-        jtry_N78603(); jres_N78603 := jr_takeExc();
-        IF jres_N78603 # NIL THEN
-            jexc_N78603 := jr_excObj(jres_N78603);
+        jtbrk_N78609 := FALSE; jtcont_N78609 := FALSE; jres_N78609 := NIL;
+        jtry_N78609(); jres_N78609 := jr_takeExc();
+        IF jres_N78609 # NIL THEN
+            jexc_N78609 := jr_excObj(jres_N78609);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreNotFoundException(jexc_N78603) THEN
-                l_e := jexc_N78603;
+            IF jisa_RecordStoreNotFoundException(jexc_N78609) THEN
+                l_e := jexc_N78609;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("No High Scores"), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            ELSIF jisa_RecordStoreException(jexc_N78603) THEN
-                l_e := jexc_N78603;
+            ELSIF jisa_RecordStoreException(jexc_N78609) THEN
+                l_e := jexc_N78609;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_UNKNOWN__cCommonStrings(this.f_commonStrings), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            ELSIF jisa_IOException(jexc_N78603) THEN
-                l_e := jexc_N78603;
+            ELSIF jisa_IOException(jexc_N78609) THEN
+                l_e := jexc_N78609;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_UNKNOWN__cCommonStrings(this.f_commonStrings), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
-            ELSIF jisa_Exception(jexc_N78603) THEN
-                l_e := jexc_N78603;
+            ELSIF jisa_Exception(jexc_N78609) THEN
+                l_e := jexc_N78609;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_UNKNOWN__cCommonStrings(this.f_commonStrings), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-            jtbrk_N78611 := FALSE; jtcont_N78611 := FALSE;
-            jtry_N78611(); jres_N78611 := jr_takeExc();
-            IF jres_N78611 # NIL THEN
-                jexc_N78611 := jr_excObj(jres_N78611);
+            jtbrk_N78617 := FALSE; jtcont_N78617 := FALSE; jres_N78617 := NIL;
+            jtry_N78617(); jres_N78617 := jr_takeExc();
+            IF jres_N78617 # NIL THEN
+                jexc_N78617 := jr_excObj(jres_N78617);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N78611) THEN
-                    l_e := jexc_N78611;
+            IF jisa_RecordStoreException(jexc_N78617) THEN
+                    l_e := jexc_N78617;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N78611);
+                    jr_throw(jres_N78617);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             END;
-                jr_throw(jres_N78603);
+                jr_throw(jres_N78609);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
-            jtbrk_N78611 := FALSE; jtcont_N78611 := FALSE;
-            jtry_N78611(); jres_N78611 := jr_takeExc();
-            IF jres_N78611 # NIL THEN
-                jexc_N78611 := jr_excObj(jres_N78611);
+            jtbrk_N78617 := FALSE; jtcont_N78617 := FALSE; jres_N78617 := NIL;
+            jtry_N78617(); jres_N78617 := jr_takeExc();
+            IF jres_N78617 # NIL THEN
+                jexc_N78617 := jr_excObj(jres_N78617);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_RecordStoreException(jexc_N78611) THEN
-                    l_e := jexc_N78611;
+            IF jisa_RecordStoreException(jexc_N78617) THEN
+                    l_e := jexc_N78617;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_LOAD__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N78611);
+                    jr_throw(jres_N78617);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -521,13 +521,13 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_isBestScore_1__pO_rZ*(l_newHig
     l_highScore: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N80730: Object;
-    jexc_N80730: Object;
-    jtbrk_N80730: BOOLEAN;
-    jtcont_N80730: BOOLEAN;
+    jres_N80736: Object;
+    jexc_N80736: Object;
+    jtbrk_N80736: BOOLEAN;
+    jtcont_N80736: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N80730();
+  PROCEDURE jtry_N80736();
   BEGIN
             IF (~RecordStoreHighScores__u_isTooManyHighScores_0__h(this.jself)) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Slot Available for a High Score"), this.jself, jr_str("isBestScore"));
@@ -557,21 +557,21 @@ PROCEDURE (VAR this: RecordStoreHighScoresDesc) m_isBestScore_1__pO_rZ*(l_newHig
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Not a High Score"), this.jself, jr_str("isBestScore"));
             IF jr_exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry_N80730;
+  END jtry_N80736;
 BEGIN
-        jtbrk_N80730 := FALSE; jtcont_N80730 := FALSE;
-        jtry_N80730(); jres_N80730 := jr_takeExc();
-        IF jres_N80730 # NIL THEN
-            jexc_N80730 := jr_excObj(jres_N80730);
+        jtbrk_N80736 := FALSE; jtcont_N80736 := FALSE; jres_N80736 := NIL;
+        jtry_N80736(); jres_N80736 := jr_takeExc();
+        IF jres_N80736 # NIL THEN
+            jexc_N80736 := jr_excObj(jres_N80736);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N80730) THEN
-                l_e := jexc_N80730;
+            IF jisa_Exception(jexc_N80736) THEN
+                l_e := jexc_N80736;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ADD__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN FALSE END;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN FALSE END;
             ELSE
-                jr_throw(jres_N80730);
+                jr_throw(jres_N80736);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

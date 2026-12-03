@@ -61,30 +61,30 @@ PROCEDURE (VAR this: AbXslHelperDesc) m_translate_2__pTT_rT*(l_xsltFilePath: Obj
   VAR
     l_outputStream: Object;
     l_e: Object;
-    jres_N70204: Object;
-    jexc_N70204: Object;
-    jtbrk_N70204: BOOLEAN;
-    jtcont_N70204: BOOLEAN;
+    jres_N70329: Object;
+    jexc_N70329: Object;
+    jtbrk_N70329: BOOLEAN;
+    jtcont_N70329: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70204();
+  PROCEDURE jtry_N70329();
   BEGIN
             l_outputStream := ByteArrayOutputStream__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h(jm_translate_3__hOOO__cXslHelper(XslHelper__s_getInstance_0__h(), StreamSource__new_1__hT(l_xsltFilePath), StreamSource__new_1__hT(l_xmlFilePath), StreamResult__new_1__hO(l_outputStream))); jret := TRUE; RETURN;
-  END jtry_N70204;
+  END jtry_N70329;
 BEGIN
-        jtbrk_N70204 := FALSE; jtcont_N70204 := FALSE;
-        jtry_N70204(); jres_N70204 := jr_takeExc();
-        IF jres_N70204 # NIL THEN
-            jexc_N70204 := jr_excObj(jres_N70204);
+        jtbrk_N70329 := FALSE; jtcont_N70329 := FALSE; jres_N70329 := NIL;
+        jtry_N70329(); jres_N70329 := jr_takeExc();
+        IF jres_N70329 # NIL THEN
+            jexc_N70329 := jr_excObj(jres_N70329);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70204) THEN
-                l_e := jexc_N70204;
+            IF jisa_Exception(jexc_N70329) THEN
+                l_e := jexc_N70329;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N70204);
+                jr_throw(jres_N70329);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

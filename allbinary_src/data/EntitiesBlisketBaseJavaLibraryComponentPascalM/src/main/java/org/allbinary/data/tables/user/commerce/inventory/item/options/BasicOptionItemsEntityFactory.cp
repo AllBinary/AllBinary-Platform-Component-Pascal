@@ -65,7 +65,7 @@ PROCEDURE (VAR this: BasicOptionItemsEntityFactoryDesc) m_getBasicOptionItemsEnt
             jretv := BasicOptionItemsEntity__new_0__h(); jret := TRUE; RETURN;
   END jtry_N71646;
 BEGIN
-        jtbrk_N71646 := FALSE; jtcont_N71646 := FALSE;
+        jtbrk_N71646 := FALSE; jtcont_N71646 := FALSE; jres_N71646 := NIL;
         jtry_N71646(); jres_N71646 := jr_takeExc();
         IF jres_N71646 # NIL THEN
             jexc_N71646 := jr_excObj(jres_N71646);

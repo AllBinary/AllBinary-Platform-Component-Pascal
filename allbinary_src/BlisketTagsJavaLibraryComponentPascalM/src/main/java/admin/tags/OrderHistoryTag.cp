@@ -94,7 +94,7 @@ PROCEDURE (VAR this: OrderHistoryTagDesc) m_setOrderStatus_0__p_rT*(): Object, E
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N70638;
 BEGIN
-        jtbrk_N70638 := FALSE; jtcont_N70638 := FALSE;
+        jtbrk_N70638 := FALSE; jtcont_N70638 := FALSE; jres_N70638 := NIL;
         jtry_N70638(); jres_N70638 := jr_takeExc();
         IF jres_N70638 # NIL THEN
             jexc_N70638 := jr_excObj(jres_N70638);
@@ -151,7 +151,7 @@ PROCEDURE (VAR this: OrderHistoryTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTE
             jretv := OrderHistoryTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N71562;
 BEGIN
-        jtbrk_N71562 := FALSE; jtcont_N71562 := FALSE;
+        jtbrk_N71562 := FALSE; jtcont_N71562 := FALSE; jres_N71562 := NIL;
         jtry_N71562(); jres_N71562 := jr_takeExc();
         IF jres_N71562 # NIL THEN
             jexc_N71562 := jr_excObj(jres_N71562);

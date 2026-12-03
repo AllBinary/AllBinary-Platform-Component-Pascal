@@ -106,7 +106,7 @@ PROCEDURE (VAR this: ImageComparisonSearchWorkerDesc) m_run_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N72091;
 BEGIN
-        jtbrk_N72091 := FALSE; jtcont_N72091 := FALSE;
+        jtbrk_N72091 := FALSE; jtcont_N72091 := FALSE; jres_N72091 := NIL;
         jtry_N72091(); jres_N72091 := jr_takeExc();
         IF jres_N72091 # NIL THEN
             jexc_N72091 := jr_excObj(jres_N72091);

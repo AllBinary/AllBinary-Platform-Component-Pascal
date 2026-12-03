@@ -52,13 +52,13 @@ PROCEDURE (VAR this: XmlRpcRemoteHighScoresClientDesc) m_get_2__pOO_rO*(l_anyTyp
     l_hashtable: Object;
     l_result: Object;
     l_e: Object;
-    jres_N72095: Object;
-    jexc_N72095: Object;
-    jtbrk_N72095: BOOLEAN;
-    jtcont_N72095: BOOLEAN;
+    jres_N72124: Object;
+    jexc_N72124: Object;
+    jtbrk_N72124: BOOLEAN;
+    jtcont_N72124: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N72095();
+  PROCEDURE jtry_N72124();
   BEGIN
             l_param := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -99,15 +99,15 @@ PROCEDURE (VAR this: XmlRpcRemoteHighScoresClientDesc) m_get_2__pOO_rO*(l_anyTyp
             jr_setget(XmlRpcRemoteHighScoresClient__uget_isOnline(this.jself), TRUE);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_result; jret := TRUE; RETURN;
-  END jtry_N72095;
+  END jtry_N72124;
 BEGIN
-        jtbrk_N72095 := FALSE; jtcont_N72095 := FALSE;
-        jtry_N72095(); jres_N72095 := jr_takeExc();
-        IF jres_N72095 # NIL THEN
-            jexc_N72095 := jr_excObj(jres_N72095);
+        jtbrk_N72124 := FALSE; jtcont_N72124 := FALSE; jres_N72124 := NIL;
+        jtry_N72124(); jres_N72124 := jr_takeExc();
+        IF jres_N72124 # NIL THEN
+            jexc_N72124 := jr_excObj(jres_N72124);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_IOException(jexc_N72095) THEN
-                l_e := jexc_N72095;
+            IF jisa_IOException(jexc_N72124) THEN
+                l_e := jexc_N72124;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_concat(jr_strO(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this.jself)), jm_getStackTrace_1__hU__cExceptionUtil(ExceptionUtil__s_getInstance_0__h(), l_e)), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (~jm_startsWith_1__hU(jm_getMessage_0__h(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this.jself))) THEN
@@ -117,18 +117,18 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            ELSIF jisa_XmlRpcException(jexc_N72095) THEN
-                l_e := jexc_N72095;
+            ELSIF jisa_XmlRpcException(jexc_N72124) THEN
+                l_e := jexc_N72124;
             jm_put_4__hUOTU__cLogUtil(this.f_logUtil, XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR(this.jself), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcRemoteHighScoresClient__u_tryAnother_1__hO(this.jself, l_anyType);
-            ELSIF jisa_Exception(jexc_N72095) THEN
-                l_e := jexc_N72095;
+            ELSIF jisa_Exception(jexc_N72124) THEN
+                l_e := jexc_N72124;
             jm_put_4__hUOTU__cLogUtil(this.f_logUtil, XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR(this.jself), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcRemoteHighScoresClient__u_tryAnother_1__hO(this.jself, l_anyType);
             ELSE
-                jr_throw(jres_N72095);
+                jr_throw(jres_N72124);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

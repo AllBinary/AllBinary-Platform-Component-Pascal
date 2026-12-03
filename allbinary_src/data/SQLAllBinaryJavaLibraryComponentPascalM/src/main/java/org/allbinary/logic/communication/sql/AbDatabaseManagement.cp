@@ -95,23 +95,23 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbDatabaseManagement__new_1__pO;
-PROCEDURE AbDatabaseManagement__init_1__pO*(this: AbDatabaseManagement; l_connectionInfo: Object);
+PROCEDURE AbDatabaseManagement__init_b_1__pO*(this: AbDatabaseManagement; l_connectionInfo: Object);
 BEGIN
         AbSqlBean__init_1__hO(this, l_connectionInfo);
         IF jr_exc # NIL THEN RETURN END;
         AbDatabaseManagement__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-END AbDatabaseManagement__init_1__pO;
-PROCEDURE AbDatabaseManagement__new_1__pO*(l_connectionInfo: Object): Object;
+END AbDatabaseManagement__init_b_1__pO;
+PROCEDURE AbDatabaseManagement__new_b_1__pO*(l_connectionInfo: Object): Object;
   VAR this: AbDatabaseManagement;
 BEGIN
     AbDatabaseManagement__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AbDatabaseManagement__init_1__pO(this, l_connectionInfo);
+    AbDatabaseManagement__init_b_1__pO(this, l_connectionInfo);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AbDatabaseManagement__new_1__pO;
+END AbDatabaseManagement__new_b_1__pO;
 PROCEDURE (VAR this: AbDatabaseManagementDesc) m_getHostName_0__p_rT*(): Object, EXTENSIBLE;
   VAR
     l_addr: Object;
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: AbDatabaseManagementDesc) m_getHostName_0__p_rT*(): Object,
             jretv := jm_getHostName_0__h__cInetAddress(l_addr); jret := TRUE; RETURN;
   END jtry_N71726;
 BEGIN
-        jtbrk_N71726 := FALSE; jtcont_N71726 := FALSE;
+        jtbrk_N71726 := FALSE; jtcont_N71726 := FALSE; jres_N71726 := NIL;
         jtry_N71726(); jres_N71726 := jr_takeExc();
         IF jres_N71726 # NIL THEN
             jexc_N71726 := jr_excObj(jres_N71726);
@@ -208,7 +208,7 @@ PROCEDURE (VAR this: AbDatabaseManagementDesc) m_addDbUser_3__pTTT_rZ*(l_db: Obj
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N72528;
 BEGIN
-        jtbrk_N72528 := FALSE; jtcont_N72528 := FALSE;
+        jtbrk_N72528 := FALSE; jtcont_N72528 := FALSE; jres_N72528 := NIL;
         jtry_N72528(); jres_N72528 := jr_takeExc();
         IF jres_N72528 # NIL THEN
             jexc_N72528 := jr_excObj(jres_N72528);
@@ -250,7 +250,7 @@ PROCEDURE (VAR this: AbDatabaseManagementDesc) m_addDb_1__pT_rO*(l_db: Object): 
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry_N72906;
 BEGIN
-        jtbrk_N72906 := FALSE; jtcont_N72906 := FALSE;
+        jtbrk_N72906 := FALSE; jtcont_N72906 := FALSE; jres_N72906 := NIL;
         jtry_N72906(); jres_N72906 := jr_takeExc();
         IF jres_N72906 # NIL THEN
             jexc_N72906 := jr_excObj(jres_N72906);

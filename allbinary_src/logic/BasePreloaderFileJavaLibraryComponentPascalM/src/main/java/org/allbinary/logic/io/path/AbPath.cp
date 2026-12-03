@@ -64,7 +64,7 @@ PROCEDURE AbPath__s_createAbPath_0__p*(): Object;
 BEGIN
     AbPath__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N67103 := FALSE; jtcont_N67103 := FALSE;
+        jtbrk_N67103 := FALSE; jtcont_N67103 := FALSE; jres_N67103 := NIL;
         jtry_N67103(); jres_N67103 := jr_takeExc();
         IF jres_N67103 # NIL THEN
             jexc_N67103 := jr_excObj(jres_N67103);

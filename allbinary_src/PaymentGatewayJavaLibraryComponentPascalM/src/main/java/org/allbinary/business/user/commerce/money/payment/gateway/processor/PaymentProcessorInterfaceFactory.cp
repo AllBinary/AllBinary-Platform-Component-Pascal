@@ -82,7 +82,7 @@ PROCEDURE (VAR this: PaymentProcessorInterfaceFactoryDesc) m_getInstance_1__pO_r
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71006;
 BEGIN
-        jtbrk_N71006 := FALSE; jtcont_N71006 := FALSE;
+        jtbrk_N71006 := FALSE; jtcont_N71006 := FALSE; jres_N71006 := NIL;
         jtry_N71006(); jres_N71006 := jr_takeExc();
         IF jres_N71006 # NIL THEN
             jexc_N71006 := jr_excObj(jres_N71006);

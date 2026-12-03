@@ -70,24 +70,24 @@ PROCEDURE (VAR this: CpuDesc) m_init_1__pT_rV*(l_filePath: Object), EXTENSIBLE;
   VAR
     l_lineNumberReader: Object;
     l_e: Object;
-    jres_N91113: Object;
-    jexc_N91113: Object;
-    jtbrk_N91113: BOOLEAN;
-    jtcont_N91113: BOOLEAN;
-  PROCEDURE jtry_N91113();
+    jres_N91710: Object;
+    jexc_N91710: Object;
+    jtbrk_N91710: BOOLEAN;
+    jtcont_N91710: BOOLEAN;
+  PROCEDURE jtry_N91710();
   BEGIN
             Cpu__u_init_2__hOT(this.jself, l_lineNumberReader, l_filePath);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N91113;
+  END jtry_N91710;
 BEGIN
         l_lineNumberReader := NIL;
-        jtbrk_N91113 := FALSE; jtcont_N91113 := FALSE;
-        jtry_N91113(); jres_N91113 := jr_takeExc();
-        IF jres_N91113 # NIL THEN
-            jexc_N91113 := jr_excObj(jres_N91113);
+        jtbrk_N91710 := FALSE; jtcont_N91710 := FALSE; jres_N91710 := NIL;
+        jtry_N91710(); jres_N91710 := jr_takeExc();
+        IF jres_N91710 # NIL THEN
+            jexc_N91710 := jr_excObj(jres_N91710);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N91113) THEN
-                l_e := jexc_N91113;
+            IF jisa_Exception(jexc_N91710) THEN
+                l_e := jexc_N91710;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_OS__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Cpu Data: ")), Cpu__u_toString_0__h(this.jself))), this.jself, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
@@ -96,7 +96,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N91113);
+                jr_throw(jres_N91710);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -112,11 +112,11 @@ PROCEDURE (VAR this: CpuDesc) m_init_2__pOT_rV*(l_lineNumberReader: Object; l_fi
     l_key: Object;
     l_valueIndex: INTEGER;
     l_value: Object;
-    jres_N91432: Object;
-    jexc_N91432: Object;
-    jtbrk_N91432: BOOLEAN;
-    jtcont_N91432: BOOLEAN;
-  PROCEDURE jtry_N91432();
+    jres_N92029: Object;
+    jexc_N92029: Object;
+    jtbrk_N92029: BOOLEAN;
+    jtcont_N92029: BOOLEAN;
+  PROCEDURE jtry_N92029();
   BEGIN
             l_fileReader := FileReader__new_1__hT(l_filePath);
             IF jr_exc # NIL THEN RETURN END;
@@ -203,12 +203,12 @@ PROCEDURE (VAR this: CpuDesc) m_init_2__pOT_rV*(l_lineNumberReader: Object; l_fi
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N91432;
+  END jtry_N92029;
 BEGIN
-        jtbrk_N91432 := FALSE; jtcont_N91432 := FALSE;
-        jtry_N91432(); jres_N91432 := jr_takeExc();
-        IF jres_N91432 # NIL THEN
-            jexc_N91432 := jr_excObj(jres_N91432);
+        jtbrk_N92029 := FALSE; jtcont_N92029 := FALSE; jres_N92029 := NIL;
+        jtry_N92029(); jres_N92029 := jr_takeExc();
+        IF jres_N92029 # NIL THEN
+            jexc_N92029 := jr_excObj(jres_N92029);
             IF jr_exc # NIL THEN RETURN END;
             IF TRUE THEN
             IF (l_lineNumberReader # NIL) THEN
@@ -216,7 +216,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N91432);
+                jr_throw(jres_N92029);
                 IF jr_exc # NIL THEN RETURN END;
             END;
         END;

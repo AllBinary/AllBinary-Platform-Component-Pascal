@@ -62,7 +62,7 @@ BEGIN
             IF jm_isNumber_1__hT__cStringValidationUtil(l_stringValidationUtil, l_value) THEN
                 RETURN jgetf_TRUE__cBooleanFactory(BooleanFactory__s_getInstance_0__h());
             ELSE
-                jtbrk_N68905 := FALSE; jtcont_N68905 := FALSE;
+                jtbrk_N68905 := FALSE; jtcont_N68905 := FALSE; jres_N68905 := NIL;
                 jtry_N68905(); jres_N68905 := jr_takeExc();
                 IF jres_N68905 # NIL THEN
                     jexc_N68905 := jr_excObj(jres_N68905);

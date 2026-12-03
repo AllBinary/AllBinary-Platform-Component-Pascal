@@ -46,7 +46,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_instance := jr_str("PixelDeltaFactory");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68579 := FALSE; jtcont_N68579 := FALSE;
+        jtbrk_N68579 := FALSE; jtcont_N68579 := FALSE; jres_N68579 := NIL;
         jtry_N68579(); jres_N68579 := jr_takeExc();
         IF jres_N68579 # NIL THEN
             jexc_N68579 := jr_excObj(jres_N68579);

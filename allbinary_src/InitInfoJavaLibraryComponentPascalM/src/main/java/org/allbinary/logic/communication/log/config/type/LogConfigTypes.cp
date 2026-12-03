@@ -78,7 +78,7 @@ PROCEDURE LogConfigTypes__s_init_0__p*();
 BEGIN
     LogConfigTypes__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69854 := FALSE; jtcont_N69854 := FALSE;
+        jtbrk_N69854 := FALSE; jtcont_N69854 := FALSE; jres_N69854 := NIL;
         jtry_N69854(); jres_N69854 := jr_takeExc();
         IF jres_N69854 # NIL THEN
             jexc_N69854 := jr_excObj(jres_N69854);

@@ -158,7 +158,7 @@ PROCEDURE XmlDocumentHelper__s_toString_1__pO*(l_document: Object): Object;
 BEGIN
     XmlDocumentHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71692 := FALSE; jtcont_N71692 := FALSE;
+        jtbrk_N71692 := FALSE; jtcont_N71692 := FALSE; jres_N71692 := NIL;
         jtry_N71692(); jres_N71692 := jr_takeExc();
         IF jres_N71692 # NIL THEN
             jexc_N71692 := jr_excObj(jres_N71692);

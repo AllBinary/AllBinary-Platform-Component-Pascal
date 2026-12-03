@@ -251,11 +251,11 @@ END m_initComponents_0__p_rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_savedCaptureJRadioButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N78352: Object;
-    jexc_N78352: Object;
-    jtbrk_N78352: BOOLEAN;
-    jtcont_N78352: BOOLEAN;
-  PROCEDURE jtry_N78352();
+    jres_N78364: Object;
+    jexc_N78364: Object;
+    jtbrk_N78364: BOOLEAN;
+    jtcont_N78364: BOOLEAN;
+  PROCEDURE jtry_N78364();
   BEGIN
             IF jm_isSelected_0__h__cJRadioButton(this.f_savedCaptureJRadioButton) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Selected"), this.jself, jr_str("savedCaptureJRadioButtonActionPerformed"));
@@ -270,19 +270,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_savedCaptureJRadioB
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78352;
+  END jtry_N78364;
 BEGIN
-        jtbrk_N78352 := FALSE; jtcont_N78352 := FALSE;
-        jtry_N78352(); jres_N78352 := jr_takeExc();
-        IF jres_N78352 # NIL THEN
-            jexc_N78352 := jr_excObj(jres_N78352);
+        jtbrk_N78364 := FALSE; jtcont_N78364 := FALSE; jres_N78364 := NIL;
+        jtry_N78364(); jres_N78364 := jr_takeExc();
+        IF jres_N78364 # NIL THEN
+            jexc_N78364 := jr_excObj(jres_N78364);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78352) THEN
-                l_e := jexc_N78352;
+            IF jisa_Exception(jexc_N78364) THEN
+                l_e := jexc_N78364;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("savedCaptureJRadioButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78352);
+                jr_throw(jres_N78364);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -291,11 +291,11 @@ END m_savedCaptureJRadioButtonActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_screenCaptureJRadioButtonActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N78725: Object;
-    jexc_N78725: Object;
-    jtbrk_N78725: BOOLEAN;
-    jtcont_N78725: BOOLEAN;
-  PROCEDURE jtry_N78725();
+    jres_N78737: Object;
+    jexc_N78737: Object;
+    jtbrk_N78737: BOOLEAN;
+    jtcont_N78737: BOOLEAN;
+  PROCEDURE jtry_N78737();
   BEGIN
             IF jm_isSelected_0__h__cJRadioButton(this.f_screenCaptureJRadioButton) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Selected"), this.jself, jr_str("screenCaptureJRadioButtonActionPerformed"));
@@ -310,19 +310,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_screenCaptureJRadio
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78725;
+  END jtry_N78737;
 BEGIN
-        jtbrk_N78725 := FALSE; jtcont_N78725 := FALSE;
-        jtry_N78725(); jres_N78725 := jr_takeExc();
-        IF jres_N78725 # NIL THEN
-            jexc_N78725 := jr_excObj(jres_N78725);
+        jtbrk_N78737 := FALSE; jtcont_N78737 := FALSE; jres_N78737 := NIL;
+        jtry_N78737(); jres_N78737 := jr_takeExc();
+        IF jres_N78737 # NIL THEN
+            jexc_N78737 := jr_excObj(jres_N78737);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78725) THEN
-                l_e := jexc_N78725;
+            IF jisa_Exception(jexc_N78737) THEN
+                l_e := jexc_N78737;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("screenCaptureJRadioButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78725);
+                jr_throw(jres_N78737);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -331,11 +331,11 @@ END m_screenCaptureJRadioButtonActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N79098: Object;
-    jexc_N79098: Object;
-    jtbrk_N79098: BOOLEAN;
-    jtcont_N79098: BOOLEAN;
-  PROCEDURE jtry_N79098();
+    jres_N79110: Object;
+    jexc_N79110: Object;
+    jtbrk_N79110: BOOLEAN;
+    jtcont_N79110: BOOLEAN;
+  PROCEDURE jtry_N79110();
   BEGIN
             IF jm_isSelected_0__h__cJCheckBox(this.f_captureMotionAnalysisJCheckBox) THEN
                 jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_MOTION());
@@ -347,19 +347,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_captureMotionAnalys
             IF jr_exc # NIL THEN RETURN END;
             jm_save_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79098;
+  END jtry_N79110;
 BEGIN
-        jtbrk_N79098 := FALSE; jtcont_N79098 := FALSE;
-        jtry_N79098(); jres_N79098 := jr_takeExc();
-        IF jres_N79098 # NIL THEN
-            jexc_N79098 := jr_excObj(jres_N79098);
+        jtbrk_N79110 := FALSE; jtcont_N79110 := FALSE; jres_N79110 := NIL;
+        jtry_N79110(); jres_N79110 := jr_takeExc();
+        IF jres_N79110 # NIL THEN
+            jexc_N79110 := jr_excObj(jres_N79110);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N79098) THEN
-                l_e := jexc_N79098;
+            IF jisa_Exception(jexc_N79110) THEN
+                l_e := jexc_N79110;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("captureComparisonJCheckBoxActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N79098);
+                jr_throw(jres_N79110);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -368,11 +368,11 @@ END m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO_rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_captureComparisonJCheckBoxActionPerformed_1__pO_rV*(l_evt: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N79411: Object;
-    jexc_N79411: Object;
-    jtbrk_N79411: BOOLEAN;
-    jtcont_N79411: BOOLEAN;
-  PROCEDURE jtry_N79411();
+    jres_N79423: Object;
+    jexc_N79423: Object;
+    jtbrk_N79423: BOOLEAN;
+    jtcont_N79423: BOOLEAN;
+  PROCEDURE jtry_N79423();
   BEGIN
             IF jm_isSelected_0__h__cJCheckBox(this.f_captureComparisonJCheckBox) THEN
                 jm_add_1__hO__cGenericProfile(GenericModuleConfigurationJPanel__u_getSelectedGenericProfile_0__h(this.jself), GenericProfileDataWorkerType__sget_COMPARISON());
@@ -384,19 +384,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_captureComparisonJC
             IF jr_exc # NIL THEN RETURN END;
             jm_save_0__h__cGenericProfiles(GenericModuleConfigurationJPanel__u_getGenericProfiles_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79411;
+  END jtry_N79423;
 BEGIN
-        jtbrk_N79411 := FALSE; jtcont_N79411 := FALSE;
-        jtry_N79411(); jres_N79411 := jr_takeExc();
-        IF jres_N79411 # NIL THEN
-            jexc_N79411 := jr_excObj(jres_N79411);
+        jtbrk_N79423 := FALSE; jtcont_N79423 := FALSE; jres_N79423 := NIL;
+        jtry_N79423(); jres_N79423 := jr_takeExc();
+        IF jres_N79423 # NIL THEN
+            jexc_N79423 := jr_excObj(jres_N79423);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N79411) THEN
-                l_e := jexc_N79411;
+            IF jisa_Exception(jexc_N79423) THEN
+                l_e := jexc_N79423;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("captureComparisonJCheckBoxActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N79411);
+                jr_throw(jres_N79423);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -545,29 +545,29 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_genericProfilesJLis
   VAR
     l_profileNameString: Object;
     l_e: Object;
-    jres_N82330: Object;
-    jexc_N82330: Object;
-    jtbrk_N82330: BOOLEAN;
-    jtcont_N82330: BOOLEAN;
-  PROCEDURE jtry_N82330();
+    jres_N82342: Object;
+    jexc_N82342: Object;
+    jtbrk_N82342: BOOLEAN;
+    jtcont_N82342: BOOLEAN;
+  PROCEDURE jtry_N82342();
   BEGIN
             l_profileNameString := jcast_String(jm_getSelectedValue_0__h__cJList(this.f_genericProfilesJList));
             IF jr_exc # NIL THEN RETURN END;
             GenericModuleConfigurationJPanel__u_updateProfileUI_1__hT(this.jself, l_profileNameString);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82330;
+  END jtry_N82342;
 BEGIN
-        jtbrk_N82330 := FALSE; jtcont_N82330 := FALSE;
-        jtry_N82330(); jres_N82330 := jr_takeExc();
-        IF jres_N82330 # NIL THEN
-            jexc_N82330 := jr_excObj(jres_N82330);
+        jtbrk_N82342 := FALSE; jtcont_N82342 := FALSE; jres_N82342 := NIL;
+        jtry_N82342(); jres_N82342 := jr_takeExc();
+        IF jres_N82342 # NIL THEN
+            jexc_N82342 := jr_excObj(jres_N82342);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82330) THEN
-                l_e := jexc_N82330;
+            IF jisa_Exception(jexc_N82342) THEN
+                l_e := jexc_N82342;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("genericProfilesJListValueChanged"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82330);
+                jr_throw(jres_N82342);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -579,11 +579,11 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_deleteProfileJButto
     l_nextSelectedValueString: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N82579: Object;
-    jexc_N82579: Object;
-    jtbrk_N82579: BOOLEAN;
-    jtcont_N82579: BOOLEAN;
-  PROCEDURE jtry_N82579();
+    jres_N82591: Object;
+    jexc_N82591: Object;
+    jtbrk_N82591: BOOLEAN;
+    jtcont_N82591: BOOLEAN;
+  PROCEDURE jtry_N82591();
   BEGIN
             l_anyType := jm_getSelectedValues_0__h__cJList(this.f_genericProfilesJList);
             IF jr_exc # NIL THEN RETURN END;
@@ -599,19 +599,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_deleteProfileJButto
             IF jr_exc # NIL THEN RETURN END;
             GenericModuleConfigurationJPanel__u_selectFirstElement_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82579;
+  END jtry_N82591;
 BEGIN
-        jtbrk_N82579 := FALSE; jtcont_N82579 := FALSE;
-        jtry_N82579(); jres_N82579 := jr_takeExc();
-        IF jres_N82579 # NIL THEN
-            jexc_N82579 := jr_excObj(jres_N82579);
+        jtbrk_N82591 := FALSE; jtcont_N82591 := FALSE; jres_N82591 := NIL;
+        jtry_N82591(); jres_N82591 := jr_takeExc();
+        IF jres_N82591 # NIL THEN
+            jexc_N82591 := jr_excObj(jres_N82591);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82579) THEN
-                l_e := jexc_N82579;
+            IF jisa_Exception(jexc_N82591) THEN
+                l_e := jexc_N82591;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("deleteProfileJButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82579);
+                jr_throw(jres_N82591);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -621,11 +621,11 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_okNewProfileJButton
   VAR
     l_newProfileName: Object;
     l_e: Object;
-    jres_N82989: Object;
-    jexc_N82989: Object;
-    jtbrk_N82989: BOOLEAN;
-    jtcont_N82989: BOOLEAN;
-  PROCEDURE jtry_N82989();
+    jres_N83001: Object;
+    jexc_N83001: Object;
+    jtbrk_N83001: BOOLEAN;
+    jtcont_N83001: BOOLEAN;
+  PROCEDURE jtry_N83001();
   BEGIN
             l_newProfileName := jm_getText_0__h__cJTextField(this.f_newProfileNameJTextField);
             IF jr_exc # NIL THEN RETURN END;
@@ -639,19 +639,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m_okNewProfileJButton
             IF jr_exc # NIL THEN RETURN END;
             GenericModuleConfigurationJPanel__u_updateProfileUI_1__hT(this.jself, l_newProfileName);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82989;
+  END jtry_N83001;
 BEGIN
-        jtbrk_N82989 := FALSE; jtcont_N82989 := FALSE;
-        jtry_N82989(); jres_N82989 := jr_takeExc();
-        IF jres_N82989 # NIL THEN
-            jexc_N82989 := jr_excObj(jres_N82989);
+        jtbrk_N83001 := FALSE; jtcont_N83001 := FALSE; jres_N83001 := NIL;
+        jtry_N83001(); jres_N83001 := jr_takeExc();
+        IF jres_N83001 # NIL THEN
+            jexc_N83001 := jr_excObj(jres_N83001);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82989) THEN
-                l_e := jexc_N82989;
+            IF jisa_Exception(jexc_N83001) THEN
+                l_e := jexc_N83001;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("okNewProfileJButtonActionPerformed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82989);
+                jr_throw(jres_N83001);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -216,7 +216,7 @@ PROCEDURE (VAR this: MusicManagerDesc) m_process_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N76133;
 BEGIN
-        jtbrk_N76133 := FALSE; jtcont_N76133 := FALSE;
+        jtbrk_N76133 := FALSE; jtcont_N76133 := FALSE; jres_N76133 := NIL;
         jtry_N76133(); jres_N76133 := jr_takeExc();
         IF jres_N76133 # NIL THEN
             jexc_N76133 := jr_excObj(jres_N76133);
@@ -281,7 +281,7 @@ PROCEDURE (VAR this: MusicManagerDesc) m_stop_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N78960;
 BEGIN
-        jtbrk_N78960 := FALSE; jtcont_N78960 := FALSE;
+        jtbrk_N78960 := FALSE; jtcont_N78960 := FALSE; jres_N78960 := NIL;
         jtry_N78960(); jres_N78960 := jr_takeExc();
         IF jres_N78960 # NIL THEN
             jexc_N78960 := jr_excObj(jres_N78960);

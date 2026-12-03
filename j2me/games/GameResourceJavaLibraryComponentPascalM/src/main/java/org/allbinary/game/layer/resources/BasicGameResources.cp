@@ -72,7 +72,7 @@ PROCEDURE (VAR this: BasicGameResourcesDesc) m_init_2__pTAT_rV*(l_ROOT: Object; 
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N68159;
 BEGIN
-        jtbrk_N68159 := FALSE; jtcont_N68159 := FALSE;
+        jtbrk_N68159 := FALSE; jtcont_N68159 := FALSE; jres_N68159 := NIL;
         jtry_N68159(); jres_N68159 := jr_takeExc();
         IF jres_N68159 # NIL THEN
             jexc_N68159 := jr_excObj(jres_N68159);

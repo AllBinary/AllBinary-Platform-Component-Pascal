@@ -106,7 +106,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_init_0__p_rV*(), EXTENS
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N88128;
 BEGIN
-        jtbrk_N88128 := FALSE; jtcont_N88128 := FALSE;
+        jtbrk_N88128 := FALSE; jtcont_N88128 := FALSE; jres_N88128 := NIL;
         jtry_N88128(); jres_N88128 := jr_takeExc();
         IF jres_N88128 # NIL THEN
             jexc_N88128 := jr_excObj(jres_N88128);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_initActivity_1__pO_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N88467;
 BEGIN
-        jtbrk_N88467 := FALSE; jtcont_N88467 := FALSE;
+        jtbrk_N88467 := FALSE; jtcont_N88467 := FALSE; jres_N88467 := NIL;
         jtry_N88467(); jres_N88467 := jr_takeExc();
         IF jres_N88467 # NIL THEN
             jexc_N88467 := jr_excObj(jres_N88467);
@@ -203,7 +203,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_updateCurrent_0__p_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N88918;
 BEGIN
-        jtbrk_N88918 := FALSE; jtcont_N88918 := FALSE;
+        jtbrk_N88918 := FALSE; jtcont_N88918 := FALSE; jres_N88918 := NIL;
         jtry_N88918(); jres_N88918 := jr_takeExc();
         IF jres_N88918 # NIL THEN
             jexc_N88918 := jr_excObj(jres_N88918);
@@ -239,7 +239,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_onDisplayChangeEvent_1_
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N89598;
 BEGIN
-        jtbrk_N89598 := FALSE; jtcont_N89598 := FALSE;
+        jtbrk_N89598 := FALSE; jtcont_N89598 := FALSE; jres_N89598 := NIL;
         jtry_N89598(); jres_N89598 := jr_takeExc();
         IF jres_N89598 # NIL THEN
             jexc_N89598 := jr_excObj(jres_N89598);
@@ -285,7 +285,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_loadProgressImages_0__p
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N89884;
 BEGIN
-        jtbrk_N89884 := FALSE; jtcont_N89884 := FALSE;
+        jtbrk_N89884 := FALSE; jtcont_N89884 := FALSE; jres_N89884 := NIL;
         jtry_N89884(); jres_N89884 := jr_takeExc();
         IF jres_N89884 # NIL THEN
             jexc_N89884 := jr_excObj(jres_N89884);
@@ -336,7 +336,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_start_0__p_rV*(), EXTEN
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N90596;
 BEGIN
-        jtbrk_N90596 := FALSE; jtcont_N90596 := FALSE;
+        jtbrk_N90596 := FALSE; jtcont_N90596 := FALSE; jres_N90596 := NIL;
         jtry_N90596(); jres_N90596 := jr_takeExc();
         IF jres_N90596 # NIL THEN
             jexc_N90596 := jr_excObj(jres_N90596);
@@ -369,7 +369,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_end_0__p_rV*(), EXTENSI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N90868;
 BEGIN
-        jtbrk_N90868 := FALSE; jtcont_N90868 := FALSE;
+        jtbrk_N90868 := FALSE; jtcont_N90868 := FALSE; jres_N90868 := NIL;
         jtry_N90868(); jres_N90868 := jr_takeExc();
         IF jres_N90868 # NIL THEN
             jexc_N90868 := jr_excObj(jres_N90868);
@@ -404,7 +404,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_addEarlyPortion_3__pITI
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N91140;
 BEGIN
-        jtbrk_N91140 := FALSE; jtcont_N91140 := FALSE;
+        jtbrk_N91140 := FALSE; jtcont_N91140 := FALSE; jres_N91140 := NIL;
         jtry_N91140(); jres_N91140 := jr_takeExc();
         IF jres_N91140 # NIL THEN
             jexc_N91140 := jr_excObj(jres_N91140);
@@ -436,7 +436,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_addPortion_3__pITI_rV*(
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N91485;
 BEGIN
-        jtbrk_N91485 := FALSE; jtcont_N91485 := FALSE;
+        jtbrk_N91485 := FALSE; jtcont_N91485 := FALSE; jres_N91485 := NIL;
         jtry_N91485(); jres_N91485 := jr_takeExc();
         IF jres_N91485 # NIL THEN
             jexc_N91485 := jr_excObj(jres_N91485);
@@ -468,7 +468,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_addNormalPortion_2__pIT
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N91787;
 BEGIN
-        jtbrk_N91787 := FALSE; jtcont_N91787 := FALSE;
+        jtbrk_N91787 := FALSE; jtcont_N91787 := FALSE; jres_N91787 := NIL;
         jtry_N91787(); jres_N91787 := jr_takeExc();
         IF jres_N91787 # NIL THEN
             jexc_N91787 := jr_excObj(jres_N91787);
@@ -499,7 +499,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_setValue_1__pI_rV*(l_va
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N92068;
 BEGIN
-        jtbrk_N92068 := FALSE; jtcont_N92068 := FALSE;
+        jtbrk_N92068 := FALSE; jtcont_N92068 := FALSE; jres_N92068 := NIL;
         jtry_N92068(); jres_N92068 := jr_takeExc();
         IF jres_N92068 # NIL THEN
             jexc_N92068 := jr_excObj(jres_N92068);
@@ -631,7 +631,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m_paint2_1__pO_rV*(l_grap
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N94294;
 BEGIN
-        jtbrk_N94294 := FALSE; jtcont_N94294 := FALSE;
+        jtbrk_N94294 := FALSE; jtcont_N94294 := FALSE; jres_N94294 := NIL;
         jtry_N94294(); jres_N94294 := jr_takeExc();
         IF jres_N94294 # NIL THEN
             jexc_N94294 := jr_excObj(jres_N94294);

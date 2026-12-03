@@ -74,7 +74,7 @@ PROCEDURE (VAR this: CategoryTagDesc) m_viewCategory_0__p_rT*(): Object, EXTENSI
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N70605;
 BEGIN
-        jtbrk_N70605 := FALSE; jtcont_N70605 := FALSE;
+        jtbrk_N70605 := FALSE; jtcont_N70605 := FALSE; jres_N70605 := NIL;
         jtry_N70605(); jres_N70605 := jr_takeExc();
         IF jres_N70605 # NIL THEN
             jexc_N70605 := jr_excObj(jres_N70605);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: CategoryTagDesc) m_viewCategories_0__p_rT*(): Object, EXTEN
             jretv := l_result; jret := TRUE; RETURN;
   END jtry_N71142;
 BEGIN
-        jtbrk_N71142 := FALSE; jtcont_N71142 := FALSE;
+        jtbrk_N71142 := FALSE; jtcont_N71142 := FALSE; jres_N71142 := NIL;
         jtry_N71142(); jres_N71142 := jr_takeExc();
         IF jres_N71142 # NIL THEN
             jexc_N71142 := jr_excObj(jres_N71142);
@@ -200,7 +200,7 @@ PROCEDURE (VAR this: CategoryTagDesc) m_doStartTag_0__p_rI*(): INTEGER, EXTENSIB
             jretv := CategoryTag__uget_SKIP_BODY(this.jself); jret := TRUE; RETURN;
   END jtry_N71679;
 BEGIN
-        jtbrk_N71679 := FALSE; jtcont_N71679 := FALSE;
+        jtbrk_N71679 := FALSE; jtcont_N71679 := FALSE; jres_N71679 := NIL;
         jtry_N71679(); jres_N71679 := jr_takeExc();
         IF jres_N71679 # NIL THEN
             jexc_N71679 := jr_excObj(jres_N71679);

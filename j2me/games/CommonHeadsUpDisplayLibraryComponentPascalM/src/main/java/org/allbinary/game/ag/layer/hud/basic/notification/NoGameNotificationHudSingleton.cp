@@ -57,7 +57,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     NoGameNotificationHudSingleton__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69195 := FALSE; jtcont_N69195 := FALSE;
+        jtbrk_N69195 := FALSE; jtcont_N69195 := FALSE; jres_N69195 := NIL;
         jtry_N69195(); jres_N69195 := jr_takeExc();
         IF jres_N69195 # NIL THEN
             jexc_N69195 := jr_excObj(jres_N69195);

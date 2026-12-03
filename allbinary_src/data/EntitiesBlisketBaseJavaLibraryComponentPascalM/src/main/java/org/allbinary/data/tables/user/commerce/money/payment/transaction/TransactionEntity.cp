@@ -47,11 +47,11 @@ PROCEDURE (VAR this: TransactionEntityDesc) m_remove_2__pTT_rV*(l_userName: Obje
   VAR
     l_whereHashMap: Object;
     l_e: Object;
-    jres_N77019: Object;
-    jexc_N77019: Object;
-    jtbrk_N77019: BOOLEAN;
-    jtcont_N77019: BOOLEAN;
-  PROCEDURE jtry_N77019();
+    jres_N77057: Object;
+    jexc_N77057: Object;
+    jtbrk_N77057: BOOLEAN;
+    jtcont_N77057: BOOLEAN;
+  PROCEDURE jtry_N77057();
   BEGIN
             l_whereHashMap := jm_createHashMap_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;
@@ -66,22 +66,22 @@ PROCEDURE (VAR this: TransactionEntityDesc) m_remove_2__pTT_rV*(l_userName: Obje
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77019;
+  END jtry_N77057;
 BEGIN
-        jtbrk_N77019 := FALSE; jtcont_N77019 := FALSE;
-        jtry_N77019(); jres_N77019 := jr_takeExc();
-        IF jres_N77019 # NIL THEN
-            jexc_N77019 := jr_excObj(jres_N77019);
+        jtbrk_N77057 := FALSE; jtcont_N77057 := FALSE; jres_N77057 := NIL;
+        jtry_N77057(); jres_N77057 := jr_takeExc();
+        IF jres_N77057 # NIL THEN
+            jexc_N77057 := jr_excObj(jres_N77057);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N77019) THEN
-                l_e := jexc_N77019;
+            IF jisa_Exception(jexc_N77057) THEN
+                l_e := jexc_N77057;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("remove"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N77019);
+                jr_throw(jres_N77057);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -93,11 +93,11 @@ PROCEDURE (VAR this: TransactionEntityDesc) m_add_3__pTTO_rV*(l_userName: Object
     l_calendar: Object;
     l_time: Object;
     l_e: Object;
-    jres_N77542: Object;
-    jexc_N77542: Object;
-    jtbrk_N77542: BOOLEAN;
-    jtcont_N77542: BOOLEAN;
-  PROCEDURE jtry_N77542();
+    jres_N77580: Object;
+    jexc_N77580: Object;
+    jtbrk_N77580: BOOLEAN;
+    jtcont_N77580: BOOLEAN;
+  PROCEDURE jtry_N77580();
   BEGIN
             l_values := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -122,22 +122,22 @@ PROCEDURE (VAR this: TransactionEntityDesc) m_add_3__pTTO_rV*(l_userName: Object
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77542;
+  END jtry_N77580;
 BEGIN
-        jtbrk_N77542 := FALSE; jtcont_N77542 := FALSE;
-        jtry_N77542(); jres_N77542 := jr_takeExc();
-        IF jres_N77542 # NIL THEN
-            jexc_N77542 := jr_excObj(jres_N77542);
+        jtbrk_N77580 := FALSE; jtcont_N77580 := FALSE; jres_N77580 := NIL;
+        jtry_N77580(); jres_N77580 := jr_takeExc();
+        IF jres_N77580 # NIL THEN
+            jexc_N77580 := jr_excObj(jres_N77580);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N77542) THEN
-                l_e := jexc_N77542;
+            IF jisa_Exception(jexc_N77580) THEN
+                l_e := jexc_N77580;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_FAILURE__cCommonStrings(this.f_commonStrings), this.jself, jr_str("add"), l_e);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N77542);
+                jr_throw(jres_N77580);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
