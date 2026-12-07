@@ -10,6 +10,9 @@
 # translates it to C (a main module), which gcc compiles and links with the Ofront+ library. Ofront+ prints "err <n>" lines
 # and exits 1 on an error. A class, method or field the program does not have fails the module (Oberon missing class /
 # unresolved / ambiguous).
+# The generator joins and resolves the files (it would repair a bad one), so every file of this project is also checked
+# on its own, as Oberon-2 does: its Oberon-2 form (joberon2/project, ComponentPascalDialect.fromComponentPascal, written
+# by the generator) by Oberon2LanguageChecker -part (lexical + syntax); an error fails the module.
 # The program (generator -clinits -prune: only the files the project classes reach) runs the static initializer of
 # every class of this project: an exception one leaves is printed ("Component Pascal static initializer X left
 # exception ...") and dropped, and "Component Pascal static initializers run: N (K left an exception)" must be printed;
@@ -34,6 +37,7 @@ read -r -a compiler_flags <<< "${7:-}"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/componentpascal/ComponentPascalProgramGenerator.java"
+checker="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/oberon2/Oberon2LanguageChecker.java"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Component Pascal sources: $source_dir"
@@ -114,12 +118,27 @@ cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
 # The classes of this project: the program runs the static initializer of each (jclinitAll)
 grep -h -o -E '^\(\*j(class|interface) [A-Za-z0-9_]+' -r --include='*.cp' "$source_dir" | sed 's/^.* //' | sort -u > clinits.txt
-generated="$(java -Xss64m "$generator" . jprogram.cp -clinits=clinits.txt -prune)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx3g -Xss64m "$generator" . jprogram.cp -clinits=clinits.txt -prune)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^\(\*j(class|interface) [A-Za-z0-9_]+" -r --include='*.cp' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
 cp jprogram.cp "$object_dir/"
 errors="$(echo "$generated" | grep -c -E '^Oberon (missing class|unresolved|ambiguous):')"
+
+# Each file of this project on its own (the generator must not be what makes it valid): its Oberon-2 form, as the
+# generator read it back, checked by Oberon2LanguageChecker -part
+find "$source_dir" -type f -name '*.cp' | while read -r f; do relative="${f#$source_dir/}"; cygpath -w "$PWD/joberon2/project/${relative%.cp}.Mod"; done > parts.txt
+java -Xmx1g "$checker" -part @parts.txt > language.log 2>&1
+language_errors="$(grep -c ': error: ' language.log)"
+cp language.log "$object_dir/"
+if [ "$language_errors" != "0" ] || [ "$(tr -d "\r" < language.log | grep -c '^Oberon-2 language check: .* 0 errors$')" != "1" ]; then
+    grep -E ': error: ' language.log | head -100
+    tail -3 language.log
+    echo "Component Pascal language errors (Oberon-2 form): $language_errors"
+    errors=$((errors + language_errors + 1))
+else
+    echo "Component Pascal language check: $(tr -d "\r" < language.log | grep '^Oberon-2 language check')"
+fi
 
 ofront_home="$(cygpath -u "${OFRONT_HOME:-C:/ofrontplus/Target/Win64}")"
 ofront_home_w="$(cygpath -w "$ofront_home")"
