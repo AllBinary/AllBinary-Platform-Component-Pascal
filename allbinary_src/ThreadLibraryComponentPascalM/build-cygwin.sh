@@ -51,7 +51,9 @@ cp -R "$source_dir/." "$output_dir/src/"
 # The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
 # have (a platform variant and its No*/Null*/None* stub) is only told apart there
 cp -R "$source_dir/." "$output_dir/modules/$artifact/"
-(cd "$runtime_dir" && find . -name '*.cp' | while read -r f; do mkdir -p "$tree/runtime/$(dirname "$f")"; cp "$f" "$tree/runtime/$f"; done)
+# The runtime's .cp files with their folders: one cp --parents per xargs batch (2026-12-09 speed: was a mkdir and a cp
+# per file, ~14 s)
+(cd "$runtime_dir" && find . -name '*.cp' -print0 | xargs -0 -r sh -c 'mkdir -p "$0" && exec cp --parents -t "$0" "$@"' "$tree/runtime")
 if [ -d "$dependency_dir/src" ]; then
     mkdir -p "$tree/project"
     cp -R "$dependency_dir/src/." "$tree/project/"
@@ -127,7 +129,7 @@ errors="$(echo "$generated" | grep -c -E '^Oberon (missing class|unresolved|ambi
 
 # Each file of this project on its own (the generator must not be what makes it valid): its Oberon-2 form, as the
 # generator read it back, checked by Oberon2LanguageChecker -part
-find "$source_dir" -type f -name '*.cp' | while read -r f; do relative="${f#$source_dir/}"; cygpath -w "$PWD/joberon2/project/${relative%.cp}.Mod"; done > parts.txt
+find "$source_dir" -type f -name '*.cp' -printf "$PWD/joberon2/project/%P\0" | sed -z 's/\.cp$/.Mod/' | xargs -0 -r cygpath -w > parts.txt
 java -Xmx1g "$checker" -part @parts.txt > language.log 2>&1
 language_errors="$(grep -c ': error: ' language.log)"
 cp language.log "$object_dir/"
