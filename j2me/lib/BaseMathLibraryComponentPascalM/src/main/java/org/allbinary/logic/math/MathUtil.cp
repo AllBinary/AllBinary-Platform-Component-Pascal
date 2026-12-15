@@ -89,7 +89,7 @@ BEGIN
 END m_sqrt_1__pI_rI;
 PROCEDURE (VAR this: MathUtilDesc) m_sqrtd_1__pI_rD*(l_x: INTEGER): REAL, EXTENSIBLE;
   VAR
-    l_result: REAL;
+    l_result_j1: REAL;
     l_index: INTEGER;
 BEGIN
         IF (l_x = 0) THEN
@@ -100,17 +100,17 @@ BEGIN
             RETURN jr_d((-1.0E0));
         END;
         IF jr_exc # NIL THEN RETURN 0.0 END;
-        l_result := jr_d(l_x);
+        l_result_j1 := jr_d(l_x);
         IF jr_exc # NIL THEN RETURN 0.0 END;
         l_index := 0;
         WHILE (l_index < this.f_ACCURACY) DO
             IF jr_exc # NIL THEN RETURN 0.0 END;
-            l_result := (((l_result + ((jr_d(l_x) / l_result)))) / 2.0E0);
+            l_result_j1 := (((l_result_j1 + ((jr_d(l_x) / l_result_j1)))) / 2.0E0);
             IF jr_exc # NIL THEN RETURN 0.0 END;
             l_index := l_index + 1;
         END;
         IF jr_exc # NIL THEN RETURN 0.0 END;
-        RETURN l_result;
+        RETURN l_result_j1;
     RETURN 0.0E0;
 END m_sqrtd_1__pI_rD;
 PROCEDURE (VAR this: MathUtilDesc) m_abs_1__pI_rI*(l_value: INTEGER): INTEGER, EXTENSIBLE;
@@ -122,10 +122,10 @@ BEGIN
         RETURN jif_N66654();
     RETURN 0;
 END m_abs_1__pI_rI;
-PROCEDURE (VAR this: MathUtilDesc) m_abslong_1__pJ_rJ*(l_value: LONGINT): LONGINT, EXTENSIBLE;
+PROCEDURE (VAR this: MathUtilDesc) m_abslong_1__pJ_rJ*(l_value_j1: LONGINT): LONGINT, EXTENSIBLE;
   PROCEDURE jif_N66746(): LONGINT;
   BEGIN
-    IF ((l_value < 0)) THEN RETURN (-l_value) ELSE RETURN l_value END;
+    IF ((l_value_j1 < 0)) THEN RETURN (-l_value_j1) ELSE RETURN l_value_j1 END;
   END jif_N66746;
 BEGIN
         RETURN jif_N66746();

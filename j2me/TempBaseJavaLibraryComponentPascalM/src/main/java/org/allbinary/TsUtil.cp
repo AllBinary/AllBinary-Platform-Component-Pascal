@@ -52,9 +52,9 @@ BEGIN
         RETURN Double__s_longBitsToDouble_1__hJ(l_bits);
     RETURN 0.0E0;
 END m_longBitsToDouble_1__pJ_rD;
-PROCEDURE (VAR this: TsUtilDesc) m_intBitsToFloat_1__pI_rF*(l_bits: INTEGER): SHORTREAL, EXTENSIBLE;
+PROCEDURE (VAR this: TsUtilDesc) m_intBitsToFloat_1__pI_rF*(l_bits_j1: INTEGER): SHORTREAL, EXTENSIBLE;
 BEGIN
-        RETURN Float__s_intBitsToFloat_1__hI(l_bits);
+        RETURN Float__s_intBitsToFloat_1__hI(l_bits_j1);
     RETURN 0.0E0;
 END m_intBitsToFloat_1__pI_rF;
 PROCEDURE (VAR this: TsUtilDesc) m_hashCode_1__pO_rI*(l_anyType: Object): INTEGER, EXTENSIBLE;

@@ -142,7 +142,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_preMeasurement_1__hO(l_items.a[l_index], l_graphics);
+            jm_preMeasurement_1__hO__cABCustomItem(l_items.a[l_index], l_graphics);
             IF jr_exc # NIL THEN RETURN END;
             CommandCurrentSelectionForm__u_updateAt_2__hIO(this.jself, l_index, l_items.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
@@ -161,6 +161,7 @@ PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_updateAt_2__pIO_rV*(l_in
     l_rectWidth: INTEGER;
     l_rectHeight: INTEGER;
     l_rectangleAdjustedAnimation: Object;
+    l_rectangleAdjustedAnimation_j1: Object;
 BEGIN
         l_basicColorFactory := BasicColorFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
@@ -180,17 +181,17 @@ BEGIN
         l_rectHeight := ((l_height + this.f_border) - l_adjustedBorder);
         IF jr_exc # NIL THEN RETURN END;
         IF (J2MEUtil__s_isJ2ME_0__h() OR J2MEUtil__s_isHTML_0__h()) THEN
-            l_rectangleAdjustedAnimation := jcast_RectangleAdjustedAnimation(this.f_selectedAnimationArray.a[l_index]);
+            l_rectangleAdjustedAnimation_j1 := jcast_RectangleAdjustedAnimation(this.f_selectedAnimationArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setWidth_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_rectWidth);
+            jm_setWidth_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_rectWidth);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setHeight_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_rectHeight);
+            jm_setHeight_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_rectHeight);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setOffsetX_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_offset);
+            jm_setOffsetX_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_offset);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setOffsetY_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_offset);
+            jm_setOffsetY_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_offset);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setBasicColorP_1__hO__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+            jm_setBasicColorP_1__hO__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_selectedButtonColor);
             IF jr_exc # NIL THEN RETURN END;
         ELSE
             l_rectangleAdjustedAnimation := jcast_RectangleFilledAdjustedAnimation(this.f_selectedAnimationArray.a[l_index]);
@@ -209,17 +210,17 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_adjustedBorder := 4;
         IF (J2MEUtil__s_isJ2ME_0__h() OR J2MEUtil__s_isHTML_0__h()) THEN
-            l_rectangleAdjustedAnimation := jcast_RectangleAdjustedAnimation(this.f_unSelectedAnimationArray.a[l_index]);
+            l_rectangleAdjustedAnimation_j1 := jcast_RectangleAdjustedAnimation(this.f_unSelectedAnimationArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setWidth_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_rectWidth);
+            jm_setWidth_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_rectWidth);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setHeight_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_rectHeight);
+            jm_setHeight_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_rectHeight);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setOffsetX_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_offset);
+            jm_setOffsetX_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_offset);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setOffsetY_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_offset);
+            jm_setOffsetY_1__hI__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_offset);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setBasicColorP_1__hO__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation, l_buttonColor);
+            jm_setBasicColorP_1__hO__cRectangleAdjustedAnimation(l_rectangleAdjustedAnimation_j1, l_buttonColor);
             IF jr_exc # NIL THEN RETURN END;
         ELSE
             l_rectangleAdjustedAnimation := jcast_RectangleFilledAdjustedAnimation(this.f_unSelectedAnimationArray.a[l_index]);
@@ -291,14 +292,14 @@ BEGIN
 END m_paint_1__pO_rV;
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_paintItem_5__pOIOII_rI*(l_graphics: Object; l_index: INTEGER; l_item: Object; l_x: INTEGER; l_y: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
-        jm_paintXY_3__hOII(this.f_selectedAnimationArray.a[l_index], l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__cAnimation(this.f_selectedAnimationArray.a[l_index], l_graphics, l_x, l_y);
         IF jr_exc # NIL THEN RETURN 0 END;
         RETURN CommandCurrentSelectionForm__super_paintItem_5__hOIOII(this.jself, l_graphics, l_index, l_item, l_x, l_y);
     RETURN 0;
 END m_paintItem_5__pOIOII_rI;
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_paintUnselectedItem_5__pOIOII_rI*(l_graphics: Object; l_index: INTEGER; l_item: Object; l_x: INTEGER; l_y: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
-        jm_paintXY_3__hOII(this.f_unSelectedAnimationArray.a[l_index], l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__cAnimation(this.f_unSelectedAnimationArray.a[l_index], l_graphics, l_x, l_y);
         IF jr_exc # NIL THEN RETURN 0 END;
         RETURN CommandCurrentSelectionForm__super_paintUnselectedItem_5__hOIOII(this.jself, l_graphics, l_index, l_item, l_x, l_y);
     RETURN 0;

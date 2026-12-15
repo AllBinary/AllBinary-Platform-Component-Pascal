@@ -35,7 +35,7 @@ PROCEDURE AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOOIO*(l_im
 BEGIN
     AdjustedImageArrayRotationAnimation__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN AdjustedImageArrayRotationAnimation__new_6__hAOOIIIO(l_imageArray, l_angleInfo, l_totalAngle, (-(jr_ishr(jm_getWidth_0__h(l_imageArray.a[0]), 2))), (-(jr_ishr(jm_getHeight_0__h(l_imageArray.a[0]), 2))), l_animationBehavior);
+        RETURN AdjustedImageArrayRotationAnimation__new_6__hAOOIIIO(l_imageArray, l_angleInfo, l_totalAngle, (-(jr_ishr(jm_getWidth_0__h__cImage(l_imageArray.a[0]), 2))), (-(jr_ishr(jm_getHeight_0__h__cImage(l_imageArray.a[0]), 2))), l_animationBehavior);
     RETURN NIL;
 END AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOOIO;
 PROCEDURE AdjustedImageArrayRotationAnimation__init_6__pAOOIIIO*(this: AdjustedImageArrayRotationAnimation; l_imageArray: JObjArray; l_angleInfo: Object; l_totalAngle: INTEGER; l_dx: INTEGER; l_dy: INTEGER; l_animationBehavior: Object);

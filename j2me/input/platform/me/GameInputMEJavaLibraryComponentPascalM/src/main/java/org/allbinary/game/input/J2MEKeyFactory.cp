@@ -64,7 +64,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_add_2__hIO__cInputFactory(l_inputFactory, jm_getId_0__h(l_gameKeyArray.a[l_index]), l_gameKeyArray.a[l_index]);
+            jm_add_2__hIO__cInputFactory(l_inputFactory, jm_getId_0__h__cGameKey(l_gameKeyArray.a[l_index]), l_gameKeyArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

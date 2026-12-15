@@ -35,9 +35,9 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_gameFeatureFormUtil := GameFeatureFormUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jm_addChoiceGroup_3__hOUI__cGameFeatureFormUtil(l_gameFeatureFormUtil, this, jm_get_0__h__cGameFeatureChoiceGroups(GameFeatureChoiceGroups__s_getExclusiveInstance_0__h()), Choice__sget_EXCLUSIVE());
+        jm_addChoiceGroup_3__hOOI__cGameFeatureFormUtil(l_gameFeatureFormUtil, this, jm_get_0__h__cGameFeatureChoiceGroups(GameFeatureChoiceGroups__s_getExclusiveInstance_0__h()), Choice__sget_EXCLUSIVE());
         IF jr_exc # NIL THEN RETURN END;
-        jm_addChoiceGroup_3__hOUI__cGameFeatureFormUtil(l_gameFeatureFormUtil, this, jm_get_0__h__cGameFeatureChoiceGroups(GameFeatureChoiceGroups__s_getMultipleInstance_0__h()), Choice__sget_MULTIPLE());
+        jm_addChoiceGroup_3__hOOI__cGameFeatureFormUtil(l_gameFeatureFormUtil, this, jm_get_0__h__cGameFeatureChoiceGroups(GameFeatureChoiceGroups__s_getMultipleInstance_0__h()), Choice__sget_MULTIPLE());
         IF jr_exc # NIL THEN RETURN END;
         GameOptionsForm__u_initCommands_1__hO(this, l_commandListener);
         IF jr_exc # NIL THEN RETURN END;

@@ -42,7 +42,7 @@ BEGIN
 END m_createArray_1__pI_rAO;
 PROCEDURE (VAR this: CompoundIndexedAnimationInterfaceFactoryDesc) m_createAnimation_1__pAO_rO*(l_animationArray: JObjArray): Object, EXTENSIBLE;
 BEGIN
-        RETURN CompoundIndexedAnimation__new_2__hAOU(l_animationArray, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+        RETURN CompoundIndexedAnimation__new_2__hAOO(l_animationArray, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
     RETURN NIL;
 END m_createAnimation_1__pAO_rO;
 

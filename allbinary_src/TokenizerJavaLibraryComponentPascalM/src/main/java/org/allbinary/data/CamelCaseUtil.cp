@@ -58,10 +58,10 @@ PROCEDURE (VAR this: CamelCaseUtilDesc) m_getAsCamelCase_2__pTO_rT*(l_string: Ob
     l_size: INTEGER;
     l_word: Object;
     l_i: INTEGER;
-  PROCEDURE jif_N68510(): Object;
+  PROCEDURE jif_N69997(): Object;
   BEGIN
     IF jm_isEmpty_1__hT__cStringValidationUtil(l_stringValidationUtil, l_word) THEN RETURN l_word ELSE RETURN jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendchar_1__hC__cStringMaker(StringMaker__new_0__h(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI__cString(l_word, 0))), jm_toLowerCase_0__h__cString(jm_substring_1__hI__cString(l_word, 1)))) END;
-  END jif_N68510;
+  END jif_N69997;
 BEGIN
         l_stringValidationUtil := StringValidationUtil__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -81,7 +81,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             l_word := jcast_String(jm_get_1__hI__cBasicArrayList(l_list, l_i));
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_word := jif_N68510();
+            l_word := jif_N69997();
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_append_1__hT__cStringMaker(l_stringBuilder, l_word);
             IF jr_exc # NIL THEN RETURN NIL END;

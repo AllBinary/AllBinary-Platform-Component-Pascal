@@ -22,7 +22,7 @@ PROCEDURE SimpleWeaponLayer__s_createDestroyed_0__p*(): Object;
 BEGIN
     SimpleWeaponLayer__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN jm_getInstanceAnimation_1__hU__cProceduralAnimationInterfaceFactoryInterface(jm_getProcedural_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_THIRD_EXPLOSION_RESOURCE__cExplosionResources(ExplosionResources__s_getInstance_0__h())), jm_getInstance_1__hI__cNullIndexedAnimationFactory(NullIndexedAnimationFactory__s_getFactoryInstance_0__h(), 0));
+        RETURN jm_getInstanceAnimation_1__hO__cProceduralAnimationInterfaceFactoryInterface(jm_getProcedural_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_THIRD_EXPLOSION_RESOURCE__cExplosionResources(ExplosionResources__s_getInstance_0__h())), jm_getInstance_1__hI__cNullIndexedAnimationFactory(NullIndexedAnimationFactory__s_getFactoryInstance_0__h(), 0));
     RETURN NIL;
 END SimpleWeaponLayer__s_createDestroyed_0__p;
 PROCEDURE SimpleWeaponLayer__init_8__pTOIOOOOO*(this: SimpleWeaponLayer; l_name: Object; l_remoteInfo: Object; l_multiPlayerType: INTEGER; l_movement: Object; l_animationInterface: Object; l_destroyedAnimationInterface: Object; l_rectangle: Object; l_viewPosition: Object);

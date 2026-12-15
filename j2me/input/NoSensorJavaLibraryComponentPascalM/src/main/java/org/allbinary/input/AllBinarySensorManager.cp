@@ -53,33 +53,33 @@ END AllBinarySensorManager__s_getInstance_0__p;
 PROCEDURE AllBinarySensorManager__init_0__p*(this: AllBinarySensorManager);
   VAR
     l_e: Object;
-    jres_N68999: Object;
-    jexc_N68999: Object;
-    jtbrk_N68999: BOOLEAN;
-    jtcont_N68999: BOOLEAN;
-  PROCEDURE jtry_N68999();
+    jres_N69119: Object;
+    jexc_N69119: Object;
+    jtbrk_N69119: BOOLEAN;
+    jtcont_N69119: BOOLEAN;
+  PROCEDURE jtry_N69119();
   BEGIN
             GyroSensorFactory__s_init_0__h();
             IF jr_exc # NIL THEN RETURN END;
             AccelerometerSensorFactory__s_init_0__h();
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68999;
+  END jtry_N69119;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     AllBinarySensorManager__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68999 := FALSE; jtcont_N68999 := FALSE; jres_N68999 := NIL;
-        jtry_N68999(); jres_N68999 := jr_takeExc();
-        IF jres_N68999 # NIL THEN
-            jexc_N68999 := jr_excObj(jres_N68999);
+        jtbrk_N69119 := FALSE; jtcont_N69119 := FALSE; jres_N69119 := NIL;
+        jtry_N69119(); jres_N69119 := jr_takeExc();
+        IF jres_N69119 # NIL THEN
+            jexc_N69119 := jr_excObj(jres_N69119);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N68999) THEN
-                l_e := jexc_N68999;
+            IF jisa_Exception(jexc_N69119) THEN
+                l_e := jexc_N69119;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N68999);
+                jr_throw(jres_N69119);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

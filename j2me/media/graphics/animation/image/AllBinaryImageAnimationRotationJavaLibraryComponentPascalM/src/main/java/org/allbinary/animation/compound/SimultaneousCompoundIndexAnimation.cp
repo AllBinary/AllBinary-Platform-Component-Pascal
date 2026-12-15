@@ -45,24 +45,24 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_setFrame_1__hI(this.f_animationInterfaceArray.a[l_index], l_frameIndex);
+            jm_setFrame_1__hI__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], l_frameIndex);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_setFrame_1__pI_rV;
 PROCEDURE (VAR this: SimultaneousCompoundIndexAnimationDesc) m_getFrame_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getFrame_0__h(this.f_animationInterfaceArray.a[0]);
+        RETURN jm_getFrame_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[0]);
     RETURN 0;
 END m_getFrame_0__p_rI;
 PROCEDURE (VAR this: SimultaneousCompoundIndexAnimationDesc) m_getAnimationSize_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getAnimationSize_0__h(this.f_animationInterfaceArray.a[0]);
+        RETURN jm_getAnimationSize_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[0]);
     RETURN 0;
 END m_getAnimationSize_0__p_rI;
 PROCEDURE (VAR this: SimultaneousCompoundIndexAnimationDesc) m_getSize_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getSize_0__h(this.f_animationInterfaceArray.a[0]);
+        RETURN jm_getSize_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[0]);
     RETURN 0;
 END m_getSize_0__p_rI;
 PROCEDURE (VAR this: SimultaneousCompoundIndexAnimationDesc) m_previousFrame_0__p_rV*(), EXTENSIBLE;
@@ -73,7 +73,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_previousFrame_0__h(this.f_animationInterfaceArray.a[l_index]);
+            jm_previousFrame_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -86,7 +86,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_nextFrame_0__h(this.f_animationInterfaceArray.a[l_index]);
+            jm_nextFrame_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -107,7 +107,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintXY_3__hOII(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y);
+            jm_paintXY_3__hOII__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -120,7 +120,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintThreedXYZ_4__hOIII(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y, l_z);
+            jm_paintThreedXYZ_4__hOIII__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y, l_z);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -133,7 +133,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_set_1__hO(this.f_animationInterfaceArray.a[l_index], l_gl);
+            jm_set_1__hO__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], l_gl);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

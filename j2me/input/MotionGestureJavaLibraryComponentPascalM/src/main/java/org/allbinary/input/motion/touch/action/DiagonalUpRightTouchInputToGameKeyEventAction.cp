@@ -37,7 +37,7 @@ BEGIN
 END DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0__p;
 PROCEDURE DiagonalUpRightTouchInputToGameKeyEventAction__init_0__p*(this: DiagonalUpRightTouchInputToGameKeyEventAction);
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent__init_3__hTOU(this, jr_str("Diagonal Up Right Action"), jgetf_DIAGONAL_UP_RIGHT__cTouchMotionGestureFactory(TouchMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+        GameKeyCompleteMotionGestureInputEvent__init_3__hTOO(this, jr_str("Diagonal Up Right Action"), jgetf_DIAGONAL_UP_RIGHT__cTouchMotionGestureFactory(TouchMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
         IF jr_exc # NIL THEN RETURN END;
         DiagonalUpRightTouchInputToGameKeyEventAction__initFields(this);
         IF jr_exc # NIL THEN RETURN END;

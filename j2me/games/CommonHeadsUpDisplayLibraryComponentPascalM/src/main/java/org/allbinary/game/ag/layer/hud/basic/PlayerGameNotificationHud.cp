@@ -91,11 +91,11 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_updateMeasurement_1__pO_rV
     l_logUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N74349: Object;
-    jexc_N74349: Object;
-    jtbrk_N74349: BOOLEAN;
-    jtcont_N74349: BOOLEAN;
-  PROCEDURE jtry_N74349();
+    jres_N74589: Object;
+    jexc_N74589: Object;
+    jtbrk_N74589: BOOLEAN;
+    jtcont_N74589: BOOLEAN;
+  PROCEDURE jtry_N74589();
   BEGIN
             PlayerGameNotificationHud__super_updateMeasurement_1__hO(this.jself, l_graphics);
             IF jr_exc # NIL THEN RETURN END;
@@ -107,15 +107,15 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_updateMeasurement_1__pO_rV
             IF jr_exc # NIL THEN RETURN END;
             this.f_processor := Processor__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74349;
+  END jtry_N74589;
 BEGIN
-        jtbrk_N74349 := FALSE; jtcont_N74349 := FALSE; jres_N74349 := NIL;
-        jtry_N74349(); jres_N74349 := jr_takeExc();
-        IF jres_N74349 # NIL THEN
-            jexc_N74349 := jr_excObj(jres_N74349);
+        jtbrk_N74589 := FALSE; jtcont_N74589 := FALSE; jres_N74589 := NIL;
+        jtry_N74589(); jres_N74589 := jr_takeExc();
+        IF jres_N74589 # NIL THEN
+            jexc_N74589 := jr_excObj(jres_N74589);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74349) THEN
-                l_e := jexc_N74349;
+            IF jisa_Exception(jexc_N74589) THEN
+                l_e := jexc_N74589;
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
@@ -123,7 +123,7 @@ BEGIN
             jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_UPDATE__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N74349);
+                jr_throw(jres_N74589);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

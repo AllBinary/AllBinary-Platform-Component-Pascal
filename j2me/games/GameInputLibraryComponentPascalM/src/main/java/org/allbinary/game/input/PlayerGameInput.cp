@@ -59,9 +59,9 @@ BEGIN
         PlayerGameInput__u_addForRemoval_1__hO(this.jself, l_gameKeyEvent);
         IF jr_exc # NIL THEN RETURN END;
 END m_onDownKeyEvent_1__pO_rV;
-PROCEDURE (VAR this: PlayerGameInputDesc) m_onDownKey_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PlayerGameInputDesc) m_onDownKey_1__pO_rV*(l_gameKeyEvent_j1: Object), EXTENSIBLE;
 BEGIN
-        PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), jm_toString_0__h__cInteger(l_gameKeyEvent))), this.jself, jgetf_ON_DOWN_GAME_KEY__cGameInputStrings(this.f_gameInputStrings));
+        PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), jm_toString_0__h__cInteger(l_gameKeyEvent_j1))), this.jself, jgetf_ON_DOWN_GAME_KEY__cGameInputStrings(this.f_gameInputStrings));
         IF jr_exc # NIL THEN RETURN END;
 END m_onDownKey_1__pO_rV;
 PROCEDURE (VAR this: PlayerGameInputDesc) m_onUpGameKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
@@ -69,7 +69,7 @@ BEGIN
         PlayerGameInput__u_addForRemoval_1__hO(this.jself, l_gameKeyEvent);
         IF jr_exc # NIL THEN RETURN END;
 END m_onUpGameKeyEvent_1__pO_rV;
-PROCEDURE (VAR this: PlayerGameInputDesc) m_onUpKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PlayerGameInputDesc) m_onUpKeyEvent_1__pO_rV*(l_gameKeyEvent_j1: Object), EXTENSIBLE;
 BEGIN
 END m_onUpKeyEvent_1__pO_rV;
 PROCEDURE (VAR this: PlayerGameInputDesc) m_onEvent_1__pO_rV*(l_eventObject: Object), EXTENSIBLE;

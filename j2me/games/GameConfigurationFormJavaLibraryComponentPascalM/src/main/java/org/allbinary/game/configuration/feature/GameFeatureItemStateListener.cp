@@ -81,11 +81,11 @@ PROCEDURE (VAR this: GameFeatureItemStateListenerDesc) m_itemStateChanged_1__pO_
     l_gameFeatureUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N80845: Object;
-    jexc_N80845: Object;
-    jtbrk_N80845: BOOLEAN;
-    jtcont_N80845: BOOLEAN;
-  PROCEDURE jtry_N80845();
+    jres_N81347: Object;
+    jexc_N81347: Object;
+    jtbrk_N81347: BOOLEAN;
+    jtcont_N81347: BOOLEAN;
+  PROCEDURE jtry_N81347();
   BEGIN
             l_itemLabel := jm_getLabel_0__h__cLcduiItem(l_item);
             IF jr_exc # NIL THEN RETURN END;
@@ -107,21 +107,21 @@ PROCEDURE (VAR this: GameFeatureItemStateListenerDesc) m_itemStateChanged_1__pO_
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80845;
+  END jtry_N81347;
 BEGIN
-        jtbrk_N80845 := FALSE; jtcont_N80845 := FALSE; jres_N80845 := NIL;
-        jtry_N80845(); jres_N80845 := jr_takeExc();
-        IF jres_N80845 # NIL THEN
-            jexc_N80845 := jr_excObj(jres_N80845);
+        jtbrk_N81347 := FALSE; jtcont_N81347 := FALSE; jres_N81347 := NIL;
+        jtry_N81347(); jres_N81347 := jr_takeExc();
+        IF jres_N81347 # NIL THEN
+            jexc_N81347 := jr_excObj(jres_N81347);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N80845) THEN
-                l_e := jexc_N80845;
+            IF jisa_Exception(jexc_N81347) THEN
+                l_e := jexc_N81347;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("itemStateChanged"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N80845);
+                jr_throw(jres_N81347);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

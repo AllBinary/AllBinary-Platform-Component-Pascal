@@ -64,10 +64,10 @@ PROCEDURE (VAR this: TsUtilDesc) m_getRecord_2__pOI_rAB*(l_anyType: Object; l_re
   VAR
     l_recordStore: Object;
     l_data: JIntArray;
-  PROCEDURE jif_N75492(): JIntArray;
+  PROCEDURE jif_N76326(): JIntArray;
   BEGIN
     IF (jr_alen(l_data) < 1) THEN RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h()) ELSE RETURN l_data END;
-  END jif_N75492;
+  END jif_N76326;
 BEGIN
         l_recordStore := jcast_RecordStore(l_anyType);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -78,7 +78,7 @@ BEGIN
             jm_getRecord_3__hIABI__cRecordStore(l_recordStore, l_recordId, l_data, 0);
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
-        RETURN jif_N75492();
+        RETURN jif_N76326();
     RETURN NIL;
 END m_getRecord_2__pOI_rAB;
 PROCEDURE (VAR this: TsUtilDesc) m_compareTo_2__pTT_rI*(l_a: Object; l_b: Object): INTEGER, EXTENSIBLE;
@@ -101,9 +101,9 @@ BEGIN
         RETURN l_value;
     RETURN 0;
 END m_toNumberFromChar_1__pC_rI;
-PROCEDURE (VAR this: TsUtilDesc) m_toNumber_1__pI_rI*(l_value: INTEGER): INTEGER, EXTENSIBLE;
+PROCEDURE (VAR this: TsUtilDesc) m_toNumber_1__pI_rI*(l_value_j1: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN l_value;
+        RETURN l_value_j1;
     RETURN 0;
 END m_toNumber_1__pI_rI;
 PROCEDURE (VAR this: TsUtilDesc) m_getByteArray_1__pT_rAB*(l_string: Object): JIntArray, EXTENSIBLE;

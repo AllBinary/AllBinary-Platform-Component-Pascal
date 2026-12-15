@@ -51,12 +51,12 @@ BEGIN
 END m_init_1__pO_rV;
 PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m_processInput_1__pI_rI*(l_key: INTEGER): INTEGER, EXTENSIBLE;
   VAR
-    l_gameCanvas: Object;
+    l_gameCanvas_j1: Object;
 BEGIN
         IF (l_key = Canvas__sget_KEY_STAR()) THEN
-            l_gameCanvas := jcast_AllBinaryGameCanvas(PopupMenuInputProcessor__u_getCanvas_0__h(this.jself));
+            l_gameCanvas_j1 := jcast_AllBinaryGameCanvas(PopupMenuInputProcessor__u_getCanvas_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN 0 END;
-            jm_toggleMenu_0__h__cAllBinaryGameCanvas(l_gameCanvas);
+            jm_toggleMenu_0__h__cAllBinaryGameCanvas(l_gameCanvas_j1);
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN 1;
         END;
@@ -73,13 +73,13 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m_processInputList_0__p_rI*():
     l_gameKeyEvent: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N83990: Object;
-    jexc_N83990: Object;
-    jtbrk_N83990: BOOLEAN;
-    jtcont_N83990: BOOLEAN;
+    jres_N84129: Object;
+    jexc_N84129: Object;
+    jtbrk_N84129: BOOLEAN;
+    jtcont_N84129: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry_N83990();
+  PROCEDURE jtry_N84129();
   BEGIN
             l_motionInputsIndex := PopupMenuInputProcessor__u_processMotionInputs_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
@@ -114,20 +114,20 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m_processInputList_0__p_rI*():
                 jretv := (-1); jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N83990;
+  END jtry_N84129;
 BEGIN
-        jtbrk_N83990 := FALSE; jtcont_N83990 := FALSE; jres_N83990 := NIL;
-        jtry_N83990(); jres_N83990 := jr_takeExc();
-        IF jres_N83990 # NIL THEN
-            jexc_N83990 := jr_excObj(jres_N83990);
+        jtbrk_N84129 := FALSE; jtcont_N84129 := FALSE; jres_N84129 := NIL;
+        jtry_N84129(); jres_N84129 := jr_takeExc();
+        IF jres_N84129 # NIL THEN
+            jexc_N84129 := jr_excObj(jres_N84129);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_Exception(jexc_N83990) THEN
-                l_e := jexc_N83990;
+            IF jisa_Exception(jexc_N84129) THEN
+                l_e := jexc_N84129;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PROCESS_INPUT__cGameInputStrings(GameInputStrings__s_getInstance_0__h()), l_e);
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN (-1);
             ELSE
-                jr_throw(jres_N83990);
+                jr_throw(jres_N84129);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;
@@ -160,7 +160,7 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m_processMotionInput_1__pO_rV*
     l_motionGestureInput: Object;
     l_point: Object;
     l_rectPoint: Object;
-    l_gameCanvas: Object;
+    l_gameCanvas_j1: Object;
 BEGIN
         IF (l_motionGestureEvent = NIL) THEN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Exception: Bug"), this.jself, jgetf_PROCESS_MOTION_INPUT__cGameInputStrings(this.f_gameInputStrings));
@@ -179,9 +179,9 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             IF jm_isInside_6__hIIIIII__cRectangleCollisionUtil(this.f_rectangleCollisionUtil, jm_getX_0__h__cGPoint(l_rectPoint), jm_getY_0__h__cGPoint(l_rectPoint), (jm_getMaxX_0__h__cRectangle(this.f_rectangle) + 20), jm_getMaxY_0__h__cRectangle(this.f_rectangle), jm_getX_0__h__cGPoint(l_point), jm_getY_0__h__cGPoint(l_point)) THEN
                 IF jm_isTimeTNT_0__h__cTimeDelayHelper(this.f_clickTimeHelper) THEN
-                    l_gameCanvas := jcast_AllBinaryGameCanvas(PopupMenuInputProcessor__u_getCanvas_0__h(this.jself));
+                    l_gameCanvas_j1 := jcast_AllBinaryGameCanvas(PopupMenuInputProcessor__u_getCanvas_0__h(this.jself));
                     IF jr_exc # NIL THEN RETURN END;
-                    jm_toggleMenu_0__h__cAllBinaryGameCanvas(l_gameCanvas);
+                    jm_toggleMenu_0__h__cAllBinaryGameCanvas(l_gameCanvas_j1);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

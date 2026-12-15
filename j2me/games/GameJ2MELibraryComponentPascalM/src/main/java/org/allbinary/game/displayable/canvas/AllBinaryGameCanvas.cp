@@ -287,13 +287,13 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_updateMeasurement_1__pO_rV*(l_gr
     l_font: Object;
     l_popupMenuRectangle: Object;
     l_basicPopupMenuPaintable: Object;
-    l_popupMenuInputProcessor: Object;
+    l_popupMenuInputProcessor_j1: Object;
     l_e: Object;
-    jres_N108853: Object;
-    jexc_N108853: Object;
-    jtbrk_N108853: BOOLEAN;
-    jtcont_N108853: BOOLEAN;
-  PROCEDURE jtry_N108853();
+    jres_N109537: Object;
+    jexc_N109537: Object;
+    jtbrk_N109537: BOOLEAN;
+    jtcont_N109537: BOOLEAN;
+  PROCEDURE jtry_N109537();
   BEGIN
             l_font := jm_getFont_0__h__cGraphics(l_graphics);
             IF jr_exc # NIL THEN RETURN END;
@@ -310,27 +310,27 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_updateMeasurement_1__pO_rV*(l_gr
             jm_init_1__hO__cBasicPopupMenuPaintable(l_basicPopupMenuPaintable, l_popupMenuRectangle);
             IF jr_exc # NIL THEN RETURN END;
             IF (AllBinaryGameCanvas__u_getPopupMenuInputProcessor_0__h(this.jself) # NoMenuInputProcessor__s_getInstance_0__h()) THEN
-                l_popupMenuInputProcessor := (jcast_PopupMenuInputProcessor(AllBinaryGameCanvas__u_getPopupMenuInputProcessor_0__h(this.jself)));
+                l_popupMenuInputProcessor_j1 := (jcast_PopupMenuInputProcessor(AllBinaryGameCanvas__u_getPopupMenuInputProcessor_0__h(this.jself)));
                 IF jr_exc # NIL THEN RETURN END;
-                jm_init_1__hO__cPopupMenuInputProcessor(l_popupMenuInputProcessor, l_popupMenuRectangle);
+                jm_init_1__hO__cPopupMenuInputProcessor(l_popupMenuInputProcessor_j1, l_popupMenuRectangle);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             this.f_myFontProcessor := MyFontProcessor__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N108853;
+  END jtry_N109537;
 BEGIN
-        jtbrk_N108853 := FALSE; jtcont_N108853 := FALSE; jres_N108853 := NIL;
-        jtry_N108853(); jres_N108853 := jr_takeExc();
-        IF jres_N108853 # NIL THEN
-            jexc_N108853 := jr_excObj(jres_N108853);
+        jtbrk_N109537 := FALSE; jtcont_N109537 := FALSE; jres_N109537 := NIL;
+        jtry_N109537(); jres_N109537 := jr_takeExc();
+        IF jres_N109537 # NIL THEN
+            jexc_N109537 := jr_excObj(jres_N109537);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N108853) THEN
-                l_e := jexc_N108853;
+            IF jisa_Exception(jexc_N109537) THEN
+                l_e := jexc_N109537;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_DISPLAY_CHANGE_EVENT__cCanvasStrings(this.f_canvasStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N108853);
+                jr_throw(jres_N109537);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -360,30 +360,30 @@ END m_onEvent_1__pO_rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_onDisplayChangeEvent_1__pO_rV*(l_displayChangeEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N109959: Object;
-    jexc_N109959: Object;
-    jtbrk_N109959: BOOLEAN;
-    jtcont_N109959: BOOLEAN;
-  PROCEDURE jtry_N109959();
+    jres_N110643: Object;
+    jexc_N110643: Object;
+    jtbrk_N110643: BOOLEAN;
+    jtcont_N110643: BOOLEAN;
+  PROCEDURE jtry_N110643();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START__cCommonStrings(this.f_commonStrings)), jm_toString_0__h__cDisplayInfoSingleton(DisplayInfoSingleton__s_getInstance_0__h()))), this.jself, jgetf_UPDATE_MEASUREMENT__cCanvasStrings(this.f_canvasStrings));
             IF jr_exc # NIL THEN RETURN END;
             this.f_myFontProcessor := this.f_updateMyFontProcessor;
             jm_onDisplayChangeEvent_2__hOO__cBaseMenuBehavior(this.f_menuBehavior, this.jself, l_displayChangeEvent);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N109959;
+  END jtry_N110643;
 BEGIN
-        jtbrk_N109959 := FALSE; jtcont_N109959 := FALSE; jres_N109959 := NIL;
-        jtry_N109959(); jres_N109959 := jr_takeExc();
-        IF jres_N109959 # NIL THEN
-            jexc_N109959 := jr_excObj(jres_N109959);
+        jtbrk_N110643 := FALSE; jtcont_N110643 := FALSE; jres_N110643 := NIL;
+        jtry_N110643(); jres_N110643 := jr_takeExc();
+        IF jres_N110643 # NIL THEN
+            jexc_N110643 := jr_excObj(jres_N110643);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N109959) THEN
-                l_e := jexc_N109959;
+            IF jisa_Exception(jexc_N110643) THEN
+                l_e := jexc_N110643;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_DISPLAY_CHANGE_EVENT__cCanvasStrings(this.f_canvasStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N109959);
+                jr_throw(jres_N110643);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -449,27 +449,27 @@ END m_initPopupMenu_0__p_rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_initMenu_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N111314: Object;
-    jexc_N111314: Object;
-    jtbrk_N111314: BOOLEAN;
-    jtcont_N111314: BOOLEAN;
-  PROCEDURE jtry_N111314();
+    jres_N111998: Object;
+    jexc_N111998: Object;
+    jtbrk_N111998: BOOLEAN;
+    jtcont_N111998: BOOLEAN;
+  PROCEDURE jtry_N111998();
   BEGIN
             jm_initMenu_1__hO__cBaseMenuBehavior(this.f_menuBehavior, this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N111314;
+  END jtry_N111998;
 BEGIN
-        jtbrk_N111314 := FALSE; jtcont_N111314 := FALSE; jres_N111314 := NIL;
-        jtry_N111314(); jres_N111314 := jr_takeExc();
-        IF jres_N111314 # NIL THEN
-            jexc_N111314 := jr_excObj(jres_N111314);
+        jtbrk_N111998 := FALSE; jtcont_N111998 := FALSE; jres_N111998 := NIL;
+        jtry_N111998(); jres_N111998 := jr_takeExc();
+        IF jres_N111998 # NIL THEN
+            jexc_N111998 := jr_excObj(jres_N111998);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N111314) THEN
-                l_e := jexc_N111314;
+            IF jisa_Exception(jexc_N111998) THEN
+                l_e := jexc_N111998;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("initMenu"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N111314);
+                jr_throw(jres_N111998);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -523,27 +523,27 @@ END m_initMenu2_0__p_rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_updateMenu_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N112355: Object;
-    jexc_N112355: Object;
-    jtbrk_N112355: BOOLEAN;
-    jtcont_N112355: BOOLEAN;
-  PROCEDURE jtry_N112355();
+    jres_N113039: Object;
+    jexc_N113039: Object;
+    jtbrk_N113039: BOOLEAN;
+    jtcont_N113039: BOOLEAN;
+  PROCEDURE jtry_N113039();
   BEGIN
             jm_updateMenu_1__hO__cBaseMenuBehavior(this.f_menuBehavior, this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N112355;
+  END jtry_N113039;
 BEGIN
-        jtbrk_N112355 := FALSE; jtcont_N112355 := FALSE; jres_N112355 := NIL;
-        jtry_N112355(); jres_N112355 := jr_takeExc();
-        IF jres_N112355 # NIL THEN
-            jexc_N112355 := jr_excObj(jres_N112355);
+        jtbrk_N113039 := FALSE; jtcont_N113039 := FALSE; jres_N113039 := NIL;
+        jtry_N113039(); jres_N113039 := jr_takeExc();
+        IF jres_N113039 # NIL THEN
+            jexc_N113039 := jr_excObj(jres_N113039);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N112355) THEN
-                l_e := jexc_N112355;
+            IF jisa_Exception(jexc_N113039) THEN
+                l_e := jexc_N113039;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("initMenu"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N112355);
+                jr_throw(jres_N113039);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -957,11 +957,11 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_itemStateChanged_1__pO_rV*(l_ite
     l_itemLabel: Object;
     l_gameFeatureUtil: Object;
     l_e: Object;
-    jres_N118968: Object;
-    jexc_N118968: Object;
-    jtbrk_N118968: BOOLEAN;
-    jtcont_N118968: BOOLEAN;
-  PROCEDURE jtry_N118968();
+    jres_N119652: Object;
+    jexc_N119652: Object;
+    jtbrk_N119652: BOOLEAN;
+    jtcont_N119652: BOOLEAN;
+  PROCEDURE jtry_N119652();
   BEGIN
             l_itemLabel := jm_getLabel_0__h__cLcduiItem(l_item);
             IF jr_exc # NIL THEN RETURN END;
@@ -988,19 +988,19 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_itemStateChanged_1__pO_rV*(l_ite
             IF jr_exc # NIL THEN RETURN END;
             jm_sendNotifications_1__hO__cSensorGameUpdateProcessor(this.f_sensorGameUpdateProcessor, this.f_gameLayerManager);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N118968;
+  END jtry_N119652;
 BEGIN
-        jtbrk_N118968 := FALSE; jtcont_N118968 := FALSE; jres_N118968 := NIL;
-        jtry_N118968(); jres_N118968 := jr_takeExc();
-        IF jres_N118968 # NIL THEN
-            jexc_N118968 := jr_excObj(jres_N118968);
+        jtbrk_N119652 := FALSE; jtcont_N119652 := FALSE; jres_N119652 := NIL;
+        jtry_N119652(); jres_N119652 := jr_takeExc();
+        IF jres_N119652 # NIL THEN
+            jexc_N119652 := jr_excObj(jres_N119652);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N118968) THEN
-                l_e := jexc_N118968;
+            IF jisa_Exception(jexc_N119652) THEN
+                l_e := jexc_N119652;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("itemStateChanged"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N118968);
+                jr_throw(jres_N119652);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -1105,7 +1105,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_updateGameState_0__p_rV*(), EXTE
 BEGIN
         l_gameAdState := jm_getCurrentInstance_0__h__cGameAdStateFactory(this.f_gameAdStateFactory);
         IF jr_exc # NIL THEN RETURN END;
-        jm_processAdState_2__hOU__cGameAdState(l_gameAdState, this.f_gameState, jm_getGameType_0__h__cGameInfo(jm_getGameInfo_0__h__cAllBinaryGameLayerManager(this.f_gameLayerManager)));
+        jm_processAdState_2__hOO__cGameAdState(l_gameAdState, this.f_gameState, jm_getGameType_0__h__cGameInfo(jm_getGameInfo_0__h__cAllBinaryGameLayerManager(this.f_gameLayerManager)));
         IF jr_exc # NIL THEN RETURN END;
         IF (this.f_gameState # jgetf_PLAYING_GAME_STATE__cGameStateFactory(this.f_gameStateFactory)) THEN
             jm_processPageAdState_0__h__cGameAdState(l_gameAdState);
@@ -1560,11 +1560,11 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_run_0__p_rV*(), EXTENSIBLE;
     l_progressCanvas: Object;
     l_gameAdState: Object;
     l_e: Object;
-    jres_N129051: Object;
-    jexc_N129051: Object;
-    jtbrk_N129051: BOOLEAN;
-    jtcont_N129051: BOOLEAN;
-  PROCEDURE jtry_N129051();
+    jres_N129735: Object;
+    jexc_N129735: Object;
+    jtbrk_N129735: BOOLEAN;
+    jtcont_N129735: BOOLEAN;
+  PROCEDURE jtry_N129735();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START_RUNNABLE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
@@ -1602,19 +1602,19 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_END_RUNNABLE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N129051;
+  END jtry_N129735;
 BEGIN
-        jtbrk_N129051 := FALSE; jtcont_N129051 := FALSE; jres_N129051 := NIL;
-        jtry_N129051(); jres_N129051 := jr_takeExc();
-        IF jres_N129051 # NIL THEN
-            jexc_N129051 := jr_excObj(jres_N129051);
+        jtbrk_N129735 := FALSE; jtcont_N129735 := FALSE; jres_N129735 := NIL;
+        jtry_N129735(); jres_N129735 := jr_takeExc();
+        IF jres_N129735 # NIL THEN
+            jexc_N129735 := jr_excObj(jres_N129735);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N129051) THEN
-                l_e := jexc_N129051;
+            IF jisa_Exception(jexc_N129735) THEN
+                l_e := jexc_N129735;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N129051);
+                jr_throw(jres_N129735);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -1689,11 +1689,11 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_setRunning_1__pZ_rV*(l_running: 
     l_features: Object;
     l_currentDisplayableFactory: Object;
     l_e: Object;
-    jres_N130780: Object;
-    jexc_N130780: Object;
-    jtbrk_N130780: BOOLEAN;
-    jtcont_N130780: BOOLEAN;
-  PROCEDURE jtry_N130780();
+    jres_N131464: Object;
+    jexc_N131464: Object;
+    jtbrk_N131464: BOOLEAN;
+    jtcont_N131464: BOOLEAN;
+  PROCEDURE jtry_N131464();
   BEGIN
             l_features := Features__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -1712,21 +1712,21 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_setRunning_1__pZ_rV*(l_running: 
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             END;
-  END jtry_N130780;
+  END jtry_N131464;
 BEGIN
         AllBinaryGameCanvas__super_setRunning_1__hZ(this.jself, l_running);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N130780 := FALSE; jtcont_N130780 := FALSE; jres_N130780 := NIL;
-        jtry_N130780(); jres_N130780 := jr_takeExc();
-        IF jres_N130780 # NIL THEN
-            jexc_N130780 := jr_excObj(jres_N130780);
+        jtbrk_N131464 := FALSE; jtcont_N131464 := FALSE; jres_N131464 := NIL;
+        jtry_N131464(); jres_N131464 := jr_takeExc();
+        IF jres_N131464 # NIL THEN
+            jexc_N131464 := jr_excObj(jres_N131464);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N130780) THEN
-                l_e := jexc_N130780;
+            IF jisa_Exception(jexc_N131464) THEN
+                l_e := jexc_N131464;
             jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, this.f_SET_RUNNING, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N130780);
+                jr_throw(jres_N131464);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -1827,9 +1827,9 @@ BEGIN
         RETURN this.f_endLevelIntermissionInterface;
     RETURN NIL;
 END m_getEndLevelIntermissionInterface_0__p_rO;
-PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_setTouchPaintableP_1__pO_rV*(l_paintable: Object), EXTENSIBLE;
+PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_setTouchPaintableP_1__pO_rV*(l_paintable_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_touchPaintable := l_paintable;
+        this.f_touchPaintable := l_paintable_j1;
 END m_setTouchPaintableP_1__pO_rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m_getTouchPaintableP_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN

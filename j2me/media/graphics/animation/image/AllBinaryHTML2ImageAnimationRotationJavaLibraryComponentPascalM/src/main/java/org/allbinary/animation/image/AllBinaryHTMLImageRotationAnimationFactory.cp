@@ -73,9 +73,9 @@ BEGIN
         IF ((jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0) OR (jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0)) THEN
             jm_processAdjust_1__hO__cAnimationFactoryImageScaleUtil(this.f_animationFactoryImageScaleUtil, this.jself);
             IF jr_exc # NIL THEN RETURN NIL END;
-            RETURN AllBinaryAdjustedHTMLImageRotationAnimation__new_7__hOOOIIIU(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryHTMLImageRotationAnimationFactory__u_getAngleIncrement_0__h(this.jself)), jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN AllBinaryAdjustedHTMLImageRotationAnimation__new_7__hOOOIIIO(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryHTMLImageRotationAnimationFactory__u_getAngleIncrement_0__h(this.jself)), jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         ELSE
-            RETURN AllBinaryHTMLImageRotationAnimation__new_5__hOOOIU(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(this.f_angleIncrement), jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN AllBinaryHTMLImageRotationAnimation__new_5__hOOOIO(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(this.f_angleIncrement), jgetf_TOTAL_ANGLE__cAngleFactory(AngleFactory__s_getInstance_0__h()), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;

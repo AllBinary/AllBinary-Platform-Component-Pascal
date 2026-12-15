@@ -43,7 +43,7 @@ END NullOutputStream__new_0__p;
 PROCEDURE (VAR this: NullOutputStreamDesc) m_write_1__pI_rV*(l_b: INTEGER), EXTENSIBLE;
 BEGIN
 END m_write_1__pI_rV;
-PROCEDURE (VAR this: NullOutputStreamDesc) m_write_3__pABII_rV*(l_b: JIntArray; l_off: INTEGER; l_len: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullOutputStreamDesc) m_write_3__pABII_rV*(l_b_j1: JIntArray; l_off: INTEGER; l_len: INTEGER), EXTENSIBLE;
 BEGIN
 END m_write_3__pABII_rV;
 PROCEDURE (VAR this: NullOutputStreamDesc) m_close_0__p_rV*(), EXTENSIBLE;

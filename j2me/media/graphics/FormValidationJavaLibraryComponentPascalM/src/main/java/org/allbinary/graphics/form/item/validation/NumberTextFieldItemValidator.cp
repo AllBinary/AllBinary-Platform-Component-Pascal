@@ -59,15 +59,15 @@ PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m_isValid_0__p_rO*(): Obj
     l_string: Object;
     l_textLength: INTEGER;
     l_e: Object;
-    jres_N75527: Object;
-    jexc_N75527: Object;
-    jtbrk_N75527: BOOLEAN;
-    jtcont_N75527: BOOLEAN;
-  PROCEDURE jtry_N75527();
+    jres_N75790: Object;
+    jexc_N75790: Object;
+    jtbrk_N75790: BOOLEAN;
+    jtcont_N75790: BOOLEAN;
+  PROCEDURE jtry_N75790();
   BEGIN
                 Integer__s_parseInt_1__hT(jm_getString_0__h__cABTextFieldItem(this.f_textFieldItem));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75527;
+  END jtry_N75790;
 BEGIN
         l_result := jgetf_TRUE__cBooleanFactory(BooleanFactory__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -76,17 +76,17 @@ BEGIN
         l_textLength := jm_length_0__h__cString(l_string);
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((l_textLength > 0) & (l_textLength < this.f_maxChars)) THEN
-            jtbrk_N75527 := FALSE; jtcont_N75527 := FALSE; jres_N75527 := NIL;
-            jtry_N75527(); jres_N75527 := jr_takeExc();
-            IF jres_N75527 # NIL THEN
-                jexc_N75527 := jr_excObj(jres_N75527);
+            jtbrk_N75790 := FALSE; jtcont_N75790 := FALSE; jres_N75790 := NIL;
+            jtry_N75790(); jres_N75790 := jr_takeExc();
+            IF jres_N75790 # NIL THEN
+                jexc_N75790 := jr_excObj(jres_N75790);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                IF jisa_NumberFormatException(jexc_N75527) THEN
-                    l_e := jexc_N75527;
+                IF jisa_NumberFormatException(jexc_N75790) THEN
+                    l_e := jexc_N75790;
                 l_result := jgetf_FALSE__cBooleanFactory(BooleanFactory__s_getInstance_0__h());
                 IF jr_exc # NIL THEN RETURN NIL END;
                 ELSE
-                    jr_throw(jres_N75527);
+                    jr_throw(jres_N75790);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -116,11 +116,11 @@ PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m_toList_0__p_rO*(): Obje
     l_stringMaker: Object;
     l_number: Object;
     l_e: Object;
-    jres_N76441: Object;
-    jexc_N76441: Object;
-    jtbrk_N76441: BOOLEAN;
-    jtcont_N76441: BOOLEAN;
-  PROCEDURE jtry_N76441();
+    jres_N76704: Object;
+    jexc_N76704: Object;
+    jtbrk_N76704: BOOLEAN;
+    jtcont_N76704: BOOLEAN;
+  PROCEDURE jtry_N76704();
   BEGIN
                 l_number := jm_createInstance_1__hI__cSmallIntegerSingletonFactory(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hT(jm_getString_0__h__cABTextFieldItem(this.f_textFieldItem)));
                 IF jr_exc # NIL THEN RETURN END;
@@ -136,7 +136,7 @@ PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m_toList_0__p_rO*(): Obje
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76441;
+  END jtry_N76704;
 BEGIN
         l_list := BasicArrayListD__new_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -153,19 +153,19 @@ BEGIN
         l_stringMaker := StringMaker__new_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((l_textLength > 0) & (l_textLength < this.f_maxChars)) THEN
-            jtbrk_N76441 := FALSE; jtcont_N76441 := FALSE; jres_N76441 := NIL;
-            jtry_N76441(); jres_N76441 := jr_takeExc();
-            IF jres_N76441 # NIL THEN
-                jexc_N76441 := jr_excObj(jres_N76441);
+            jtbrk_N76704 := FALSE; jtcont_N76704 := FALSE; jres_N76704 := NIL;
+            jtry_N76704(); jres_N76704 := jr_takeExc();
+            IF jres_N76704 # NIL THEN
+                jexc_N76704 := jr_excObj(jres_N76704);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                IF jisa_NumberFormatException(jexc_N76441) THEN
-                    l_e := jexc_N76441;
+                IF jisa_NumberFormatException(jexc_N76704) THEN
+                    l_e := jexc_N76704;
                 jm_delete_2__hII__cStringMaker(l_stringMaker, 0, jm_length_0__h__cStringMaker(l_stringMaker));
                 IF jr_exc # NIL THEN RETURN NIL END;
                 jm_add_1__hT__cBasicArrayList(l_list, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, l_name), jr_str(" is not a number"))));
                 IF jr_exc # NIL THEN RETURN NIL END;
                 ELSE
-                    jr_throw(jres_N76441);
+                    jr_throw(jres_N76704);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;

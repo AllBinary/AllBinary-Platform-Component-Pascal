@@ -50,11 +50,11 @@ PROCEDURE (VAR this: GameCanvasRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N83029: Object;
-    jexc_N83029: Object;
-    jtbrk_N83029: BOOLEAN;
-    jtcont_N83029: BOOLEAN;
-  PROCEDURE jtry_N83029();
+    jres_N83162: Object;
+    jexc_N83162: Object;
+    jtbrk_N83162: BOOLEAN;
+    jtcont_N83162: BOOLEAN;
+  PROCEDURE jtry_N83162();
   BEGIN
             jm_setStartTime_1__hJ__cTimeDelayHelper(jm_getLoopTimeHelperP_0__h__cAllBinaryGameCanvas(this.f_allBinaryGameCanvas), jm_setStartTime_0__h__cGameTickTimeDelayHelper(this.f_gameTickTimeDelayHelper));
             IF jr_exc # NIL THEN RETURN END;
@@ -62,21 +62,21 @@ PROCEDURE (VAR this: GameCanvasRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_processGame_0__h__cAllBinaryGameCanvas(this.f_allBinaryGameCanvas);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N83029;
+  END jtry_N83162;
 BEGIN
-        jtbrk_N83029 := FALSE; jtcont_N83029 := FALSE; jres_N83029 := NIL;
-        jtry_N83029(); jres_N83029 := jr_takeExc();
-        IF jres_N83029 # NIL THEN
-            jexc_N83029 := jr_excObj(jres_N83029);
+        jtbrk_N83162 := FALSE; jtcont_N83162 := FALSE; jres_N83162 := NIL;
+        jtry_N83162(); jres_N83162 := jr_takeExc();
+        IF jres_N83162 # NIL THEN
+            jexc_N83162 := jr_excObj(jres_N83162);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N83029) THEN
-                l_e := jexc_N83029;
+            IF jisa_Exception(jexc_N83162) THEN
+                l_e := jexc_N83162;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_RUN__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N83029);
+                jr_throw(jres_N83162);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

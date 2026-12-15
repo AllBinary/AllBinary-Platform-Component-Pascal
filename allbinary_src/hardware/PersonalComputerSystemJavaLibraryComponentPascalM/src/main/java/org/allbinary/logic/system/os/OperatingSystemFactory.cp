@@ -67,13 +67,13 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0_
     l_osVersion: Object;
     l_log: Object;
     l_e: Object;
-    jres_N70280: Object;
-    jexc_N70280: Object;
-    jtbrk_N70280: BOOLEAN;
-    jtcont_N70280: BOOLEAN;
+    jres_N70452: Object;
+    jexc_N70452: Object;
+    jtbrk_N70452: BOOLEAN;
+    jtcont_N70452: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N70280();
+  PROCEDURE jtry_N70452();
   BEGIN
             l_operatingSystems := OperatingSystems__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -127,15 +127,15 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0_
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := this.f_genericOperatingSystem; jret := TRUE; RETURN;
-  END jtry_N70280;
+  END jtry_N70452;
 BEGIN
-        jtbrk_N70280 := FALSE; jtcont_N70280 := FALSE; jres_N70280 := NIL;
-        jtry_N70280(); jres_N70280 := jr_takeExc();
-        IF jres_N70280 # NIL THEN
-            jexc_N70280 := jr_excObj(jres_N70280);
+        jtbrk_N70452 := FALSE; jtcont_N70452 := FALSE; jres_N70452 := NIL;
+        jtry_N70452(); jres_N70452 := jr_takeExc();
+        IF jres_N70452 # NIL THEN
+            jexc_N70452 := jr_excObj(jres_N70452);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N70280) THEN
-                l_e := jexc_N70280;
+            IF jisa_Exception(jexc_N70452) THEN
+                l_e := jexc_N70452;
             IF jm_contains_1__hO__cBasicArrayList(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR__cLogConfigTypeFactory(LogConfigTypeFactory__s_getInstance_0__h())) THEN
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -143,7 +143,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN NoOperatingSystem__sget_NO_OPERATING_SYSTEM();
             ELSE
-                jr_throw(jres_N70280);
+                jr_throw(jres_N70452);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

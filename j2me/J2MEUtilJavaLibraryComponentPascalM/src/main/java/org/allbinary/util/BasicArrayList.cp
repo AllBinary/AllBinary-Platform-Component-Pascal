@@ -194,7 +194,7 @@ PROCEDURE (VAR this: BasicArrayListDesc) m_addAll2_1__pO_rZ*(l_list: Object): BO
     l_listSize: INTEGER;
     l_index: INTEGER;
 BEGIN
-        BasicArrayList__u_ensureCapacity_1__hU(this.jself, (this.f_currentIndex + jgetf_currentIndex__cBasicArrayList(l_list)));
+        BasicArrayList__u_ensureCapacity_1__hI(this.jself, (this.f_currentIndex + jgetf_currentIndex__cBasicArrayList(l_list)));
         IF jr_exc # NIL THEN RETURN FALSE END;
         l_listSize := jgetf_currentIndex__cBasicArrayList(l_list);
         IF jr_exc # NIL THEN RETURN FALSE END;
@@ -460,7 +460,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < this.f_currentIndex) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h(this.f_objectArray.a[l_index]));
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cObject(this.f_objectArray.a[l_index]));
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_append_1__hT__cStringMaker(l_stringBuffer, l_COMMA_SEP);
             IF jr_exc # NIL THEN RETURN NIL END;

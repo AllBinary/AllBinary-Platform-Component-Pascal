@@ -50,9 +50,9 @@ END m_onMotionGestureEvent_1__pO_rV;
 PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m_onScrolledMotionGestureEvent_1__pO_rV*(l_motionGestureEvent: Object), EXTENSIBLE;
 BEGIN
 END m_onScrolledMotionGestureEvent_1__pO_rV;
-PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m_setCanvas_1__pO_rV*(l_canvas: Object), EXTENSIBLE;
+PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m_setCanvas_1__pO_rV*(l_canvas_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_canvas := l_canvas;
+        this.f_canvas := l_canvas_j1;
 END m_setCanvas_1__pO_rV;
 PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m_getCanvas_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN

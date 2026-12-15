@@ -111,7 +111,7 @@ BEGIN
             IF (this.f_lastDamage.a[l_index] # 0) THEN
                 l_delta := (10 * ((l_index + 2)));
                 IF jr_exc # NIL THEN RETURN END;
-                jm_setBasicColorP_2__hOU__cBasicColorSetUtil(this.f_basicSetColorUtil, l_graphics, jm_get_0__h__cBasicColorArrayIndexer(PtsDamageFloaters__sget_basicColorArrayIndexer()));
+                jm_setBasicColorP_2__hOO__cBasicColorSetUtil(this.f_basicSetColorUtil, l_graphics, jm_get_0__h__cBasicColorArrayIndexer(PtsDamageFloaters__sget_basicColorArrayIndexer()));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_drawChars_6__hACIIIII__cGraphics(l_graphics, jr_toIntArray(this.f_lastDamageString.a[l_index]), 0, this.f_lastDamageStringSizeArray.a[l_index], (l_x - jm_getNextInt_1__hI__cMyRandomFactory(this.f_myRandomFactory, l_delta)), (l_y - l_delta), 0);
                 IF jr_exc # NIL THEN RETURN END;

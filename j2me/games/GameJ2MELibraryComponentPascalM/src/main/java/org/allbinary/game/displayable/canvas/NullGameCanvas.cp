@@ -37,32 +37,32 @@ END NullGameCanvas__initFields;
 PROCEDURE NullGameCanvas__s_createNull_0__p*(): Object;
   VAR
     l_e: Object;
-    jres_N84815: Object;
-    jexc_N84815: Object;
-    jtbrk_N84815: BOOLEAN;
-    jtcont_N84815: BOOLEAN;
+    jres_N85079: Object;
+    jexc_N85079: Object;
+    jtbrk_N85079: BOOLEAN;
+    jtcont_N85079: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N84815();
+  PROCEDURE jtry_N85079();
   BEGIN
             jretv := NullGameCanvas__new_1__hO(AllBinaryGameLayerManager__s_getNullInstance_0__h()); jret := TRUE; RETURN;
-  END jtry_N84815;
+  END jtry_N85079;
 BEGIN
     NullGameCanvas__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N84815 := FALSE; jtcont_N84815 := FALSE; jres_N84815 := NIL;
-        jtry_N84815(); jres_N84815 := jr_takeExc();
-        IF jres_N84815 # NIL THEN
-            jexc_N84815 := jr_excObj(jres_N84815);
+        jtbrk_N85079 := FALSE; jtcont_N85079 := FALSE; jres_N85079 := NIL;
+        jtry_N85079(); jres_N85079 := jr_takeExc();
+        IF jres_N85079 # NIL THEN
+            jexc_N85079 := jr_excObj(jres_N85079);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N84815) THEN
-                l_e := jexc_N84815;
+            IF jisa_Exception(jexc_N85079) THEN
+                l_e := jexc_N85079;
             jm_put_4__hTTTU__cLogUtil(LogUtil__s_getInstance_0__h(), jgetf_EXCEPTION__cCommonStrings(CommonStrings__s_getInstance_0__h()), jr_str("NullGameCanvas"), jgetf_GET_INSTANCE__cCommonStrings(CommonStrings__s_getInstance_0__h()), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             jr_throw(RuntimeException__new_0__h());
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N84815);
+                jr_throw(jres_N85079);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -156,29 +156,29 @@ END m_draw_1__pO_rV;
 PROCEDURE (VAR this: NullGameCanvasDesc) m_run_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N86225: Object;
-    jexc_N86225: Object;
-    jtbrk_N86225: BOOLEAN;
-    jtcont_N86225: BOOLEAN;
-  PROCEDURE jtry_N86225();
+    jres_N86489: Object;
+    jexc_N86489: Object;
+    jtbrk_N86489: BOOLEAN;
+    jtcont_N86489: BOOLEAN;
+  PROCEDURE jtry_N86489();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START_RUNNABLE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_END_RUNNABLE__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N86225;
+  END jtry_N86489;
 BEGIN
-        jtbrk_N86225 := FALSE; jtcont_N86225 := FALSE; jres_N86225 := NIL;
-        jtry_N86225(); jres_N86225 := jr_takeExc();
-        IF jres_N86225 # NIL THEN
-            jexc_N86225 := jr_excObj(jres_N86225);
+        jtbrk_N86489 := FALSE; jtcont_N86489 := FALSE; jres_N86489 := NIL;
+        jtry_N86489(); jres_N86489 := jr_takeExc();
+        IF jres_N86489 # NIL THEN
+            jexc_N86489 := jr_excObj(jres_N86489);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N86225) THEN
-                l_e := jexc_N86225;
+            IF jisa_Exception(jexc_N86489) THEN
+                l_e := jexc_N86489;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_RUN__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N86225);
+                jr_throw(jres_N86489);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

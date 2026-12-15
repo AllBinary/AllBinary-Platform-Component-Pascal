@@ -49,11 +49,11 @@ PROCEDURE (VAR this: GameCanvasPauseRunnableDesc) m_processLoopSleep_0__p_rV*(),
     l_isOpenGL: BOOLEAN;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N83185: Object;
-    jexc_N83185: Object;
-    jtbrk_N83185: BOOLEAN;
-    jtcont_N83185: BOOLEAN;
-  PROCEDURE jtry_N83185();
+    jres_N83318: Object;
+    jexc_N83318: Object;
+    jtbrk_N83318: BOOLEAN;
+    jtcont_N83318: BOOLEAN;
+  PROCEDURE jtry_N83318();
   BEGIN
             l_features := Features__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -63,21 +63,21 @@ PROCEDURE (VAR this: GameCanvasPauseRunnableDesc) m_processLoopSleep_0__p_rV*(),
                 jm_processSleep_0__h__cAllBinaryGameCanvas(this.f_allBinaryGameCanvas);
                 IF jr_exc # NIL THEN RETURN END;
             END;
-  END jtry_N83185;
+  END jtry_N83318;
 BEGIN
-        jtbrk_N83185 := FALSE; jtcont_N83185 := FALSE; jres_N83185 := NIL;
-        jtry_N83185(); jres_N83185 := jr_takeExc();
-        IF jres_N83185 # NIL THEN
-            jexc_N83185 := jr_excObj(jres_N83185);
+        jtbrk_N83318 := FALSE; jtcont_N83318 := FALSE; jres_N83318 := NIL;
+        jtry_N83318(); jres_N83318 := jr_takeExc();
+        IF jres_N83318 # NIL THEN
+            jexc_N83318 := jr_excObj(jres_N83318);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N83185) THEN
-                l_e := jexc_N83185;
+            IF jisa_Exception(jexc_N83318) THEN
+                l_e := jexc_N83318;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_RUN__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N83185);
+                jr_throw(jres_N83318);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

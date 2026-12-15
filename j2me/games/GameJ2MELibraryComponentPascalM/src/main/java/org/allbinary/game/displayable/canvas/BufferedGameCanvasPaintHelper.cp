@@ -40,7 +40,7 @@ BEGIN
     this.f_anchor := Anchor__sget_TOP_LEFT();
     IF jr_exc # NIL THEN RETURN END;
 END BufferedGameCanvasPaintHelper__initFields;
-PROCEDURE BufferedGameCanvasPaintHelper__init_1__pO*(this: BufferedGameCanvasPaintHelper; l_gameCanvas: Object);
+PROCEDURE BufferedGameCanvasPaintHelper__init_1__pO*(this: BufferedGameCanvasPaintHelper; l_gameCanvas_j1: Object);
 BEGIN
     ProcessPaintable__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -49,13 +49,13 @@ BEGIN
         jr_throw(Exception__new_1__hT(jr_str("No Longer Used")));
         IF jr_exc # NIL THEN RETURN END;
 END BufferedGameCanvasPaintHelper__init_1__pO;
-PROCEDURE BufferedGameCanvasPaintHelper__new_1__pO*(l_gameCanvas: Object): Object;
+PROCEDURE BufferedGameCanvasPaintHelper__new_1__pO*(l_gameCanvas_j1: Object): Object;
   VAR this: BufferedGameCanvasPaintHelper;
 BEGIN
     BufferedGameCanvasPaintHelper__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    BufferedGameCanvasPaintHelper__init_1__pO(this, l_gameCanvas);
+    BufferedGameCanvasPaintHelper__init_1__pO(this, l_gameCanvas_j1);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BufferedGameCanvasPaintHelper__new_1__pO;
@@ -65,7 +65,7 @@ PROCEDURE (VAR this: BufferedGameCanvasPaintHelperDesc) m_process_0__p_rV*(), EX
 BEGIN
         l_myCanvas := (jcast_MyCanvas(this.f_gameCanvas));
         IF jr_exc # NIL THEN RETURN END;
-        jm_draw_1__hU__cMyCanvas(l_myCanvas, jm_getGraphics_0__h(this.f_offScreenImage.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]));
+        jm_draw_1__hO__cMyCanvas(l_myCanvas, jm_getGraphics_0__h__cImage(this.f_offScreenImage.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]));
         IF jr_exc # NIL THEN RETURN END;
         jm_next_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
         IF jr_exc # NIL THEN RETURN END;

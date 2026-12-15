@@ -92,7 +92,7 @@ BEGIN
             this.f_lastFrameStartTime := l_currentTime;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        IF (jm_getFrame_0__h(this.f_animationInterfaceArray.a[0]) = 0) THEN
+        IF (jm_getFrame_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[0]) = 0) THEN
             jr_setget(jgetf_loopIndex__cIndexedAnimationBehavior(l_indexedAnimationBehavior), jgetf_loopIndex__cIndexedAnimationBehavior(l_indexedAnimationBehavior) + 1);
             IF jr_exc # NIL THEN RETURN END;
         END;
@@ -122,12 +122,12 @@ BEGIN
 END m_getSequence_0__p_rAI;
 PROCEDURE (VAR this: TitleAnimationDesc) m_getSize_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getSize_0__h(this.f_animationInterfaceArray.a[0]);
+        RETURN jm_getSize_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[0]);
     RETURN 0;
 END m_getSize_0__p_rI;
 PROCEDURE (VAR this: TitleAnimationDesc) m_getFrame_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getFrame_0__h(this.f_animationInterfaceArray.a[0]);
+        RETURN jm_getFrame_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[0]);
     RETURN 0;
 END m_getFrame_0__p_rI;
 PROCEDURE (VAR this: TitleAnimationDesc) m_setFrame_1__pI_rV*(l_frame: INTEGER), EXTENSIBLE;
@@ -137,7 +137,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < this.f_sizeP) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_setFrame_1__hI(this.f_animationInterfaceArray.a[l_index], l_frame);
+            jm_setFrame_1__hI__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], l_frame);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;
@@ -166,7 +166,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < this.f_sizeP) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_previousFrame_0__h(this.f_animationInterfaceArray.a[l_index]);
+            jm_previousFrame_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;
@@ -182,8 +182,8 @@ END m_paintFrameXY_4__pOIII_rV;
 PROCEDURE (VAR this: TitleAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object; l_ax: INTEGER; l_ay: INTEGER), EXTENSIBLE;
   VAR
     l_x: INTEGER;
-    l_deltaX: INTEGER;
-    l_deltaY: INTEGER;
+    l_deltaX_j1: INTEGER;
+    l_deltaY_j1: INTEGER;
     l_index: INTEGER;
 BEGIN
         l_x := 0;
@@ -197,16 +197,16 @@ BEGIN
         l_index := 0;
         WHILE (l_index < this.f_sizeP) DO
             IF jr_exc # NIL THEN RETURN END;
-            l_deltaX := (this.f_dxArray.a[l_index] + l_x);
+            l_deltaX_j1 := (this.f_dxArray.a[l_index] + l_x);
             IF jr_exc # NIL THEN RETURN END;
-            l_deltaY := (this.f_dyArray.a[l_index] + this.f_y);
+            l_deltaY_j1 := (this.f_dyArray.a[l_index] + this.f_y);
             IF jr_exc # NIL THEN RETURN END;
             IF (this.f_basicColorArray.a[l_index] # this.f_CLEAR_COLOR) THEN
                 jm_setBasicColorP_2__hOO__cBasicColorSetUtil(this.f_basicSetColorUtil, l_graphics, this.f_basicColorArray.a[l_index]);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintXY_3__hOII(this.f_animationInterfaceArray.a[l_index], l_graphics, l_deltaX, l_deltaY);
+            jm_paintXY_3__hOII__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], l_graphics, l_deltaX_j1, l_deltaY_j1);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;

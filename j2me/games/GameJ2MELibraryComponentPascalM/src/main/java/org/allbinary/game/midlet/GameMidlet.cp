@@ -228,11 +228,11 @@ PROCEDURE (VAR this: GameMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional: BOO
     l_METHOD_NAME: Object;
     l_gameAdState: Object;
     l_e: Object;
-    jres_N104214: Object;
-    jexc_N104214: Object;
-    jtbrk_N104214: BOOLEAN;
-    jtcont_N104214: BOOLEAN;
-  PROCEDURE jtry_N104214();
+    jres_N104747: Object;
+    jexc_N104747: Object;
+    jtbrk_N104747: BOOLEAN;
+    jtcont_N104747: BOOLEAN;
+  PROCEDURE jtry_N104747();
   BEGIN
             PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cAndroidGameStatistics(GameStatisticsFactory__s_getInstance_0__h()), this.jself, l_METHOD_NAME);
             IF jr_exc # NIL THEN RETURN END;
@@ -256,21 +256,21 @@ PROCEDURE (VAR this: GameMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional: BOO
             IF jr_exc # NIL THEN RETURN END;
             PreLogUtil__s_put_3__hTOT(jgetf_END__cCommonStrings(this.f_commonStrings), this.jself, l_METHOD_NAME);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N104214;
+  END jtry_N104747;
 BEGIN
         l_METHOD_NAME := jr_str("GameMidlet::destroyApp");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N104214 := FALSE; jtcont_N104214 := FALSE; jres_N104214 := NIL;
-        jtry_N104214(); jres_N104214 := jr_takeExc();
-        IF jres_N104214 # NIL THEN
-            jexc_N104214 := jr_excObj(jres_N104214);
+        jtbrk_N104747 := FALSE; jtcont_N104747 := FALSE; jres_N104747 := NIL;
+        jtry_N104747(); jres_N104747 := jr_takeExc();
+        IF jres_N104747 # NIL THEN
+            jexc_N104747 := jr_excObj(jres_N104747);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N104214) THEN
-                l_e := jexc_N104214;
+            IF jisa_Exception(jexc_N104747) THEN
+                l_e := jexc_N104747;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, l_METHOD_NAME, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N104214);
+                jr_throw(jres_N104747);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -282,13 +282,13 @@ PROCEDURE (VAR this: GameMidletDesc) m_startApp_0__p_rV*(), EXTENSIBLE;
   VAR
     l_gameAdState: Object;
     l_START_APP: Object;
-    l_gameCanvasRunnableInterface: Object;
+    l_gameCanvasRunnableInterface_j1: Object;
     l_e: Object;
-    jres_N104793: Object;
-    jexc_N104793: Object;
-    jtbrk_N104793: BOOLEAN;
-    jtcont_N104793: BOOLEAN;
-  PROCEDURE jtry_N104793();
+    jres_N105326: Object;
+    jexc_N105326: Object;
+    jtbrk_N105326: BOOLEAN;
+    jtcont_N105326: BOOLEAN;
+  PROCEDURE jtry_N105326();
   BEGIN
             l_gameAdState := jm_getCurrentInstance_0__h__cGameAdStateFactory(this.f_gameAdStateFactory);
             IF jr_exc # NIL THEN RETURN END;
@@ -298,8 +298,8 @@ PROCEDURE (VAR this: GameMidletDesc) m_startApp_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, l_START_APP);
             IF jr_exc # NIL THEN RETURN END;
-            l_gameCanvasRunnableInterface := this.f_allbinaryGameCanvasRunnableInterface;
-            IF (l_gameCanvasRunnableInterface = NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) THEN
+            l_gameCanvasRunnableInterface_j1 := this.f_allbinaryGameCanvasRunnableInterface;
+            IF (l_gameCanvasRunnableInterface_j1 = NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()) THEN
                 jm_setCurrentGameState_1__hO__cGameMidletStateFactory(this.f_gameMidletStateFactory, jgetf_NO_GAME_STATE__cGameStateFactory(this.f_gameStateFactory));
                 IF jr_exc # NIL THEN RETURN END;
                 GameMidlet__u_setDemo_0__h(this.jself);
@@ -307,7 +307,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_startApp_0__p_rV*(), EXTENSIBLE;
             ELSE
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("GameCanvasRunnableInterface is available"), this.jself, l_START_APP);
                 IF jr_exc # NIL THEN RETURN END;
-                IF (l_gameCanvasRunnableInterface = GameMidlet__u_getCurrentDisplayable_0__h(this.jself)) THEN
+                IF (l_gameCanvasRunnableInterface_j1 = GameMidlet__u_getCurrentDisplayable_0__h(this.jself)) THEN
                     GameMidlet__u_unPauseAppBackground_1__hZ(this.jself, FALSE);
                     IF jr_exc # NIL THEN RETURN END;
                 ELSE
@@ -317,15 +317,15 @@ PROCEDURE (VAR this: GameMidletDesc) m_startApp_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N104793;
+  END jtry_N105326;
 BEGIN
-        jtbrk_N104793 := FALSE; jtcont_N104793 := FALSE; jres_N104793 := NIL;
-        jtry_N104793(); jres_N104793 := jr_takeExc();
-        IF jres_N104793 # NIL THEN
-            jexc_N104793 := jr_excObj(jres_N104793);
+        jtbrk_N105326 := FALSE; jtcont_N105326 := FALSE; jres_N105326 := NIL;
+        jtry_N105326(); jres_N105326 := jr_takeExc();
+        IF jres_N105326 # NIL THEN
+            jexc_N105326 := jr_excObj(jres_N105326);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N104793) THEN
-                l_e := jexc_N104793;
+            IF jisa_Exception(jexc_N105326) THEN
+                l_e := jexc_N105326;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("startApp"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             GameMidlet__u_destroyApp_1__hZ(this.jself, FALSE);
@@ -333,7 +333,7 @@ BEGIN
             GameMidlet__u_notifyDestroyed_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N104793);
+                jr_throw(jres_N105326);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -345,13 +345,13 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
     l_label: Object;
     l_gameCommandsFactory: Object;
     l_allbinaryGameCanvasRunnableInterface: Object;
-    l_gameCanvasRunnableInterface: Object;
+    l_gameCanvasRunnableInterface_j1: Object;
     l_mainFeatureFactory: Object;
     l_isFullScreen: BOOLEAN;
     l_virtualKeyboardEventHandler: Object;
     l_highScoreTextBox: Object;
     l_keyValuePersistance: Object;
-    l_loadGameForm: Object;
+    l_loadGameForm_j1: Object;
     l_index: INTEGER;
     l_menuListener: Object;
     l_layerManager: Object;
@@ -359,6 +359,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
     l_inGameOptionsForm: Object;
     l_progressCanvas: Object;
     l_inGameOptionsFormFactory: Object;
+    l_inGameOptionsForm_j1: Object;
     l_tempDisplayable: Object;
     l_gameInputMappingCanvas: Object;
     l_highScoresCanvas: Object;
@@ -367,11 +368,11 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
     l_list: Object;
     l_lockableFeature: Object;
     l_e: Object;
-    jres_N105468: Object;
-    jexc_N105468: Object;
-    jtbrk_N105468: BOOLEAN;
-    jtcont_N105468: BOOLEAN;
-  PROCEDURE jtry_N105468();
+    jres_N106001: Object;
+    jexc_N106001: Object;
+    jtbrk_N106001: BOOLEAN;
+    jtcont_N106001: BOOLEAN;
+  PROCEDURE jtry_N106001();
   BEGIN
             l_displayableAsString := this.f_NO_DISPLAYABLE;
             IF (l_displayable # NIL) THEN
@@ -390,10 +391,10 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
             l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_allbinaryGameCanvasRunnableInterface := this.f_allbinaryGameCanvasRunnableInterface;
-            l_gameCanvasRunnableInterface := l_allbinaryGameCanvasRunnableInterface;
+            l_gameCanvasRunnableInterface_j1 := l_allbinaryGameCanvasRunnableInterface;
             IF (l_command = jgetf_SHOW_GAME_CANVAS__cGameCommandsFactory(l_gameCommandsFactory)) THEN
-                IF ((jm_getCurrent_0__h__cDisplay(GameMidlet__u_getDisplay_0__h(this.jself)) # l_gameCanvasRunnableInterface) & (jm_getType_0__h__cGameCanvasRunnableInterface(l_allbinaryGameCanvasRunnableInterface) # jm_getType_0__h__cNullGameCanvasRunnable(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))) THEN
-                    GameMidlet__u_setDisplay_1__hO(this.jself, jcast_Displayable(l_gameCanvasRunnableInterface));
+                IF ((jm_getCurrent_0__h__cDisplay(GameMidlet__u_getDisplay_0__h(this.jself)) # l_gameCanvasRunnableInterface_j1) & (jm_getType_0__h__cGameCanvasRunnableInterface(l_allbinaryGameCanvasRunnableInterface) # jm_getType_0__h__cNullGameCanvasRunnable(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))) THEN
+                    GameMidlet__u_setDisplay_1__hO(this.jself, jcast_Displayable(l_gameCanvasRunnableInterface_j1));
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -404,7 +405,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
                 IF jr_exc # NIL THEN RETURN END;
                 jm_close_0__h__cMenuListener(l_menuListener);
                 IF jr_exc # NIL THEN RETURN END;
-                GameMidlet__u_setDisplay_1__hO(this.jself, jcast_Displayable(l_gameCanvasRunnableInterface));
+                GameMidlet__u_setDisplay_1__hO(this.jself, jcast_Displayable(l_gameCanvasRunnableInterface_j1));
                 IF jr_exc # NIL THEN RETURN END;
                 GameMidlet__u_unPauseAppBackground_1__hZ(this.jself, FALSE);
                 IF jr_exc # NIL THEN RETURN END;
@@ -584,11 +585,11 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
                 IF jr_exc # NIL THEN RETURN END;
                 jm_init_5__hOOTOO__cInGameOptionsFormFactory(l_inGameOptionsFormFactory, this.jself, InGameFeatures__new_0__h(), jr_str("Options In Game"), jm_getBackgroundBasicColor_0__h__cAllBinaryGameLayerManager(l_layerManager), jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(l_layerManager));
                 IF jr_exc # NIL THEN RETURN END;
-                l_inGameOptionsForm := jm_get_0__h__cInGameOptionsFormFactory(l_inGameOptionsFormFactory);
+                l_inGameOptionsForm_j1 := jm_get_0__h__cInGameOptionsFormFactory(l_inGameOptionsFormFactory);
                 IF jr_exc # NIL THEN RETURN END;
-                jm_setItemStateListener_1__hO__cCommandForm(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface);
+                jm_setItemStateListener_1__hO__cCommandForm(l_inGameOptionsForm_j1, l_allbinaryGameCanvasRunnableInterface);
                 IF jr_exc # NIL THEN RETURN END;
-                GameMidlet__u_commandAction_2__hOO(this.jself, jgetf_SET_MENU_DISPLAYABLE__cGameCommandsFactory(l_gameCommandsFactory), l_inGameOptionsForm);
+                GameMidlet__u_commandAction_2__hOO(this.jself, jgetf_SET_MENU_DISPLAYABLE__cGameCommandsFactory(l_gameCommandsFactory), l_inGameOptionsForm_j1);
                 IF jr_exc # NIL THEN RETURN END;
             ELSIF (l_command = InGameOptionsForm__sget_DEFAULT()) THEN
                 l_inGameOptionsForm := jcast_InGameOptionsForm(jm_get_0__h__cInGameOptionsFormFactory(InGameOptionsFormFactory__s_getInstance_0__h()));
@@ -658,9 +659,9 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
                 GameMidlet__u_commandAction_2__hOO(this.jself, jgetf_SET_MENU_DISPLAYABLE__cGameCommandsFactory(l_gameCommandsFactory), GameMidlet__u_getLoadGameForm_0__h(this.jself));
                 IF jr_exc # NIL THEN RETURN END;
             ELSIF (l_command = jgetf_LOAD_FILE__cGameCommandsFactory(l_gameCommandsFactory)) THEN
-                l_loadGameForm := jcast_LoadGameForm(GameMidlet__u_getLoadGameForm_0__h(this.jself));
+                l_loadGameForm_j1 := jcast_LoadGameForm(GameMidlet__u_getLoadGameForm_0__h(this.jself));
                 IF jr_exc # NIL THEN RETURN END;
-                l_index := jm_getSelectedId_0__h__cLoadGameForm(l_loadGameForm);
+                l_index := jm_getSelectedId_0__h__cLoadGameForm(l_loadGameForm_j1);
                 IF jr_exc # NIL THEN RETURN END;
                 IF (l_index # (-1)) THEN
                     l_keyValuePersistance := GamePersistanceSingleton__s_getInstance_0__h();
@@ -680,9 +681,9 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
                 END;
                 IF jr_exc # NIL THEN RETURN END;
             ELSIF (l_command = jgetf_DELETE_FILE__cGameCommandsFactory(l_gameCommandsFactory)) THEN
-                l_loadGameForm := jcast_LoadGameForm(GameMidlet__u_getLoadGameForm_0__h(this.jself));
+                l_loadGameForm_j1 := jcast_LoadGameForm(GameMidlet__u_getLoadGameForm_0__h(this.jself));
                 IF jr_exc # NIL THEN RETURN END;
-                l_index := jm_getSelectedText_0__h__cLoadGameForm(l_loadGameForm);
+                l_index := jm_getSelectedText_0__h__cLoadGameForm(l_loadGameForm_j1);
                 IF jr_exc # NIL THEN RETURN END;
                 IF (l_index # (-1)) THEN
                     l_keyValuePersistance := GamePersistanceSingleton__s_getInstance_0__h();
@@ -747,15 +748,15 @@ PROCEDURE (VAR this: GameMidletDesc) m_commandAction_2__pOO_rV*(l_command: Objec
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N105468;
+  END jtry_N106001;
 BEGIN
-        jtbrk_N105468 := FALSE; jtcont_N105468 := FALSE; jres_N105468 := NIL;
-        jtry_N105468(); jres_N105468 := jr_takeExc();
-        IF jres_N105468 # NIL THEN
-            jexc_N105468 := jr_excObj(jres_N105468);
+        jtbrk_N106001 := FALSE; jtcont_N106001 := FALSE; jres_N106001 := NIL;
+        jtry_N106001(); jres_N106001 := jr_takeExc();
+        IF jres_N106001 # NIL THEN
+            jexc_N106001 := jr_excObj(jres_N106001);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N105468) THEN
-                l_e := jexc_N105468;
+            IF jisa_Exception(jexc_N106001) THEN
+                l_e := jexc_N106001;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_EXCEPTION_LABEL__cCommonStrings(this.f_commonStrings)), jm_getLabel_0__h__cCommand(l_command))), this.jself, jgetf_COMMAND_ACTION__cMidletStrings(this.f_midletStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             IF (l_command # jgetf_EXIT_COMMAND__cGameCommandsFactory(GameCommandsFactory__s_getInstance_0__h())) THEN
@@ -764,7 +765,7 @@ BEGIN
             END;
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N105468);
+                jr_throw(jres_N106001);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -908,7 +909,7 @@ PROCEDURE (VAR this: GameMidletDesc) m_save_0__p_rV*(), EXTENSIBLE;
   VAR
     l_hashtable: Object;
 BEGIN
-        jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings));
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_SAVE__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
         l_hashtable := GameMidlet__u_getCurrentStateHashtable_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -945,9 +946,9 @@ BEGIN
         RETURN l_hashtable;
     RETURN NIL;
 END m_getCurrentStateHashtable_0__p_rO;
-PROCEDURE (VAR this: GameMidletDesc) m_setLoadGameForm_1__pO_rV*(l_loadGameForm: Object), EXTENSIBLE;
+PROCEDURE (VAR this: GameMidletDesc) m_setLoadGameForm_1__pO_rV*(l_loadGameForm_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_loadGameForm := l_loadGameForm;
+        this.f_loadGameForm := l_loadGameForm_j1;
 END m_setLoadGameForm_1__pO_rV;
 PROCEDURE (VAR this: GameMidletDesc) m_getLoadGameForm_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN

@@ -65,29 +65,29 @@ END m_process_2__pOO_rV;
 PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_open_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N69704: Object;
-    jexc_N69704: Object;
-    jtbrk_N69704: BOOLEAN;
-    jtcont_N69704: BOOLEAN;
-  PROCEDURE jtry_N69704();
+    jres_N69765: Object;
+    jexc_N69765: Object;
+    jtbrk_N69765: BOOLEAN;
+    jtcont_N69765: BOOLEAN;
+  PROCEDURE jtry_N69765();
   BEGIN
             Thread__s_sleep_1__hI(120);
             IF jr_exc # NIL THEN RETURN END;
             VirtualKeyboardEventHandler__u_fireEvent_1__hO(this.jself, this.f_SHOW_EVENT);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N69704;
+  END jtry_N69765;
 BEGIN
-        jtbrk_N69704 := FALSE; jtcont_N69704 := FALSE; jres_N69704 := NIL;
-        jtry_N69704(); jres_N69704 := jr_takeExc();
-        IF jres_N69704 # NIL THEN
-            jexc_N69704 := jr_excObj(jres_N69704);
+        jtbrk_N69765 := FALSE; jtcont_N69765 := FALSE; jres_N69765 := NIL;
+        jtry_N69765(); jres_N69765 := jr_takeExc();
+        IF jres_N69765 # NIL THEN
+            jexc_N69765 := jr_excObj(jres_N69765);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N69704) THEN
-                l_e := jexc_N69704;
+            IF jisa_Exception(jexc_N69765) THEN
+                l_e := jexc_N69765;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("open"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N69704);
+                jr_throw(jres_N69765);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -96,29 +96,29 @@ END m_open_0__p_rV;
 PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m_close_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N69887: Object;
-    jexc_N69887: Object;
-    jtbrk_N69887: BOOLEAN;
-    jtcont_N69887: BOOLEAN;
-  PROCEDURE jtry_N69887();
+    jres_N69948: Object;
+    jexc_N69948: Object;
+    jtbrk_N69948: BOOLEAN;
+    jtcont_N69948: BOOLEAN;
+  PROCEDURE jtry_N69948();
   BEGIN
             Thread__s_sleep_1__hI(120);
             IF jr_exc # NIL THEN RETURN END;
             VirtualKeyboardEventHandler__u_fireEvent_1__hO(this.jself, this.f_HIDE_EVENT);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N69887;
+  END jtry_N69948;
 BEGIN
-        jtbrk_N69887 := FALSE; jtcont_N69887 := FALSE; jres_N69887 := NIL;
-        jtry_N69887(); jres_N69887 := jr_takeExc();
-        IF jres_N69887 # NIL THEN
-            jexc_N69887 := jr_excObj(jres_N69887);
+        jtbrk_N69948 := FALSE; jtcont_N69948 := FALSE; jres_N69948 := NIL;
+        jtry_N69948(); jres_N69948 := jr_takeExc();
+        IF jres_N69948 # NIL THEN
+            jexc_N69948 := jr_excObj(jres_N69948);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N69887) THEN
-                l_e := jexc_N69887;
+            IF jisa_Exception(jexc_N69948) THEN
+                l_e := jexc_N69948;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_CLOSE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N69887);
+                jr_throw(jres_N69948);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

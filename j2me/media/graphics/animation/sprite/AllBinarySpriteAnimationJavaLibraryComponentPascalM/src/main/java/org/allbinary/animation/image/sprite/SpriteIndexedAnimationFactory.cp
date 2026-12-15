@@ -88,9 +88,9 @@ BEGIN
         l_sprite := jm_createImage_5__hOIIII__cAnimationFactorySpriteScaleUtil(this.f_animationFactorySpriteScaleUtil, SpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), jgetf_width__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_height__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_scaleWidth__cScaleProperties(this.f_scaleProperties), jgetf_scaleHeight__cScaleProperties(this.f_scaleProperties));
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0) OR (jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0)) THEN
-            RETURN AdjustedSpriteIndexedAnimation__new_6__hOOAOIIU(l_sprite, SpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), this.f_basicColorArray, jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN AdjustedSpriteIndexedAnimation__new_6__hOOAOIIO(l_sprite, SpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), this.f_basicColorArray, jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         ELSE
-            RETURN SpriteIndexedAnimation__new_4__hOOAOU(l_sprite, SpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), this.f_basicColorArray, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN SpriteIndexedAnimation__new_4__hOOAOO(l_sprite, SpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), this.f_basicColorArray, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;

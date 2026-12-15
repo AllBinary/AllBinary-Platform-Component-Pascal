@@ -64,7 +64,7 @@ BEGIN
             l_index := 0;
             WHILE (l_index < jr_alen(this.f_keys)) DO
                 IF jr_exc # NIL THEN RETURN END;
-                KeyPressesAI__super_processKeyAI_1__hI(this.jself, jm_intValue_0__h(this.f_keys.a[l_index]));
+                KeyPressesAI__super_processKeyAI_1__hI(this.jself, jm_intValue_0__h__cInteger(this.f_keys.a[l_index]));
                 IF jr_exc # NIL THEN RETURN END;
                 l_index := l_index + 1;
             END;

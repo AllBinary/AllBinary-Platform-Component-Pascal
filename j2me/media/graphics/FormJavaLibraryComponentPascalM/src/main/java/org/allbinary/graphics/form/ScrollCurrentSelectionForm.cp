@@ -213,11 +213,11 @@ PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m_paint_1__pO_rV*(l_graphic
     l_diffX: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N78181: Object;
-    jexc_N78181: Object;
-    jtbrk_N78181: BOOLEAN;
-    jtcont_N78181: BOOLEAN;
-  PROCEDURE jtry_N78181();
+    jres_N78216: Object;
+    jexc_N78216: Object;
+    jtbrk_N78216: BOOLEAN;
+    jtcont_N78216: BOOLEAN;
+  PROCEDURE jtry_N78216();
   BEGIN
             jm_process_0__h__cProcessor(this.f_processor);
             IF jr_exc # NIL THEN RETURN END;
@@ -263,19 +263,19 @@ PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m_paint_1__pO_rV*(l_graphic
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78181;
+  END jtry_N78216;
 BEGIN
-        jtbrk_N78181 := FALSE; jtcont_N78181 := FALSE; jres_N78181 := NIL;
-        jtry_N78181(); jres_N78181 := jr_takeExc();
-        IF jres_N78181 # NIL THEN
-            jexc_N78181 := jr_excObj(jres_N78181);
+        jtbrk_N78216 := FALSE; jtcont_N78216 := FALSE; jres_N78216 := NIL;
+        jtry_N78216(); jres_N78216 := jr_takeExc();
+        IF jres_N78216 # NIL THEN
+            jexc_N78216 := jr_excObj(jres_N78216);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78181) THEN
-                l_e := jexc_N78181;
+            IF jisa_Exception(jexc_N78216) THEN
+                l_e := jexc_N78216;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PAINT__cCanvasStrings(this.f_canvasStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78181);
+                jr_throw(jres_N78216);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

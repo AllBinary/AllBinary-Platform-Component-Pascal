@@ -184,9 +184,9 @@ BEGIN
         RETURN this.f_scaleLargestTo;
     RETURN 0.0E0;
 END m_getScaleLargestTo_0__p_rF;
-PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_setScaleLargestTo_1__pI_rV*(l_scaleLargestTo: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_setScaleLargestTo_1__pI_rV*(l_scaleLargestTo_j1: INTEGER), EXTENSIBLE;
 BEGIN
-        this.f_scaleLargestTo := jr_d2f(l_scaleLargestTo);
+        this.f_scaleLargestTo := jr_d2f(l_scaleLargestTo_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_setScaleLargestTo_1__pI_rV;
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_setLastSize_3__pIIT_rV*(l_aLastWidth: INTEGER; l_aLastHeight: INTEGER; l_reason: Object), EXTENSIBLE;
@@ -330,11 +330,11 @@ END m_add_1__pT_rV;
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_process_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N84500: Object;
-    jexc_N84500: Object;
-    jtbrk_N84500: BOOLEAN;
-    jtcont_N84500: BOOLEAN;
-  PROCEDURE jtry_N84500();
+    jres_N84512: Object;
+    jexc_N84512: Object;
+    jtbrk_N84512: BOOLEAN;
+    jtcont_N84512: BOOLEAN;
+  PROCEDURE jtry_N84512();
   BEGIN
             IF (jm_size_0__h__cBasicArrayList(this.f_list) > 0) THEN
                 DisplayInfoSingleton__u_processForced_0__h(this.jself);
@@ -343,19 +343,19 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_process_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_clear_0__h__cBasicArrayList(this.f_list);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84500;
+  END jtry_N84512;
 BEGIN
-        jtbrk_N84500 := FALSE; jtcont_N84500 := FALSE; jres_N84500 := NIL;
-        jtry_N84500(); jres_N84500 := jr_takeExc();
-        IF jres_N84500 # NIL THEN
-            jexc_N84500 := jr_excObj(jres_N84500);
+        jtbrk_N84512 := FALSE; jtcont_N84512 := FALSE; jres_N84512 := NIL;
+        jtry_N84512(); jres_N84512 := jr_takeExc();
+        IF jres_N84512 # NIL THEN
+            jexc_N84512 := jr_excObj(jres_N84512);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N84500) THEN
-                l_e := jexc_N84500;
+            IF jisa_Exception(jexc_N84512) THEN
+                l_e := jexc_N84512;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, this.f_FIRE_METHOD_NAME, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N84500);
+                jr_throw(jres_N84512);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -365,11 +365,11 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_processForced_0__p_rV*(), EXTEN
   VAR
     l_swtJOGLProcessor: Object;
     l_e: Object;
-    jres_N84708: Object;
-    jexc_N84708: Object;
-    jtbrk_N84708: BOOLEAN;
-    jtcont_N84708: BOOLEAN;
-  PROCEDURE jtry_N84708();
+    jres_N84720: Object;
+    jexc_N84720: Object;
+    jtbrk_N84720: BOOLEAN;
+    jtcont_N84720: BOOLEAN;
+  PROCEDURE jtry_N84720();
   BEGIN
             l_swtJOGLProcessor := SWTJOGLProcessor__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -381,19 +381,19 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_processForced_0__p_rV*(), EXTEN
             IF jr_exc # NIL THEN RETURN END;
             jm_onSurfaceChanged_0__h__cSWTJOGLProcessor(l_swtJOGLProcessor);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84708;
+  END jtry_N84720;
 BEGIN
-        jtbrk_N84708 := FALSE; jtcont_N84708 := FALSE; jres_N84708 := NIL;
-        jtry_N84708(); jres_N84708 := jr_takeExc();
-        IF jres_N84708 # NIL THEN
-            jexc_N84708 := jr_excObj(jres_N84708);
+        jtbrk_N84720 := FALSE; jtcont_N84720 := FALSE; jres_N84720 := NIL;
+        jtry_N84720(); jres_N84720 := jr_takeExc();
+        IF jres_N84720 # NIL THEN
+            jexc_N84720 := jr_excObj(jres_N84720);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N84708) THEN
-                l_e := jexc_N84708;
+            IF jisa_Exception(jexc_N84720) THEN
+                l_e := jexc_N84720;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, this.f_FIRE_METHOD_NAME, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N84708);
+                jr_throw(jres_N84720);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -527,10 +527,10 @@ BEGIN
     RETURN NIL;
 END m_toString_0__p_rT;
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m_toStringAppend_1__pO_rT*(l_stringBuffer: Object): Object, EXTENSIBLE;
-  PROCEDURE jif_N89387(): Object;
+  PROCEDURE jif_N89399(): Object;
   BEGIN
     IF DisplayInfoSingleton__u_isPortrait_0__h(this.jself) THEN RETURN this.f_PORTRAIT ELSE RETURN this.f_LANDSCAPE END;
-  END jif_N89387;
+  END jif_N89399;
 BEGIN
         jm_append_1__hT__cStringMaker(l_stringBuffer, this.f_DISPLAY_INFO);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -582,7 +582,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_SPACE__cCommonSeps(this.f_commonSeps));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_append_1__hO__cStringMaker(l_stringBuffer, jif_N89387());
+        jm_append_1__hO__cStringMaker(l_stringBuffer, jif_N89399());
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN jm_toString_0__h__cStringMaker(l_stringBuffer);
     RETURN NIL;

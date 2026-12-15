@@ -25,7 +25,7 @@ BEGIN
 END FallingPickupLayer__initFields;
 PROCEDURE FallingPickupLayer__init_1__pO*(this: FallingPickupLayer; l_remoteInfo: Object);
 BEGIN
-        PickupLayer__init_7__hTOIOUOO(this, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0), Rectangle__new_3__hOII(jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h()), 0, 0), ViewPosition__s_getInstanceD_0__h());
+        PickupLayer__init_7__hTOIOOOO(this, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0), Rectangle__new_3__hOII(jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h()), 0, 0), ViewPosition__s_getInstanceD_0__h());
         IF jr_exc # NIL THEN RETURN END;
         FallingPickupLayer__initFields(this);
         IF jr_exc # NIL THEN RETURN END;

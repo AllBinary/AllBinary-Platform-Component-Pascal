@@ -35,9 +35,9 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SourceCollisionHelper__new_1__pO;
-PROCEDURE (VAR this: SourceCollisionHelperDesc) m_isCollidable_1__pO_rZ*(l_layerInterface: Object): BOOLEAN, EXTENSIBLE;
+PROCEDURE (VAR this: SourceCollisionHelperDesc) m_isCollidable_1__pO_rZ*(l_layerInterface_j1: Object): BOOLEAN, EXTENSIBLE;
 BEGIN
-        IF (this.f_sourceLayerInterface # l_layerInterface) THEN
+        IF (this.f_sourceLayerInterface # l_layerInterface_j1) THEN
             RETURN TRUE;
         END;
         IF jr_exc # NIL THEN RETURN FALSE END;

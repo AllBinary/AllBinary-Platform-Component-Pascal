@@ -90,9 +90,9 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     this.f_FIRE := GameKey__new_2__hIT(Canvas__sget_FIRE(), jgetf_FIRE__cCommonPhoneStrings(CommonPhoneStrings__s_getInstance_0__h()));
     IF jr_exc # NIL THEN RETURN END;
-    this.f_LEVEL_DOWN := GameKey__new_2__hUT((Canvas__sget_KEY_NUM9() + 1), jr_str("Cheat Level Up"));
+    this.f_LEVEL_DOWN := GameKey__new_2__hIT((Canvas__sget_KEY_NUM9() + 1), jr_str("Cheat Level Up"));
     IF jr_exc # NIL THEN RETURN END;
-    this.f_LEVEL_UP := GameKey__new_2__hUT((Canvas__sget_KEY_NUM9() + 2), jr_str("Cheat Level Down"));
+    this.f_LEVEL_UP := GameKey__new_2__hIT((Canvas__sget_KEY_NUM9() + 2), jr_str("Cheat Level Down"));
     IF jr_exc # NIL THEN RETURN END;
 END GameKeyFactory__initFields;
 PROCEDURE GameKeyFactory__init_0__p*(this: GameKeyFactory);

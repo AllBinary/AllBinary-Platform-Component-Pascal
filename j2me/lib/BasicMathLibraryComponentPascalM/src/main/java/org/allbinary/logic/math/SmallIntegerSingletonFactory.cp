@@ -213,7 +213,7 @@ BEGIN
         l_i := (l_index + this.f_NEGATIVE_MAX);
         IF jr_exc # NIL THEN RETURN NIL END;
         IF (this.f_STRING_ARRAY.a[l_i] = NIL) THEN
-            this.f_STRING_ARRAY.a[l_i] := jm_toString_0__h(this.f_INTEGER_ARRAY.a[l_i]);
+            this.f_STRING_ARRAY.a[l_i] := jm_toString_0__h__cInteger(this.f_INTEGER_ARRAY.a[l_i]);
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;

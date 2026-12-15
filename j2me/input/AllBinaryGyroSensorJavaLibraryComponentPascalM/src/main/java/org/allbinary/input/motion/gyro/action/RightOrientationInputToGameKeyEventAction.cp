@@ -37,7 +37,7 @@ BEGIN
 END RightOrientationInputToGameKeyEventAction__s_getInstance_0__p;
 PROCEDURE RightOrientationInputToGameKeyEventAction__init_0__p*(this: RightOrientationInputToGameKeyEventAction);
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent__init_3__hTOU(this, jr_str("Right Action"), jgetf_RIGHT__cOrientationMotionGestureFactory(OrientationMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+        GameKeyCompleteMotionGestureInputEvent__init_3__hTOO(this, jr_str("Right Action"), jgetf_RIGHT__cOrientationMotionGestureFactory(OrientationMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
         IF jr_exc # NIL THEN RETURN END;
         RightOrientationInputToGameKeyEventAction__initFields(this);
         IF jr_exc # NIL THEN RETURN END;

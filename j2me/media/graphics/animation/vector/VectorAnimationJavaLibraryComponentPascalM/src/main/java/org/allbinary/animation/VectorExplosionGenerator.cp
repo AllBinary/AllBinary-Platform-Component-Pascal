@@ -180,7 +180,7 @@ BEGIN
             LOOP
                 IF ~((l_points.a[l_index](JIntArray).a[0] # 1000)) THEN EXIT END;
                 IF jr_exc # NIL THEN RETURN NIL END;
-                jm_add_1__hU__cBasicArrayList(l_sectionBasicArrayList, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_tempBasicArrayList), l_index));
+                jm_add_1__hO__cBasicArrayList(l_sectionBasicArrayList, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_tempBasicArrayList), l_index));
                 IF jr_exc # NIL THEN RETURN NIL END;
                 l_index := l_index + 1;
                 IF (l_index >= jr_alen(l_points)) THEN
@@ -200,7 +200,7 @@ BEGIN
             l_index2 := 0;
             WHILE (l_index2 < l_size) DO
                 IF jr_exc # NIL THEN RETURN NIL END;
-                jm_add_1__hU__cBasicArrayList(l_pointBasicArrayList, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_sectionBasicArrayList), l_index2));
+                jm_add_1__hO__cBasicArrayList(l_pointBasicArrayList, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_sectionBasicArrayList), l_index2));
                 IF jr_exc # NIL THEN RETURN NIL END;
                 l_index2 := l_index2 + 1;
             END;
@@ -208,7 +208,7 @@ BEGIN
             IF (l_index >= jr_alen(l_points)) THEN
                 EXIT;
             ELSIF (l_points.a[l_index](JIntArray).a[0] = 1000) THEN
-                jm_add_1__hU__cBasicArrayList(l_pointBasicArrayList, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_tempBasicArrayList), l_index));
+                jm_add_1__hO__cBasicArrayList(l_pointBasicArrayList, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_tempBasicArrayList), l_index));
                 IF jr_exc # NIL THEN RETURN NIL END;
                 l_index := l_index + 1;
             END;
@@ -235,7 +235,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < jr_alen(l_points)) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            jm_add_1__hO__cBasicArrayList(l_firstPointBasicArrayList, jm_createXY_2__hUU__cPointFactory(l_pointFactory, l_points.a[l_index](JIntArray).a[0], l_points.a[l_index](JIntArray).a[1]));
+            jm_add_1__hO__cBasicArrayList(l_firstPointBasicArrayList, jm_createXY_2__hII__cPointFactory(l_pointFactory, l_points.a[l_index](JIntArray).a[0], l_points.a[l_index](JIntArray).a[1]));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;
         END;

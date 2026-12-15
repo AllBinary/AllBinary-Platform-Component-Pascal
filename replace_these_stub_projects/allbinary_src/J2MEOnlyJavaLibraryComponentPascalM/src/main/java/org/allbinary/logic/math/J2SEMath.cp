@@ -61,10 +61,10 @@ BEGIN
         RETURN jif_N65803();
     RETURN 0.0E0;
 END m_abs_1__pF_rF;
-PROCEDURE (VAR this: J2SEMathDesc) m_absdouble_1__pD_rD*(l_value: REAL): REAL, EXTENSIBLE;
+PROCEDURE (VAR this: J2SEMathDesc) m_absdouble_1__pD_rD*(l_value_j1: REAL): REAL, EXTENSIBLE;
   PROCEDURE jif_N65895(): REAL;
   BEGIN
-    IF ((l_value < 0.0E0)) THEN RETURN (-l_value) ELSE RETURN l_value END;
+    IF ((l_value_j1 < 0.0E0)) THEN RETURN (-l_value_j1) ELSE RETURN l_value_j1 END;
   END jif_N65895;
 BEGIN
         RETURN jif_N65895();

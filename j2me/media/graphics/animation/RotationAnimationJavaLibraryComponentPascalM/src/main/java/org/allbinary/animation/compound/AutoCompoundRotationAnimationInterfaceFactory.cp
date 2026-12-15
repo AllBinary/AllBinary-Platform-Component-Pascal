@@ -42,7 +42,7 @@ BEGIN
 END m_createArray_1__pI_rAO;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationInterfaceFactoryDesc) m_createAnimation_1__pAO_rO*(l_animationInterfaceArray: JObjArray): Object, EXTENSIBLE;
 BEGIN
-        RETURN AutoCompoundRotationAnimation__new_2__hAOU(jr_toObjArray(l_animationInterfaceArray), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+        RETURN AutoCompoundRotationAnimation__new_2__hAOO(jr_toObjArray(l_animationInterfaceArray), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
     RETURN NIL;
 END m_createAnimation_1__pAO_rO;
 

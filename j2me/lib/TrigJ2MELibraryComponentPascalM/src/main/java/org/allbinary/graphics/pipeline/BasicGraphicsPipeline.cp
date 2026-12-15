@@ -85,11 +85,11 @@ BEGIN
         BasicGraphicsPipeline__u_rotate_1__hI(this.jself, jm_getValue_0__h__cAngle(l_angle));
         IF jr_exc # NIL THEN RETURN END;
 END m_rotateToAngle_1__pO_rV;
-PROCEDURE (VAR this: BasicGraphicsPipelineDesc) m_rotate_1__pI_rV*(l_angle: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: BasicGraphicsPipelineDesc) m_rotate_1__pI_rV*(l_angle_j1: INTEGER), EXTENSIBLE;
   VAR
     l_newBasicArrayList: Object;
     l_secondPoint: Object;
-    l_y: LONGINT;
+    l_y_j1: LONGINT;
     l_secondX: LONGINT;
     l_secondY: LONGINT;
     l_point: Object;
@@ -118,13 +118,13 @@ BEGIN
             l_secondPoint := jcast_GPoint(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(this.f_pointBasicArrayList), l_index));
             IF jr_exc # NIL THEN RETURN END;
             IF (jm_getX_0__h__cGPoint(l_secondPoint) # 1000) THEN
-                l_sin := jm_sin_1__hI__cNoDecimalTrigTable(this.f_noDecimalTrigTable, l_angle);
+                l_sin := jm_sin_1__hI__cNoDecimalTrigTable(this.f_noDecimalTrigTable, l_angle_j1);
                 IF jr_exc # NIL THEN RETURN END;
-                l_cos := jm_cos_1__hI__cNoDecimalTrigTable(this.f_noDecimalTrigTable, l_angle);
+                l_cos := jm_cos_1__hI__cNoDecimalTrigTable(this.f_noDecimalTrigTable, l_angle_j1);
                 IF jr_exc # NIL THEN RETURN END;
-                l_y := (jm_getY_0__h__cGPoint(l_secondPoint) * l_sin);
+                l_y_j1 := (jm_getY_0__h__cGPoint(l_secondPoint) * l_sin);
                 IF jr_exc # NIL THEN RETURN END;
-                l_secondX := (((jm_getX_0__h__cGPoint(l_secondPoint) * l_cos)) - l_y);
+                l_secondX := (((jm_getX_0__h__cGPoint(l_secondPoint) * l_cos)) - l_y_j1);
                 IF jr_exc # NIL THEN RETURN END;
                 l_secondY := (((jm_getX_0__h__cGPoint(l_secondPoint) * l_sin)) + ((jm_getY_0__h__cGPoint(l_secondPoint) * l_cos)));
                 IF jr_exc # NIL THEN RETURN END;

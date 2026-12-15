@@ -64,11 +64,11 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m_doPickup_1__pO_rV*(l_pickupProcessorI
     l_healthInterfaceCompositeInterface: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N73135: Object;
-    jexc_N73135: Object;
-    jtbrk_N73135: BOOLEAN;
-    jtcont_N73135: BOOLEAN;
-  PROCEDURE jtry_N73135();
+    jres_N73281: Object;
+    jexc_N73281: Object;
+    jtbrk_N73281: BOOLEAN;
+    jtcont_N73281: BOOLEAN;
+  PROCEDURE jtry_N73281();
   BEGIN
             l_healthInterfaceCompositeInterface := jcast_HealthInterfaceCompositeInterface(this.f_ownerLayerInterface);
             IF jr_exc # NIL THEN RETURN END;
@@ -77,21 +77,21 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m_doPickup_1__pO_rV*(l_pickupProcessorI
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73135;
+  END jtry_N73281;
 BEGIN
-        jtbrk_N73135 := FALSE; jtcont_N73135 := FALSE; jres_N73135 := NIL;
-        jtry_N73135(); jres_N73135 := jr_takeExc();
-        IF jres_N73135 # NIL THEN
-            jexc_N73135 := jr_excObj(jres_N73135);
+        jtbrk_N73281 := FALSE; jtcont_N73281 := FALSE; jres_N73281 := NIL;
+        jtry_N73281(); jres_N73281 := jr_takeExc();
+        IF jres_N73281 # NIL THEN
+            jexc_N73281 := jr_excObj(jres_N73281);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73135) THEN
-                l_e := jexc_N73135;
+            IF jisa_Exception(jexc_N73281) THEN
+                l_e := jexc_N73281;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("doPickup"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N73135);
+                jr_throw(jres_N73281);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -106,11 +106,11 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m_doPickupLayer_1__pO_rV*(l_pickupLayer
     l_collidableDestroyableDamageableLayer: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N73485: Object;
-    jexc_N73485: Object;
-    jtbrk_N73485: BOOLEAN;
-    jtcont_N73485: BOOLEAN;
-  PROCEDURE jtry_N73485();
+    jres_N73631: Object;
+    jexc_N73631: Object;
+    jtbrk_N73631: BOOLEAN;
+    jtcont_N73631: BOOLEAN;
+  PROCEDURE jtry_N73631();
   BEGIN
             l_pickedUpLayerInterfaceFactoryInterface := jm_getPickedUpLayerInterfaceFactoryInterface_0__h__cPickedUpLayerInterface(l_pickupLayerInterface);
             IF jr_exc # NIL THEN RETURN END;
@@ -136,21 +136,21 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m_doPickupLayer_1__pO_rV*(l_pickupLayer
             IF jr_exc # NIL THEN RETURN END;
             jm_setPickedUp_0__h__cPickedUpLayerInterface(l_pickupLayerInterface);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73485;
+  END jtry_N73631;
 BEGIN
-        jtbrk_N73485 := FALSE; jtcont_N73485 := FALSE; jres_N73485 := NIL;
-        jtry_N73485(); jres_N73485 := jr_takeExc();
-        IF jres_N73485 # NIL THEN
-            jexc_N73485 := jr_excObj(jres_N73485);
+        jtbrk_N73631 := FALSE; jtcont_N73631 := FALSE; jres_N73631 := NIL;
+        jtry_N73631(); jres_N73631 := jr_takeExc();
+        IF jres_N73631 # NIL THEN
+            jexc_N73631 := jr_excObj(jres_N73631);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73485) THEN
-                l_e := jexc_N73485;
+            IF jisa_Exception(jexc_N73631) THEN
+                l_e := jexc_N73631;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("doPickup"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N73485);
+                jr_throw(jres_N73631);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

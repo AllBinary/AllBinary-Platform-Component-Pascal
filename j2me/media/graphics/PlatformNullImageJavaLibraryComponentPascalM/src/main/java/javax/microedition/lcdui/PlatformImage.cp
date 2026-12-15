@@ -69,7 +69,7 @@ END m_getGraphics_4__pOIIO_rO;
 PROCEDURE (VAR this: PlatformImageDesc) m_drawImage_6__pOIIIOO_rV*(l_image: Object; l_x: INTEGER; l_y: INTEGER; l_anchor: INTEGER; l_g2: Object; l_g: Object), EXTENSIBLE;
 BEGIN
 END m_drawImage_6__pOIIIOO_rV;
-PROCEDURE (VAR this: PlatformImageDesc) m_drawRegion_10__pOIIIIIIIIO_rV*(l_image: Object; l_x_src: INTEGER; l_y_src: INTEGER; l_width: INTEGER; l_height: INTEGER; l_transform: INTEGER; l_x_dst: INTEGER; l_y_dst: INTEGER; l_anchor: INTEGER; l_g: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PlatformImageDesc) m_drawRegion_10__pOIIIIIIIIO_rV*(l_image: Object; l_x_src: INTEGER; l_y_src: INTEGER; l_width: INTEGER; l_height: INTEGER; l_transform: INTEGER; l_x_dst: INTEGER; l_y_dst: INTEGER; l_anchor: INTEGER; l_g_j1: Object), EXTENSIBLE;
 BEGIN
 END m_drawRegion_10__pOIIIIIIIIO_rV;
 PROCEDURE (VAR this: PlatformImageDesc) m_getRGB_8__pAIIIIIIIO_rV*(l_argb: JIntArray; l_offset: INTEGER; l_scanlength: INTEGER; l_x: INTEGER; l_y: INTEGER; l_width: INTEGER; l_height: INTEGER; l_image: Object), EXTENSIBLE;

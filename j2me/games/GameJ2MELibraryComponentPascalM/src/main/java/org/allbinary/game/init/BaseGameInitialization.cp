@@ -96,7 +96,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_addNormalPortion_2__hIT__cProgressCanvas(l_progressCanvas, l_localPortion, jr_str("Game Key Events"));
             IF jr_exc # NIL THEN RETURN END;
-            jm_init_1__hU__cBasicTouchInputFactory(BasicTouchInputFactory__s_getInstance_0__h(), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+            jm_init_1__hO__cBasicTouchInputFactory(BasicTouchInputFactory__s_getInstance_0__h(), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
             IF jr_exc # NIL THEN RETURN END;
             CancelTouchButtonInputFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -110,7 +110,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_addNormalPortion_2__hIT__cProgressCanvas(l_progressCanvas, l_localPortion, jr_str("Image Cache"));
             IF jr_exc # NIL THEN RETURN END;
-            jm_init_0__h(this.f_resourceInitializationArray.a[this.f_EARLY_RESOURCES]);
+            jm_init_0__h__cResourceInitialization(this.f_resourceInitializationArray.a[this.f_EARLY_RESOURCES]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -124,7 +124,7 @@ BEGIN
         IF (BaseGameInitialization__u_resourceAnimationChange_0__h(this.jself) & (l_level = jm_getLevel_0__h__cResourceLoadingLevel(jgetf_LOAD_EARLY__cResourceLoadingLevelFactory(l_resourceLoadingLevelFactory)))) THEN
             BaseGameInitialization__u_clearResources_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-            jm_init_0__h(this.f_resourceInitializationArray.a[this.f_EARLY_CHANGABLE_RESOURCES]);
+            jm_init_0__h__cResourceInitialization(this.f_resourceInitializationArray.a[this.f_EARLY_CHANGABLE_RESOURCES]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -134,11 +134,11 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF (jm_size_0__h__cBasicArrayList(jm_getList_0__h__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h())) = 0) THEN
-                jm_init_0__h(this.f_resourceInitializationArray.a[this.f_EARLY_CHANGABLE_RESOURCES]);
+                jm_init_0__h__cResourceInitialization(this.f_resourceInitializationArray.a[this.f_EARLY_CHANGABLE_RESOURCES]);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            jm_init_0__h(this.f_resourceInitializationArray.a[this.f_GAME_CHANGABLE_RESOURCES]);
+            jm_init_0__h__cResourceInitialization(this.f_resourceInitializationArray.a[this.f_GAME_CHANGABLE_RESOURCES]);
             IF jr_exc # NIL THEN RETURN END;
             this.f_allLoaded := TRUE;
         END;

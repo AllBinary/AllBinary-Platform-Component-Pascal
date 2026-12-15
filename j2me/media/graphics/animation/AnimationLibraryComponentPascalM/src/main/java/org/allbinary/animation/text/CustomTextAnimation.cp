@@ -98,7 +98,7 @@ END m_getText_0__p_rT;
 PROCEDURE (VAR this: CustomTextAnimationDesc) m_getWidth_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
         IF this.f_hasChanged THEN
-            this.f_textWidth := jm_stringWidth_1__hU__cFont(this.f_font, this.f_textArrayP.a[0]);
+            this.f_textWidth := jm_stringWidth_1__hT__cFont(this.f_font, this.f_textArrayP.a[0]);
             IF jr_exc # NIL THEN RETURN 0 END;
             this.f_hasChanged := FALSE;
         END;

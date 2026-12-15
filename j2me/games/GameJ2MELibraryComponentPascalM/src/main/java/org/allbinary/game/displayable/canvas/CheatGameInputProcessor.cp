@@ -57,11 +57,11 @@ PROCEDURE (VAR this: CheatGameInputProcessorDesc) m_update_0__p_rV*(), EXTENSIBL
     l_key: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N84488: Object;
-    jexc_N84488: Object;
-    jtbrk_N84488: BOOLEAN;
-    jtcont_N84488: BOOLEAN;
-  PROCEDURE jtry_N84488();
+    jres_N84752: Object;
+    jexc_N84752: Object;
+    jtbrk_N84752: BOOLEAN;
+    jtcont_N84752: BOOLEAN;
+  PROCEDURE jtry_N84752();
   BEGIN
             l_gameLayerManager := jm_getLayerManager_0__h__cAllBinaryGameCanvas(this.f_gameCanvas);
             IF jr_exc # NIL THEN RETURN END;
@@ -117,19 +117,19 @@ PROCEDURE (VAR this: CheatGameInputProcessorDesc) m_update_0__p_rV*(), EXTENSIBL
             END;
             jm_clear_0__h__cBasicArrayList(l_list);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84488;
+  END jtry_N84752;
 BEGIN
-        jtbrk_N84488 := FALSE; jtcont_N84488 := FALSE; jres_N84488 := NIL;
-        jtry_N84488(); jres_N84488 := jr_takeExc();
-        IF jres_N84488 # NIL THEN
-            jexc_N84488 := jr_excObj(jres_N84488);
+        jtbrk_N84752 := FALSE; jtcont_N84752 := FALSE; jres_N84752 := NIL;
+        jtry_N84752(); jres_N84752 := jr_takeExc();
+        IF jres_N84752 # NIL THEN
+            jexc_N84752 := jr_excObj(jres_N84752);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N84488) THEN
-                l_e := jexc_N84488;
+            IF jisa_Exception(jexc_N84752) THEN
+                l_e := jexc_N84752;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_UPDATE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N84488);
+                jr_throw(jres_N84752);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

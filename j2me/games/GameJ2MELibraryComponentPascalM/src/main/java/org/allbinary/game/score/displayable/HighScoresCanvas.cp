@@ -45,7 +45,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     this.f_hasPainted := FALSE;
 END HighScoresCanvas__initFields;
-PROCEDURE HighScoresCanvas__init_6__pOOOOOO*(this: HighScoresCanvas; l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_gameInfo: Object; l_paintable: Object; l_highScoresFactoryInterface: Object; l_highScoresCanvasInputProcessorFactoryInterface: Object);
+PROCEDURE HighScoresCanvas__init_6__pOOOOOO*(this: HighScoresCanvas; l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_gameInfo: Object; l_paintable_j1: Object; l_highScoresFactoryInterface: Object; l_highScoresCanvasInputProcessorFactoryInterface: Object);
 BEGIN
         GameCommandCanvas__init_4__hOTOO(this, l_commandListener, HighScoresCanvas__sget_NAME(), jm_getBackgroundBasicColor_0__h__cAllBinaryGameLayerManager(l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(l_allBinaryGameLayerManager));
         IF jr_exc # NIL THEN RETURN END;
@@ -53,7 +53,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
-        this.f_highScoresPaintable := l_paintable;
+        this.f_highScoresPaintable := l_paintable_j1;
         this.f_highScoresFactoryInterface := l_highScoresFactoryInterface;
         this.f_highScoresCanvasInputProcessor := jm_getInstance_1__hO__cHighScoresCanvasInputProcessorFactoryInterface(l_highScoresCanvasInputProcessorFactoryInterface, this);
         IF jr_exc # NIL THEN RETURN END;
@@ -79,13 +79,13 @@ BEGIN
         jm_runTask_1__hO__cThreadPool(SecondaryThreadPool__s_getInstance_0__h(), HighScoreRunnable__new_1__hO(this));
         IF jr_exc # NIL THEN RETURN END;
 END HighScoresCanvas__init_6__pOOOOOO;
-PROCEDURE HighScoresCanvas__new_6__pOOOOOO*(l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_gameInfo: Object; l_paintable: Object; l_highScoresFactoryInterface: Object; l_highScoresCanvasInputProcessorFactoryInterface: Object): Object;
+PROCEDURE HighScoresCanvas__new_6__pOOOOOO*(l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_gameInfo: Object; l_paintable_j1: Object; l_highScoresFactoryInterface: Object; l_highScoresCanvasInputProcessorFactoryInterface: Object): Object;
   VAR this: HighScoresCanvas;
 BEGIN
     HighScoresCanvas__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HighScoresCanvas__init_6__pOOOOOO(this, l_commandListener, l_allBinaryGameLayerManager, l_gameInfo, l_paintable, l_highScoresFactoryInterface, l_highScoresCanvasInputProcessorFactoryInterface);
+    HighScoresCanvas__init_6__pOOOOOO(this, l_commandListener, l_allBinaryGameLayerManager, l_gameInfo, l_paintable_j1, l_highScoresFactoryInterface, l_highScoresCanvasInputProcessorFactoryInterface);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresCanvas__new_6__pOOOOOO;
@@ -130,27 +130,27 @@ END m_paint_1__pO_rV;
 PROCEDURE (VAR this: HighScoresCanvasDesc) m_executeUpdate_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N87333: Object;
-    jexc_N87333: Object;
-    jtbrk_N87333: BOOLEAN;
-    jtcont_N87333: BOOLEAN;
-  PROCEDURE jtry_N87333();
+    jres_N87507: Object;
+    jexc_N87507: Object;
+    jtbrk_N87507: BOOLEAN;
+    jtcont_N87507: BOOLEAN;
+  PROCEDURE jtry_N87507();
   BEGIN
             jm_fetchHighScores_2__hOO__cHighScoresFactoryInterface(this.f_highScoresFactoryInterface, HighScoresCanvas__u_getGameInfo_0__h(this.jself), this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N87333;
+  END jtry_N87507;
 BEGIN
-        jtbrk_N87333 := FALSE; jtcont_N87333 := FALSE; jres_N87333 := NIL;
-        jtry_N87333(); jres_N87333 := jr_takeExc();
-        IF jres_N87333 # NIL THEN
-            jexc_N87333 := jr_excObj(jres_N87333);
+        jtbrk_N87507 := FALSE; jtcont_N87507 := FALSE; jres_N87507 := NIL;
+        jtry_N87507(); jres_N87507 := jr_takeExc();
+        IF jres_N87507 # NIL THEN
+            jexc_N87507 := jr_excObj(jres_N87507);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N87333) THEN
-                l_e := jexc_N87333;
+            IF jisa_Exception(jexc_N87507) THEN
+                l_e := jexc_N87507;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_UPDATE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N87333);
+                jr_throw(jres_N87507);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -164,11 +164,11 @@ END m_getHighScoresPaintable_0__p_rO;
 PROCEDURE (VAR this: HighScoresCanvasDesc) m_setHighScoresArray_1__pAO_rV*(l_highScoresArray: JObjArray), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N87560: Object;
-    jexc_N87560: Object;
-    jtbrk_N87560: BOOLEAN;
-    jtcont_N87560: BOOLEAN;
-  PROCEDURE jtry_N87560();
+    jres_N87734: Object;
+    jexc_N87734: Object;
+    jtbrk_N87734: BOOLEAN;
+    jtcont_N87734: BOOLEAN;
+  PROCEDURE jtry_N87734();
   BEGIN
             IF (l_highScoresArray # NIL) THEN
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START__cCommonStrings(this.f_commonStrings)), jr_alen(l_highScoresArray))), this.jself, jr_str("setHighScoresArray"));
@@ -184,19 +184,19 @@ PROCEDURE (VAR this: HighScoresCanvasDesc) m_setHighScoresArray_1__pAO_rV*(l_hig
             IF jr_exc # NIL THEN RETURN END;
             HighScoresCanvas__u_setPaintable_1__hO(this.jself, HighScoresCanvas__u_getHighScoresPaintable_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N87560;
+  END jtry_N87734;
 BEGIN
-        jtbrk_N87560 := FALSE; jtcont_N87560 := FALSE; jres_N87560 := NIL;
-        jtry_N87560(); jres_N87560 := jr_takeExc();
-        IF jres_N87560 # NIL THEN
-            jexc_N87560 := jr_excObj(jres_N87560);
+        jtbrk_N87734 := FALSE; jtcont_N87734 := FALSE; jres_N87734 := NIL;
+        jtry_N87734(); jres_N87734 := jr_takeExc();
+        IF jres_N87734 # NIL THEN
+            jexc_N87734 := jr_excObj(jres_N87734);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N87560) THEN
-                l_e := jexc_N87560;
+            IF jisa_Exception(jexc_N87734) THEN
+                l_e := jexc_N87734;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_UPDATE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N87560);
+                jr_throw(jres_N87734);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -237,7 +237,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
                 HighScoresCanvas__u_addCommand_1__hO(this.jself, jgetf_CLOSE_AND_SHOW_GAME_CANVAS__cGameCommandsFactory(l_gameCommandsFactory));
                 IF jr_exc # NIL THEN RETURN END;
-                HighScoresCanvas__u_addCommand_1__hU(this.jself, jr_elemObjArray(jgetf_HIGH_SCORE_COMMANDS__cHighScoreCommandsFactory(this.f_highScoreCommandsFactory), l_nextIndex));
+                HighScoresCanvas__u_addCommand_1__hO(this.jself, jr_elemObjArray(jgetf_HIGH_SCORE_COMMANDS__cHighScoreCommandsFactory(this.f_highScoreCommandsFactory), l_nextIndex));
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -24,7 +24,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         AllBinarySpriteRotationAnimation__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jm_adjustAngle_1__hU__cAngleInfo(this.f_angleInfo, jm_getFrame_0__h__cSprite(this.f_sprite));
+        jm_adjustAngle_1__hI__cAngleInfo(this.f_angleInfo, jm_getFrame_0__h__cSprite(this.f_sprite));
         IF jr_exc # NIL THEN RETURN END;
 END AllBinarySpriteRotationAnimation__init_3__pOOO;
 PROCEDURE AllBinarySpriteRotationAnimation__new_3__pOOO*(l_sprite: Object; l_image: Object; l_animationBehavior: Object): Object;
@@ -41,14 +41,14 @@ PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m_nextRotation_0__p_r
 BEGIN
         jm_nextFrame_0__h__cSprite(this.f_sprite);
         IF jr_exc # NIL THEN RETURN END;
-        jm_adjustAngle_1__hU__cAngleInfo(this.f_angleInfo, jm_getFrame_0__h__cSprite(this.f_sprite));
+        jm_adjustAngle_1__hI__cAngleInfo(this.f_angleInfo, jm_getFrame_0__h__cSprite(this.f_sprite));
         IF jr_exc # NIL THEN RETURN END;
 END m_nextRotation_0__p_rV;
 PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m_previousRotation_0__p_rV*(), EXTENSIBLE;
 BEGIN
         jm_prevFrame_0__h__cSprite(this.f_sprite);
         IF jr_exc # NIL THEN RETURN END;
-        jm_adjustAngle_1__hU__cAngleInfo(this.f_angleInfo, jm_getFrame_0__h__cSprite(this.f_sprite));
+        jm_adjustAngle_1__hI__cAngleInfo(this.f_angleInfo, jm_getFrame_0__h__cSprite(this.f_sprite));
         IF jr_exc # NIL THEN RETURN END;
 END m_previousRotation_0__p_rV;
 PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m_setFrameByDirection_1__pO_rV*(l_direction: Object), EXTENSIBLE;
@@ -77,9 +77,9 @@ BEGIN
         AllBinarySpriteRotationAnimation__u_adjustFrame_1__hI(this.jself, jm_getValue_0__h__cAngle(l_angle));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrameToAngle_1__pO_rV;
-PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m_adjustFrame_1__pI_rV*(l_angle: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m_adjustFrame_1__pI_rV*(l_angle_j1: INTEGER), EXTENSIBLE;
 BEGIN
-        AllBinarySpriteRotationAnimation__u_setFrame_1__hI(this.jself, jm_getFrameForAngle_2__hII__cFrameUtil(this.f_frameUtil, l_angle, jm_getAngleIncrement_0__h__cAngleIncrementInfo(jm_getAngleIncrementInfo_0__h__cAngleInfo(this.f_angleInfo))));
+        AllBinarySpriteRotationAnimation__u_setFrame_1__hI(this.jself, jm_getFrameForAngle_2__hII__cFrameUtil(this.f_frameUtil, l_angle_j1, jm_getAngleIncrement_0__h__cAngleIncrementInfo(jm_getAngleIncrementInfo_0__h__cAngleInfo(this.f_angleInfo))));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrame_1__pI_rV;
 

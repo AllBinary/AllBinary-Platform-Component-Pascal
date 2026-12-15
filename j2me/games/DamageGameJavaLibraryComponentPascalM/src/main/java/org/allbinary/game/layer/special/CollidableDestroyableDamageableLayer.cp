@@ -266,7 +266,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h(l_groupInterfaceArray.a[l_index]));
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_0__h__cGroup(l_groupInterfaceArray.a[l_index]));
             IF jr_exc # NIL THEN RETURN END;
             jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_COMMA__cCommonSeps(l_commonSeps));
             IF jr_exc # NIL THEN RETURN END;

@@ -259,7 +259,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            l_id := jm_getGroupId_0__h(l_groupInterfaceArray.a[l_index]);
+            l_id := jm_getGroupId_0__h__cGroup(l_groupInterfaceArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
             l_groupList := jcast_BasicArrayList(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(this.f_list), l_id));
             IF jr_exc # NIL THEN RETURN END;
@@ -298,7 +298,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            l_id := jm_getGroupId_0__h(l_groupInterfaceArray.a[l_index]);
+            l_id := jm_getGroupId_0__h__cGroup(l_groupInterfaceArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
             l_groupList := jcast_BasicArrayList(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(this.f_list), l_id));
             IF jr_exc # NIL THEN RETURN END;

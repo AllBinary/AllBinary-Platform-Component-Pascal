@@ -85,11 +85,11 @@ PROCEDURE (VAR this: BasicPersitanceDesc) m_delete_2__pOI_rV*(l_abeClientInforma
   VAR
     l_recordStore: Object;
     l_e: Object;
-    jres_N70169: Object;
-    jexc_N70169: Object;
-    jtbrk_N70169: BOOLEAN;
-    jtcont_N70169: BOOLEAN;
-  PROCEDURE jtry_N70169();
+    jres_N70403: Object;
+    jexc_N70403: Object;
+    jtbrk_N70403: BOOLEAN;
+    jtcont_N70403: BOOLEAN;
+  PROCEDURE jtry_N70403();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_DELETING_WITH_ID__cPersistanceStrings(this.f_persistanceStrings)), l_deleteId)), this.jself, jgetf_delete__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
@@ -97,17 +97,17 @@ PROCEDURE (VAR this: BasicPersitanceDesc) m_delete_2__pOI_rV*(l_abeClientInforma
             IF jr_exc # NIL THEN RETURN END;
             jm_deleteRecord_1__hI__cRecordStore(l_recordStore, l_deleteId);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70169;
+  END jtry_N70403;
 BEGIN
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70169 := FALSE; jtcont_N70169 := FALSE; jres_N70169 := NIL;
-        jtry_N70169(); jres_N70169 := jr_takeExc();
-        IF jres_N70169 # NIL THEN
-            jexc_N70169 := jr_excObj(jres_N70169);
+        jtbrk_N70403 := FALSE; jtcont_N70403 := FALSE; jres_N70403 := NIL;
+        jtry_N70403(); jres_N70403 := jr_takeExc();
+        IF jres_N70403 # NIL THEN
+            jexc_N70403 := jr_excObj(jres_N70403);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N70169) THEN
-                l_e := jexc_N70169;
+            IF jisa_Exception(jexc_N70403) THEN
+                l_e := jexc_N70403;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
@@ -118,7 +118,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N70169);
+                jr_throw(jres_N70403);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

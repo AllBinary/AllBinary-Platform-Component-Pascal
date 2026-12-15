@@ -51,7 +51,7 @@ PROCEDURE (VAR this: J2SEUtilDesc) m_getHashMapAsArray_1__pO_rAO*(l_hashMap: Obj
   VAR
     l_objectArray: JObjArray;
 BEGIN
-        l_objectArray := jm_toArray_0__h__cSet(jm_keySet_0__h__cHashMap(l_hashMap));
+        l_objectArray := jr_toObjArray(jm_toArray_0__h__cSet(jm_keySet_0__h__cHashMap(l_hashMap)));
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN l_objectArray;
     RETURN NIL;
@@ -60,7 +60,7 @@ PROCEDURE (VAR this: J2SEUtilDesc) m_getMapAsArray_1__pO_rAO*(l_map: Object): JO
   VAR
     l_objectArray: JObjArray;
 BEGIN
-        l_objectArray := jm_toArray_0__h__cSet(jm_keySet_0__h__cMap(l_map));
+        l_objectArray := jr_toObjArray(jm_toArray_0__h__cSet(jm_keySet_0__h__cMap(l_map)));
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN l_objectArray;
     RETURN NIL;
@@ -69,7 +69,7 @@ PROCEDURE (VAR this: J2SEUtilDesc) m_getSetAsArray_1__pO_rAO*(l_set: Object): JO
   VAR
     l_objectArray: JObjArray;
 BEGIN
-        l_objectArray := jm_toArray_0__h__cSet(l_set);
+        l_objectArray := jr_toObjArray(jm_toArray_0__h__cSet(l_set));
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN l_objectArray;
     RETURN NIL;

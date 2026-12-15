@@ -102,22 +102,22 @@ BEGIN
 END m_swap_3__pAOII_rV;
 PROCEDURE (VAR this: OrderedObjectArrayPermutationUtilDesc) m_factorial_1__pI_rJ*(l_dataLength: INTEGER): LONGINT, EXTENSIBLE;
   VAR
-    l_temp: LONGINT;
+    l_temp_j1: LONGINT;
     l_i: INTEGER;
 BEGIN
-        l_temp := 1;
+        l_temp_j1 := 1;
         IF (l_dataLength > 1) THEN
             l_i := 1;
             WHILE (l_i <= l_dataLength) DO
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_temp := (l_temp * l_i);
+                l_temp_j1 := (l_temp_j1 * l_i);
                 IF jr_exc # NIL THEN RETURN 0 END;
                 l_i := l_i + 1;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;
         END;
         IF jr_exc # NIL THEN RETURN 0 END;
-        RETURN l_temp;
+        RETURN l_temp_j1;
     RETURN 0;
 END m_factorial_1__pI_rJ;
 PROCEDURE (VAR this: OrderedObjectArrayPermutationUtilDesc) m_generate_2__pAOO_rV*(l_data: JObjArray; l_visitor: Object), EXTENSIBLE;

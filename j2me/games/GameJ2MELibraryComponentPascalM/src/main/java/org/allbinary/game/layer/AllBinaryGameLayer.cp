@@ -28,7 +28,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     this.f_RED := jgetf_RED__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h());
     IF jr_exc # NIL THEN RETURN END;
-    this.f_paintable := AllBinaryGameLayer__u_createPaintable_0__h(this);
+    this.f_paintable := AllBinaryGameLayer__s_createPaintable_0__h();
     IF jr_exc # NIL THEN RETURN END;
     this.f_gameKeyEventList := BasicArrayListD__new_0__h();
     IF jr_exc # NIL THEN RETURN END;

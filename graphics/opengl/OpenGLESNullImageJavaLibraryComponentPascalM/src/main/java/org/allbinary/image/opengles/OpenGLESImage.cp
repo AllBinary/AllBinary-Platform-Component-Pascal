@@ -71,15 +71,15 @@ BEGIN
         jr_throw(Exception__new_1__hT(jgetf_NOT_IMPLEMENTED__cCommonStrings(this.f_commonStrings)));
         IF jr_exc # NIL THEN RETURN END;
 END m_set_1__pO_rV;
-PROCEDURE (VAR this: OpenGLESImageDesc) m_initTexture_1__pO_rZ*(l_gl: Object): BOOLEAN, EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESImageDesc) m_initTexture_1__pO_rZ*(l_gl_j1: Object): BOOLEAN, EXTENSIBLE;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m_initTexture_1__pO_rZ;
-PROCEDURE (VAR this: OpenGLESImageDesc) m_drawRegion_9__pOIFFFFIII_rV*(l_gl: Object; l_viewHeight: INTEGER; l_x_src: SHORTREAL; l_y_src: SHORTREAL; l_width: SHORTREAL; l_height: SHORTREAL; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESImageDesc) m_drawRegion_9__pOIFFFFIII_rV*(l_gl_j1: Object; l_viewHeight: INTEGER; l_x_src: SHORTREAL; l_y_src: SHORTREAL; l_width: SHORTREAL; l_height: SHORTREAL; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
 BEGIN
 END m_drawRegion_9__pOIFFFFIII_rV;
-PROCEDURE (VAR this: OpenGLESImageDesc) m_draw_4__pOIII_rV*(l_gl: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESImageDesc) m_draw_4__pOIII_rV*(l_gl_j1: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
 BEGIN
 END m_draw_4__pOIII_rV;
 PROCEDURE (VAR this: OpenGLESImageDesc) m_getType_0__p_rI*(): INTEGER, EXTENSIBLE;

@@ -22,7 +22,7 @@ BEGIN
     BasicWeaponPart__sinit := TRUE;
     Object__clinit();
     IF jr_exc # NIL THEN RETURN END;
-    BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART := BasicWeaponPart__s_createBasicWeaponPart_1__hU(jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0));
+    BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART := BasicWeaponPart__s_createBasicWeaponPart_1__hO(jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0));
     IF jr_exc # NIL THEN RETURN END;
 END BasicWeaponPart__clinit;
 PROCEDURE BasicWeaponPart__initFields*(this: BasicWeaponPart);

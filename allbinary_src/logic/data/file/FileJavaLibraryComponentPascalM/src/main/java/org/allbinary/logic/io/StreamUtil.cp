@@ -73,7 +73,7 @@ BEGIN
 END m_get_3__pOOAB_rO;
 PROCEDURE (VAR this: StreamUtilDesc) m_getByteArray_3__pOOAB_rAB*(l_inputStream: Object; l_outputStream2: Object; l_byteArray: JIntArray): JIntArray, EXTENSIBLE;
   VAR
-    l_outputStream: Object;
+    l_outputStream_j1: Object;
     l_e: Object;
     jres_N69357: Object;
     jexc_N69357: Object;
@@ -83,12 +83,12 @@ PROCEDURE (VAR this: StreamUtilDesc) m_getByteArray_3__pOOAB_rAB*(l_inputStream:
     jretv: JIntArray;
   PROCEDURE jtry_N69357();
   BEGIN
-            StreamUtil__u_get_3__hOOAB(this.jself, l_inputStream, l_outputStream, l_byteArray);
+            StreamUtil__u_get_3__hOOAB(this.jself, l_inputStream, l_outputStream_j1, l_byteArray);
             IF jr_exc # NIL THEN RETURN END;
-            jretv := jm_toByteArray_0__h__cByteArrayOutputStream(l_outputStream); jret := TRUE; RETURN;
+            jretv := jm_toByteArray_0__h__cByteArrayOutputStream(l_outputStream_j1); jret := TRUE; RETURN;
   END jtry_N69357;
 BEGIN
-        l_outputStream := l_outputStream2;
+        l_outputStream_j1 := l_outputStream2;
         jtbrk_N69357 := FALSE; jtcont_N69357 := FALSE; jres_N69357 := NIL;
         jtry_N69357(); jres_N69357 := jr_takeExc();
         IF jres_N69357 # NIL THEN
@@ -99,14 +99,14 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-            StreamUtil__u_close_1__hO(this.jself, l_outputStream);
+            StreamUtil__u_close_1__hO(this.jself, l_outputStream_j1);
             IF jr_exc # NIL THEN RETURN NIL END;
                 jr_throw(jres_N69357);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
-            StreamUtil__u_close_1__hO(this.jself, l_outputStream);
+            StreamUtil__u_close_1__hO(this.jself, l_outputStream_j1);
             IF jr_exc # NIL THEN RETURN NIL END;
         IF jret THEN RETURN jretv END;
     RETURN NIL;

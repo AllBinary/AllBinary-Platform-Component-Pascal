@@ -1816,11 +1816,11 @@ PROCEDURE (VAR this: NoDecimalTrigTableDesc) m_antiTanDebug_4__pIIII_rI*(l_scree
     l_targetY2: INTEGER;
     l_screenX2: INTEGER;
     l_screenY2: INTEGER;
-    l_dx: JIntArray;
-    l_dy: JIntArray;
+    l_dx_j1: JIntArray;
+    l_dy_j1: JIntArray;
     l_angleOfTarget: INTEGER;
     l_angleFactory: Object;
-    l_angle: Object;
+    l_angle_j1: Object;
     l_index2: INTEGER;
     l_index: INTEGER;
 BEGIN
@@ -1840,43 +1840,43 @@ BEGIN
         IF jr_exc # NIL THEN RETURN 0 END;
         l_screenY2 := (-l_screenY);
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dx := jr_newIntArray(4);
+        l_dx_j1 := jr_newIntArray(4);
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dx.a[0] := ((l_screenX - l_targetX));
+        l_dx_j1.a[0] := ((l_screenX - l_targetX));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dx.a[1] := ((l_screenX - l_targetX2));
+        l_dx_j1.a[1] := ((l_screenX - l_targetX2));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dx.a[2] := ((l_screenX2 - l_targetX));
+        l_dx_j1.a[2] := ((l_screenX2 - l_targetX));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dx.a[3] := ((l_screenX2 - l_targetX2));
+        l_dx_j1.a[3] := ((l_screenX2 - l_targetX2));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dy := jr_newIntArray(4);
+        l_dy_j1 := jr_newIntArray(4);
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dy.a[0] := ((l_screenY - l_targetY));
+        l_dy_j1.a[0] := ((l_screenY - l_targetY));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dy.a[1] := ((l_screenY - l_targetY2));
+        l_dy_j1.a[1] := ((l_screenY - l_targetY2));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dy.a[2] := ((l_screenY2 - l_targetY));
+        l_dy_j1.a[2] := ((l_screenY2 - l_targetY));
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_dy.a[3] := ((l_screenY2 - l_targetY2));
+        l_dy_j1.a[3] := ((l_screenY2 - l_targetY2));
         IF jr_exc # NIL THEN RETURN 0 END;
         
         l_angleFactory := AngleFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN 0 END;
         
         l_index := 0;
-        WHILE (l_index < jr_alen(l_dx)) DO
+        WHILE (l_index < jr_alen(l_dx_j1)) DO
             IF jr_exc # NIL THEN RETURN 0 END;
             l_index2 := 0;
-        WHILE (l_index2 < jr_alen(l_dy)) DO
+        WHILE (l_index2 < jr_alen(l_dy_j1)) DO
             IF jr_exc # NIL THEN RETURN 0 END;
-                l_angleOfTarget := NoDecimalTrigTable__u_antiTan_2__hII(this.jself, l_dx.a[l_index], l_dy.a[l_index2]);
+                l_angleOfTarget := NoDecimalTrigTable__u_antiTan_2__hII(this.jself, l_dx_j1.a[l_index], l_dy_j1.a[l_index2]);
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_angle := jm_getAt_1__hI__cAngleFactory(l_angleFactory, l_angleOfTarget);
+                l_angle_j1 := jm_getAt_1__hI__cAngleFactory(l_angleFactory, l_angleOfTarget);
                 IF jr_exc # NIL THEN RETURN 0 END;
                 jm_delete_2__hII__cStringMaker(l_stringMaker, 0, jm_length_0__h__cStringMaker(l_stringMaker));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_appendshort_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendshort_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, jgetf_INDEX_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), l_index), jr_str(" index2: ")), l_index2), jgetf_DX_LABEL__cPositionStrings(PositionStrings__s_getInstance_0__h())), l_dx.a[l_index]), jgetf_DY_LABEL__cPositionStrings(PositionStrings__s_getInstance_0__h())), l_dy.a[l_index2]), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_getValue_0__h__cAngle(l_angle))), this.jself, l_METHOD_NAME);
+                PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_appendshort_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendshort_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, jgetf_INDEX_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), l_index), jr_str(" index2: ")), l_index2), jgetf_DX_LABEL__cPositionStrings(PositionStrings__s_getInstance_0__h())), l_dx_j1.a[l_index]), jgetf_DY_LABEL__cPositionStrings(PositionStrings__s_getInstance_0__h())), l_dy_j1.a[l_index2]), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_getValue_0__h__cAngle(l_angle_j1))), this.jself, l_METHOD_NAME);
                 IF jr_exc # NIL THEN RETURN 0 END;
             l_index2 := l_index2 + 1;
             END;
@@ -1884,7 +1884,7 @@ BEGIN
             l_index := l_index + 1;
         END;
         IF jr_exc # NIL THEN RETURN 0 END;
-        l_angleOfTarget := NoDecimalTrigTable__u_antiTan_2__hII(this.jself, l_dx.a[0], l_dy.a[0]);
+        l_angleOfTarget := NoDecimalTrigTable__u_antiTan_2__hII(this.jself, l_dx_j1.a[0], l_dy_j1.a[0]);
         IF jr_exc # NIL THEN RETURN 0 END;
         RETURN l_angleOfTarget;
     RETURN 0;

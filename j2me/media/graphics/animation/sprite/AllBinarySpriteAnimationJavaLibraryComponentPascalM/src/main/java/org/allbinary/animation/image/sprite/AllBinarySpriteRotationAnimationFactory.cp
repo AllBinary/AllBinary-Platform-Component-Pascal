@@ -126,9 +126,9 @@ BEGIN
         l_sprite := jm_createImage_5__hOIIII__cAnimationFactorySpriteScaleUtil(this.f_animationFactorySpriteScaleUtil, AllBinarySpriteRotationAnimationFactory__u_getImage_0__h(this.jself), jgetf_width__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_height__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_scaleWidth__cScaleProperties(this.f_scaleProperties), jgetf_scaleHeight__cScaleProperties(this.f_scaleProperties));
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0) OR (jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0)) THEN
-            RETURN AllBinaryAdjustedSpriteRotationAnimation__new_5__hOOIIU(l_sprite, AllBinarySpriteRotationAnimationFactory__u_getImage_0__h(this.jself), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN AllBinaryAdjustedSpriteRotationAnimation__new_5__hOOIIO(l_sprite, AllBinarySpriteRotationAnimationFactory__u_getImage_0__h(this.jself), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         ELSE
-            RETURN AllBinarySpriteRotationAnimation__new_3__hOOU(l_sprite, AllBinarySpriteRotationAnimationFactory__u_getImage_0__h(this.jself), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN AllBinarySpriteRotationAnimation__new_3__hOOO(l_sprite, AllBinarySpriteRotationAnimationFactory__u_getImage_0__h(this.jself), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;

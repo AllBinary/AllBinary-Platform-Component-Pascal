@@ -80,7 +80,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glColor4f_4__pFFFF_rV*(l_red: SHORTREAL; l_
 BEGIN
         RETURN;
 END m_glColor4f_4__pFFFF_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glColorMask_4__pZZZZ_rV*(l_red: BOOLEAN; l_green: BOOLEAN; l_blue: BOOLEAN; l_alpha: BOOLEAN), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glColorMask_4__pZZZZ_rV*(l_red_j1: BOOLEAN; l_green_j1: BOOLEAN; l_blue_j1: BOOLEAN; l_alpha_j1: BOOLEAN), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glColorMask_4__pZZZZ_rV;
@@ -112,7 +112,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glDeleteTextures_3__pIAII_rV*(l_n: INTEGER;
 BEGIN
         RETURN;
 END m_glDeleteTextures_3__pIAII_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glDeleteTextures_2__pIO_rV*(l_n: INTEGER; l_textures: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glDeleteTextures_2__pIO_rV*(l_n: INTEGER; l_textures_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glDeleteTextures_2__pIO_rV;
@@ -168,7 +168,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glFogfv_3__pIAFI_rV*(l_pname: INTEGER; l_pa
 BEGIN
         RETURN;
 END m_glFogfv_3__pIAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glFogfv_2__pIO_rV*(l_pname: INTEGER; l_params: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glFogfv_2__pIO_rV*(l_pname: INTEGER; l_params_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glFogfv_2__pIO_rV;
@@ -184,7 +184,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glGenTextures_3__pIAII_rV*(l_n: INTEGER; l_
 BEGIN
         RETURN;
 END m_glGenTextures_3__pIAII_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glGenTextures_2__pIO_rV*(l_n: INTEGER; l_textures: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glGenTextures_2__pIO_rV*(l_n: INTEGER; l_textures_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glGenTextures_2__pIO_rV;
@@ -193,11 +193,11 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m_glGetError_0__p_rI;
-PROCEDURE (VAR this: NullGL10Desc) m_glGetIntegerv_3__pIAII_rV*(l_pname: INTEGER; l_params: JIntArray; l_offset: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glGetIntegerv_3__pIAII_rV*(l_pname: INTEGER; l_params_j2: JIntArray; l_offset: INTEGER), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glGetIntegerv_3__pIAII_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glGetIntegerv_2__pIO_rV*(l_pname: INTEGER; l_params: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glGetIntegerv_2__pIO_rV*(l_pname: INTEGER; l_params_j3: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glGetIntegerv_2__pIO_rV;
@@ -218,7 +218,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glLightModelfv_3__pIAFI_rV*(l_pname: INTEGE
 BEGIN
         RETURN;
 END m_glLightModelfv_3__pIAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glLightModelfv_2__pIO_rV*(l_pname: INTEGER; l_params: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glLightModelfv_2__pIO_rV*(l_pname: INTEGER; l_params_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glLightModelfv_2__pIO_rV;
@@ -230,11 +230,11 @@ PROCEDURE (VAR this: NullGL10Desc) m_glLightfv_4__pIIAFI_rV*(l_light: INTEGER; l
 BEGIN
         RETURN;
 END m_glLightfv_4__pIIAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glLightfv_3__pIIO_rV*(l_light: INTEGER; l_pname: INTEGER; l_params: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glLightfv_3__pIIO_rV*(l_light: INTEGER; l_pname: INTEGER; l_params_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glLightfv_3__pIIO_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glLineWidth_1__pF_rV*(l_width: SHORTREAL), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glLineWidth_1__pF_rV*(l_width_j1: SHORTREAL), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glLineWidth_1__pF_rV;
@@ -246,7 +246,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glLoadMatrixf_2__pAFI_rV*(l_m: JFloatArray;
 BEGIN
         RETURN;
 END m_glLoadMatrixf_2__pAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glLoadMatrixf_1__pO_rV*(l_m: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glLoadMatrixf_1__pO_rV*(l_m_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glLoadMatrixf_1__pO_rV;
@@ -262,7 +262,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glMaterialfv_4__pIIAFI_rV*(l_face: INTEGER;
 BEGIN
         RETURN;
 END m_glMaterialfv_4__pIIAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glMaterialfv_3__pIIO_rV*(l_face: INTEGER; l_pname: INTEGER; l_params: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glMaterialfv_3__pIIO_rV*(l_face: INTEGER; l_pname: INTEGER; l_params_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glMaterialfv_3__pIIO_rV;
@@ -274,11 +274,11 @@ PROCEDURE (VAR this: NullGL10Desc) m_glMultMatrixf_2__pAFI_rV*(l_m: JFloatArray;
 BEGIN
         RETURN;
 END m_glMultMatrixf_2__pAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glMultMatrixf_1__pO_rV*(l_m: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glMultMatrixf_1__pO_rV*(l_m_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glMultMatrixf_1__pO_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glMultiTexCoord4f_5__pIFFFF_rV*(l_target: INTEGER; l_s: SHORTREAL; l_t: SHORTREAL; l_r: SHORTREAL; l_q: SHORTREAL), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glMultiTexCoord4f_5__pIFFFF_rV*(l_target: INTEGER; l_s_j1: SHORTREAL; l_t: SHORTREAL; l_r: SHORTREAL; l_q: SHORTREAL), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glMultiTexCoord4f_5__pIFFFF_rV;
@@ -294,11 +294,11 @@ PROCEDURE (VAR this: NullGL10Desc) m_glOrthof_6__pFFFFFF_rV*(l_left: SHORTREAL; 
 BEGIN
         RETURN;
 END m_glOrthof_6__pFFFFFF_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glPixelStorei_2__pII_rV*(l_pname: INTEGER; l_param: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glPixelStorei_2__pII_rV*(l_pname: INTEGER; l_param_j1: INTEGER), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glPixelStorei_2__pII_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glPointSize_1__pF_rV*(l_size: SHORTREAL), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glPointSize_1__pF_rV*(l_size_j1: SHORTREAL), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glPointSize_1__pF_rV;
@@ -318,11 +318,11 @@ PROCEDURE (VAR this: NullGL10Desc) m_glReadPixels_7__pIIIIIIO_rV*(l_x: INTEGER; 
 BEGIN
         RETURN;
 END m_glReadPixels_7__pIIIIIIO_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glRotatef_4__pFFFF_rV*(l_angle: SHORTREAL; l_x: SHORTREAL; l_y: SHORTREAL; l_z: SHORTREAL), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glRotatef_4__pFFFF_rV*(l_angle: SHORTREAL; l_x_j1: SHORTREAL; l_y_j1: SHORTREAL; l_z: SHORTREAL), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glRotatef_4__pFFFF_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glRotatex_4__pIIII_rV*(l_angle: INTEGER; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glRotatex_4__pIIII_rV*(l_angle_j1: INTEGER; l_x: INTEGER; l_y: INTEGER; l_z_j1: INTEGER), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glRotatex_4__pIIII_rV;
@@ -330,11 +330,11 @@ PROCEDURE (VAR this: NullGL10Desc) m_glSampleCoverage_2__pFZ_rV*(l_value: SHORTR
 BEGIN
         RETURN;
 END m_glSampleCoverage_2__pFZ_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glScalef_3__pFFF_rV*(l_x: SHORTREAL; l_y: SHORTREAL; l_z: SHORTREAL), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glScalef_3__pFFF_rV*(l_x_j1: SHORTREAL; l_y_j1: SHORTREAL; l_z: SHORTREAL), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glScalef_3__pFFF_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glScalex_3__pIII_rV*(l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glScalex_3__pIII_rV*(l_x: INTEGER; l_y: INTEGER; l_z_j1: INTEGER), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glScalex_3__pIII_rV;
@@ -346,7 +346,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glShadeModel_1__pI_rV*(l_mode: INTEGER), EX
 BEGIN
         RETURN;
 END m_glShadeModel_1__pI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glStencilFunc_3__pIII_rV*(l_func: INTEGER; l_ref: INTEGER; l_mask: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glStencilFunc_3__pIII_rV*(l_func: INTEGER; l_ref_j1: INTEGER; l_mask: INTEGER), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glStencilFunc_3__pIII_rV;
@@ -370,7 +370,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glTexEnvfv_4__pIIAFI_rV*(l_target: INTEGER;
 BEGIN
         RETURN;
 END m_glTexEnvfv_4__pIIAFI_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glTexEnvfv_3__pIIO_rV*(l_target: INTEGER; l_pname: INTEGER; l_params: Object), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glTexEnvfv_3__pIIO_rV*(l_target: INTEGER; l_pname: INTEGER; l_params_j1: Object), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glTexEnvfv_3__pIIO_rV;
@@ -382,7 +382,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glTexParameterf_3__pIIF_rV*(l_target: INTEG
 BEGIN
         RETURN;
 END m_glTexParameterf_3__pIIF_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glTexParameteri_3__pIII_rV*(l_target: INTEGER; l_pname: INTEGER; l_param: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glTexParameteri_3__pIII_rV*(l_target: INTEGER; l_pname: INTEGER; l_param_j1: INTEGER), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glTexParameteri_3__pIII_rV;
@@ -390,7 +390,7 @@ PROCEDURE (VAR this: NullGL10Desc) m_glTexSubImage2D_9__pIIIIIIIIO_rV*(l_target:
 BEGIN
         RETURN;
 END m_glTexSubImage2D_9__pIIIIIIIIO_rV;
-PROCEDURE (VAR this: NullGL10Desc) m_glTranslatef_3__pFFF_rV*(l_x: SHORTREAL; l_y: SHORTREAL; l_z: SHORTREAL), EXTENSIBLE;
+PROCEDURE (VAR this: NullGL10Desc) m_glTranslatef_3__pFFF_rV*(l_x_j1: SHORTREAL; l_y_j1: SHORTREAL; l_z: SHORTREAL), EXTENSIBLE;
 BEGIN
         RETURN;
 END m_glTranslatef_3__pFFF_rV;

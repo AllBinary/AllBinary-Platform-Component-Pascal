@@ -64,13 +64,13 @@ PROCEDURE ScrollSelectionForm__s_createForm_6__pTAOOIOO*(l_title: Object; l_item
     l_commonStrings: Object;
     l_logUtil: Object;
     l_e: Object;
-    jres_N81564: Object;
-    jexc_N81564: Object;
-    jtbrk_N81564: BOOLEAN;
-    jtcont_N81564: BOOLEAN;
+    jres_N81821: Object;
+    jexc_N81821: Object;
+    jtbrk_N81821: BOOLEAN;
+    jtcont_N81821: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N81564();
+  PROCEDURE jtry_N81821();
   BEGIN
             IF (l_formPaintableFactory = ItemPaintableFactory__s_getInstance_0__h()) THEN
                 jretv := ScrollSelectionForm__new_7__hTAOOIIOO(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor); jret := TRUE; RETURN;
@@ -84,17 +84,17 @@ PROCEDURE ScrollSelectionForm__s_createForm_6__pTAOOIOO*(l_title: Object; l_item
                 jretv := PaintableForm__s_getNullPaintableForm_0__h(); jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81564;
+  END jtry_N81821;
 BEGIN
     ScrollSelectionForm__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N81564 := FALSE; jtcont_N81564 := FALSE; jres_N81564 := NIL;
-        jtry_N81564(); jres_N81564 := jr_takeExc();
-        IF jres_N81564 # NIL THEN
-            jexc_N81564 := jr_excObj(jres_N81564);
+        jtbrk_N81821 := FALSE; jtcont_N81821 := FALSE; jres_N81821 := NIL;
+        jtry_N81821(); jres_N81821 := jr_takeExc();
+        IF jres_N81821 # NIL THEN
+            jexc_N81821 := jr_excObj(jres_N81821);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N81564) THEN
-                l_e := jexc_N81564;
+            IF jisa_Exception(jexc_N81821) THEN
+                l_e := jexc_N81821;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             l_logUtil := LogUtil__s_getInstance_0__h();
@@ -103,7 +103,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN PaintableForm__s_getNullPaintableForm_0__h();
             ELSE
-                jr_throw(jres_N81564);
+                jr_throw(jres_N81821);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

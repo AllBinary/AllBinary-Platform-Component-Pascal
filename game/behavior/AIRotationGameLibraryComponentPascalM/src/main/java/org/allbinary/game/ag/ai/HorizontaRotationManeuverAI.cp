@@ -30,7 +30,7 @@ PROCEDURE HorizontaRotationManeuverAI__init_2__pOO*(this: HorizontaRotationManeu
   VAR
     l_rotationAnimationInterfaceCompositeInterface: Object;
     l_velocityInterfaceCompositeInterface: Object;
-    l_rotationAnimationInterface: Object;
+    l_rotationAnimationInterface_j1: Object;
     l_angleIncrementInfo: Object;
 BEGIN
         BasicAI__init_2__hOO(this, l_ownerLayerInterface, l_gameInput);
@@ -47,9 +47,9 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_velocityInterface := jcast_VelocityInterface(this.f_baseVelocityInterface);
         IF jr_exc # NIL THEN RETURN END;
-        l_rotationAnimationInterface := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
+        l_rotationAnimationInterface_j1 := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
         IF jr_exc # NIL THEN RETURN END;
-        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface));
+        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface_j1));
         IF jr_exc # NIL THEN RETURN END;
         jm_setFrame_1__hI__cRotationAnimationInterfaceCompositeInterface(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0__h__cInteger(jgetf_RIGHT_FRAME__cAngleIncrementInfo(l_angleIncrementInfo)));
         IF jr_exc # NIL THEN RETURN END;
@@ -66,14 +66,14 @@ BEGIN
 END HorizontaRotationManeuverAI__new_2__pOO;
 PROCEDURE (VAR this: HorizontaRotationManeuverAIDesc) m_transition_0__p_rV*(), EXTENSIBLE;
   VAR
-    l_rotationAnimationInterface: Object;
+    l_rotationAnimationInterface_j1: Object;
     l_angleIncrementInfo: Object;
     l_rotationAnimationInterfaceCompositeInterface: Object;
     l_allbinaryLayer: Object;
 BEGIN
-        l_rotationAnimationInterface := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
+        l_rotationAnimationInterface_j1 := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
         IF jr_exc # NIL THEN RETURN END;
-        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface));
+        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface_j1));
         IF jr_exc # NIL THEN RETURN END;
         l_rotationAnimationInterfaceCompositeInterface := jcast_RotationAnimationInterfaceCompositeInterface(HorizontaRotationManeuverAI__u_getOwnerLayerInterface_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN END;
@@ -86,16 +86,16 @@ BEGIN
 END m_transition_0__p_rV;
 PROCEDURE (VAR this: HorizontaRotationManeuverAIDesc) m_processAI_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
   VAR
-    l_rotationAnimationInterface: Object;
+    l_rotationAnimationInterface_j1: Object;
     l_angleIncrementInfo: Object;
     l_frame: INTEGER;
     l_ownerLayerInterface: Object;
     l_displayInfo: Object;
     l_index: INTEGER;
 BEGIN
-        l_rotationAnimationInterface := (jcast_RotationAnimationInterface(this.f_rotationAnimationInterface));
+        l_rotationAnimationInterface_j1 := (jcast_RotationAnimationInterface(this.f_rotationAnimationInterface));
         IF jr_exc # NIL THEN RETURN END;
-        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface));
+        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface_j1));
         IF jr_exc # NIL THEN RETURN END;
         l_frame := jm_getFrame_0__h__cIndexedAnimation(this.f_rotationAnimationInterface);
         IF jr_exc # NIL THEN RETURN END;
@@ -141,14 +141,14 @@ BEGIN
 END m_processAI_1__pO_rV;
 PROCEDURE (VAR this: HorizontaRotationManeuverAIDesc) m_reverse_0__p_rV*(), EXTENSIBLE;
   VAR
-    l_rotationAnimationInterface: Object;
+    l_rotationAnimationInterface_j1: Object;
     l_angleIncrementInfo: Object;
     l_frame: INTEGER;
     l_rotationAnimationInterfaceCompositeInterface: Object;
 BEGIN
-        l_rotationAnimationInterface := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
+        l_rotationAnimationInterface_j1 := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
         IF jr_exc # NIL THEN RETURN END;
-        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface));
+        l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface_j1));
         IF jr_exc # NIL THEN RETURN END;
         l_frame := jm_getFrame_0__h__cIndexedAnimation(this.f_rotationAnimationInterface);
         IF jr_exc # NIL THEN RETURN END;

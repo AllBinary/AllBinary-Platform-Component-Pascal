@@ -63,7 +63,7 @@ BEGIN
             l_repeat := FALSE;
             l_repeatLikelyhoodIntegerArray := jm_getRepeatLikelyhoodIntegerArray_0__h__cInputProbability(this.f_inputProbability);
             IF jr_exc # NIL THEN RETURN END;
-            IF ((BasicRandomAI__u_getLastKey_0__h(this.jself) # (-1)) & (jm_intValue_0__h(l_repeatLikelyhoodIntegerArray.a[BasicRandomAI__u_getLastKey_0__h(this.jself)]) >= this.f_i_random)) THEN
+            IF ((BasicRandomAI__u_getLastKey_0__h(this.jself) # (-1)) & (jm_intValue_0__h__cInteger(l_repeatLikelyhoodIntegerArray.a[BasicRandomAI__u_getLastKey_0__h(this.jself)]) >= this.f_i_random)) THEN
                 l_repeat := TRUE;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -83,7 +83,7 @@ BEGIN
                     l_likelyhoodIntegerKeyArray := jr_toObjArray(l_likelyhoodIntegerArray.a[l_key]);
                     IF jr_exc # NIL THEN RETURN END;
                     IF ((jr_alen(l_likelyhoodIntegerArray) >= l_key) & (l_likelyhoodIntegerKeyArray.a[0] # NIL)) THEN
-                        IF ((this.f_i_random >= jm_intValue_0__h(l_likelyhoodIntegerKeyArray.a[0])) & (this.f_i_random < jm_intValue_0__h(l_likelyhoodIntegerKeyArray.a[1]))) THEN
+                        IF ((this.f_i_random >= jm_intValue_0__h__cInteger(l_likelyhoodIntegerKeyArray.a[0])) & (this.f_i_random < jm_intValue_0__h__cInteger(l_likelyhoodIntegerKeyArray.a[1]))) THEN
                             BasicRandomAI__u_setLastKey_1__hI(this.jself, l_key);
                             IF jr_exc # NIL THEN RETURN END;
                             EXIT;

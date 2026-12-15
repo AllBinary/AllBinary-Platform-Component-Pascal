@@ -108,7 +108,7 @@ BEGIN
                     this.f_nextIndex := this.f_nextIndex + 1;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;
-                jm_add_1__hO(this.f_listOfList.a[l_foundIndex], l_image);
+                jm_add_1__hO__cBasicArrayList(this.f_listOfList.a[l_foundIndex], l_image);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -123,15 +123,15 @@ PROCEDURE (VAR this: ImageCacheDesc) m_getWithKey_1__pO_rO*(l_key: Object): Obje
     l_resourceUtil: Object;
     l_resourceInputStream: Object;
     l_e: Object;
-    jres_N77441: Object;
-    jexc_N77441: Object;
-    jtbrk_N77441: BOOLEAN;
-    jtcont_N77441: BOOLEAN;
-  PROCEDURE jtry_N77441();
+    jres_N77847: Object;
+    jexc_N77847: Object;
+    jtbrk_N77847: BOOLEAN;
+    jtcont_N77847: BOOLEAN;
+  PROCEDURE jtry_N77847();
   BEGIN
                 l_image := ImageCache__u_createImageFromInputStream_2__hOO(this.jself, l_key, l_resourceInputStream);
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77441;
+  END jtry_N77847;
 BEGIN
         l_image := ImageCache__u_getImage_1__hO(this.jself, l_key);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -145,13 +145,13 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N77441 := FALSE; jtcont_N77441 := FALSE; jres_N77441 := NIL;
-            jtry_N77441(); jres_N77441 := jr_takeExc();
-            IF jres_N77441 # NIL THEN
-                jexc_N77441 := jr_excObj(jres_N77441);
+            jtbrk_N77847 := FALSE; jtcont_N77847 := FALSE; jres_N77847 := NIL;
+            jtry_N77847(); jres_N77847 := jr_takeExc();
+            IF jres_N77847 # NIL THEN
+                jexc_N77847 := jr_excObj(jres_N77847);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                IF jisa_Exception(jexc_N77441) THEN
-                    l_e := jexc_N77441;
+                IF jisa_Exception(jexc_N77847) THEN
+                    l_e := jexc_N77847;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Exception: Trying Again After GC"), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
                 jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("InputStream: ")), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_resourceInputStream))), this.jself, jgetf_GET__cCommonStrings(this.f_commonStrings));
@@ -167,7 +167,7 @@ BEGIN
                 l_image := ImageCache__u_createImageFromInputStream_2__hOO(this.jself, l_key, l_resourceInputStream);
                 IF jr_exc # NIL THEN RETURN NIL END;
                 ELSE
-                    jr_throw(jres_N77441);
+                    jr_throw(jres_N77847);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;

@@ -77,33 +77,33 @@ PROCEDURE (VAR this: DestroyedEventHandlerDesc) m_fireEvent_1__pO_rV*(l_eventObj
     l_collidableDestroyableDamageableLayer: Object;
     l_e: Object;
     l_index: INTEGER;
-    jres_N74549: Object;
-    jexc_N74549: Object;
-    jtbrk_N74549: BOOLEAN;
-    jtcont_N74549: BOOLEAN;
-  PROCEDURE jtry_N74549();
+    jres_N74589: Object;
+    jexc_N74589: Object;
+    jtbrk_N74589: BOOLEAN;
+    jtcont_N74589: BOOLEAN;
+  PROCEDURE jtry_N74589();
   BEGIN
                 l_collidableDestroyableDamageableLayer := jcast_CollidableDestroyableDamageableLayer(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(this.f_list), l_index));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_onDestroyed_1__hO__cCollidableDestroyableDamageableLayer(l_collidableDestroyableDamageableLayer, jcast_DestroyedEvent(l_eventObject));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74549;
+  END jtry_N74589;
 BEGIN
         l_index := jm_size_0__h__cBasicArrayList(this.f_list);
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N74549 := FALSE; jtcont_N74549 := FALSE; jres_N74549 := NIL;
-            jtry_N74549(); jres_N74549 := jr_takeExc();
-            IF jres_N74549 # NIL THEN
-                jexc_N74549 := jr_excObj(jres_N74549);
+            jtbrk_N74589 := FALSE; jtcont_N74589 := FALSE; jres_N74589 := NIL;
+            jtry_N74589(); jres_N74589 := jr_takeExc();
+            IF jres_N74589 # NIL THEN
+                jexc_N74589 := jr_excObj(jres_N74589);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N74549) THEN
-                    l_e := jexc_N74549;
+                IF jisa_Exception(jexc_N74589) THEN
+                    l_e := jexc_N74589;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_FIRE_EVENT__cEventStrings(EventStrings__s_getInstance_0__h()), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N74549);
+                    jr_throw(jres_N74589);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

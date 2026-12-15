@@ -63,9 +63,9 @@ BEGIN
         VectorRotationAnimation__u_setFrame_1__hI(this.jself, jm_getFrameForAngle_2__hII__cFrameUtil(this.f_frameUtil, l_newAngle, jm_getAngleIncrement_0__h__cAngleIncrementInfo(jm_getAngleIncrementInfo_0__h__cAngleInfo(this.f_angleInfo))));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrame_1__pI_rV;
-PROCEDURE (VAR this: VectorRotationAnimationDesc) m_adjustFrameToAngle_1__pO_rV*(l_newAngle: Object), EXTENSIBLE;
+PROCEDURE (VAR this: VectorRotationAnimationDesc) m_adjustFrameToAngle_1__pO_rV*(l_newAngle_j1: Object), EXTENSIBLE;
 BEGIN
-        VectorRotationAnimation__u_adjustFrame_1__hI(this.jself, jm_getValue_0__h__cAngle(l_newAngle));
+        VectorRotationAnimation__u_adjustFrame_1__hI(this.jself, jm_getValue_0__h__cAngle(l_newAngle_j1));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrameToAngle_1__pO_rV;
 

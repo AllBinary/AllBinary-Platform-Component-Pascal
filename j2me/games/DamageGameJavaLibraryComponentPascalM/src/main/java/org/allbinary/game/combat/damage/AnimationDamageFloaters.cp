@@ -39,7 +39,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_setFrame_1__hI(this.f_animationInterfaceArray.a[l_index], (jm_getSize_0__h(this.f_animationInterfaceArray.a[l_index]) - 1));
+            jm_setFrame_1__hI__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index], (jm_getSize_0__h__cIndexedAnimation(this.f_animationInterfaceArray.a[l_index]) - 1));
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;
@@ -66,7 +66,7 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m_add_1__pI_rV*(l_damage: INTE
 BEGIN
         l_i := jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
         IF jr_exc # NIL THEN RETURN END;
-        jm_setFrame_1__hI(this.f_animationInterfaceArray.a[l_i], 0);
+        jm_setFrame_1__hI__cIndexedAnimation(this.f_animationInterfaceArray.a[l_i], 0);
         IF jr_exc # NIL THEN RETURN END;
         jm_next_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
         IF jr_exc # NIL THEN RETURN END;
@@ -82,11 +82,11 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m_paint_1__pO_rV*(l_graphics: 
     l_commonStrings: Object;
     l_canvasStrings: Object;
     l_e: Object;
-    jres_N72206: Object;
-    jexc_N72206: Object;
-    jtbrk_N72206: BOOLEAN;
-    jtcont_N72206: BOOLEAN;
-  PROCEDURE jtry_N72206();
+    jres_N72232: Object;
+    jexc_N72232: Object;
+    jtbrk_N72232: BOOLEAN;
+    jtcont_N72232: BOOLEAN;
+  PROCEDURE jtry_N72232();
   BEGIN
             l_viewPosition := jm_getViewPosition_0__h__cAllBinaryLayer(this.f_layerInterface);
             IF jr_exc # NIL THEN RETURN END;
@@ -110,15 +110,15 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m_paint_1__pO_rV*(l_graphics: 
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72206;
+  END jtry_N72232;
 BEGIN
-        jtbrk_N72206 := FALSE; jtcont_N72206 := FALSE; jres_N72206 := NIL;
-        jtry_N72206(); jres_N72206 := jr_takeExc();
-        IF jres_N72206 # NIL THEN
-            jexc_N72206 := jr_excObj(jres_N72206);
+        jtbrk_N72232 := FALSE; jtcont_N72232 := FALSE; jres_N72232 := NIL;
+        jtry_N72232(); jres_N72232 := jr_takeExc();
+        IF jres_N72232 # NIL THEN
+            jexc_N72232 := jr_excObj(jres_N72232);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N72206) THEN
-                l_e := jexc_N72206;
+            IF jisa_Exception(jexc_N72232) THEN
+                l_e := jexc_N72232;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_canvasStrings := CanvasStrings__s_getInstance_0__h();
@@ -126,7 +126,7 @@ BEGIN
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_PAINT__cCanvasStrings(l_canvasStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N72206);
+                jr_throw(jres_N72232);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

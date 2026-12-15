@@ -120,13 +120,13 @@ PROCEDURE (VAR this: CommandFormInputProcessorDesc) m_processInputList_0__p_rI*(
     l_gameKeyEvent: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N84498: Object;
-    jexc_N84498: Object;
-    jtbrk_N84498: BOOLEAN;
-    jtcont_N84498: BOOLEAN;
+    jres_N84647: Object;
+    jexc_N84647: Object;
+    jtbrk_N84647: BOOLEAN;
+    jtcont_N84647: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry_N84498();
+  PROCEDURE jtry_N84647();
   BEGIN
             l_motionInputsIndex := CommandFormInputProcessor__u_processMotionInputs_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
@@ -161,20 +161,20 @@ PROCEDURE (VAR this: CommandFormInputProcessorDesc) m_processInputList_0__p_rI*(
                 jretv := (-1); jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N84498;
+  END jtry_N84647;
 BEGIN
-        jtbrk_N84498 := FALSE; jtcont_N84498 := FALSE; jres_N84498 := NIL;
-        jtry_N84498(); jres_N84498 := jr_takeExc();
-        IF jres_N84498 # NIL THEN
-            jexc_N84498 := jr_excObj(jres_N84498);
+        jtbrk_N84647 := FALSE; jtcont_N84647 := FALSE; jres_N84647 := NIL;
+        jtry_N84647(); jres_N84647 := jr_takeExc();
+        IF jres_N84647 # NIL THEN
+            jexc_N84647 := jr_excObj(jres_N84647);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_Exception(jexc_N84498) THEN
-                l_e := jexc_N84498;
+            IF jisa_Exception(jexc_N84647) THEN
+                l_e := jexc_N84647;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PROCESS_INPUT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN (-1);
             ELSE
-                jr_throw(jres_N84498);
+                jr_throw(jres_N84647);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;

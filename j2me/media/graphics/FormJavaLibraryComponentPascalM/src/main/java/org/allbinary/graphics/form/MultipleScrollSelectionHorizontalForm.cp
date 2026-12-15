@@ -144,11 +144,11 @@ PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_paint_1__pO_rV
     l_item: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N78569: Object;
-    jexc_N78569: Object;
-    jtbrk_N78569: BOOLEAN;
-    jtcont_N78569: BOOLEAN;
-  PROCEDURE jtry_N78569();
+    jres_N78604: Object;
+    jexc_N78604: Object;
+    jtbrk_N78604: BOOLEAN;
+    jtcont_N78604: BOOLEAN;
+  PROCEDURE jtry_N78604();
   BEGIN
             jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);
             IF jr_exc # NIL THEN RETURN END;
@@ -182,19 +182,19 @@ PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m_paint_1__pO_rV
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78569;
+  END jtry_N78604;
 BEGIN
-        jtbrk_N78569 := FALSE; jtcont_N78569 := FALSE; jres_N78569 := NIL;
-        jtry_N78569(); jres_N78569 := jr_takeExc();
-        IF jres_N78569 # NIL THEN
-            jexc_N78569 := jr_excObj(jres_N78569);
+        jtbrk_N78604 := FALSE; jtcont_N78604 := FALSE; jres_N78604 := NIL;
+        jtry_N78604(); jres_N78604 := jr_takeExc();
+        IF jres_N78604 # NIL THEN
+            jexc_N78604 := jr_excObj(jres_N78604);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78569) THEN
-                l_e := jexc_N78569;
+            IF jisa_Exception(jexc_N78604) THEN
+                l_e := jexc_N78604;
             PreLogUtil__s_put_3__hTOT(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PAINT__cCanvasStrings(this.f_canvasStrings));
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78569);
+                jr_throw(jres_N78604);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

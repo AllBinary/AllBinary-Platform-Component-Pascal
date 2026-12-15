@@ -127,12 +127,12 @@ BEGIN
 END m_toAnimationArrayFromListOfPointList_1__pO_rAI3;
 PROCEDURE (VAR this: VectorAnimationUtilDesc) m_toFrameArrayFromPointBasicArrayList_1__pO_rAI2*(l_list: Object): JObjArray, EXTENSIBLE;
   VAR
-    l_points: JObjArray;
+    l_points_j1: JObjArray;
     l_size: INTEGER;
     l_nextPoint: Object;
     l_index: INTEGER;
 BEGIN
-        l_points := jr_newIntArray2(jm_size_0__h__cBasicArrayList(l_list), 2);
+        l_points_j1 := jr_newIntArray2(jm_size_0__h__cBasicArrayList(l_list), 2);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_size := jm_size_0__h__cBasicArrayList(l_list);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -141,14 +141,14 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             l_nextPoint := jcast_GPoint(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index));
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_points.a[l_index](JIntArray).a[0] := jm_getX_0__h__cGPoint(l_nextPoint);
+            l_points_j1.a[l_index](JIntArray).a[0] := jm_getX_0__h__cGPoint(l_nextPoint);
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_points.a[l_index](JIntArray).a[1] := jm_getY_0__h__cGPoint(l_nextPoint);
+            l_points_j1.a[l_index](JIntArray).a[1] := jm_getY_0__h__cGPoint(l_nextPoint);
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN l_points;
+        RETURN l_points_j1;
     RETURN NIL;
 END m_toFrameArrayFromPointBasicArrayList_1__pO_rAI2;
 

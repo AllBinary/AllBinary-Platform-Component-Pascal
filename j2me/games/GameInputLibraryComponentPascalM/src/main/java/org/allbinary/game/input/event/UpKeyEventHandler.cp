@@ -79,7 +79,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_removeAllListeners_0__h(jr_elemObjArray(UpKeyEventHandler__sget_instanceArray(), l_index));
+            jm_removeAllListeners_0__h__cUpKeyEventHandlerBase(jr_elemObjArray(UpKeyEventHandler__sget_instanceArray(), l_index));
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;
@@ -95,7 +95,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_removeListenerSingleThreaded_1__hO(jr_elemObjArray(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListenerSingleThreaded_1__hO__cUpKeyEventHandlerBase(jr_elemObjArray(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;
@@ -111,7 +111,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_removeListener_1__hO(jr_elemObjArray(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListener_1__hO__cUpKeyEventHandlerBase(jr_elemObjArray(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;

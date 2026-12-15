@@ -45,7 +45,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paint_1__hO(this.f_paintableArray.a[l_index], l_graphics);
+            jm_paint_1__hO__cPaintableInterface(this.f_paintableArray.a[l_index], l_graphics);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;
@@ -59,7 +59,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintThreed_1__hO(this.f_paintableArray.a[l_index], l_graphics);
+            jm_paintThreed_1__hO__cPaintableInterface(this.f_paintableArray.a[l_index], l_graphics);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;

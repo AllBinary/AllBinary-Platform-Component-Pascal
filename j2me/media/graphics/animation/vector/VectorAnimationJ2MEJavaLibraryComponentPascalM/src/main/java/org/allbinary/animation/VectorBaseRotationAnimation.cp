@@ -90,11 +90,11 @@ PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m_paintXY_3__pOII_rV*(l_gr
     l_size: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N69734: Object;
-    jexc_N69734: Object;
-    jtbrk_N69734: BOOLEAN;
-    jtcont_N69734: BOOLEAN;
-  PROCEDURE jtry_N69734();
+    jres_N69854: Object;
+    jexc_N69854: Object;
+    jtbrk_N69854: BOOLEAN;
+    jtcont_N69854: BOOLEAN;
+  PROCEDURE jtry_N69854();
   BEGIN
             l_nextPointX := 0;
             l_nextPointY := 0;
@@ -123,21 +123,21 @@ PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m_paintXY_3__pOII_rV*(l_gr
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N69734;
+  END jtry_N69854;
 BEGIN
         jm_setBasicColorP_2__hOU__cBasicColorSetUtil(this.f_basicSetColorUtil, l_graphics, this.f_basicColor);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69734 := FALSE; jtcont_N69734 := FALSE; jres_N69734 := NIL;
-        jtry_N69734(); jres_N69734 := jr_takeExc();
-        IF jres_N69734 # NIL THEN
-            jexc_N69734 := jr_excObj(jres_N69734);
+        jtbrk_N69854 := FALSE; jtcont_N69854 := FALSE; jres_N69854 := NIL;
+        jtry_N69854(); jres_N69854 := jr_takeExc();
+        IF jres_N69854 # NIL THEN
+            jexc_N69854 := jr_excObj(jres_N69854);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N69734) THEN
-                l_e := jexc_N69734;
+            IF jisa_Exception(jexc_N69854) THEN
+                l_e := jexc_N69854;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("paintVectors"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N69734);
+                jr_throw(jres_N69854);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

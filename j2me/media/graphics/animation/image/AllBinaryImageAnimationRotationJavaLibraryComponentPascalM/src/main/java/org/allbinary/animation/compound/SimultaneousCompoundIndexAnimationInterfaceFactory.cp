@@ -52,7 +52,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_animationInterfaceArray.a[l_index] := jcast_IndexedAnimation(jm_getInstance_1__hI(this.f_basicAnimationInterfaceFactoryInterfaceArray.a[l_index], l_instanceId));
+            l_animationInterfaceArray.a[l_index] := jcast_IndexedAnimation(jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(this.f_basicAnimationInterfaceFactoryInterfaceArray.a[l_index], l_instanceId));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;
         END;

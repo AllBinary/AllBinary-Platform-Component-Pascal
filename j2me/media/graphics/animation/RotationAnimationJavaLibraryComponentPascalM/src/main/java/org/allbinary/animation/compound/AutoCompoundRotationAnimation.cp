@@ -41,46 +41,46 @@ BEGIN
 END AutoCompoundRotationAnimation__new_2__pAOO;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_setFrame_1__pI_rV*(l_index: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_setFrame_1__hI(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_index);
+        jm_setFrame_1__hI__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_index);
         IF jr_exc # NIL THEN RETURN END;
 END m_setFrame_1__pI_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_getFrame_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getFrame_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        RETURN jm_getFrame_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
     RETURN 0;
 END m_getFrame_0__p_rI;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_getAnimationSize_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getAnimationSize_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        RETURN jm_getAnimationSize_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
     RETURN 0;
 END m_getAnimationSize_0__p_rI;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_getSize_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getSize_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        RETURN jm_getSize_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
     RETURN 0;
 END m_getSize_0__p_rI;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_previousFrame_0__p_rV*(), EXTENSIBLE;
 BEGIN
         jm_previous_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
         IF jr_exc # NIL THEN RETURN END;
-        jm_previousFrame_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        jm_previousFrame_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
         IF jr_exc # NIL THEN RETURN END;
 END m_previousFrame_0__p_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_nextFrame_0__p_rV*(), EXTENSIBLE;
 BEGIN
         jm_next_0__h__cCircularIndexUtil(this.f_circularIndexUtil);
         IF jr_exc # NIL THEN RETURN END;
-        jm_nextFrame_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        jm_nextFrame_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
         IF jr_exc # NIL THEN RETURN END;
 END m_nextFrame_0__p_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_previousRotation_0__p_rV*(), EXTENSIBLE;
 BEGIN
-        jm_previousRotation_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        jm_previousRotation_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
         IF jr_exc # NIL THEN RETURN END;
 END m_previousRotation_0__p_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_nextRotation_0__p_rV*(), EXTENSIBLE;
 BEGIN
-        jm_nextRotation_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        jm_nextRotation_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
         IF jr_exc # NIL THEN RETURN END;
 END m_nextRotation_0__p_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_setSequence_1__pAI_rV*(l_sequence: JIntArray), EXTENSIBLE;
@@ -93,12 +93,12 @@ BEGIN
 END m_getSequence_0__p_rAI;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_paintXY_3__hOII(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y);
         IF jr_exc # NIL THEN RETURN END;
 END m_paintXY_3__pOII_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_paintThreedXYZ_4__pOIII_rV*(l_graphics: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_paintThreedXYZ_4__hOIII(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y, l_z);
+        jm_paintThreedXYZ_4__hOIII__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y, l_z);
         IF jr_exc # NIL THEN RETURN END;
 END m_paintThreedXYZ_4__pOIII_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_getCurrentAnimation_0__p_rO*(): Object, EXTENSIBLE;
@@ -141,12 +141,12 @@ BEGIN
 END m_setAnimation_1__pI_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_setFrameByDirection_1__pO_rV*(l_direction: Object), EXTENSIBLE;
 BEGIN
-        jm_setFrameByDirection_1__hO(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_direction);
+        jm_setFrameByDirection_1__hO__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_direction);
         IF jr_exc # NIL THEN RETURN END;
 END m_setFrameByDirection_1__pO_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_setFrameToAngle_1__pO_rV*(l_angle: Object), EXTENSIBLE;
 BEGIN
-        jm_setFrameToAngle_1__hO(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_angle);
+        jm_setFrameToAngle_1__hO__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_angle);
         IF jr_exc # NIL THEN RETURN END;
 END m_setFrameToAngle_1__pO_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_adjustFrameToAngle_1__pO_rV*(l_newAngle: Object), EXTENSIBLE;
@@ -154,14 +154,14 @@ BEGIN
         AutoCompoundRotationAnimation__u_adjustFrame_1__hI(this.jself, jm_getValue_0__h__cAngle(l_newAngle));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrameToAngle_1__pO_rV;
-PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_adjustFrame_1__pI_rV*(l_angle: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_adjustFrame_1__pI_rV*(l_angle_j1: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_adjustFrame_1__hI(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_angle);
+        jm_adjustFrame_1__hI__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_angle_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrame_1__pI_rV;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_getAngleInfoP_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
-        RETURN jm_getAngleInfoP_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        RETURN jm_getAngleInfoP_0__h__cRotationAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
     RETURN NIL;
 END m_getAngleInfoP_0__p_rO;
 PROCEDURE (VAR this: AutoCompoundRotationAnimationDesc) m_getAnimationInterfaceArray_0__p_rAO*(): JObjArray, EXTENSIBLE;
@@ -181,7 +181,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_set_1__hO(this.f_animationInterfaceArray.a[l_index], l_gl);
+            jm_set_1__hO__cRotationAnimation(this.f_animationInterfaceArray.a[l_index], l_gl);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

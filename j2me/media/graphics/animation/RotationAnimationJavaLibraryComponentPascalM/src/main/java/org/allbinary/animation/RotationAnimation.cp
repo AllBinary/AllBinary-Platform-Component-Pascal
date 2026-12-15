@@ -97,9 +97,9 @@ BEGIN
         RotationAnimation__u_adjustFrame_1__hI(this.jself, jm_getValue_0__h__cAngle(l_angle));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrameToAngle_1__pO_rV;
-PROCEDURE (VAR this: RotationAnimationDesc) m_adjustFrame_1__pI_rV*(l_angle: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: RotationAnimationDesc) m_adjustFrame_1__pI_rV*(l_angle_j1: INTEGER), EXTENSIBLE;
 BEGIN
-        RotationAnimation__u_setFrame_1__hI(this.jself, jm_getFrameForAngle_2__hII__cFrameUtil(this.f_frameUtil, l_angle, jm_getAngleIncrement_0__h__cAngleIncrementInfo(jm_getAngleIncrementInfo_0__h__cAngleInfo(this.f_angleInfo))));
+        RotationAnimation__u_setFrame_1__hI(this.jself, jm_getFrameForAngle_2__hII__cFrameUtil(this.f_frameUtil, l_angle_j1, jm_getAngleIncrement_0__h__cAngleIncrementInfo(jm_getAngleIncrementInfo_0__h__cAngleInfo(this.f_angleInfo))));
         IF jr_exc # NIL THEN RETURN END;
 END m_adjustFrame_1__pI_rV;
 PROCEDURE (VAR this: RotationAnimationDesc) m_getFrame_0__p_rI*(): INTEGER, EXTENSIBLE;

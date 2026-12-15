@@ -41,7 +41,7 @@ PROCEDURE (VAR this: BottomToTopImageAnimationFactoryDesc) m_getInstance_1__pI_r
 BEGIN
         l_scaledImage := jm_createImage_5__hOIIII__cAnimationFactoryImageScaleUtil(this.f_animationFactoryImageScaleUtil, BottomToTopImageAnimationFactory__u_getImage_0__h(this.jself), jgetf_width__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_height__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_scaleWidth__cScaleProperties(this.f_scaleProperties), jgetf_scaleHeight__cScaleProperties(this.f_scaleProperties));
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN BottomToTopImageAnimation__new_2__hOU(l_scaledImage, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+        RETURN BottomToTopImageAnimation__new_2__hOO(l_scaledImage, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
     RETURN NIL;
 END m_getInstance_1__pI_rO;
 

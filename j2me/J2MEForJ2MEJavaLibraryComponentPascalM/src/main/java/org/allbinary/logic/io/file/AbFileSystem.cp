@@ -86,13 +86,13 @@ PROCEDURE (VAR this: AbFileSystemDesc) m_close_1__pO_rZ*(l_closeable: Object): B
   VAR
     l_inputStream: Object;
     l_e: Object;
-    jres_N69670: Object;
-    jexc_N69670: Object;
-    jtbrk_N69670: BOOLEAN;
-    jtcont_N69670: BOOLEAN;
+    jres_N69790: Object;
+    jexc_N69790: Object;
+    jtbrk_N69790: BOOLEAN;
+    jtcont_N69790: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry_N69670();
+  PROCEDURE jtry_N69790();
   BEGIN
             IF (l_closeable # NIL) THEN
                 l_inputStream := (jcast_InputStream(l_closeable));
@@ -102,20 +102,20 @@ PROCEDURE (VAR this: AbFileSystemDesc) m_close_1__pO_rZ*(l_closeable: Object): B
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry_N69670;
+  END jtry_N69790;
 BEGIN
-        jtbrk_N69670 := FALSE; jtcont_N69670 := FALSE; jres_N69670 := NIL;
-        jtry_N69670(); jres_N69670 := jr_takeExc();
-        IF jres_N69670 # NIL THEN
-            jexc_N69670 := jr_excObj(jres_N69670);
+        jtbrk_N69790 := FALSE; jtcont_N69790 := FALSE; jres_N69790 := NIL;
+        jtry_N69790(); jres_N69790 := jr_takeExc();
+        IF jres_N69790 # NIL THEN
+            jexc_N69790 := jr_excObj(jres_N69790);
             IF jr_exc # NIL THEN RETURN FALSE END;
-            IF jisa_Exception(jexc_N69670) THEN
-                l_e := jexc_N69670;
+            IF jisa_Exception(jexc_N69790) THEN
+                l_e := jexc_N69790;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_CLOSE__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr_throw(jres_N69670);
+                jr_throw(jres_N69790);
                 IF jr_exc # NIL THEN RETURN FALSE END;
             END;
             IF jr_exc # NIL THEN RETURN FALSE END;

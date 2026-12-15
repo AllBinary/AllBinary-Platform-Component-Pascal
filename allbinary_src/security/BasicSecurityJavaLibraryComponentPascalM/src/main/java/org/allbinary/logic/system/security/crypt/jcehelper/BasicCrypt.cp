@@ -27,15 +27,15 @@ PROCEDURE BasicCrypt__init_1__pT*(this: BasicCrypt; l_keyAsString: Object);
     l_key: JIntArray;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N67173: Object;
-    jexc_N67173: Object;
-    jtbrk_N67173: BOOLEAN;
-    jtcont_N67173: BOOLEAN;
-  PROCEDURE jtry_N67173();
+    jres_N67329: Object;
+    jexc_N67329: Object;
+    jtbrk_N67329: BOOLEAN;
+    jtcont_N67329: BOOLEAN;
+  PROCEDURE jtry_N67329();
   BEGIN
             l_key := jm_getByteArray_1__hT__cTsUtil(TsUtil__s_getInstance_0__h(), l_keyAsString);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N67173;
+  END jtry_N67329;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -43,19 +43,19 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_key := jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N67173 := FALSE; jtcont_N67173 := FALSE; jres_N67173 := NIL;
-        jtry_N67173(); jres_N67173 := jr_takeExc();
-        IF jres_N67173 # NIL THEN
-            jexc_N67173 := jr_excObj(jres_N67173);
+        jtbrk_N67329 := FALSE; jtcont_N67329 := FALSE; jres_N67329 := NIL;
+        jtry_N67329(); jres_N67329 := jr_takeExc();
+        IF jres_N67329 # NIL THEN
+            jexc_N67329 := jr_excObj(jres_N67329);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N67173) THEN
-                l_e := jexc_N67173;
+            IF jisa_Exception(jexc_N67329) THEN
+                l_e := jexc_N67329;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jr_str("AbCrypt(alg,key)"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N67173);
+                jr_throw(jres_N67329);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -75,29 +75,29 @@ END BasicCrypt__new_1__pT;
 PROCEDURE (VAR this: BasicCryptDesc) m_encrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N67445: Object;
-    jexc_N67445: Object;
-    jtbrk_N67445: BOOLEAN;
-    jtcont_N67445: BOOLEAN;
+    jres_N67601: Object;
+    jexc_N67601: Object;
+    jtbrk_N67601: BOOLEAN;
+    jtcont_N67601: BOOLEAN;
     jret: BOOLEAN;
     jretv: JIntArray;
-  PROCEDURE jtry_N67445();
+  PROCEDURE jtry_N67601();
   BEGIN
             jretv := BasicCrypt__u_mutilate_1__hAB(this.jself, l_array); jret := TRUE; RETURN;
-  END jtry_N67445;
+  END jtry_N67601;
 BEGIN
-        jtbrk_N67445 := FALSE; jtcont_N67445 := FALSE; jres_N67445 := NIL;
-        jtry_N67445(); jres_N67445 := jr_takeExc();
-        IF jres_N67445 # NIL THEN
-            jexc_N67445 := jr_excObj(jres_N67445);
+        jtbrk_N67601 := FALSE; jtcont_N67601 := FALSE; jres_N67601 := NIL;
+        jtry_N67601(); jres_N67601 := jr_takeExc();
+        IF jres_N67601 # NIL THEN
+            jexc_N67601 := jr_excObj(jres_N67601);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N67445) THEN
-                l_e := jexc_N67445;
+            IF jisa_Exception(jexc_N67601) THEN
+                l_e := jexc_N67601;
             PreLogUtil__s_putOE_4__hTOTU(jr_str("Encrypt Failed"), this.jself, jr_str("encrypt"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
             ELSE
-                jr_throw(jres_N67445);
+                jr_throw(jres_N67601);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -108,29 +108,29 @@ END m_encrypt_1__pAB_rAB;
 PROCEDURE (VAR this: BasicCryptDesc) m_decrypt_1__pAB_rAB*(l_array: JIntArray): JIntArray, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N67661: Object;
-    jexc_N67661: Object;
-    jtbrk_N67661: BOOLEAN;
-    jtcont_N67661: BOOLEAN;
+    jres_N67817: Object;
+    jexc_N67817: Object;
+    jtbrk_N67817: BOOLEAN;
+    jtcont_N67817: BOOLEAN;
     jret: BOOLEAN;
     jretv: JIntArray;
-  PROCEDURE jtry_N67661();
+  PROCEDURE jtry_N67817();
   BEGIN
             jretv := BasicCrypt__u_mutilate_1__hAB(this.jself, l_array); jret := TRUE; RETURN;
-  END jtry_N67661;
+  END jtry_N67817;
 BEGIN
-        jtbrk_N67661 := FALSE; jtcont_N67661 := FALSE; jres_N67661 := NIL;
-        jtry_N67661(); jres_N67661 := jr_takeExc();
-        IF jres_N67661 # NIL THEN
-            jexc_N67661 := jr_excObj(jres_N67661);
+        jtbrk_N67817 := FALSE; jtcont_N67817 := FALSE; jres_N67817 := NIL;
+        jtry_N67817(); jres_N67817 := jr_takeExc();
+        IF jres_N67817 # NIL THEN
+            jexc_N67817 := jr_excObj(jres_N67817);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N67661) THEN
-                l_e := jexc_N67661;
+            IF jisa_Exception(jexc_N67817) THEN
+                l_e := jexc_N67817;
             PreLogUtil__s_putOE_4__hTOTU(jr_str("decrypt Failed"), this.jself, jr_str("decrypt"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
             ELSE
-                jr_throw(jres_N67661);
+                jr_throw(jres_N67817);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

@@ -151,7 +151,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
 END m_runTaskWithPriority_1__pO_rV;
-PROCEDURE (VAR this: ThreadPoolDesc) m_runTask_1__pO_rV*(l_task: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ThreadPoolDesc) m_runTask_1__pO_rV*(l_task_j1: Object), EXTENSIBLE;
 BEGIN
         IF TRUE THEN
             IF (~this.f_isAlive) THEN
@@ -159,8 +159,8 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            IF (l_task # NIL) THEN
-                jm_add_1__hO__cBasicArrayList(this.f_taskQueue, l_task);
+            IF (l_task_j1 # NIL) THEN
+                jm_add_1__hO__cBasicArrayList(this.f_taskQueue, l_task_j1);
                 IF jr_exc # NIL THEN RETURN END;
                 ThreadPool__u_notify_0__h(this.jself);
                 IF jr_exc # NIL THEN RETURN END;
@@ -170,7 +170,7 @@ BEGIN
 END m_runTask_1__pO_rV;
 PROCEDURE (VAR this: ThreadPoolDesc) m_getTask_0__p_rO*(): Object, EXTENSIBLE;
   VAR
-    l_runnable: Object;
+    l_runnable_j1: Object;
 BEGIN
         IF TRUE THEN
             WHILE (jm_size_0__h__cBasicArrayList(this.f_taskQueue) = 0) DO
@@ -183,9 +183,9 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_runnable := jcast_Runnable(jm_removeAt_1__hI__cBasicArrayList(this.f_taskQueue, 0));
+            l_runnable_j1 := jcast_Runnable(jm_removeAt_1__hI__cBasicArrayList(this.f_taskQueue, 0));
             IF jr_exc # NIL THEN RETURN NIL END;
-            RETURN l_runnable;
+            RETURN l_runnable_j1;
         END;
     RETURN NIL;
 END m_getTask_0__p_rO;
@@ -246,10 +246,10 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_threadStopped_0__p_rV;
-PROCEDURE (VAR this: ThreadPoolDesc) m_startTask_1__pO_rV*(l_task: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ThreadPoolDesc) m_startTask_1__pO_rV*(l_task_j1: Object), EXTENSIBLE;
 BEGIN
 END m_startTask_1__pO_rV;
-PROCEDURE (VAR this: ThreadPoolDesc) m_completedTask_1__pO_rV*(l_task: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ThreadPoolDesc) m_completedTask_1__pO_rV*(l_task_j1: Object), EXTENSIBLE;
 BEGIN
 END m_completedTask_1__pO_rV;
 PROCEDURE (VAR this: ThreadPoolDesc) m_createName_0__p_rT*(): Object, EXTENSIBLE;

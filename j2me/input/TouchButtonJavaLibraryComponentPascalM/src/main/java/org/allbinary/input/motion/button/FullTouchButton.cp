@@ -22,7 +22,7 @@ PROCEDURE FullTouchButton__s_createButton_6__pOOOOII*(l_touchButtonInput: Object
 BEGIN
     FullTouchButton__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN FullTouchButton__new_7__hOUUOOII(l_touchButtonInput, jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_RESOURCE__cTouchButtonResource(l_touchButtonResource)), 0), jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_HINT__cTouchButtonResource(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder);
+        RETURN FullTouchButton__new_7__hOOOOOII(l_touchButtonInput, jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_RESOURCE__cTouchButtonResource(l_touchButtonResource)), 0), jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_HINT__cTouchButtonResource(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder);
     RETURN NIL;
 END FullTouchButton__s_createButton_6__pOOOOII;
 PROCEDURE FullTouchButton__init_7__pOOOOOII*(this: FullTouchButton; l_touchButtonInput: Object; l_animationInterface: Object; l_hintAnimationInterface: Object; l_rawRectangle: Object; l_cellPosition: Object; l_xBorder: INTEGER; l_yBorder: INTEGER);
@@ -49,11 +49,11 @@ PROCEDURE (VAR this: FullTouchButtonDesc) m_updateRectangle_0__p_rV*(), EXTENSIB
     l_y: INTEGER;
     l_point: Object;
     l_e: Object;
-    jres_N68884: Object;
-    jexc_N68884: Object;
-    jtbrk_N68884: BOOLEAN;
-    jtcont_N68884: BOOLEAN;
-  PROCEDURE jtry_N68884();
+    jres_N68896: Object;
+    jexc_N68896: Object;
+    jtbrk_N68896: BOOLEAN;
+    jtcont_N68896: BOOLEAN;
+  PROCEDURE jtry_N68896();
   BEGIN
             l_pointFactory := PointFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -71,19 +71,19 @@ PROCEDURE (VAR this: FullTouchButtonDesc) m_updateRectangle_0__p_rV*(), EXTENSIB
             IF jr_exc # NIL THEN RETURN END;
             this.f_hintAnimationY := jr_ishr((this.f_animationY - jm_getHeight_0__h__cRectangle(this.f_rectangleP)), 1);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68884;
+  END jtry_N68896;
 BEGIN
-        jtbrk_N68884 := FALSE; jtcont_N68884 := FALSE; jres_N68884 := NIL;
-        jtry_N68884(); jres_N68884 := jr_takeExc();
-        IF jres_N68884 # NIL THEN
-            jexc_N68884 := jr_excObj(jres_N68884);
+        jtbrk_N68896 := FALSE; jtcont_N68896 := FALSE; jres_N68896 := NIL;
+        jtry_N68896(); jres_N68896 := jr_takeExc();
+        IF jres_N68896 # NIL THEN
+            jexc_N68896 := jr_excObj(jres_N68896);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N68884) THEN
-                l_e := jexc_N68884;
+            IF jisa_Exception(jexc_N68896) THEN
+                l_e := jexc_N68896;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateRectangle"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N68884);
+                jr_throw(jres_N68896);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

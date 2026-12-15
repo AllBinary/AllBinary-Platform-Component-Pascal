@@ -117,11 +117,11 @@ PROCEDURE (VAR this: FeaturesDesc) m_init_0__p_rV*(), EXTENSIBLE;
     l_touchFeatureFactory: Object;
     l_operatingSystemInterface: Object;
     l_e: Object;
-    jres_N71295: Object;
-    jexc_N71295: Object;
-    jtbrk_N71295: BOOLEAN;
-    jtcont_N71295: BOOLEAN;
-  PROCEDURE jtry_N71295();
+    jres_N71415: Object;
+    jexc_N71415: Object;
+    jtbrk_N71415: BOOLEAN;
+    jtcont_N71415: BOOLEAN;
+  PROCEDURE jtry_N71415();
   BEGIN
             l_gameFeatureFactory := GameFeatureFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -167,19 +167,19 @@ PROCEDURE (VAR this: FeaturesDesc) m_init_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             Features__u_addDefault_1__hO(this.jself, jgetf_LOAD_ONDEMAND__cMainFeatureFactory(MainFeatureFactory__s_getInstance_0__h()));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71295;
+  END jtry_N71415;
 BEGIN
-        jtbrk_N71295 := FALSE; jtcont_N71295 := FALSE; jres_N71295 := NIL;
-        jtry_N71295(); jres_N71295 := jr_takeExc();
-        IF jres_N71295 # NIL THEN
-            jexc_N71295 := jr_excObj(jres_N71295);
+        jtbrk_N71415 := FALSE; jtcont_N71415 := FALSE; jres_N71415 := NIL;
+        jtry_N71415(); jres_N71415 := jr_takeExc();
+        IF jres_N71415 # NIL THEN
+            jexc_N71415 := jr_excObj(jres_N71415);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71295) THEN
-                l_e := jexc_N71295;
+            IF jisa_Exception(jexc_N71415) THEN
+                l_e := jexc_N71415;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71295);
+                jr_throw(jres_N71415);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

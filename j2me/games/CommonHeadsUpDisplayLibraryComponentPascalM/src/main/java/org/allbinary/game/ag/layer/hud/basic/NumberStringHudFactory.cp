@@ -60,24 +60,24 @@ PROCEDURE (VAR this: NumberStringHudFactoryDesc) m_createHud_0__p_rO*(): Object,
     l_logUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N69566: Object;
-    jexc_N69566: Object;
-    jtbrk_N69566: BOOLEAN;
-    jtcont_N69566: BOOLEAN;
+    jres_N69686: Object;
+    jexc_N69686: Object;
+    jtbrk_N69686: BOOLEAN;
+    jtcont_N69686: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N69566();
+  PROCEDURE jtry_N69686();
   BEGIN
             jretv := NumberStringHud__new_6__hTIIIIO(jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), 9, jgetf_ABSOLUTE__cBasicHudFactory(BasicHudFactory__s_getInstance_0__h()), 1, 0, jgetf_NULL_COLOR__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h())); jret := TRUE; RETURN;
-  END jtry_N69566;
+  END jtry_N69686;
 BEGIN
-        jtbrk_N69566 := FALSE; jtcont_N69566 := FALSE; jres_N69566 := NIL;
-        jtry_N69566(); jres_N69566 := jr_takeExc();
-        IF jres_N69566 # NIL THEN
-            jexc_N69566 := jr_excObj(jres_N69566);
+        jtbrk_N69686 := FALSE; jtcont_N69686 := FALSE; jres_N69686 := NIL;
+        jtry_N69686(); jres_N69686 := jr_takeExc();
+        IF jres_N69686 # NIL THEN
+            jexc_N69686 := jr_excObj(jres_N69686);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N69566) THEN
-                l_e := jexc_N69566;
+            IF jisa_Exception(jexc_N69686) THEN
+                l_e := jexc_N69686;
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
@@ -87,7 +87,7 @@ BEGIN
             jr_throw(RuntimeException__new_0__h());
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N69566);
+                jr_throw(jres_N69686);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

@@ -85,9 +85,9 @@ BEGIN
         RETURN l_value;
     RETURN 0;
 END m_toNumberFromChar_1__pC_rI;
-PROCEDURE (VAR this: TsUtilDesc) m_toNumber_1__pI_rI*(l_value: INTEGER): INTEGER, EXTENSIBLE;
+PROCEDURE (VAR this: TsUtilDesc) m_toNumber_1__pI_rI*(l_value_j1: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN l_value;
+        RETURN l_value_j1;
     RETURN 0;
 END m_toNumber_1__pI_rI;
 PROCEDURE (VAR this: TsUtilDesc) m_getByteArray_1__pT_rAB*(l_string: Object): JIntArray, EXTENSIBLE;

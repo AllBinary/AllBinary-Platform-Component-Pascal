@@ -107,7 +107,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m_charWidth_2__pOC_rI;
-PROCEDURE (VAR this: SWTJOGLProcessorDesc) m_charsWidth_4__pOACII_rI*(l_font: Object; l_ch: JIntArray; l_offset: INTEGER; l_length: INTEGER): INTEGER, EXTENSIBLE;
+PROCEDURE (VAR this: SWTJOGLProcessorDesc) m_charsWidth_4__pOACII_rI*(l_font: Object; l_ch_j1: JIntArray; l_offset: INTEGER; l_length: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN 0 END;

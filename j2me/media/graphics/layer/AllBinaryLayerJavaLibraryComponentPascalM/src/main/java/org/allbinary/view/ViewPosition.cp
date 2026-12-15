@@ -75,9 +75,9 @@ BEGIN
         RETURN jr_l2i(((ViewPosition__u_getZ_0__h(this.jself) + jm_getDepth_0__h__cAllBinaryLayer(this.f_allbinaryLayer))));
     RETURN 0;
 END m_getZ2_0__p_rI;
-PROCEDURE (VAR this: ViewPositionDesc) m_setAllbinaryLayer_1__pO_rV*(l_allbinaryLayer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ViewPositionDesc) m_setAllbinaryLayer_1__pO_rV*(l_allbinaryLayer_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_allbinaryLayer := jcast_AllBinaryLayer(l_allbinaryLayer);
+        this.f_allbinaryLayer := jcast_AllBinaryLayer(l_allbinaryLayer_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_setAllbinaryLayer_1__pO_rV;
 

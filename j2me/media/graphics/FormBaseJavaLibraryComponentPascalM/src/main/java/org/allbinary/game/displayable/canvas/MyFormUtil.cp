@@ -65,10 +65,10 @@ PROCEDURE (VAR this: MyFormUtilDesc) m_updateMeasurement_1__pO_rV*(l_graphics: O
     l_TOTAL_CHAR_WIDTH: INTEGER;
     l_width: INTEGER;
     l_pointFactory: Object;
-  PROCEDURE jif_N77435(): INTEGER;
+  PROCEDURE jif_N77447(): INTEGER;
   BEGIN
     IF (jm_isJOGL_0__h__cSWTJOGLProcessor(SWTJOGLProcessor__s_getInstance_0__h()) & l_isOpenGL) THEN RETURN 2 ELSE RETURN 3 END;
-  END jif_N77435;
+  END jif_N77447;
 BEGIN
         l_font := jm_getFont_0__h__cGraphics(l_graphics);
         IF jr_exc # NIL THEN RETURN END;
@@ -78,7 +78,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_isOpenGL := jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h()));
         IF jr_exc # NIL THEN RETURN END;
-        l_TOTAL_CHAR_WIDTH := jif_N77435();
+        l_TOTAL_CHAR_WIDTH := jif_N77447();
         IF jr_exc # NIL THEN RETURN END;
         l_width := MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH);
         IF jr_exc # NIL THEN RETURN END;

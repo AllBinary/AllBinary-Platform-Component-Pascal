@@ -173,7 +173,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < jr_alen(this.f_platformToGameKeyMapping)) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF (jm_getId_0__h(this.f_platformToGameKeyMapping.a[l_index]) = l_id) THEN
+            IF (jm_getId_0__h__cGameKey(this.f_platformToGameKeyMapping.a[l_index]) = l_id) THEN
                 l_input := jm_getInstanceById_1__hI__cInputFactory(l_inputFactory, l_index);
                 IF jr_exc # NIL THEN RETURN NIL END;
                 IF (l_input # NIL) THEN
@@ -221,7 +221,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN 0 END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN 0 END;
-            l_nextKey := jm_getKeyCode_1__hI__cCanvas(l_canvas, jm_getId_0__h(this.f_mappedGameKeys.a[l_index]));
+            l_nextKey := jm_getKeyCode_1__hI__cCanvas(l_canvas, jm_getId_0__h__cGameKey(this.f_mappedGameKeys.a[l_index]));
             IF jr_exc # NIL THEN RETURN 0 END;
             IF (l_nextKey < l_smallestKey) THEN
                 l_smallestKey := l_nextKey;
@@ -238,11 +238,11 @@ PROCEDURE (VAR this: InputToGameKeyMappingDesc) m_init_1__pO_rV*(l_canvas: Objec
     l_smallestKey: INTEGER;
     l_index: INTEGER;
     l_t: Object;
-    jres_N79684: Object;
-    jexc_N79684: Object;
-    jtbrk_N79684: BOOLEAN;
-    jtcont_N79684: BOOLEAN;
-  PROCEDURE jtry_N79684();
+    jres_N79918: Object;
+    jexc_N79918: Object;
+    jtbrk_N79918: BOOLEAN;
+    jtcont_N79918: BOOLEAN;
+  PROCEDURE jtry_N79918();
   BEGIN
             l_negativePlatformToGameKeyMapping := jr_newObjArray(0);
             IF jr_exc # NIL THEN RETURN END;
@@ -276,19 +276,19 @@ PROCEDURE (VAR this: InputToGameKeyMappingDesc) m_init_1__pO_rV*(l_canvas: Objec
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79684;
+  END jtry_N79918;
 BEGIN
-        jtbrk_N79684 := FALSE; jtcont_N79684 := FALSE; jres_N79684 := NIL;
-        jtry_N79684(); jres_N79684 := jr_takeExc();
-        IF jres_N79684 # NIL THEN
-            jexc_N79684 := jr_excObj(jres_N79684);
+        jtbrk_N79918 := FALSE; jtcont_N79918 := FALSE; jres_N79918 := NIL;
+        jtry_N79918(); jres_N79918 := jr_takeExc();
+        IF jres_N79918 # NIL THEN
+            jexc_N79918 := jr_excObj(jres_N79918);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Throwable(jexc_N79684) THEN
-                l_t := jexc_N79684;
+            IF jisa_Throwable(jexc_N79918) THEN
+                l_t := jexc_N79918;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_t);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N79684);
+                jr_throw(jres_N79918);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

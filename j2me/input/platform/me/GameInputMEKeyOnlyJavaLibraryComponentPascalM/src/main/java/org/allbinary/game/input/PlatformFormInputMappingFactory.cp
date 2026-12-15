@@ -64,11 +64,11 @@ PROCEDURE (VAR this: PlatformFormInputMappingFactoryDesc) m_getOrCreate_0__p_rO*
     l_gameKeyFactory: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N69040: Object;
-    jexc_N69040: Object;
-    jtbrk_N69040: BOOLEAN;
-    jtcont_N69040: BOOLEAN;
-  PROCEDURE jtry_N69040();
+    jres_N69160: Object;
+    jexc_N69160: Object;
+    jtbrk_N69160: BOOLEAN;
+    jtcont_N69160: BOOLEAN;
+  PROCEDURE jtry_N69160();
   BEGIN
             IF (this.f_inputToGameKeyMapping = InputToGameKeyMapping__s_getNullInstance_0__h()) THEN
                 l_inputToGameKeyMapping := InputToGameKeyMapping__new_0__h();
@@ -88,21 +88,21 @@ PROCEDURE (VAR this: PlatformFormInputMappingFactoryDesc) m_getOrCreate_0__p_rO*
                 this.f_inputToGameKeyMapping := l_inputToGameKeyMapping;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N69040;
+  END jtry_N69160;
 BEGIN
-        jtbrk_N69040 := FALSE; jtcont_N69040 := FALSE; jres_N69040 := NIL;
-        jtry_N69040(); jres_N69040 := jr_takeExc();
-        IF jres_N69040 # NIL THEN
-            jexc_N69040 := jr_excObj(jres_N69040);
+        jtbrk_N69160 := FALSE; jtcont_N69160 := FALSE; jres_N69160 := NIL;
+        jtry_N69160(); jres_N69160 := jr_takeExc();
+        IF jres_N69160 # NIL THEN
+            jexc_N69160 := jr_excObj(jres_N69160);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N69040) THEN
-                l_e := jexc_N69040;
+            IF jisa_Exception(jexc_N69160) THEN
+                l_e := jexc_N69160;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N69040);
+                jr_throw(jres_N69160);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

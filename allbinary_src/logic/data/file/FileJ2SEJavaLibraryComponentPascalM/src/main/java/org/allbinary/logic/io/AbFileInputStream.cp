@@ -42,11 +42,11 @@ BEGIN
         RETURN AbFileInputStream__new_1__hT(jm_getPath_0__h__cFile(AbFileNativeUtil__s_get_1__hO(l_file)));
     RETURN NIL;
 END AbFileInputStream__s_createFromAbFile_1__pO;
-PROCEDURE AbFileInputStream__s_createFromFile_1__pO*(l_file: Object): Object;
+PROCEDURE AbFileInputStream__s_createFromFile_1__pO*(l_file_j1: Object): Object;
 BEGIN
     AbFileInputStream__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN AbFileInputStream__new_1__hT(jm_getPath_0__h__cFile(l_file));
+        RETURN AbFileInputStream__new_1__hT(jm_getPath_0__h__cFile(l_file_j1));
     RETURN NIL;
 END AbFileInputStream__s_createFromFile_1__pO;
 

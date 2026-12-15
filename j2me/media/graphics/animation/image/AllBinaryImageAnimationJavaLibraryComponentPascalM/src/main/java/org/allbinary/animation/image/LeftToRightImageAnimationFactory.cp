@@ -44,9 +44,9 @@ BEGIN
         IF ((jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0) OR (jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor) # 0)) THEN
             jm_processAdjust_1__hO__cAnimationFactoryImageScaleUtil(this.f_animationFactoryImageScaleUtil, this.jself);
             IF jr_exc # NIL THEN RETURN NIL END;
-            RETURN AdjustedLeftToRightImageAnimation__new_5__hOAIIIU(l_scaledImage, LeftToRightImageAnimationFactory__u_getSequenceArray_0__h(this.jself), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN AdjustedLeftToRightImageAnimation__new_5__hOAIIIO(l_scaledImage, LeftToRightImageAnimationFactory__u_getSequenceArray_0__h(this.jself), jgetf_dx__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_dy__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         ELSE
-            RETURN LeftToRightImageAnimation__new_3__hOAIU(l_scaledImage, LeftToRightImageAnimationFactory__u_getSequenceArray_0__h(this.jself), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+            RETURN LeftToRightImageAnimation__new_3__hOAIO(l_scaledImage, LeftToRightImageAnimationFactory__u_getSequenceArray_0__h(this.jself), jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;

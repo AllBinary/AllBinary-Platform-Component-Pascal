@@ -47,7 +47,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_processAI_1__hO(this.f_artificialIntelligenceInterfaceArray.a[l_index], l_allBinaryLayerManager);
+            jm_processAI_1__hO__cArtificialIntelligenceInterface(this.f_artificialIntelligenceInterfaceArray.a[l_index], l_allBinaryLayerManager);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;

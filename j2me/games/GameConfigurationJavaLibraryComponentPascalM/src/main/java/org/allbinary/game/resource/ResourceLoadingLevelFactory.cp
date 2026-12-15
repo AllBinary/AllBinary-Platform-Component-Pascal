@@ -75,8 +75,8 @@ BEGIN
         l_index := 0;
         WHILE (l_index < jr_alen(this.f_RESOURCE_LOADING_LEVEL_ARRAY)) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF (l_level = jm_getLevel_0__h(this.f_RESOURCE_LOADING_LEVEL_ARRAY.a[l_index])) THEN
-                RETURN jm_getName_0__h(this.f_RESOURCE_LOADING_LEVEL_ARRAY.a[l_index]);
+            IF (l_level = jm_getLevel_0__h__cResourceLoadingLevel(this.f_RESOURCE_LOADING_LEVEL_ARRAY.a[l_index])) THEN
+                RETURN jm_getName_0__h__cResourceLoadingLevel(this.f_RESOURCE_LOADING_LEVEL_ARRAY.a[l_index]);
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;

@@ -86,17 +86,17 @@ BEGIN
 END m_getSequence_0__p_rAI;
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m_nextFrame_0__p_rV*(), EXTENSIBLE;
 BEGIN
-        jm_nextFrame_0__h(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
+        jm_nextFrame_0__h__cAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)]);
         IF jr_exc # NIL THEN RETURN END;
 END m_nextFrame_0__p_rV;
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object; l_x: INTEGER; l_y: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_paintXY_3__hOII(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__cAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y);
         IF jr_exc # NIL THEN RETURN END;
 END m_paintXY_3__pOII_rV;
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m_paintThreedXYZ_4__pOIII_rV*(l_graphics: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_paintThreedXYZ_4__hOIII(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y, l_z);
+        jm_paintThreedXYZ_4__hOIII__cAnimation(this.f_animationInterfaceArray.a[jm_getIndex_0__h__cCircularIndexUtil(this.f_circularIndexUtil)], l_graphics, l_x, l_y, l_z);
         IF jr_exc # NIL THEN RETURN END;
 END m_paintThreedXYZ_4__pOIII_rV;
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m_getCurrentAnimation_0__p_rO*(): Object, EXTENSIBLE;
@@ -154,7 +154,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_set_1__hO(this.f_animationInterfaceArray.a[l_index], l_gl);
+            jm_set_1__hO__cAnimation(this.f_animationInterfaceArray.a[l_index], l_gl);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

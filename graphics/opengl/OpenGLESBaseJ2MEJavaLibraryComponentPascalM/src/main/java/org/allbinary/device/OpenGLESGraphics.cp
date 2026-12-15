@@ -41,10 +41,10 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESGraphics__new_0__p;
-PROCEDURE (VAR this: OpenGLESGraphicsDesc) m_updateGL_1__pO_rV*(l_gl: Object), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESGraphicsDesc) m_updateGL_1__pO_rV*(l_gl_j1: Object), EXTENSIBLE;
 BEGIN
 END m_updateGL_1__pO_rV;
-PROCEDURE (VAR this: OpenGLESGraphicsDesc) m_set_1__pO_rV*(l_gl: Object), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESGraphicsDesc) m_set_1__pO_rV*(l_gl_j1: Object), EXTENSIBLE;
 BEGIN
 END m_set_1__pO_rV;
 PROCEDURE (VAR this: OpenGLESGraphicsDesc) m_init_0__p_rV*(), EXTENSIBLE;

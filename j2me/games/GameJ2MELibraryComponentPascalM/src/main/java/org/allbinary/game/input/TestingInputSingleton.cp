@@ -97,7 +97,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_key := jm_getKey_0__h__cGameKeyEvent(l_gameKeyEvent);
             IF jr_exc # NIL THEN RETURN END;
-            jm_processEvent_2__hOO(this.f_inputProcessorArray.a[l_key], l_allbinaryLayerManager, GameKeyEvent__sget_NONE());
+            jm_processEvent_2__hOO__cGameInputProcessor(this.f_inputProcessorArray.a[l_key], l_allbinaryLayerManager, GameKeyEvent__sget_NONE());
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;

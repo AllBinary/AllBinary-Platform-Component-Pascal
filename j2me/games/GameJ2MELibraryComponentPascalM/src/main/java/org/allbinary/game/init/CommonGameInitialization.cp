@@ -66,7 +66,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             CommonGameInitialization__u_initGame_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-            jm_init_0__h(this.f_resourceInitializationArray.a[this.f_GAME_RESOURCES]);
+            jm_init_0__h__cResourceInitialization(this.f_resourceInitializationArray.a[this.f_GAME_RESOURCES]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

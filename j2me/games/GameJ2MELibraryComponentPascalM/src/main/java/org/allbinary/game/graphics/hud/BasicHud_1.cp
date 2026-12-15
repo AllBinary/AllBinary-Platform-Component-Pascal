@@ -96,7 +96,7 @@ PROCEDURE (VAR this: BasicHud_1Desc) m_updateMeasurement_1__pO_rV*(l_graphics: O
             IF jr_exc # NIL THEN RETURN END;
             this.f_x := jm_getX_0__h__cGPoint(jm_getPoint_0__h__cHudGraphicsPosition(this.f_hudGraphicsPosition));
             IF jr_exc # NIL THEN RETURN END;
-            BasicHud_1__u_setY_1__hU(this.jself, jm_getY_0__h__cGPoint(jm_getPoint_0__h__cHudGraphicsPosition(this.f_hudGraphicsPosition)));
+            BasicHud_1__u_setY_1__hI(this.jself, jm_getY_0__h__cGPoint(jm_getPoint_0__h__cHudGraphicsPosition(this.f_hudGraphicsPosition)));
             IF jr_exc # NIL THEN RETURN END;
   END jtry_N71459;
 BEGIN

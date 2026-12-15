@@ -62,11 +62,11 @@ PROCEDURE (VAR this: InGameOptionsFormFactoryDesc) m_init_5__pOOTOO_rV*(l_comman
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N76828: Object;
-    jexc_N76828: Object;
-    jtbrk_N76828: BOOLEAN;
-    jtcont_N76828: BOOLEAN;
-  PROCEDURE jtry_N76828();
+    jres_N77077: Object;
+    jexc_N77077: Object;
+    jtbrk_N77077: BOOLEAN;
+    jtcont_N77077: BOOLEAN;
+  PROCEDURE jtry_N77077();
   BEGIN
             IF (this.f_SINGLETON = CommandForm__s_getNullCommandForm_0__h()) THEN
                 jm_init_0__h__cInit(l_initInterface);
@@ -75,21 +75,21 @@ PROCEDURE (VAR this: InGameOptionsFormFactoryDesc) m_init_5__pOOTOO_rV*(l_comman
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76828;
+  END jtry_N77077;
 BEGIN
-        jtbrk_N76828 := FALSE; jtcont_N76828 := FALSE; jres_N76828 := NIL;
-        jtry_N76828(); jres_N76828 := jr_takeExc();
-        IF jres_N76828 # NIL THEN
-            jexc_N76828 := jr_excObj(jres_N76828);
+        jtbrk_N77077 := FALSE; jtcont_N77077 := FALSE; jres_N77077 := NIL;
+        jtry_N77077(); jres_N77077 := jr_takeExc();
+        IF jres_N77077 # NIL THEN
+            jexc_N77077 := jr_excObj(jres_N77077);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N76828) THEN
-                l_e := jexc_N76828;
+            IF jisa_Exception(jexc_N77077) THEN
+                l_e := jexc_N77077;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_INIT__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N76828);
+                jr_throw(jres_N77077);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

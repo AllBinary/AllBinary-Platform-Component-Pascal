@@ -36,23 +36,23 @@ BEGIN
     this.f_gameTickTimeDelayHelper := GameTickTimeDelayHelperFactory__s_getInstance_0__h();
     IF jr_exc # NIL THEN RETURN END;
 END HudTimer__initFields;
-PROCEDURE HudTimer__init_1__pI*(this: HudTimer; l_maxTime: INTEGER);
+PROCEDURE HudTimer__init_1__pI*(this: HudTimer; l_maxTime_j1: INTEGER);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     HudTimer__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        this.f_primitiveLongUtil := PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime);
+        this.f_primitiveLongUtil := PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime_j1);
         IF jr_exc # NIL THEN RETURN END;
-        this.f_maxTime := l_maxTime;
+        this.f_maxTime := l_maxTime_j1;
 END HudTimer__init_1__pI;
-PROCEDURE HudTimer__new_1__pI*(l_maxTime: INTEGER): Object;
+PROCEDURE HudTimer__new_1__pI*(l_maxTime_j1: INTEGER): Object;
   VAR this: HudTimer;
 BEGIN
     HudTimer__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HudTimer__init_1__pI(this, l_maxTime);
+    HudTimer__init_1__pI(this, l_maxTime_j1);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HudTimer__new_1__pI;

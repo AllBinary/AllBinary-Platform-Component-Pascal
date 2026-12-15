@@ -194,23 +194,23 @@ END m_isInGame_0__p_rZ;
 PROCEDURE (VAR this: ProgressCanvasDesc) m_endIfPaintedSinceStart_0__p_rV*(), EXTENSIBLE;
 BEGIN
 END m_endIfPaintedSinceStart_0__p_rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m_addEarlyPortion_3__pITI_rV*(l_value: INTEGER; l_text: Object; l_index: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: ProgressCanvasDesc) m_addEarlyPortion_3__pITI_rV*(l_value_j1: INTEGER; l_text: Object; l_index: INTEGER), EXTENSIBLE;
 BEGIN
         ProgressCanvas__u_setText_1__hT(this.jself, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), l_text), jm_toString_0__h__cInteger(jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), l_index)))));
         IF jr_exc # NIL THEN RETURN END;
-        jm_setValue_1__hU__cABCustomGaugeItem(this.f_gauge, (jm_getValue_0__h__cABCustomGaugeItem(this.f_gauge) + (ProgressCanvas__u_getMaxValue_0__h(this.jself) / jr_d2f(l_value))));
+        jm_setValue_1__hF__cABCustomGaugeItem(this.f_gauge, (jm_getValue_0__h__cABCustomGaugeItem(this.f_gauge) + (ProgressCanvas__u_getMaxValue_0__h(this.jself) / jr_d2f(l_value_j1))));
         IF jr_exc # NIL THEN RETURN END;
 END m_addEarlyPortion_3__pITI_rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m_addPortion_3__pITI_rV*(l_value: INTEGER; l_text: Object; l_index: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: ProgressCanvasDesc) m_addPortion_3__pITI_rV*(l_value_j1: INTEGER; l_text: Object; l_index: INTEGER), EXTENSIBLE;
 BEGIN
         ProgressCanvas__u_setText_1__hT(this.jself, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), l_text), jm_toString_0__h__cInteger(jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), l_index)))));
         IF jr_exc # NIL THEN RETURN END;
         PreLogUtil__s_put_3__hTOT(this.f_text, this.jself, this.f_ADD_PORTION);
         IF jr_exc # NIL THEN RETURN END;
-        jm_setValue_1__hU__cABCustomGaugeItem(this.f_gauge, (jm_getValue_0__h__cABCustomGaugeItem(this.f_gauge) + (ProgressCanvas__u_getMaxValue_0__h(this.jself) / jr_d2f(l_value))));
+        jm_setValue_1__hF__cABCustomGaugeItem(this.f_gauge, (jm_getValue_0__h__cABCustomGaugeItem(this.f_gauge) + (ProgressCanvas__u_getMaxValue_0__h(this.jself) / jr_d2f(l_value_j1))));
         IF jr_exc # NIL THEN RETURN END;
 END m_addPortion_3__pITI_rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m_addNormalPortion_2__pIT_rV*(l_value: INTEGER; l_text: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ProgressCanvasDesc) m_addNormalPortion_2__pIT_rV*(l_value_j1: INTEGER; l_text: Object), EXTENSIBLE;
 BEGIN
         IF (this.f_text # l_text) THEN
             PreLogUtil__s_put_3__hTOT(l_text, this.jself, this.f_ADD_PORTION);
@@ -219,14 +219,14 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         ProgressCanvas__u_setText_1__hT(this.jself, l_text);
         IF jr_exc # NIL THEN RETURN END;
-        jm_setValue_1__hU__cABCustomGaugeItem(this.f_gauge, (jm_getValue_0__h__cABCustomGaugeItem(this.f_gauge) + (ProgressCanvas__u_getMaxValue_0__h(this.jself) / jr_d2f(l_value))));
+        jm_setValue_1__hF__cABCustomGaugeItem(this.f_gauge, (jm_getValue_0__h__cABCustomGaugeItem(this.f_gauge) + (ProgressCanvas__u_getMaxValue_0__h(this.jself) / jr_d2f(l_value_j1))));
         IF jr_exc # NIL THEN RETURN END;
 END m_addNormalPortion_2__pIT_rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m_setValue_1__pI_rV*(l_value: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: ProgressCanvasDesc) m_setValue_1__pI_rV*(l_value_j1: INTEGER), EXTENSIBLE;
 BEGIN
-        this.f_value := jr_d2f(l_value);
+        this.f_value := jr_d2f(l_value_j1);
         IF jr_exc # NIL THEN RETURN END;
-        jm_setValue_1__hF__cABCustomGaugeItem(this.f_gauge, jr_d2f(l_value));
+        jm_setValue_1__hF__cABCustomGaugeItem(this.f_gauge, jr_d2f(l_value_j1));
         IF jr_exc # NIL THEN RETURN END;
 END m_setValue_1__pI_rV;
 PROCEDURE (VAR this: ProgressCanvasDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;

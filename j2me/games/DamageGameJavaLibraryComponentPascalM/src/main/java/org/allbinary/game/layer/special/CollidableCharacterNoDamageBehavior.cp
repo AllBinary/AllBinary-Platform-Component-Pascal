@@ -54,7 +54,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_collide_2__pOO_rV;
-PROCEDURE (VAR this: CollidableCharacterNoDamageBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: CollidableCharacterNoDamageBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface_j1: Object), EXTENSIBLE;
 BEGIN
         ForcedLogUtil__s_log_2__hTO(jgetf_NOT_IMPLEMENTED__cCommonStrings(this.f_commonStrings), this.jself);
         IF jr_exc # NIL THEN RETURN END;

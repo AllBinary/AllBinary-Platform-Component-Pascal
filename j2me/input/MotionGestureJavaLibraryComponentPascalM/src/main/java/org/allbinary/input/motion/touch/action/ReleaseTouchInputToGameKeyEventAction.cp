@@ -42,35 +42,35 @@ PROCEDURE ReleaseTouchInputToGameKeyEventAction__init_0__p*(this: ReleaseTouchIn
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N68364: Object;
-    jexc_N68364: Object;
-    jtbrk_N68364: BOOLEAN;
-    jtcont_N68364: BOOLEAN;
-  PROCEDURE jtry_N68364();
+    jres_N68484: Object;
+    jexc_N68484: Object;
+    jtbrk_N68484: BOOLEAN;
+    jtcont_N68484: BOOLEAN;
+  PROCEDURE jtry_N68484();
   BEGIN
             ReleaseTouchInputToGameKeyEventAction__u_setGameKey_1__hO(this, this.f_NONE);
             IF jr_exc # NIL THEN RETURN END;
             ReleaseTouchInputToGameKeyEventAction__u_setGameKeyEvent_1__hO(this, jm_getInstanceForInput_2__hOO__cGameKeyEventFactory(GameKeyEventFactory__s_getInstance_0__h(), this, this.f_NONE));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68364;
+  END jtry_N68484;
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent__init_3__hTOU(this, jr_str("Release Action"), jgetf_RELEASED__cTouchMotionGestureFactory(TouchMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
+        GameKeyCompleteMotionGestureInputEvent__init_3__hTOO(this, jr_str("Release Action"), jgetf_RELEASED__cTouchMotionGestureFactory(TouchMotionGestureFactory__s_getInstance_0__h()), jm_getInputMapping_0__h__cPersistentInputMapping(jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h())));
         IF jr_exc # NIL THEN RETURN END;
         ReleaseTouchInputToGameKeyEventAction__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68364 := FALSE; jtcont_N68364 := FALSE; jres_N68364 := NIL;
-        jtry_N68364(); jres_N68364 := jr_takeExc();
-        IF jres_N68364 # NIL THEN
-            jexc_N68364 := jr_excObj(jres_N68364);
+        jtbrk_N68484 := FALSE; jtcont_N68484 := FALSE; jres_N68484 := NIL;
+        jtry_N68484(); jres_N68484 := jr_takeExc();
+        IF jres_N68484 # NIL THEN
+            jexc_N68484 := jr_excObj(jres_N68484);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N68364) THEN
-                l_e := jexc_N68364;
+            IF jisa_Exception(jexc_N68484) THEN
+                l_e := jexc_N68484;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N68364);
+                jr_throw(jres_N68484);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

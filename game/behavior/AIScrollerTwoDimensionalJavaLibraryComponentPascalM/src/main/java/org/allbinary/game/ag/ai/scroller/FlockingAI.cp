@@ -21,15 +21,15 @@ BEGIN
 END FlockingAI__initFields;
 PROCEDURE FlockingAI__init_3__pOOO*(this: FlockingAI; l_hashtable: Object; l_ownerLayerInterface: Object; l_gameInput: Object);
   VAR
-    l_allowedDistance: Object;
+    l_allowedDistance_j1: Object;
 BEGIN
         BasicAI__init_2__hOO(this, l_ownerLayerInterface, l_gameInput);
         IF jr_exc # NIL THEN RETURN END;
         FlockingAI__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
-        l_allowedDistance := jcast_Integer(jm_get_1__hO__cABHashtable(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()));
+        l_allowedDistance_j1 := jcast_Integer(jm_get_1__hO__cABHashtable(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()));
         IF jr_exc # NIL THEN RETURN END;
-        this.f_allowedDistance := jm_intValue_0__h__cInteger(l_allowedDistance);
+        this.f_allowedDistance := jm_intValue_0__h__cInteger(l_allowedDistance_j1);
         IF jr_exc # NIL THEN RETURN END;
 END FlockingAI__init_3__pOOO;
 PROCEDURE FlockingAI__new_3__pOOO*(l_hashtable: Object; l_ownerLayerInterface: Object; l_gameInput: Object): Object;

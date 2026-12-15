@@ -45,7 +45,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paint_1__hO(this.f_paintableArray.a[l_index], l_graphics);
+            jm_paint_1__hO__cLayer(this.f_paintableArray.a[l_index], l_graphics);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

@@ -21,22 +21,22 @@ BEGIN
     this.f_basicTerrainInfo := BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO();
     IF jr_exc # NIL THEN RETURN END;
 END TerrainEvent__initFields;
-PROCEDURE TerrainEvent__init_1__pO*(this: TerrainEvent; l_basicTerrainInfo: Object);
+PROCEDURE TerrainEvent__init_1__pO*(this: TerrainEvent; l_basicTerrainInfo_j1: Object);
 BEGIN
-        AllBinaryEventObject__init_1__hO(this, l_basicTerrainInfo);
+        AllBinaryEventObject__init_1__hO(this, l_basicTerrainInfo_j1);
         IF jr_exc # NIL THEN RETURN END;
         TerrainEvent__initFields(this);
         IF jr_exc # NIL THEN RETURN END;
         TerrainEvent__u_setBasicTerrainInfo_1__hO(this, this.f_basicTerrainInfo);
         IF jr_exc # NIL THEN RETURN END;
 END TerrainEvent__init_1__pO;
-PROCEDURE TerrainEvent__new_1__pO*(l_basicTerrainInfo: Object): Object;
+PROCEDURE TerrainEvent__new_1__pO*(l_basicTerrainInfo_j1: Object): Object;
   VAR this: TerrainEvent;
 BEGIN
     TerrainEvent__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TerrainEvent__init_1__pO(this, l_basicTerrainInfo);
+    TerrainEvent__init_1__pO(this, l_basicTerrainInfo_j1);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TerrainEvent__new_1__pO;

@@ -63,10 +63,10 @@ BEGIN
             l_index := 0;
             WHILE (l_index < l_size) DO
                 IF jr_exc # NIL THEN RETURN END;
-                l_key := jm_intValue_0__h(l_keys.a[l_index]);
+                l_key := jm_intValue_0__h__cInteger(l_keys.a[l_index]);
                 IF jr_exc # NIL THEN RETURN END;
                 IF (l_key # (-1)) THEN
-                    jm_add_1__hU__cGameInput(l_gameInput, jm_getInstanceForKey_2__hOI__cGameKeyEventFactory(this.f_gameKeyEventFactory, this.jself, l_key));
+                    jm_add_1__hO__cGameInput(l_gameInput, jm_getInstanceForKey_2__hOI__cGameKeyEventFactory(this.f_gameKeyEventFactory, this.jself, l_key));
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -77,10 +77,10 @@ BEGIN
             l_index := 0;
             WHILE (l_index < l_size) DO
                 IF jr_exc # NIL THEN RETURN END;
-                l_key := jm_intValue_0__h(l_keys.a[l_index]);
+                l_key := jm_intValue_0__h__cInteger(l_keys.a[l_index]);
                 IF jr_exc # NIL THEN RETURN END;
                 IF (l_key # (-1)) THEN
-                    jm_addForRemoval_1__hU__cGameInput(l_gameInput, jm_getInstanceForKey_2__hOI__cGameKeyEventFactory(this.f_gameKeyEventFactory, this.jself, l_key));
+                    jm_addForRemoval_1__hO__cGameInput(l_gameInput, jm_getInstanceForKey_2__hOI__cGameKeyEventFactory(this.f_gameKeyEventFactory, this.jself, l_key));
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

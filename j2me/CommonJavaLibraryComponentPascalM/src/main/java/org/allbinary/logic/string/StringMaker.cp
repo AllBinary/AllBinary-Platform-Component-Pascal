@@ -87,9 +87,9 @@ BEGIN
         RETURN this.jself;
     RETURN NIL;
 END m_appendbyte_1__pI_rO;
-PROCEDURE (VAR this: StringMakerDesc) m_appendshort_1__pI_rO*(l_b: INTEGER): Object, EXTENSIBLE;
+PROCEDURE (VAR this: StringMakerDesc) m_appendshort_1__pI_rO*(l_b_j1: INTEGER): Object, EXTENSIBLE;
 BEGIN
-        StringMaker__u_append_1__hT(this.jself, Integer__s_toString_1__hI(l_b));
+        StringMaker__u_append_1__hT(this.jself, Integer__s_toString_1__hI(l_b_j1));
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN this.jself;
     RETURN NIL;
@@ -172,12 +172,12 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
 END m_ensureCapacity_1__pI_rV;
 PROCEDURE (VAR this: StringMakerDesc) m_min_2__pII_rI*(l_value: INTEGER; l_value2: INTEGER): INTEGER, EXTENSIBLE;
-  PROCEDURE jif_N69462(): INTEGER;
+  PROCEDURE jif_N70281(): INTEGER;
   BEGIN
     IF ((l_value <= l_value2)) THEN RETURN l_value ELSE RETURN l_value2 END;
-  END jif_N69462;
+  END jif_N70281;
 BEGIN
-        RETURN jif_N69462();
+        RETURN jif_N70281();
     RETURN 0;
 END m_min_2__pII_rI;
 PROCEDURE (VAR this: StringMakerDesc) m_delete_2__pII_rO*(l_start: INTEGER; l_end: INTEGER): Object, EXTENSIBLE;

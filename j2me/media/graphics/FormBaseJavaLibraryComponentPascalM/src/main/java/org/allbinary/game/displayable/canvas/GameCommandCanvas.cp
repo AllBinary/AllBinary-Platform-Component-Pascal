@@ -70,17 +70,17 @@ END GameCommandCanvas__initFields;
 PROCEDURE GameCommandCanvas__init_4__pOTOO*(this: GameCommandCanvas; l_cmdListener: Object; l_name: Object; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object);
   VAR
     l_e: Object;
-    jres_N88085: Object;
-    jexc_N88085: Object;
-    jtbrk_N88085: BOOLEAN;
-    jtcont_N88085: BOOLEAN;
-  PROCEDURE jtry_N88085();
+    jres_N88158: Object;
+    jexc_N88158: Object;
+    jtbrk_N88158: BOOLEAN;
+    jtcont_N88158: BOOLEAN;
+  PROCEDURE jtry_N88158();
   BEGIN
                 GameCommandCanvas__u_initMenu_0__h(this);
                 IF jr_exc # NIL THEN RETURN END;
                 jm_process_0__h__cProcessor(this.f_repaintProcessor);
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N88085;
+  END jtry_N88158;
 BEGIN
         MyCanvas__init_2__hTO(this, l_name, jgetf_EMPTY_CHILD_NAME_LIST__cCanvasStrings(CanvasStrings__s_getInstance_0__h()));
         IF jr_exc # NIL THEN RETURN END;
@@ -97,17 +97,17 @@ BEGIN
         GameCommandCanvas__u_initCommands_1__hO(this, l_cmdListener);
         IF jr_exc # NIL THEN RETURN END;
         IF (l_cmdListener # NullCommandListener__sget_NULL_COMMAND_LISTENER()) THEN
-            jtbrk_N88085 := FALSE; jtcont_N88085 := FALSE; jres_N88085 := NIL;
-            jtry_N88085(); jres_N88085 := jr_takeExc();
-            IF jres_N88085 # NIL THEN
-                jexc_N88085 := jr_excObj(jres_N88085);
+            jtbrk_N88158 := FALSE; jtcont_N88158 := FALSE; jres_N88158 := NIL;
+            jtry_N88158(); jres_N88158 := jr_takeExc();
+            IF jres_N88158 # NIL THEN
+                jexc_N88158 := jr_excObj(jres_N88158);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N88085) THEN
-                    l_e := jexc_N88085;
+                IF jisa_Exception(jexc_N88158) THEN
+                    l_e := jexc_N88158;
                 jr_throw(RuntimeException__new_0__h());
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N88085);
+                    jr_throw(jres_N88158);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -130,11 +130,11 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_updateMeasurement_1__pO_rV*(l_grap
     l_font: Object;
     l_rectangle: Object;
     l_e: Object;
-    jres_N88305: Object;
-    jexc_N88305: Object;
-    jtbrk_N88305: BOOLEAN;
-    jtcont_N88305: BOOLEAN;
-  PROCEDURE jtry_N88305();
+    jres_N88378: Object;
+    jexc_N88378: Object;
+    jtbrk_N88378: BOOLEAN;
+    jtcont_N88378: BOOLEAN;
+  PROCEDURE jtry_N88378();
   BEGIN
             l_font := jm_getFont_0__h__cGraphics(l_graphics);
             IF jr_exc # NIL THEN RETURN END;
@@ -148,19 +148,19 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_updateMeasurement_1__pO_rV*(l_grap
             IF jr_exc # NIL THEN RETURN END;
             GameCommandCanvas__u_update_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N88305;
+  END jtry_N88378;
 BEGIN
-        jtbrk_N88305 := FALSE; jtcont_N88305 := FALSE; jres_N88305 := NIL;
-        jtry_N88305(); jres_N88305 := jr_takeExc();
-        IF jres_N88305 # NIL THEN
-            jexc_N88305 := jr_excObj(jres_N88305);
+        jtbrk_N88378 := FALSE; jtcont_N88378 := FALSE; jres_N88378 := NIL;
+        jtry_N88378(); jres_N88378 := jr_takeExc();
+        IF jres_N88378 # NIL THEN
+            jexc_N88378 := jr_excObj(jres_N88378);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N88305) THEN
-                l_e := jexc_N88305;
+            IF jisa_Exception(jexc_N88378) THEN
+                l_e := jexc_N88378;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_DISPLAY_CHANGE_EVENT__cCanvasStrings(this.f_canvasStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N88305);
+                jr_throw(jres_N88378);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -306,11 +306,11 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_addGameKeyEvent_3__pIIZ_rV*(l_keyC
     l_gameKey: Object;
     l_gameKeyEvent: Object;
     l_e: Object;
-    jres_N91772: Object;
-    jexc_N91772: Object;
-    jtbrk_N91772: BOOLEAN;
-    jtcont_N91772: BOOLEAN;
-  PROCEDURE jtry_N91772();
+    jres_N91845: Object;
+    jexc_N91845: Object;
+    jtbrk_N91845: BOOLEAN;
+    jtcont_N91845: BOOLEAN;
+  PROCEDURE jtry_N91845();
   BEGIN
             l_gameKey := jm_getInstanceForCanvas_2__hOI__cInputToGameKeyMapping(this.f_inputToGameKeyMapping, this.jself, l_keyCode);
             IF jr_exc # NIL THEN RETURN END;
@@ -326,19 +326,19 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_addGameKeyEvent_3__pIIZ_rV*(l_keyC
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N91772;
+  END jtry_N91845;
 BEGIN
-        jtbrk_N91772 := FALSE; jtcont_N91772 := FALSE; jres_N91772 := NIL;
-        jtry_N91772(); jres_N91772 := jr_takeExc();
-        IF jres_N91772 # NIL THEN
-            jexc_N91772 := jr_excObj(jres_N91772);
+        jtbrk_N91845 := FALSE; jtcont_N91845 := FALSE; jres_N91845 := NIL;
+        jtry_N91845(); jres_N91845 := jr_takeExc();
+        IF jres_N91845 # NIL THEN
+            jexc_N91845 := jr_excObj(jres_N91845);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N91772) THEN
-                l_e := jexc_N91772;
+            IF jisa_Exception(jexc_N91845) THEN
+                l_e := jexc_N91845;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_ADD_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N91772);
+                jr_throw(jres_N91845);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -349,11 +349,11 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_removeGameKeyEvent_3__pIIZ_rV*(l_k
     l_gameKey: Object;
     l_gameKeyEvent: Object;
     l_e: Object;
-    jres_N92362: Object;
-    jexc_N92362: Object;
-    jtbrk_N92362: BOOLEAN;
-    jtcont_N92362: BOOLEAN;
-  PROCEDURE jtry_N92362();
+    jres_N92435: Object;
+    jexc_N92435: Object;
+    jtbrk_N92435: BOOLEAN;
+    jtcont_N92435: BOOLEAN;
+  PROCEDURE jtry_N92435();
   BEGIN
             l_gameKey := jm_getInstanceForCanvas_2__hOI__cInputToGameKeyMapping(this.f_inputToGameKeyMapping, this.jself, l_keyCode);
             IF jr_exc # NIL THEN RETURN END;
@@ -369,19 +369,19 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m_removeGameKeyEvent_3__pIIZ_rV*(l_k
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N92362;
+  END jtry_N92435;
 BEGIN
-        jtbrk_N92362 := FALSE; jtcont_N92362 := FALSE; jres_N92362 := NIL;
-        jtry_N92362(); jres_N92362 := jr_takeExc();
-        IF jres_N92362 # NIL THEN
-            jexc_N92362 := jr_excObj(jres_N92362);
+        jtbrk_N92435 := FALSE; jtcont_N92435 := FALSE; jres_N92435 := NIL;
+        jtry_N92435(); jres_N92435 := jr_takeExc();
+        IF jres_N92435 # NIL THEN
+            jexc_N92435 := jr_excObj(jres_N92435);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N92362) THEN
-                l_e := jexc_N92362;
+            IF jisa_Exception(jexc_N92435) THEN
+                l_e := jexc_N92435;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_REMOVE_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N92362);
+                jr_throw(jres_N92435);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

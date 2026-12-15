@@ -64,9 +64,9 @@ BEGIN
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_setint_1__pI_rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m_setlong_1__pJ_rV*(l_value: LONGINT), EXTENSIBLE;
+PROCEDURE (VAR this: BasicDecimalDesc) m_setlong_1__pJ_rV*(l_value_j1: LONGINT), EXTENSIBLE;
 BEGIN
-        this.f_units := l_value;
+        this.f_units := l_value_j1;
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_setlong_1__pJ_rV;
@@ -84,9 +84,9 @@ BEGIN
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_addint_1__pI_rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m_addlong_1__pJ_rV*(l_value: LONGINT), EXTENSIBLE;
+PROCEDURE (VAR this: BasicDecimalDesc) m_addlong_1__pJ_rV*(l_value_j1: LONGINT), EXTENSIBLE;
 BEGIN
-        this.f_units := (this.f_units + l_value);
+        this.f_units := (this.f_units + l_value_j1);
         IF jr_exc # NIL THEN RETURN END;
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -105,9 +105,9 @@ BEGIN
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_subtractint_1__pI_rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m_subtractlong_1__pJ_rV*(l_value: LONGINT), EXTENSIBLE;
+PROCEDURE (VAR this: BasicDecimalDesc) m_subtractlong_1__pJ_rV*(l_value_j1: LONGINT), EXTENSIBLE;
 BEGIN
-        this.f_units := (this.f_units - l_value);
+        this.f_units := (this.f_units - l_value_j1);
         IF jr_exc # NIL THEN RETURN END;
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -126,9 +126,9 @@ BEGIN
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_multiplyint_1__pI_rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m_multiplylong_1__pJ_rV*(l_value: LONGINT), EXTENSIBLE;
+PROCEDURE (VAR this: BasicDecimalDesc) m_multiplylong_1__pJ_rV*(l_value_j1: LONGINT), EXTENSIBLE;
 BEGIN
-        this.f_units := (this.f_units * l_value);
+        this.f_units := (this.f_units * l_value_j1);
         IF jr_exc # NIL THEN RETURN END;
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -147,9 +147,9 @@ BEGIN
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_divideint_1__pI_rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m_dividelong_1__pJ_rV*(l_value: LONGINT), EXTENSIBLE;
+PROCEDURE (VAR this: BasicDecimalDesc) m_dividelong_1__pJ_rV*(l_value_j1: LONGINT), EXTENSIBLE;
 BEGIN
-        this.f_units := jr_ldiv(this.f_units, l_value);
+        this.f_units := jr_ldiv(this.f_units, l_value_j1);
         IF jr_exc # NIL THEN RETURN END;
         BasicDecimal__u_updateScaled_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;

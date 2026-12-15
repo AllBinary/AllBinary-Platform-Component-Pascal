@@ -92,7 +92,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_smallIntegerSingletonFactory := SmallIntegerSingletonFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        l_value := jm_getAt_1__hU__cSmallIntegerSingletonFactory(l_smallIntegerSingletonFactory, (jm_getValue_0__h__cGameConfigurationGauge(l_gauge) + jm_intValue_0__h__cInteger(jm_getMinValue_0__h__cGameConfiguration(l_gameConfiguration))));
+        l_value := jm_getAt_1__hI__cSmallIntegerSingletonFactory(l_smallIntegerSingletonFactory, (jm_getValue_0__h__cGameConfigurationGauge(l_gauge) + jm_intValue_0__h__cInteger(jm_getMinValue_0__h__cGameConfiguration(l_gameConfiguration))));
         IF jr_exc # NIL THEN RETURN END;
         l_stringBuffer := StringMaker__new_0__h();
         IF jr_exc # NIL THEN RETURN END;

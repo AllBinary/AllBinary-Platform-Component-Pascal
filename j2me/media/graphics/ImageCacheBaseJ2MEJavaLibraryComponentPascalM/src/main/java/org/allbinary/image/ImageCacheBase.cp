@@ -103,9 +103,9 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_clear_0__h(this.f_availableListOfList.a[l_index]);
+            jm_clear_0__h__cBasicArrayList(this.f_availableListOfList.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
-            jm_addAllList_1__hO(this.f_availableListOfList.a[l_index], this.f_listOfList.a[l_index]);
+            jm_addAllList_1__hO__cBasicArrayList(this.f_availableListOfList.a[l_index], this.f_listOfList.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;
@@ -142,7 +142,7 @@ PROCEDURE (VAR this: ImageCacheBaseDesc) m_getFromAvailable_3__pIII_rO*(l_foundI
     l_list: Object;
 BEGIN
         IF (l_foundIndex # (-1)) THEN
-            IF (jm_size_0__h(this.f_availableListOfList.a[l_foundIndex]) > 0) THEN
+            IF (jm_size_0__h__cBasicArrayList(this.f_availableListOfList.a[l_foundIndex]) > 0) THEN
                 l_list := this.f_availableListOfList.a[l_foundIndex];
                 RETURN jcast_Image(jm_removeAt_1__hI__cBasicArrayList(l_list, (jm_size_0__h__cBasicArrayList(l_list) - 1)));
             END;
@@ -191,9 +191,9 @@ BEGIN
             IF jr_exc # NIL THEN RETURN NIL END;
             l_width := this.f_widths.a[l_index];
             l_height := this.f_heights.a[l_index];
-            l_total := jm_size_0__h(this.f_listOfList.a[l_index]);
+            l_total := jm_size_0__h__cBasicArrayList(this.f_listOfList.a[l_index]);
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_totalAvailable := jm_size_0__h(this.f_availableListOfList.a[l_index]);
+            l_totalAvailable := jm_size_0__h__cBasicArrayList(this.f_availableListOfList.a[l_index]);
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" w: "));
             IF jr_exc # NIL THEN RETURN NIL END;

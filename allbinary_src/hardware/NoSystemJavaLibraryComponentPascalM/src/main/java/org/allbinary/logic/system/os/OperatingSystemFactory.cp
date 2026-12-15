@@ -58,11 +58,11 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0_
     l_commonStrings: Object;
     l_osString: Object;
     l_e: Object;
-    jres_N68255: Object;
-    jexc_N68255: Object;
-    jtbrk_N68255: BOOLEAN;
-    jtcont_N68255: BOOLEAN;
-  PROCEDURE jtry_N68255();
+    jres_N68835: Object;
+    jexc_N68835: Object;
+    jtbrk_N68835: BOOLEAN;
+    jtcont_N68835: BOOLEAN;
+  PROCEDURE jtry_N68835();
   BEGIN
             l_osString := jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("OperatingSystem Info: ")), jm_toString_0__h__cGenericOperatingSystem(this.f_genericOperatingSystem)));
             IF jr_exc # NIL THEN RETURN END;
@@ -70,21 +70,21 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m_getOperatingSystemInstance_0_
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, l_osString, this.jself, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68255;
+  END jtry_N68835;
 BEGIN
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68255 := FALSE; jtcont_N68255 := FALSE; jres_N68255 := NIL;
-        jtry_N68255(); jres_N68255 := jr_takeExc();
-        IF jres_N68255 # NIL THEN
-            jexc_N68255 := jr_excObj(jres_N68255);
+        jtbrk_N68835 := FALSE; jtcont_N68835 := FALSE; jres_N68835 := NIL;
+        jtry_N68835(); jres_N68835 := jr_takeExc();
+        IF jres_N68835 # NIL THEN
+            jexc_N68835 := jr_excObj(jres_N68835);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N68255) THEN
-                l_e := jexc_N68255;
+            IF jisa_Exception(jexc_N68835) THEN
+                l_e := jexc_N68835;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N68255);
+                jr_throw(jres_N68835);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

@@ -18,7 +18,7 @@ BEGIN
     CountedPickedUpLayerInterfaceFactory__sinit := TRUE;
     PickedUpLayerInterfaceFactory__clinit();
     IF jr_exc # NIL THEN RETURN END;
-    CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY := CountedPickedUpLayerInterfaceFactory__new_3__hOOU(jgetf_NONE__cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory__s_getInstance_0__h()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0));
+    CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY := CountedPickedUpLayerInterfaceFactory__new_3__hOOO(jgetf_NONE__cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory__s_getInstance_0__h()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0));
     IF jr_exc # NIL THEN RETURN END;
 END CountedPickedUpLayerInterfaceFactory__clinit;
 PROCEDURE CountedPickedUpLayerInterfaceFactory__initFields*(this: CountedPickedUpLayerInterfaceFactory);

@@ -92,7 +92,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_process_1__hU(jr_elemObjArray(CombatGameCanvas__sget_basicLayerProcessor(), l_index), this.f_gameLayerManager);
+            jm_process_1__hU__cBasicLayerProcessor(jr_elemObjArray(CombatGameCanvas__sget_basicLayerProcessor(), l_index), this.f_gameLayerManager);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -107,7 +107,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_clear_0__h(jm_getList_0__h(jr_elemObjArray(CombatGameCanvas__sget_basicLayerProcessor(), l_index)));
+            jm_clear_0__h__cBasicArrayList(jm_getList_0__h__cBasicLayerProcessor(jr_elemObjArray(CombatGameCanvas__sget_basicLayerProcessor(), l_index)));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

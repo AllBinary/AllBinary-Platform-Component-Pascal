@@ -72,7 +72,7 @@ BEGIN
         jm_moveDXYZ_3__hIII__cAllBinaryLayer(l_layer, l_xVector, l_yVector, l_zVector);
         IF jr_exc # NIL THEN RETURN END;
 END m_moveOutsideRadius_4__pOJII_rV;
-PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m_process_1__pO_rV*(l_layer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m_process_1__pO_rV*(l_layer_j1: Object), EXTENSIBLE;
   VAR
     l_x: INTEGER;
     l_y: INTEGER;
@@ -84,10 +84,10 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_z := jm_getScaled_0__h__cBasicDecimal(jm_getVelocityZBasicDecimalP_0__h__cBasicVelocityProperties(this.f_basicVelocityProperties));
         IF jr_exc # NIL THEN RETURN END;
-        jm_moveDXYZ_3__hIII__cAllBinaryGameLayer(l_layer, l_x, l_y, l_z);
+        jm_moveDXYZ_3__hIII__cAllBinaryGameLayer(l_layer_j1, l_x, l_y, l_z);
         IF jr_exc # NIL THEN RETURN END;
         IF (((l_x # 0) OR (l_y # 0)) OR (l_z # 0)) THEN
-            jm_onViewPositionChangeEvent_0__h__cAllBinaryGameLayer(l_layer);
+            jm_onViewPositionChangeEvent_0__h__cAllBinaryGameLayer(l_layer_j1);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

@@ -52,15 +52,15 @@ BEGIN
         PathFindingThreadPool__super_runTaskWithPriority_1__hO(this.jself, l_task);
         IF jr_exc # NIL THEN RETURN END;
 END m_runTaskWithPriority_1__pO_rV;
-PROCEDURE (VAR this: PathFindingThreadPoolDesc) m_runTask_1__pO_rV*(l_task: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PathFindingThreadPoolDesc) m_runTask_1__pO_rV*(l_task_j1: Object), EXTENSIBLE;
 BEGIN
-        PathFindingThreadPool__super_runTask_1__hO(this.jself, l_task);
+        PathFindingThreadPool__super_runTask_1__hO(this.jself, l_task_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_runTask_1__pO_rV;
-PROCEDURE (VAR this: PathFindingThreadPoolDesc) m_startTask_1__pO_rV*(l_task: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PathFindingThreadPoolDesc) m_startTask_1__pO_rV*(l_task_j1: Object), EXTENSIBLE;
 BEGIN
 END m_startTask_1__pO_rV;
-PROCEDURE (VAR this: PathFindingThreadPoolDesc) m_completedTask_1__pO_rV*(l_task: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PathFindingThreadPoolDesc) m_completedTask_1__pO_rV*(l_task_j1: Object), EXTENSIBLE;
 BEGIN
 END m_completedTask_1__pO_rV;
 

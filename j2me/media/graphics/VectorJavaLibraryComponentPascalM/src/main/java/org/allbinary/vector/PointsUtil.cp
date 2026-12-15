@@ -90,37 +90,37 @@ BEGIN
         RETURN l_newPoints;
     RETURN NIL;
 END m_adjustXY_3__pAI3II_rAI3;
-PROCEDURE (VAR this: PointsUtilDesc) m_adjust_2__pAI2I_rAI2*(l_points: JObjArray; l_both: INTEGER): JObjArray, EXTENSIBLE;
+PROCEDURE (VAR this: PointsUtilDesc) m_adjust_2__pAI2I_rAI2*(l_points_j1: JObjArray; l_both: INTEGER): JObjArray, EXTENSIBLE;
 BEGIN
-        RETURN PointsUtil__u_adjust_3__hAI2II(this.jself, l_points, l_both, l_both);
+        RETURN PointsUtil__u_adjust_3__hAI2II(this.jself, l_points_j1, l_both, l_both);
     RETURN NIL;
 END m_adjust_2__pAI2I_rAI2;
-PROCEDURE (VAR this: PointsUtilDesc) m_adjust_3__pAI2II_rAI2*(l_points: JObjArray; l_x: INTEGER; l_y: INTEGER): JObjArray, EXTENSIBLE;
+PROCEDURE (VAR this: PointsUtilDesc) m_adjust_3__pAI2II_rAI2*(l_points_j1: JObjArray; l_x: INTEGER; l_y: INTEGER): JObjArray, EXTENSIBLE;
   VAR
-    l_newPoints: JObjArray;
+    l_newPoints_j1: JObjArray;
     l_index2: INTEGER;
 BEGIN
-        l_newPoints := jr_newIntArray2(jr_alen(l_points), 2);
+        l_newPoints_j1 := jr_newIntArray2(jr_alen(l_points_j1), 2);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_index2 := 0;
-        WHILE (l_index2 < jr_alen(l_points)) DO
+        WHILE (l_index2 < jr_alen(l_points_j1)) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF (l_points.a[l_index2](JIntArray).a[0] # 1000) THEN
-                l_newPoints.a[l_index2](JIntArray).a[0] := (l_points.a[l_index2](JIntArray).a[0] + l_x);
+            IF (l_points_j1.a[l_index2](JIntArray).a[0] # 1000) THEN
+                l_newPoints_j1.a[l_index2](JIntArray).a[0] := (l_points_j1.a[l_index2](JIntArray).a[0] + l_x);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                l_newPoints.a[l_index2](JIntArray).a[1] := (l_points.a[l_index2](JIntArray).a[1] + l_y);
+                l_newPoints_j1.a[l_index2](JIntArray).a[1] := (l_points_j1.a[l_index2](JIntArray).a[1] + l_y);
                 IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                l_newPoints.a[l_index2](JIntArray).a[0] := 1000;
+                l_newPoints_j1.a[l_index2](JIntArray).a[0] := 1000;
                 IF jr_exc # NIL THEN RETURN NIL END;
-                l_newPoints.a[l_index2](JIntArray).a[1] := 1000;
+                l_newPoints_j1.a[l_index2](JIntArray).a[1] := 1000;
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index2 := l_index2 + 1;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN l_newPoints;
+        RETURN l_newPoints_j1;
     RETURN NIL;
 END m_adjust_3__pAI2II_rAI2;
 

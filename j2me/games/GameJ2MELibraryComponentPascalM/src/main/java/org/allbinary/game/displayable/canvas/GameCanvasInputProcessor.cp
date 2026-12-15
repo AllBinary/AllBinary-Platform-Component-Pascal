@@ -69,11 +69,11 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m_keyPressedByDevice_2__pII_r
     l_gameKeyEvent: Object;
     l_keyCodeAsInteger: Object;
     l_e: Object;
-    jres_N85333: Object;
-    jexc_N85333: Object;
-    jtbrk_N85333: BOOLEAN;
-    jtcont_N85333: BOOLEAN;
-  PROCEDURE jtry_N85333();
+    jres_N85694: Object;
+    jexc_N85694: Object;
+    jtbrk_N85694: BOOLEAN;
+    jtcont_N85694: BOOLEAN;
+  PROCEDURE jtry_N85694();
   BEGIN
             l_gameKey := jm_getInstanceForCanvas_2__hOI__cInputToGameKeyMapping(this.f_inputToGameKeyMapping, this.f_allBinaryGameCanvas, l_keyCode);
             IF jr_exc # NIL THEN RETURN END;
@@ -95,19 +95,19 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m_keyPressedByDevice_2__pII_r
             IF jr_exc # NIL THEN RETURN END;
             jm_fireEventI_1__hO__cDownKeyEventHandlerBase(jm_getInstanceForDevice_1__hI__cDownKeyEventHandler(this.f_downKeyEventHandler, l_deviceId), l_keyCodeAsInteger);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N85333;
+  END jtry_N85694;
 BEGIN
-        jtbrk_N85333 := FALSE; jtcont_N85333 := FALSE; jres_N85333 := NIL;
-        jtry_N85333(); jres_N85333 := jr_takeExc();
-        IF jres_N85333 # NIL THEN
-            jexc_N85333 := jr_excObj(jres_N85333);
+        jtbrk_N85694 := FALSE; jtcont_N85694 := FALSE; jres_N85694 := NIL;
+        jtry_N85694(); jres_N85694 := jr_takeExc();
+        IF jres_N85694 # NIL THEN
+            jexc_N85694 := jr_excObj(jres_N85694);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N85333) THEN
-                l_e := jexc_N85333;
+            IF jisa_Exception(jexc_N85694) THEN
+                l_e := jexc_N85694;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_ADD_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N85333);
+                jr_throw(jres_N85694);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -124,11 +124,11 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m_removeGameKeyEvent_4__pOIIZ
     l_gameKeyEventSourceInterface: Object;
     l_gameKeyEvent: Object;
     l_e: Object;
-    jres_N86222: Object;
-    jexc_N86222: Object;
-    jtbrk_N86222: BOOLEAN;
-    jtcont_N86222: BOOLEAN;
-  PROCEDURE jtry_N86222();
+    jres_N86583: Object;
+    jexc_N86583: Object;
+    jtbrk_N86583: BOOLEAN;
+    jtcont_N86583: BOOLEAN;
+  PROCEDURE jtry_N86583();
   BEGIN
             l_gameKey := jm_getInstanceForCanvas_2__hOI__cInputToGameKeyMapping(this.f_inputToGameKeyMapping, l_canvas, l_keyCode);
             IF jr_exc # NIL THEN RETURN END;
@@ -146,19 +146,19 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m_removeGameKeyEvent_4__pOIIZ
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N86222;
+  END jtry_N86583;
 BEGIN
-        jtbrk_N86222 := FALSE; jtcont_N86222 := FALSE; jres_N86222 := NIL;
-        jtry_N86222(); jres_N86222 := jr_takeExc();
-        IF jres_N86222 # NIL THEN
-            jexc_N86222 := jr_excObj(jres_N86222);
+        jtbrk_N86583 := FALSE; jtcont_N86583 := FALSE; jres_N86583 := NIL;
+        jtry_N86583(); jres_N86583 := jr_takeExc();
+        IF jres_N86583 # NIL THEN
+            jexc_N86583 := jr_excObj(jres_N86583);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N86222) THEN
-                l_e := jexc_N86222;
+            IF jisa_Exception(jexc_N86583) THEN
+                l_e := jexc_N86583;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_REMOVE_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N86222);
+                jr_throw(jres_N86583);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

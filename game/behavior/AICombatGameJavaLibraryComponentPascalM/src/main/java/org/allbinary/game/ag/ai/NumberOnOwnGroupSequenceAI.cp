@@ -50,7 +50,7 @@ BEGIN
         IF (jr_alen(this.f_numberOnSameTeam) > l_index) THEN
             l_size := jm_getGroupSizeFromInterface_1__hO__cGroupLayerManagerListener(GroupLayerManagerListener__s_getInstance_0__h(), l_layerInterface);
             IF jr_exc # NIL THEN RETURN END;
-            IF (jm_intValue_0__h(this.f_numberOnSameTeam.a[l_index]) > l_size) THEN
+            IF (jm_intValue_0__h__cInteger(this.f_numberOnSameTeam.a[l_index]) > l_size) THEN
                 NumberOnOwnGroupSequenceAI__u_next_0__h(this.jself);
                 IF jr_exc # NIL THEN RETURN END;
             END;

@@ -126,13 +126,13 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SmallLongFactory__new_0__p;
-PROCEDURE (VAR this: SmallLongFactoryDesc) m_getInstanceNoThrow_1__pJ_rO*(l_index: LONGINT): Object, EXTENSIBLE;
+PROCEDURE (VAR this: SmallLongFactoryDesc) m_getInstanceNoThrow_1__pJ_rO*(l_index_j1: LONGINT): Object, EXTENSIBLE;
 BEGIN
-        IF ((l_index + this.f_NEGATIVE_MAX) > (jr_alen(this.f_INTEGER_ARRAY) - 1)) THEN
+        IF ((l_index_j1 + this.f_NEGATIVE_MAX) > (jr_alen(this.f_INTEGER_ARRAY) - 1)) THEN
             RETURN this.f_INTEGER_ARRAY.a[((-1) + this.f_NEGATIVE_MAX)];
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN this.f_INTEGER_ARRAY.a[((jr_l2i(l_index)) + this.f_NEGATIVE_MAX)];
+        RETURN this.f_INTEGER_ARRAY.a[((jr_l2i(l_index_j1)) + this.f_NEGATIVE_MAX)];
     RETURN NIL;
 END m_getInstanceNoThrow_1__pJ_rO;
 PROCEDURE (VAR this: SmallLongFactoryDesc) m_getString_1__pI_rT*(l_index: INTEGER): Object, EXTENSIBLE;
@@ -142,7 +142,7 @@ BEGIN
         l_i := (l_index + this.f_NEGATIVE_MAX);
         IF jr_exc # NIL THEN RETURN NIL END;
         IF (this.f_STRING_ARRAY.a[l_i] = NIL) THEN
-            this.f_STRING_ARRAY.a[l_i] := jm_toString_0__h(this.f_INTEGER_ARRAY.a[l_i]);
+            this.f_STRING_ARRAY.a[l_i] := jm_toString_0__h__cLong(this.f_INTEGER_ARRAY.a[l_i]);
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;

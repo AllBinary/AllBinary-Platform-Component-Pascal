@@ -47,11 +47,11 @@ PROCEDURE DirectionalAnalogLocationInputProcessor__init_1__pAO*(this: Directiona
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N71689: Object;
-    jexc_N71689: Object;
-    jtbrk_N71689: BOOLEAN;
-    jtcont_N71689: BOOLEAN;
-  PROCEDURE jtry_N71689();
+    jres_N71701: Object;
+    jexc_N71701: Object;
+    jtbrk_N71701: BOOLEAN;
+    jtcont_N71701: BOOLEAN;
+  PROCEDURE jtry_N71701();
   BEGIN
             this.f_leftGameKeyEvent := jm_getInstanceForInput_2__hOO__cGameKeyEventFactory(GameKeyEventFactory__s_getInstance_0__h(), this, jgetf_LEFT__cGameKeyFactory(this.f_gameKeyFactory));
             IF jr_exc # NIL THEN RETURN END;
@@ -65,26 +65,26 @@ PROCEDURE DirectionalAnalogLocationInputProcessor__init_1__pAO*(this: Directiona
             IF jr_exc # NIL THEN RETURN END;
             this.f_rightTriggerGameKeyEvent := jm_getInstanceForInput_2__hOO__cGameKeyEventFactory(GameKeyEventFactory__s_getInstance_0__h(), this, jgetf_KEY_NUM5__cGameKeyFactory(this.f_gameKeyFactory));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71689;
+  END jtry_N71701;
 BEGIN
     AnalogLocationInputProcessor__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     DirectionalAnalogLocationInputProcessor__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_inputProcessorArray := l_inputProcessorArray;
-        jtbrk_N71689 := FALSE; jtcont_N71689 := FALSE; jres_N71689 := NIL;
-        jtry_N71689(); jres_N71689 := jr_takeExc();
-        IF jres_N71689 # NIL THEN
-            jexc_N71689 := jr_excObj(jres_N71689);
+        jtbrk_N71701 := FALSE; jtcont_N71701 := FALSE; jres_N71701 := NIL;
+        jtry_N71701(); jres_N71701 := jr_takeExc();
+        IF jres_N71701 # NIL THEN
+            jexc_N71701 := jr_excObj(jres_N71701);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71689) THEN
-                l_e := jexc_N71689;
+            IF jisa_Exception(jexc_N71701) THEN
+                l_e := jexc_N71701;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71689);
+                jr_throw(jres_N71701);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -109,11 +109,11 @@ PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m_process_2__p
     l_rightTrigger: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N72311: Object;
-    jexc_N72311: Object;
-    jtbrk_N72311: BOOLEAN;
-    jtcont_N72311: BOOLEAN;
-  PROCEDURE jtry_N72311();
+    jres_N72323: Object;
+    jexc_N72323: Object;
+    jtbrk_N72323: BOOLEAN;
+    jtcont_N72323: BOOLEAN;
+  PROCEDURE jtry_N72323();
   BEGIN
             
             l_customGPoint := jm_getCustomGPoint_0__h__cAnalogLocationInput(l_analogLocationInput);
@@ -127,46 +127,46 @@ PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m_process_2__p
             l_rightTrigger := jm_getRightTrigger_0__h__cAnalogLocationInput(l_analogLocationInput);
             IF jr_exc # NIL THEN RETURN END;
             IF (l_x < 0) THEN
-                jm_processAnalog_3__hOOI(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_leftGameKeyEvent)], l_allbinaryLayerManager, this.f_leftGameKeyEvent, l_x);
+                jm_processAnalog_3__hOOI__cGameInputProcessor(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_leftGameKeyEvent)], l_allbinaryLayerManager, this.f_leftGameKeyEvent, l_x);
                 IF jr_exc # NIL THEN RETURN END;
             ELSIF (l_x > 0) THEN
-                jm_processAnalog_3__hOOI(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_rightGameKeyEvent)], l_allbinaryLayerManager, this.f_rightGameKeyEvent, l_x);
+                jm_processAnalog_3__hOOI__cGameInputProcessor(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_rightGameKeyEvent)], l_allbinaryLayerManager, this.f_rightGameKeyEvent, l_x);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             IF (l_y < 0) THEN
-                jm_processAnalog_3__hOOI(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_downGameKeyEvent)], l_allbinaryLayerManager, this.f_downGameKeyEvent, l_y);
+                jm_processAnalog_3__hOOI__cGameInputProcessor(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_downGameKeyEvent)], l_allbinaryLayerManager, this.f_downGameKeyEvent, l_y);
                 IF jr_exc # NIL THEN RETURN END;
             ELSIF (l_y > 0) THEN
-                jm_processAnalog_3__hOOI(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_upGameKeyEvent)], l_allbinaryLayerManager, this.f_upGameKeyEvent, l_y);
+                jm_processAnalog_3__hOOI__cGameInputProcessor(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_upGameKeyEvent)], l_allbinaryLayerManager, this.f_upGameKeyEvent, l_y);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             IF (l_leftTrigger > 0) THEN
-                jm_processAnalog_3__hOOI(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_leftTriggerGameKeyEvent)], l_allbinaryLayerManager, this.f_leftTriggerGameKeyEvent, l_leftTrigger);
+                jm_processAnalog_3__hOOI__cGameInputProcessor(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_leftTriggerGameKeyEvent)], l_allbinaryLayerManager, this.f_leftTriggerGameKeyEvent, l_leftTrigger);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
             IF (l_rightTrigger > 0) THEN
-                jm_processAnalog_3__hOOI(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_rightTriggerGameKeyEvent)], l_allbinaryLayerManager, this.f_rightTriggerGameKeyEvent, l_rightTrigger);
+                jm_processAnalog_3__hOOI__cGameInputProcessor(this.f_inputProcessorArray.a[jm_getKey_0__h__cGameKeyEvent(this.f_rightTriggerGameKeyEvent)], l_allbinaryLayerManager, this.f_rightTriggerGameKeyEvent, l_rightTrigger);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72311;
+  END jtry_N72323;
 BEGIN
-        jtbrk_N72311 := FALSE; jtcont_N72311 := FALSE; jres_N72311 := NIL;
-        jtry_N72311(); jres_N72311 := jr_takeExc();
-        IF jres_N72311 # NIL THEN
-            jexc_N72311 := jr_excObj(jres_N72311);
+        jtbrk_N72323 := FALSE; jtcont_N72323 := FALSE; jres_N72323 := NIL;
+        jtry_N72323(); jres_N72323 := jr_takeExc();
+        IF jres_N72323 # NIL THEN
+            jexc_N72323 := jr_excObj(jres_N72323);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N72311) THEN
-                l_e := jexc_N72311;
+            IF jisa_Exception(jexc_N72323) THEN
+                l_e := jexc_N72323;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Unable to process analog input"), this.jself, jgetf_PROCESS__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N72311);
+                jr_throw(jres_N72323);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -53,7 +53,7 @@ END AngleIncrementInfoFactory__s_getInstance_0__p;
 PROCEDURE (VAR this: AngleIncrementInfoFactoryDesc) m_getAt_1__pI_rO*(l_angleIncrement: INTEGER): Object, EXTENSIBLE;
   VAR
     l_halfAngleIncrement: INTEGER;
-    l_angleIncrementInfo: Object;
+    l_angleIncrementInfo_j1: Object;
     l_angleIncrementInfoCanBeNull: Object;
 BEGIN
         l_halfAngleIncrement := (jr_ishr(l_angleIncrement, 1));
@@ -61,15 +61,15 @@ BEGIN
         
         l_angleIncrementInfoCanBeNull := this.f_angleIncrementInfo.a[l_halfAngleIncrement];
         IF (l_angleIncrementInfoCanBeNull = NIL) THEN
-            l_angleIncrementInfo := AngleIncrementInfo__new_1__hI(l_angleIncrement);
+            l_angleIncrementInfo_j1 := AngleIncrementInfo__new_1__hI(l_angleIncrement);
             IF jr_exc # NIL THEN RETURN NIL END;
-            this.f_angleIncrementInfo.a[l_halfAngleIncrement] := l_angleIncrementInfo;
-            RETURN l_angleIncrementInfo;
+            this.f_angleIncrementInfo.a[l_halfAngleIncrement] := l_angleIncrementInfo_j1;
+            RETURN l_angleIncrementInfo_j1;
         ELSE
-            l_angleIncrementInfo := l_angleIncrementInfoCanBeNull;
+            l_angleIncrementInfo_j1 := l_angleIncrementInfoCanBeNull;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN l_angleIncrementInfo;
+        RETURN l_angleIncrementInfo_j1;
     RETURN NIL;
 END m_getAt_1__pI_rO;
 

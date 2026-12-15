@@ -99,18 +99,18 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CurrentDisplayableFactory__new_0__p;
-PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m_setMyCanvas_1__pO_rV*(l_displayable: Object), EXTENSIBLE;
+PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m_setMyCanvas_1__pO_rV*(l_displayable_j1: Object), EXTENSIBLE;
 BEGIN
         IF jisa_MyCanvas(this.f_displayable) THEN
-            IF jm_hasChild_1__hO__cMyCanvas(l_displayable, jcast_MyCanvas(this.f_displayable)) THEN
-                PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO__cStringUtil(this.f_stringUtil, l_displayable))), this.jself, this.f_SET_DISPLAYABLE);
+            IF jm_hasChild_1__hO__cMyCanvas(l_displayable_j1, jcast_MyCanvas(this.f_displayable)) THEN
+                PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO__cStringUtil(this.f_stringUtil, l_displayable_j1))), this.jself, this.f_SET_DISPLAYABLE);
                 IF jr_exc # NIL THEN RETURN END;
                 RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        CurrentDisplayableFactory__u_setDisplayable_1__hO(this.jself, l_displayable);
+        CurrentDisplayableFactory__u_setDisplayable_1__hO(this.jself, l_displayable_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_setMyCanvas_1__pO_rV;
 PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m_setDisplayable_1__pO_rV*(l_displayable: Object), EXTENSIBLE;

@@ -43,11 +43,11 @@ END ImmediateCommandFormInputProcessor__new_4__pOIOO;
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onPressGameKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81639: Object;
-    jexc_N81639: Object;
-    jtbrk_N81639: BOOLEAN;
-    jtcont_N81639: BOOLEAN;
-  PROCEDURE jtry_N81639();
+    jres_N81802: Object;
+    jexc_N81802: Object;
+    jtbrk_N81802: BOOLEAN;
+    jtcont_N81802: BOOLEAN;
+  PROCEDURE jtry_N81802();
   BEGIN
             ImmediateCommandFormInputProcessor__super_onPressGameKeyEvent_1__hO(this.jself, l_gameKeyEvent);
             IF jr_exc # NIL THEN RETURN END;
@@ -58,19 +58,19 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onPressGameKeyEve
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81639;
+  END jtry_N81802;
 BEGIN
-        jtbrk_N81639 := FALSE; jtcont_N81639 := FALSE; jres_N81639 := NIL;
-        jtry_N81639(); jres_N81639 := jr_takeExc();
-        IF jres_N81639 # NIL THEN
-            jexc_N81639 := jr_excObj(jres_N81639);
+        jtbrk_N81802 := FALSE; jtcont_N81802 := FALSE; jres_N81802 := NIL;
+        jtry_N81802(); jres_N81802 := jr_takeExc();
+        IF jres_N81802 # NIL THEN
+            jexc_N81802 := jr_excObj(jres_N81802);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81639) THEN
-                l_e := jexc_N81639;
+            IF jisa_Exception(jexc_N81802) THEN
+                l_e := jexc_N81802;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_PRESS_GAME_KEY__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81639);
+                jr_throw(jres_N81802);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -79,11 +79,11 @@ END m_onPressGameKeyEvent_1__pO_rV;
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onDownGameKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81936: Object;
-    jexc_N81936: Object;
-    jtbrk_N81936: BOOLEAN;
-    jtcont_N81936: BOOLEAN;
-  PROCEDURE jtry_N81936();
+    jres_N82099: Object;
+    jexc_N82099: Object;
+    jtbrk_N82099: BOOLEAN;
+    jtcont_N82099: BOOLEAN;
+  PROCEDURE jtry_N82099();
   BEGIN
             ImmediateCommandFormInputProcessor__super_onDownGameKeyEvent_1__hO(this.jself, l_gameKeyEvent);
             IF jr_exc # NIL THEN RETURN END;
@@ -94,19 +94,19 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onDownGameKeyEven
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81936;
+  END jtry_N82099;
 BEGIN
-        jtbrk_N81936 := FALSE; jtcont_N81936 := FALSE; jres_N81936 := NIL;
-        jtry_N81936(); jres_N81936 := jr_takeExc();
-        IF jres_N81936 # NIL THEN
-            jexc_N81936 := jr_excObj(jres_N81936);
+        jtbrk_N82099 := FALSE; jtcont_N82099 := FALSE; jres_N82099 := NIL;
+        jtry_N82099(); jres_N82099 := jr_takeExc();
+        IF jres_N82099 # NIL THEN
+            jexc_N82099 := jr_excObj(jres_N82099);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81936) THEN
-                l_e := jexc_N81936;
+            IF jisa_Exception(jexc_N82099) THEN
+                l_e := jexc_N82099;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_DOWN_GAME_KEY__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81936);
+                jr_throw(jres_N82099);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -115,11 +115,11 @@ END m_onDownGameKeyEvent_1__pO_rV;
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onUpGameKeyEvent_1__pO_rV*(l_gameKeyEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N82233: Object;
-    jexc_N82233: Object;
-    jtbrk_N82233: BOOLEAN;
-    jtcont_N82233: BOOLEAN;
-  PROCEDURE jtry_N82233();
+    jres_N82396: Object;
+    jexc_N82396: Object;
+    jtbrk_N82396: BOOLEAN;
+    jtcont_N82396: BOOLEAN;
+  PROCEDURE jtry_N82396();
   BEGIN
             ImmediateCommandFormInputProcessor__super_onUpGameKeyEvent_1__hO(this.jself, l_gameKeyEvent);
             IF jr_exc # NIL THEN RETURN END;
@@ -130,19 +130,19 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onUpGameKeyEvent_
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82233;
+  END jtry_N82396;
 BEGIN
-        jtbrk_N82233 := FALSE; jtcont_N82233 := FALSE; jres_N82233 := NIL;
-        jtry_N82233(); jres_N82233 := jr_takeExc();
-        IF jres_N82233 # NIL THEN
-            jexc_N82233 := jr_excObj(jres_N82233);
+        jtbrk_N82396 := FALSE; jtcont_N82396 := FALSE; jres_N82396 := NIL;
+        jtry_N82396(); jres_N82396 := jr_takeExc();
+        IF jres_N82396 # NIL THEN
+            jexc_N82396 := jr_excObj(jres_N82396);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82233) THEN
-                l_e := jexc_N82233;
+            IF jisa_Exception(jexc_N82396) THEN
+                l_e := jexc_N82396;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_UP_GAME_KEY__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82233);
+                jr_throw(jres_N82396);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -151,11 +151,11 @@ END m_onUpGameKeyEvent_1__pO_rV;
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onMotionGestureEvent_1__pO_rV*(l_motionGestureEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N82530: Object;
-    jexc_N82530: Object;
-    jtbrk_N82530: BOOLEAN;
-    jtcont_N82530: BOOLEAN;
-  PROCEDURE jtry_N82530();
+    jres_N82693: Object;
+    jexc_N82693: Object;
+    jtbrk_N82693: BOOLEAN;
+    jtcont_N82693: BOOLEAN;
+  PROCEDURE jtry_N82693();
   BEGIN
             ImmediateCommandFormInputProcessor__super_onMotionGestureEvent_1__hO(this.jself, l_motionGestureEvent);
             IF jr_exc # NIL THEN RETURN END;
@@ -166,19 +166,19 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m_onMotionGestureEv
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N82530;
+  END jtry_N82693;
 BEGIN
-        jtbrk_N82530 := FALSE; jtcont_N82530 := FALSE; jres_N82530 := NIL;
-        jtry_N82530(); jres_N82530 := jr_takeExc();
-        IF jres_N82530 # NIL THEN
-            jexc_N82530 := jr_excObj(jres_N82530);
+        jtbrk_N82693 := FALSE; jtcont_N82693 := FALSE; jres_N82693 := NIL;
+        jtry_N82693(); jres_N82693 := jr_takeExc();
+        IF jres_N82693 # NIL THEN
+            jexc_N82693 := jr_excObj(jres_N82693);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N82530) THEN
-                l_e := jexc_N82530;
+            IF jisa_Exception(jexc_N82693) THEN
+                l_e := jexc_N82693;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onMotionGestureEvent"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N82530);
+                jr_throw(jres_N82693);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

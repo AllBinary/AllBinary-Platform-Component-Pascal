@@ -21,7 +21,7 @@ END HealthBar__clinit;
 PROCEDURE HealthBar__initFields*(this: HealthBar);
 BEGIN
 END HealthBar__initFields;
-PROCEDURE HealthBar__init_4__pOOOI*(this: HealthBar; l_layerInterface: Object; l_healthInterface: Object; l_animationInterface: Object; l_direction: INTEGER);
+PROCEDURE HealthBar__init_4__pOOOI*(this: HealthBar; l_layerInterface: Object; l_healthInterface_j1: Object; l_animationInterface: Object; l_direction: INTEGER);
 BEGIN
     Paintable__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -29,19 +29,19 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_allbinaryLayer := l_layerInterface;
         this.f_animationInterface := l_animationInterface;
-        this.f_healthInterface := l_healthInterface;
+        this.f_healthInterface := l_healthInterface_j1;
         jm_addListener_1__hO__cHealthInterface(this.f_healthInterface, this);
         IF jr_exc # NIL THEN RETURN END;
         HealthBar__u_onHealthChange_0__h(this);
         IF jr_exc # NIL THEN RETURN END;
 END HealthBar__init_4__pOOOI;
-PROCEDURE HealthBar__new_4__pOOOI*(l_layerInterface: Object; l_healthInterface: Object; l_animationInterface: Object; l_direction: INTEGER): Object;
+PROCEDURE HealthBar__new_4__pOOOI*(l_layerInterface: Object; l_healthInterface_j1: Object; l_animationInterface: Object; l_direction: INTEGER): Object;
   VAR this: HealthBar;
 BEGIN
     HealthBar__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HealthBar__init_4__pOOOI(this, l_layerInterface, l_healthInterface, l_animationInterface, l_direction);
+    HealthBar__init_4__pOOOI(this, l_layerInterface, l_healthInterface_j1, l_animationInterface, l_direction);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HealthBar__new_4__pOOOI;

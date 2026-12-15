@@ -51,33 +51,33 @@ PROCEDURE GameGraphicsResourceUtil__init_0__p*(this: GameGraphicsResourceUtil);
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N69345: Object;
-    jexc_N69345: Object;
-    jtbrk_N69345: BOOLEAN;
-    jtcont_N69345: BOOLEAN;
-  PROCEDURE jtry_N69345();
+    jres_N69465: Object;
+    jexc_N69465: Object;
+    jtbrk_N69465: BOOLEAN;
+    jtcont_N69465: BOOLEAN;
+  PROCEDURE jtry_N69465();
   BEGIN
             this.f_name := GameGraphicsResourceUtil__u_getString_0__h(this);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N69345;
+  END jtry_N69465;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     GameGraphicsResourceUtil__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N69345 := FALSE; jtcont_N69345 := FALSE; jres_N69345 := NIL;
-        jtry_N69345(); jres_N69345 := jr_takeExc();
-        IF jres_N69345 # NIL THEN
-            jexc_N69345 := jr_excObj(jres_N69345);
+        jtbrk_N69465 := FALSE; jtcont_N69465 := FALSE; jres_N69465 := NIL;
+        jtry_N69465(); jres_N69465 := jr_takeExc();
+        IF jres_N69465 # NIL THEN
+            jexc_N69465 := jr_excObj(jres_N69465);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N69345) THEN
-                l_e := jexc_N69345;
+            IF jisa_Exception(jexc_N69465) THEN
+                l_e := jexc_N69465;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N69345);
+                jr_throw(jres_N69465);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

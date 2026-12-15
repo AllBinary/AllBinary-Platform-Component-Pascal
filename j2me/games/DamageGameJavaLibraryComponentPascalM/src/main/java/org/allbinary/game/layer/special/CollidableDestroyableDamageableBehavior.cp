@@ -59,14 +59,14 @@ BEGIN
         jm_damage_2__hII__cCollidableDestroyableDamageableLayer(l_ownerCollidableDestroyableDamageableLayer, jm_getDamage_1__hI__cCollidableDestroyableDamageableLayer(l_collidableDestroyableDamageableLayer, 0), 0);
         IF jr_exc # NIL THEN RETURN END;
 END m_collide_2__pOO_rV;
-PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m_isCollisionInterface_2__pOO_rZ*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface: Object): BOOLEAN, EXTENSIBLE;
+PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m_isCollisionInterface_2__pOO_rZ*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface_j1: Object): BOOLEAN, EXTENSIBLE;
 BEGIN
         ForcedLogUtil__s_log_2__hTO(jr_str("No Longer Used"), this.jself);
         IF jr_exc # NIL THEN RETURN FALSE END;
         RETURN FALSE;
     RETURN FALSE;
 END m_isCollisionInterface_2__pOO_rZ;
-PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface_j1: Object), EXTENSIBLE;
 BEGIN
         ForcedLogUtil__s_log_2__hTO(jr_str("No Longer Used"), this.jself);
         IF jr_exc # NIL THEN RETURN END;

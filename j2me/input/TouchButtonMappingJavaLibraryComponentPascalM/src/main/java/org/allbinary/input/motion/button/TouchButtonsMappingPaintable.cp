@@ -53,29 +53,29 @@ PROCEDURE (VAR this: TouchButtonsMappingPaintableDesc) m_init_0__p_rV*(), EXTENS
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N70030: Object;
-    jexc_N70030: Object;
-    jtbrk_N70030: BOOLEAN;
-    jtcont_N70030: BOOLEAN;
-  PROCEDURE jtry_N70030();
+    jres_N70057: Object;
+    jexc_N70057: Object;
+    jtbrk_N70057: BOOLEAN;
+    jtcont_N70057: BOOLEAN;
+  PROCEDURE jtry_N70057();
   BEGIN
             this.f_paintableTable := TouchButtonsMappingPaintable__u_createPaintableTable_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70030;
+  END jtry_N70057;
 BEGIN
-        jtbrk_N70030 := FALSE; jtcont_N70030 := FALSE; jres_N70030 := NIL;
-        jtry_N70030(); jres_N70030 := jr_takeExc();
-        IF jres_N70030 # NIL THEN
-            jexc_N70030 := jr_excObj(jres_N70030);
+        jtbrk_N70057 := FALSE; jtcont_N70057 := FALSE; jres_N70057 := NIL;
+        jtry_N70057(); jres_N70057 := jr_takeExc();
+        IF jres_N70057 # NIL THEN
+            jexc_N70057 := jr_excObj(jres_N70057);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N70030) THEN
-                l_e := jexc_N70030;
+            IF jisa_Exception(jexc_N70057) THEN
+                l_e := jexc_N70057;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("updateRectangle"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N70030);
+                jr_throw(jres_N70057);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -139,7 +139,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         WHILE (l_rowIndex >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-                jm_paint_1__hO(this.f_paintableTable.a[l_index](JObjArray).a[l_rowIndex], l_graphics);
+                jm_paint_1__hO__cPaintable(this.f_paintableTable.a[l_index](JObjArray).a[l_rowIndex], l_graphics);
                 IF jr_exc # NIL THEN RETURN END;
             l_rowIndex := l_rowIndex - 1;
             END;

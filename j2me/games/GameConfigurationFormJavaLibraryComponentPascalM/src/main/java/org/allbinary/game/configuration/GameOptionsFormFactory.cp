@@ -54,31 +54,31 @@ PROCEDURE (VAR this: GameOptionsFormFactoryDesc) m_init_4__pOTOO_rO*(l_commandLi
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N76317: Object;
-    jexc_N76317: Object;
-    jtbrk_N76317: BOOLEAN;
-    jtcont_N76317: BOOLEAN;
+    jres_N76446: Object;
+    jexc_N76446: Object;
+    jtbrk_N76446: BOOLEAN;
+    jtcont_N76446: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N76317();
+  PROCEDURE jtry_N76446();
   BEGIN
             jretv := GameOptionsForm__new_4__hOTOO(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor); jret := TRUE; RETURN;
-  END jtry_N76317;
+  END jtry_N76446;
 BEGIN
-        jtbrk_N76317 := FALSE; jtcont_N76317 := FALSE; jres_N76317 := NIL;
-        jtry_N76317(); jres_N76317 := jr_takeExc();
-        IF jres_N76317 # NIL THEN
-            jexc_N76317 := jr_excObj(jres_N76317);
+        jtbrk_N76446 := FALSE; jtcont_N76446 := FALSE; jres_N76446 := NIL;
+        jtry_N76446(); jres_N76446 := jr_takeExc();
+        IF jres_N76446 # NIL THEN
+            jexc_N76446 := jr_excObj(jres_N76446);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N76317) THEN
-                l_e := jexc_N76317;
+            IF jisa_Exception(jexc_N76446) THEN
+                l_e := jexc_N76446;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_INIT__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN CommandForm__s_getNullCommandForm_0__h();
             ELSE
-                jr_throw(jres_N76317);
+                jr_throw(jres_N76446);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

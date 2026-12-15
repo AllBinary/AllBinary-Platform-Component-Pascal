@@ -127,7 +127,7 @@ BEGIN
         WHILE (l_index < jr_alen(l_soundInterfaceArray)) DO
             IF jr_exc # NIL THEN RETURN END;
             IF (l_soundInterfaceArray.a[l_index] # NIL) THEN
-                l_player := jm_getPlayerP_0__h(l_soundInterfaceArray.a[l_index]);
+                l_player := jm_getPlayerP_0__h__cSound(l_soundInterfaceArray.a[l_index]);
                 IF jr_exc # NIL THEN RETURN END;
                 IF (l_player # NIL) THEN
                     jm_stop_0__h__cPlayer(l_player);
@@ -160,7 +160,7 @@ BEGIN
         WHILE (l_index < jr_alen(l_soundInterfaceArray)) DO
             IF jr_exc # NIL THEN RETURN END;
             IF (l_soundInterfaceArray.a[l_index] # NIL) THEN
-                l_player := jm_getPlayerP_0__h(l_soundInterfaceArray.a[l_index]);
+                l_player := jm_getPlayerP_0__h__cSound(l_soundInterfaceArray.a[l_index]);
                 IF jr_exc # NIL THEN RETURN END;
                 IF (l_player # NIL) THEN
                     jm_close_0__h__cPlayer(l_player);

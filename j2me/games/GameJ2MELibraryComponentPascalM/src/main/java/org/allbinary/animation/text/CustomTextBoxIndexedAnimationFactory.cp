@@ -58,7 +58,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_font := Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jgetf_scaleHeight__cScaleProperties(this.f_scaleProperties));
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_customTextBox := CustomTextBox2__new_8__hOTTIIOUU(jm_getCustomCommandListener_0__h__cAllBinaryGameCanvas(l_abCanvas), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), this.f_maxLength, TextField__sget_ANY(), l_font, jm_getBackgroundBasicColor_0__h__cAllBinaryGameLayerManager(jm_getLayerManager_0__h__cAllBinaryGameCanvas(l_abCanvas)), jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(jm_getLayerManager_0__h__cAllBinaryGameCanvas(l_abCanvas)));
+        l_customTextBox := CustomTextBox2__new_8__hOTTIIOOO(jm_getCustomCommandListener_0__h__cAllBinaryGameCanvas(l_abCanvas), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h()), this.f_maxLength, TextField__sget_ANY(), l_font, jm_getBackgroundBasicColor_0__h__cAllBinaryGameLayerManager(jm_getLayerManager_0__h__cAllBinaryGameCanvas(l_abCanvas)), jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(jm_getLayerManager_0__h__cAllBinaryGameCanvas(l_abCanvas)));
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN CustomTextBoxIndexedAnimation__new_1__hO(l_customTextBox);
     RETURN NIL;

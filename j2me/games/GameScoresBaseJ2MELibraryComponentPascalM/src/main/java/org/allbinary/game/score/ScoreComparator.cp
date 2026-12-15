@@ -41,12 +41,12 @@ BEGIN
     RETURN this;
 END ScoreComparator__new_1__pZ;
 PROCEDURE (VAR this: ScoreComparatorDesc) m_getBestScore_0__p_rJ*(): LONGINT, EXTENSIBLE;
-  PROCEDURE jif_N69622(): LONGINT;
+  PROCEDURE jif_N69850(): LONGINT;
   BEGIN
     IF this.f_isHighestBest THEN RETURN Long__sget_MAX_VALUE() ELSE RETURN 0 END;
-  END jif_N69622;
+  END jif_N69850;
 BEGIN
-        RETURN jif_N69622();
+        RETURN jif_N69850();
     RETURN 0;
 END m_getBestScore_0__p_rJ;
 PROCEDURE (VAR this: ScoreComparatorDesc) m_compare_2__pABAB_rI*(l_recordOne: JIntArray; l_recordTwo: JIntArray): INTEGER, EXTENSIBLE;
@@ -59,11 +59,13 @@ PROCEDURE (VAR this: ScoreComparatorDesc) m_compare_2__pABAB_rI*(l_recordOne: JI
     l_scoreTwo: LONGINT;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N69966: Object;
-    jexc_N69966: Object;
-    jtbrk_N69966: BOOLEAN;
-    jtcont_N69966: BOOLEAN;
-  PROCEDURE jtry_N69966();
+    l_e_j1: Object;
+    l_e_j2: Object;
+    jres_N70194: Object;
+    jexc_N70194: Object;
+    jtbrk_N70194: BOOLEAN;
+    jtcont_N70194: BOOLEAN;
+  PROCEDURE jtry_N70194();
   BEGIN
             jm_readUTF_0__h__cDataInputStream(l_inputStreamOne);
             IF jr_exc # NIL THEN RETURN END;
@@ -73,7 +75,7 @@ PROCEDURE (VAR this: ScoreComparatorDesc) m_compare_2__pABAB_rI*(l_recordOne: JI
             IF jr_exc # NIL THEN RETURN END;
             l_scoreTwo := jm_readLong_0__h__cDataInputStream(l_inputStreamTwo);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N69966;
+  END jtry_N70194;
 BEGIN
         l_byteArrayInputStreamOne := ByteArrayInputStream__new_1__hAB(l_recordOne);
         IF jr_exc # NIL THEN RETURN 0 END;
@@ -85,31 +87,31 @@ BEGIN
         IF jr_exc # NIL THEN RETURN 0 END;
         l_scoreOne := 0;
         l_scoreTwo := 0;
-        jtbrk_N69966 := FALSE; jtcont_N69966 := FALSE; jres_N69966 := NIL;
-        jtry_N69966(); jres_N69966 := jr_takeExc();
-        IF jres_N69966 # NIL THEN
-            jexc_N69966 := jr_excObj(jres_N69966);
+        jtbrk_N70194 := FALSE; jtcont_N70194 := FALSE; jres_N70194 := NIL;
+        jtry_N70194(); jres_N70194 := jr_takeExc();
+        IF jres_N70194 # NIL THEN
+            jexc_N70194 := jr_excObj(jres_N70194);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_EOFException(jexc_N69966) THEN
-                l_e := jexc_N69966;
+            IF jisa_EOFException(jexc_N70194) THEN
+                l_e := jexc_N70194;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN 0 END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("compare"), l_e);
             IF jr_exc # NIL THEN RETURN 0 END;
-            ELSIF jisa_IOException(jexc_N69966) THEN
-                l_e := jexc_N69966;
+            ELSIF jisa_IOException(jexc_N70194) THEN
+                l_e_j1 := jexc_N70194;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN 0 END;
-            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("compare"), l_e);
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("compare"), l_e_j1);
             IF jr_exc # NIL THEN RETURN 0 END;
-            ELSIF jisa_Exception(jexc_N69966) THEN
-                l_e := jexc_N69966;
+            ELSIF jisa_Exception(jexc_N70194) THEN
+                l_e_j2 := jexc_N70194;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN 0 END;
-            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("compare"), l_e);
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("compare"), l_e_j2);
             IF jr_exc # NIL THEN RETURN 0 END;
             ELSE
-                jr_throw(jres_N69966);
+                jr_throw(jres_N70194);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;

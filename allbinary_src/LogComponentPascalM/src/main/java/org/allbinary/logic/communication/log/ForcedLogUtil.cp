@@ -38,29 +38,29 @@ END ForcedLogUtil__new_0__p;
 PROCEDURE ForcedLogUtil__s_log_2__pTO*(l_message: Object; l_anyType: Object);
   VAR
     l_e: Object;
-    jres_N66595: Object;
-    jexc_N66595: Object;
-    jtbrk_N66595: BOOLEAN;
-    jtcont_N66595: BOOLEAN;
-  PROCEDURE jtry_N66595();
+    jres_N66715: Object;
+    jexc_N66715: Object;
+    jtbrk_N66715: BOOLEAN;
+    jtcont_N66715: BOOLEAN;
+  PROCEDURE jtry_N66715();
   BEGIN
             jr_throw(Exception__new_1__hT(l_message));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N66595;
+  END jtry_N66715;
 BEGIN
     ForcedLogUtil__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N66595 := FALSE; jtcont_N66595 := FALSE; jres_N66595 := NIL;
-        jtry_N66595(); jres_N66595 := jr_takeExc();
-        IF jres_N66595 # NIL THEN
-            jexc_N66595 := jr_excObj(jres_N66595);
+        jtbrk_N66715 := FALSE; jtcont_N66715 := FALSE; jres_N66715 := NIL;
+        jtry_N66715(); jres_N66715 := jr_takeExc();
+        IF jres_N66715 # NIL THEN
+            jexc_N66715 := jr_excObj(jres_N66715);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N66595) THEN
-                l_e := jexc_N66595;
+            IF jisa_Exception(jexc_N66715) THEN
+                l_e := jexc_N66715;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(CommonStrings__s_getInstance_0__h()), l_anyType, jr_str("log"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N66595);
+                jr_throw(jres_N66715);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

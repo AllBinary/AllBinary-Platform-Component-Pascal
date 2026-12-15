@@ -153,7 +153,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_delete_2__hII__cStringMaker(l_stringMaker, 0, jm_length_0__h__cStringMaker(l_stringMaker));
             IF jr_exc # NIL THEN RETURN END;
-            jr_asetIntArray(jgetf_keymappingBeginWidthArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index, (jr_ishr(jm_stringWidth_1__hT__cFont(l_font, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hU__cStringMaker(l_stringMaker, jr_elemObjArray(jgetf_actionStringArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_keyMappings))), 1)));
+            jr_asetIntArray(jgetf_keymappingBeginWidthArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index, (jr_ishr(jm_stringWidth_1__hT__cFont(l_font, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(l_stringMaker, jr_elemObjArray(jgetf_actionStringArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_keyMappings))), 1)));
             IF jr_exc # NIL THEN RETURN END;
             jr_asetIntArray(jgetf_actionStringDeltaXArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index, jm_stringWidth_1__hT__cFont(l_font, l_actionString));
             IF jr_exc # NIL THEN RETURN END;
@@ -192,7 +192,7 @@ BEGIN
                 END;
                 IF jr_exc # NIL THEN RETURN END;
                 IF (jr_elemObjArray(jr_toObjArray(jr_elemObjArray(jgetf_sepArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_index2) # InputMappingHelpPaintable__uget_EMPTY_STRING(this.jself)) THEN
-                    jr_asetIntArray(jr_toIntArray(jr_elemObjArray(jgetf_sepWidthArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_index2, jm_stringWidth_1__hU__cFont(l_font, jr_elemObjArray(jr_toObjArray(jr_elemObjArray(jgetf_sepArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_index2)));
+                    jr_asetIntArray(jr_toIntArray(jr_elemObjArray(jgetf_sepWidthArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_index2, jm_stringWidth_1__hT__cFont(l_font, jr_elemObjArray(jr_toObjArray(jr_elemObjArray(jgetf_sepArray__cUpdateMyFontProperties(l_updateMyFontProperties), l_index)), l_index2)));
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -384,7 +384,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_beginWidth := jr_elemIntArray(jgetf_keymappingBeginWidthArray__cUpdateMyFontProperties(this.f_updateMyFontProperties), l_index);
             IF jr_exc # NIL THEN RETURN END;
-            jm_setColor_1__hI__cGraphics(l_graphics, jm_intValue_0__h(this.f_actionBasicColor.a[l_index]));
+            jm_setColor_1__hI__cGraphics(l_graphics, jm_intValue_0__h__cBasicColor(this.f_actionBasicColor.a[l_index]));
             IF jr_exc # NIL THEN RETURN END;
             l_actionString := jr_elemObjArray(jgetf_actionStringArray__cUpdateMyFontProperties(this.f_updateMyFontProperties), l_index);
             IF jr_exc # NIL THEN RETURN END;
@@ -397,7 +397,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
                 l_input := jcast_Input(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index2));
                 IF jr_exc # NIL THEN RETURN END;
-                jm_setColor_1__hI__cGraphics(l_graphics, jm_intValue_0__h(this.f_inputBasicColorArray.a[l_index](JObjArray).a[l_index2]));
+                jm_setColor_1__hI__cGraphics(l_graphics, jm_intValue_0__h__cBasicColor(this.f_inputBasicColorArray.a[l_index](JObjArray).a[l_index2]));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_drawString_4__hTIIU__cGraphics(l_graphics, jm_getName_0__h__cInput(l_input), ((l_halfWidth - l_beginWidth) + l_deltaX), l_y, this.f_anchor);
                 IF jr_exc # NIL THEN RETURN END;

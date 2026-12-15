@@ -66,13 +66,13 @@ PROCEDURE (VAR this: VectorMirrorGeneratorDesc) m_getInstance_2__pAI3I_rAI3*(l_p
     l_newPoints: JObjArray;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N68594: Object;
-    jexc_N68594: Object;
-    jtbrk_N68594: BOOLEAN;
-    jtcont_N68594: BOOLEAN;
+    jres_N68714: Object;
+    jexc_N68714: Object;
+    jtbrk_N68714: BOOLEAN;
+    jtcont_N68714: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE jtry_N68594();
+  PROCEDURE jtry_N68714();
   BEGIN
             l_pointFactory := PointFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: VectorMirrorGeneratorDesc) m_getInstance_2__pAI3I_rAI3*(l_p
                 l_index := 0;
             WHILE (l_index < l_size2) DO
                 IF jr_exc # NIL THEN RETURN END;
-                    jm_add_1__hO__cBasicArrayList(l_pointBasicArrayList, jm_createXY_2__hUU__cPointFactory(l_pointFactory, l_nextPoints.a[l_index](JIntArray).a[0], l_nextPoints.a[l_index](JIntArray).a[1]));
+                    jm_add_1__hO__cBasicArrayList(l_pointBasicArrayList, jm_createXY_2__hII__cPointFactory(l_pointFactory, l_nextPoints.a[l_index](JIntArray).a[0], l_nextPoints.a[l_index](JIntArray).a[1]));
                     IF jr_exc # NIL THEN RETURN END;
                 l_index := l_index + 1;
                 END;
@@ -116,22 +116,22 @@ PROCEDURE (VAR this: VectorMirrorGeneratorDesc) m_getInstance_2__pAI3I_rAI3*(l_p
             l_newPoints := jm_toAnimationArrayFromListOfPointList_1__hO__cVectorAnimationUtil(this.f_vectorAnimationUtil, l_pointsBasicArrayList);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_newPoints; jret := TRUE; RETURN;
-  END jtry_N68594;
+  END jtry_N68714;
 BEGIN
-        jtbrk_N68594 := FALSE; jtcont_N68594 := FALSE; jres_N68594 := NIL;
-        jtry_N68594(); jres_N68594 := jr_takeExc();
-        IF jres_N68594 # NIL THEN
-            jexc_N68594 := jr_excObj(jres_N68594);
+        jtbrk_N68714 := FALSE; jtcont_N68714 := FALSE; jres_N68714 := NIL;
+        jtry_N68714(); jres_N68714 := jr_takeExc();
+        IF jres_N68714 # NIL THEN
+            jexc_N68714 := jr_excObj(jres_N68714);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N68594) THEN
-                l_e := jexc_N68594;
+            IF jisa_Exception(jexc_N68714) THEN
+                l_e := jexc_N68714;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_GET_INSTANCE__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jgetf_NULL_INT_ARRAY_ARRAY_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
             ELSE
-                jr_throw(jres_N68594);
+                jr_throw(jres_N68714);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

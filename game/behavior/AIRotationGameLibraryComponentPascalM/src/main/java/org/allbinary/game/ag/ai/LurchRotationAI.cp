@@ -53,23 +53,23 @@ BEGIN
 END m_reverse_0__p_rV;
 PROCEDURE (VAR this: LurchRotationAIDesc) m_update_0__p_rV*(), EXTENSIBLE;
   VAR
-    l_rotationAnimationInterface: Object;
+    l_rotationAnimationInterface_j1: Object;
     l_angleIncrementInfo: Object;
     l_rotationAnimationInterfaceCompositeInterface: Object;
 BEGIN
         IF (this.f_currentRelativeAngle = 0) THEN
-            l_rotationAnimationInterface := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
+            l_rotationAnimationInterface_j1 := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
             IF jr_exc # NIL THEN RETURN END;
-            l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface));
+            l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface_j1));
             IF jr_exc # NIL THEN RETURN END;
             l_rotationAnimationInterfaceCompositeInterface := jcast_RotationAnimationInterfaceCompositeInterface(LurchRotationAI__u_getOwnerLayerInterface_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
             jm_setFrame_1__hI__cRotationAnimationInterfaceCompositeInterface(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0__h__cInteger(jgetf_RIGHT_FRAME__cAngleIncrementInfo(l_angleIncrementInfo)));
             IF jr_exc # NIL THEN RETURN END;
         ELSIF (this.f_currentRelativeAngle = 180) THEN
-            l_rotationAnimationInterface := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
+            l_rotationAnimationInterface_j1 := jcast_RotationAnimationInterface(this.f_rotationAnimationInterface);
             IF jr_exc # NIL THEN RETURN END;
-            l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface));
+            l_angleIncrementInfo := jm_getAngleIncrementInfo_0__h__cAngleInfo(jm_getAngleInfoP_0__h__cRotationAnimationInterface(l_rotationAnimationInterface_j1));
             IF jr_exc # NIL THEN RETURN END;
             l_rotationAnimationInterfaceCompositeInterface := jcast_RotationAnimationInterfaceCompositeInterface(LurchRotationAI__u_getOwnerLayerInterface_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;

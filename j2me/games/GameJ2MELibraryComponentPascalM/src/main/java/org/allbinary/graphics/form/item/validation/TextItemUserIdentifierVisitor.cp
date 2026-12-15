@@ -45,15 +45,15 @@ PROCEDURE (VAR this: TextItemUserIdentifierVisitorDesc) m_visit_1__pO_rO*(l_anyT
     l_stringValidationUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N68986: Object;
-    jexc_N68986: Object;
-    jtbrk_N68986: BOOLEAN;
-    jtcont_N68986: BOOLEAN;
-  PROCEDURE jtry_N68986();
+    jres_N69123: Object;
+    jexc_N69123: Object;
+    jtbrk_N69123: BOOLEAN;
+    jtcont_N69123: BOOLEAN;
+  PROCEDURE jtry_N69123();
   BEGIN
                     jm_fireError_1__hT__cTextNotificationUtil(TextNotificationUtil__s_getInstance_0__h(), jr_str("Only Letters & Numbers Allowed"));
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68986;
+  END jtry_N69123;
 BEGIN
         l_value := jcast_String(l_anyType);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -67,19 +67,19 @@ BEGIN
             ELSIF TextItemUserIdentifierVisitor__u_isLetter_1__hC(this.jself, l_charValue) THEN
                 RETURN jgetf_TRUE__cBooleanFactory(BooleanFactory__s_getInstance_0__h());
             ELSE
-                jtbrk_N68986 := FALSE; jtcont_N68986 := FALSE; jres_N68986 := NIL;
-                jtry_N68986(); jres_N68986 := jr_takeExc();
-                IF jres_N68986 # NIL THEN
-                    jexc_N68986 := jr_excObj(jres_N68986);
+                jtbrk_N69123 := FALSE; jtcont_N69123 := FALSE; jres_N69123 := NIL;
+                jtry_N69123(); jres_N69123 := jr_takeExc();
+                IF jres_N69123 # NIL THEN
+                    jexc_N69123 := jr_excObj(jres_N69123);
                     IF jr_exc # NIL THEN RETURN NIL END;
-                    IF jisa_Exception(jexc_N68986) THEN
-                        l_e := jexc_N68986;
+                    IF jisa_Exception(jexc_N69123) THEN
+                        l_e := jexc_N69123;
                     l_commonStrings := CommonStrings__s_getInstance_0__h();
                     IF jr_exc # NIL THEN RETURN NIL END;
                     jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_VISIT__cCommonStrings(l_commonStrings), l_e);
                     IF jr_exc # NIL THEN RETURN NIL END;
                     ELSE
-                        jr_throw(jres_N68986);
+                        jr_throw(jres_N69123);
                         IF jr_exc # NIL THEN RETURN NIL END;
                     END;
                     IF jr_exc # NIL THEN RETURN NIL END;
@@ -95,10 +95,10 @@ BEGIN
 END m_visit_1__pO_rO;
 PROCEDURE (VAR this: TextItemUserIdentifierVisitorDesc) m_isLetter_1__pC_rZ*(l_charValue: INTEGER): BOOLEAN, EXTENSIBLE;
   VAR
-    l_value: INTEGER;
+    l_value_j1: INTEGER;
 BEGIN
-        l_value := l_charValue;
-        RETURN ((((l_value > 64) & (l_value < 91))) OR (((l_value > 96) & (l_value < 123))));
+        l_value_j1 := l_charValue;
+        RETURN ((((l_value_j1 > 64) & (l_value_j1 < 91))) OR (((l_value_j1 > 96) & (l_value_j1 < 123))));
     RETURN FALSE;
 END m_isLetter_1__pC_rZ;
 

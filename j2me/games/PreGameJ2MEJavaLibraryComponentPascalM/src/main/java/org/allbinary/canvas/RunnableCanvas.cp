@@ -201,27 +201,27 @@ END m_setCurrentThreadFake_0__p_rV;
 PROCEDURE (VAR this: RunnableCanvasDesc) m_showNotify_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81161: Object;
-    jexc_N81161: Object;
-    jtbrk_N81161: BOOLEAN;
-    jtcont_N81161: BOOLEAN;
-  PROCEDURE jtry_N81161();
+    jres_N81381: Object;
+    jexc_N81381: Object;
+    jtbrk_N81381: BOOLEAN;
+    jtcont_N81381: BOOLEAN;
+  PROCEDURE jtry_N81381();
   BEGIN
             RunnableCanvas__u_stopWaiting_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81161;
+  END jtry_N81381;
 BEGIN
-        jtbrk_N81161 := FALSE; jtcont_N81161 := FALSE; jres_N81161 := NIL;
-        jtry_N81161(); jres_N81161 := jr_takeExc();
-        IF jres_N81161 # NIL THEN
-            jexc_N81161 := jr_excObj(jres_N81161);
+        jtbrk_N81381 := FALSE; jtcont_N81381 := FALSE; jres_N81381 := NIL;
+        jtry_N81381(); jres_N81381 := jr_takeExc();
+        IF jres_N81381 # NIL THEN
+            jexc_N81381 := jr_excObj(jres_N81381);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81161) THEN
-                l_e := jexc_N81161;
+            IF jisa_Exception(jexc_N81381) THEN
+                l_e := jexc_N81381;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("showNotify"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81161);
+                jr_throw(jres_N81381);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -237,11 +237,11 @@ BEGIN
         RunnableCanvas__u_repaint_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_stopWaiting_0__p_rV;
-PROCEDURE (VAR this: RunnableCanvasDesc) m_waitOnNotify_1__pJ_rV*(l_wait: LONGINT), EXTENSIBLE;
+PROCEDURE (VAR this: RunnableCanvasDesc) m_waitOnNotify_1__pJ_rV*(l_wait_j1: LONGINT), EXTENSIBLE;
 BEGIN
         IF (~this.f_notified) THEN
-            IF (l_wait > 0) THEN
-                jm_waitObjectFor_2__hOJ__cThreadObjectUtil(this.f_threadObjectUtil, this.jself, l_wait);
+            IF (l_wait_j1 > 0) THEN
+                jm_waitObjectFor_2__hOJ__cThreadObjectUtil(this.f_threadObjectUtil, this.jself, l_wait_j1);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
                 jm_waitObject_1__hO__cThreadObjectUtil(this.f_threadObjectUtil, this.jself);
@@ -271,7 +271,7 @@ PROCEDURE (VAR this: RunnableCanvasDesc) m_processLoopSleep_0__p_rV*(), EXTENSIB
     l_stringMaker: Object;
     l_currentTimeMillis: LONGINT;
     l_elapsedTime: LONGINT;
-    l_wait: LONGINT;
+    l_wait_j1: LONGINT;
 BEGIN
         jm_process_0__h__cProcessor(this.f_runnableCanvasRefreshHelper);
         IF jr_exc # NIL THEN RETURN END;
@@ -305,12 +305,12 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_elapsedTime := jm_getElapsedTNT_0__h__cTimeDelayHelper(this.f_loopTimeHelper);
         IF jr_exc # NIL THEN RETURN END;
-        l_wait := jgetf_delay__cTimeDelayHelper(this.f_loopTimeHelper);
+        l_wait_j1 := jgetf_delay__cTimeDelayHelper(this.f_loopTimeHelper);
         IF jr_exc # NIL THEN RETURN END;
-        IF (l_elapsedTime > l_wait) THEN
-            l_elapsedTime := l_wait;
+        IF (l_elapsedTime > l_wait_j1) THEN
+            l_elapsedTime := l_wait_j1;
         ELSE
-            RunnableCanvas__u_processGameSleep_1__hJ(this.jself, (l_wait - l_elapsedTime));
+            RunnableCanvas__u_processGameSleep_1__hJ(this.jself, (l_wait_j1 - l_elapsedTime));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

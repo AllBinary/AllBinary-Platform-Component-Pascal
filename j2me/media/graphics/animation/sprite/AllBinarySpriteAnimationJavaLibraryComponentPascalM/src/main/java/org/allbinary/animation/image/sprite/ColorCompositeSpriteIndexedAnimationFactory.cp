@@ -46,7 +46,7 @@ PROCEDURE (VAR this: ColorCompositeSpriteIndexedAnimationFactoryDesc) m_getInsta
 BEGIN
         l_sprite := jm_createImage_5__hOIIII__cAnimationFactorySpriteScaleUtil(this.f_animationFactorySpriteScaleUtil, ColorCompositeSpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), jgetf_width__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_height__cAnimationFactoryInitializationVisitor(this.f_animationFactoryInitializationVisitor), jgetf_scaleWidth__cScaleProperties(this.f_scaleProperties), jgetf_scaleHeight__cScaleProperties(this.f_scaleProperties));
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN SpriteIndexedAnimation__new_4__hOOAOU(l_sprite, ColorCompositeSpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), this.f_basicColorArray, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
+        RETURN SpriteIndexedAnimation__new_4__hOOAOO(l_sprite, ColorCompositeSpriteIndexedAnimationFactory__u_getImage_0__h(this.jself), this.f_basicColorArray, jm_getOrCreateInstance_0__h__cAnimationBehaviorFactory(this.f_animationBehaviorFactory));
     RETURN NIL;
 END m_getInstance_1__pI_rO;
 PROCEDURE (VAR this: ColorCompositeSpriteIndexedAnimationFactoryDesc) m_getInstanceAnimation_1__pO_rO*(l_animationInterface: Object): Object, EXTENSIBLE;

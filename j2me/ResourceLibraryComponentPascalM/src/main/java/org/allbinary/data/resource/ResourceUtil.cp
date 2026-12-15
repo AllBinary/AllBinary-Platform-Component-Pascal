@@ -60,11 +60,11 @@ BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_NOT_IMPLEMENTED__cCommonStrings(CommonStrings__s_getInstance_0__h()), this.jself, jr_str("setLoadingPaths"));
         IF jr_exc # NIL THEN RETURN END;
 END m_setLoadingPaths_2__pTT_rV;
-PROCEDURE (VAR this: ResourceUtilDesc) m_setClassLoader_1__pO_rV*(l_classLoader: Object), EXTENSIBLE;
+PROCEDURE (VAR this: ResourceUtilDesc) m_setClassLoader_1__pO_rV*(l_classLoader_j1: Object), EXTENSIBLE;
 BEGIN
-        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Resource Loader: ")), jm_getName_0__h(jr_classOf(l_classLoader)))), this.jself, jr_str("setClassLoader"));
+        jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Resource Loader: ")), jm_getName_0__h(jr_classOf(l_classLoader_j1)))), this.jself, jr_str("setClassLoader"));
         IF jr_exc # NIL THEN RETURN END;
-        jr_setget(ResourceUtil__sget_classLoader(), l_classLoader);
+        jr_setget(ResourceUtil__sget_classLoader(), l_classLoader_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_setClassLoader_1__pO_rV;
 PROCEDURE (VAR this: ResourceUtilDesc) m_getResourceAsStream_1__pT_rO*(l_resource: Object): Object, EXTENSIBLE;
@@ -92,7 +92,7 @@ PROCEDURE (VAR this: ResourceUtilDesc) m_getResourceAsStreamAtStart_2__pTI_rO*(l
     l_index: INTEGER;
     l_resourcePath: Object;
     l_inputStream: Object;
-    l_classLoader: Object;
+    l_classLoader_j1: Object;
 BEGIN
         l_commonSeps := CommonSeps__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -106,9 +106,9 @@ BEGIN
             RETURN l_inputStream;
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_classLoader := jcast_ClassLoader(ResourceUtil__sget_classLoader());
+        l_classLoader_j1 := jcast_ClassLoader(ResourceUtil__sget_classLoader());
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_inputStream := jm_getResourceAsStream_1__hT__cClassLoader(l_classLoader, l_resourcePath);
+        l_inputStream := jm_getResourceAsStream_1__hT__cClassLoader(l_classLoader_j1, l_resourcePath);
         IF jr_exc # NIL THEN RETURN NIL END;
         IF (l_inputStream # NIL) THEN
             RETURN l_inputStream;

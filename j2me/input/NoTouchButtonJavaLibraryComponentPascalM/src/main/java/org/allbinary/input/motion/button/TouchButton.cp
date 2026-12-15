@@ -35,14 +35,14 @@ BEGIN
     this.f_rectangle := RectangleFactory__sget_SINGLETON();
     IF jr_exc # NIL THEN RETURN END;
 END TouchButton__initFields;
-PROCEDURE TouchButton__init_6__pOOOOII*(this: TouchButton; l_touchButtonInput: Object; l_animationInterface: Object; l_rawRectangle: Object; l_cellPosition: Object; l_xBorder: INTEGER; l_yBorder: INTEGER);
+PROCEDURE TouchButton__init_6__pOOOOII*(this: TouchButton; l_touchButtonInput: Object; l_animationInterface_j1: Object; l_rawRectangle: Object; l_cellPosition: Object; l_xBorder: INTEGER; l_yBorder: INTEGER);
 BEGIN
     Paintable__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     TouchButton__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
         this.f_touchButtonInput := l_touchButtonInput;
-        this.f_animationInterface := jcast_Animation(l_animationInterface);
+        this.f_animationInterface := jcast_Animation(l_animationInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
         this.f_rawRectangle := l_rawRectangle;
         this.f_cellPosition := l_cellPosition;
@@ -53,13 +53,13 @@ BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Created: ")), TouchButton__u_toString_0__h(this))), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
 END TouchButton__init_6__pOOOOII;
-PROCEDURE TouchButton__new_6__pOOOOII*(l_touchButtonInput: Object; l_animationInterface: Object; l_rawRectangle: Object; l_cellPosition: Object; l_xBorder: INTEGER; l_yBorder: INTEGER): Object;
+PROCEDURE TouchButton__new_6__pOOOOII*(l_touchButtonInput: Object; l_animationInterface_j1: Object; l_rawRectangle: Object; l_cellPosition: Object; l_xBorder: INTEGER; l_yBorder: INTEGER): Object;
   VAR this: TouchButton;
 BEGIN
     TouchButton__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TouchButton__init_6__pOOOOII(this, l_touchButtonInput, l_animationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder);
+    TouchButton__init_6__pOOOOII(this, l_touchButtonInput, l_animationInterface_j1, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButton__new_6__pOOOOII;
@@ -75,11 +75,11 @@ PROCEDURE (VAR this: TouchButtonDesc) m_updateRectangle_0__p_rV*(), EXTENSIBLE;
     l_pointFactory: Object;
     l_point: Object;
     l_e: Object;
-    jres_N70795: Object;
-    jexc_N70795: Object;
-    jtbrk_N70795: BOOLEAN;
-    jtcont_N70795: BOOLEAN;
-  PROCEDURE jtry_N70795();
+    jres_N70807: Object;
+    jexc_N70807: Object;
+    jtbrk_N70807: BOOLEAN;
+    jtcont_N70807: BOOLEAN;
+  PROCEDURE jtry_N70807();
   BEGIN
             l_x := (jm_getWidth_0__h__cRectangle(this.f_rawRectangle) * jm_getColumn_0__h__cCellPosition(this.f_cellPosition));
             IF jr_exc # NIL THEN RETURN END;
@@ -95,19 +95,19 @@ PROCEDURE (VAR this: TouchButtonDesc) m_updateRectangle_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             this.f_animationY := jm_getY_0__h__cGPoint(l_point);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70795;
+  END jtry_N70807;
 BEGIN
-        jtbrk_N70795 := FALSE; jtcont_N70795 := FALSE; jres_N70795 := NIL;
-        jtry_N70795(); jres_N70795 := jr_takeExc();
-        IF jres_N70795 # NIL THEN
-            jexc_N70795 := jr_excObj(jres_N70795);
+        jtbrk_N70807 := FALSE; jtcont_N70807 := FALSE; jres_N70807 := NIL;
+        jtry_N70807(); jres_N70807 := jr_takeExc();
+        IF jres_N70807 # NIL THEN
+            jexc_N70807 := jr_excObj(jres_N70807);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N70795) THEN
-                l_e := jexc_N70795;
+            IF jisa_Exception(jexc_N70807) THEN
+                l_e := jexc_N70807;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("updateRectangle"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N70795);
+                jr_throw(jres_N70807);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

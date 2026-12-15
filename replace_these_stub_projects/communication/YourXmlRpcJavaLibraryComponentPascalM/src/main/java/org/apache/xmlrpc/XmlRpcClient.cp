@@ -19,22 +19,22 @@ END XmlRpcClient__clinit;
 PROCEDURE XmlRpcClient__initFields*(this: XmlRpcClient);
 BEGIN
 END XmlRpcClient__initFields;
-PROCEDURE XmlRpcClient__init_1__pT*(this: XmlRpcClient; l_url: Object);
+PROCEDURE XmlRpcClient__init_1__pT*(this: XmlRpcClient; l_url_j1: Object);
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     XmlRpcClient__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        this.f_url := URL__new_1__hT(l_url);
+        this.f_url := URL__new_1__hT(l_url_j1);
         IF jr_exc # NIL THEN RETURN END;
 END XmlRpcClient__init_1__pT;
-PROCEDURE XmlRpcClient__new_1__pT*(l_url: Object): Object;
+PROCEDURE XmlRpcClient__new_1__pT*(l_url_j1: Object): Object;
   VAR this: XmlRpcClient;
 BEGIN
     XmlRpcClient__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    XmlRpcClient__init_1__pT(this, l_url);
+    XmlRpcClient__init_1__pT(this, l_url_j1);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END XmlRpcClient__new_1__pT;

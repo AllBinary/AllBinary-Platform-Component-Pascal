@@ -40,11 +40,11 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WebappClassLoaderInfo__new_0__p;
-PROCEDURE WebappClassLoaderInfo__s_setLoader_1__pO*(l_classLoader: Object);
+PROCEDURE WebappClassLoaderInfo__s_setLoader_1__pO*(l_classLoader_j1: Object);
 BEGIN
     WebappClassLoaderInfo__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jr_setget(WebappClassLoaderInfo__sget_classLoader(), l_classLoader);
+        jr_setget(WebappClassLoaderInfo__sget_classLoader(), l_classLoader_j1);
         IF jr_exc # NIL THEN RETURN END;
 END WebappClassLoaderInfo__s_setLoader_1__pO;
 PROCEDURE WebappClassLoaderInfo__s_getLoader_0__p*(): Object;

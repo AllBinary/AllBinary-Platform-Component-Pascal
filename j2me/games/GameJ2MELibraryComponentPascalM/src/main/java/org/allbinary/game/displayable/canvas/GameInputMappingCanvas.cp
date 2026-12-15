@@ -48,7 +48,7 @@ BEGIN
     this.f_inputFactory := InputFactory__s_getInstance_0__h();
     IF jr_exc # NIL THEN RETURN END;
 END GameInputMappingCanvas__initFields;
-PROCEDURE GameInputMappingCanvas__init_4__pOOOO*(this: GameInputMappingCanvas; l_abeClientInformation: Object; l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_helpPaintable: Object);
+PROCEDURE GameInputMappingCanvas__init_4__pOOOO*(this: GameInputMappingCanvas; l_abeClientInformation: Object; l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_helpPaintable_j1: Object);
 BEGIN
         GameCommandCanvas__init_4__hOTOO(this, l_commandListener, GameInputMappingCanvas__sget_NAME(), jm_getBackgroundBasicColor_0__h__cAllBinaryGameLayerManager(l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(l_allBinaryGameLayerManager));
         IF jr_exc # NIL THEN RETURN END;
@@ -56,13 +56,13 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings));
         IF jr_exc # NIL THEN RETURN END;
-        IF (l_helpPaintable = NIL) THEN
+        IF (l_helpPaintable_j1 = NIL) THEN
             jr_throw(Exception__new_1__hT(jr_str("Help Paintable Exception")));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
         this.f_abeClientInformation := l_abeClientInformation;
-        this.f_helpPaintable := jcast_InputMappingHelpPaintable(l_helpPaintable);
+        this.f_helpPaintable := jcast_InputMappingHelpPaintable(l_helpPaintable_j1);
         IF jr_exc # NIL THEN RETURN END;
         this.f_inputMapping := jm_getPersistentInputMappingInstance_0__h__cPlatformInputMappingFactory(PlatformInputMappingFactory__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
@@ -71,13 +71,13 @@ BEGIN
         this.f_colorFillPaintable := jm_getInstance_2__hOZ__cColorFillPaintableFactory(ColorFillPaintableFactory__s_getInstance_0__h(), jm_getBackgroundBasicColor_0__h__cAllBinaryGameLayerManager(l_allBinaryGameLayerManager), FALSE);
         IF jr_exc # NIL THEN RETURN END;
 END GameInputMappingCanvas__init_4__pOOOO;
-PROCEDURE GameInputMappingCanvas__new_4__pOOOO*(l_abeClientInformation: Object; l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_helpPaintable: Object): Object;
+PROCEDURE GameInputMappingCanvas__new_4__pOOOO*(l_abeClientInformation: Object; l_commandListener: Object; l_allBinaryGameLayerManager: Object; l_helpPaintable_j1: Object): Object;
   VAR this: GameInputMappingCanvas;
 BEGIN
     GameInputMappingCanvas__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GameInputMappingCanvas__init_4__pOOOO(this, l_abeClientInformation, l_commandListener, l_allBinaryGameLayerManager, l_helpPaintable);
+    GameInputMappingCanvas__init_4__pOOOO(this, l_abeClientInformation, l_commandListener, l_allBinaryGameLayerManager, l_helpPaintable_j1);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInputMappingCanvas__new_4__pOOOO;
@@ -132,11 +132,11 @@ PROCEDURE (VAR this: GameInputMappingCanvasDesc) m_addGameKey_2__pIZ_rV*(l_keyCo
     l_gameKey: Object;
     l_input: Object;
     l_e: Object;
-    jres_N86695: Object;
-    jexc_N86695: Object;
-    jtbrk_N86695: BOOLEAN;
-    jtcont_N86695: BOOLEAN;
-  PROCEDURE jtry_N86695();
+    jres_N87092: Object;
+    jexc_N87092: Object;
+    jtbrk_N87092: BOOLEAN;
+    jtcont_N87092: BOOLEAN;
+  PROCEDURE jtry_N87092();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this.jself, jgetf_ADD_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings));
             IF jr_exc # NIL THEN RETURN END;
@@ -146,19 +146,19 @@ PROCEDURE (VAR this: GameInputMappingCanvasDesc) m_addGameKey_2__pIZ_rV*(l_keyCo
             IF jr_exc # NIL THEN RETURN END;
             GameInputMappingCanvas__u_processInputMapping_2__hOO(this.jself, l_gameKey, l_input);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N86695;
+  END jtry_N87092;
 BEGIN
-        jtbrk_N86695 := FALSE; jtcont_N86695 := FALSE; jres_N86695 := NIL;
-        jtry_N86695(); jres_N86695 := jr_takeExc();
-        IF jres_N86695 # NIL THEN
-            jexc_N86695 := jr_excObj(jres_N86695);
+        jtbrk_N87092 := FALSE; jtcont_N87092 := FALSE; jres_N87092 := NIL;
+        jtry_N87092(); jres_N87092 := jr_takeExc();
+        IF jres_N87092 # NIL THEN
+            jexc_N87092 := jr_excObj(jres_N87092);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N86695) THEN
-                l_e := jexc_N86695;
+            IF jisa_Exception(jexc_N87092) THEN
+                l_e := jexc_N87092;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jr_str("Key Event Error"), this.jself, jgetf_ADD_KEY_EVENT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N86695);
+                jr_throw(jres_N87092);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -42,25 +42,25 @@ PROCEDURE (VAR this: RepaintRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
     l_commonStrings: Object;
     l_logUtil: Object;
     l_e: Object;
-    jres_N75702: Object;
-    jexc_N75702: Object;
-    jtbrk_N75702: BOOLEAN;
-    jtcont_N75702: BOOLEAN;
-  PROCEDURE jtry_N75702();
+    jres_N75816: Object;
+    jexc_N75816: Object;
+    jtbrk_N75816: BOOLEAN;
+    jtcont_N75816: BOOLEAN;
+  PROCEDURE jtry_N75816();
   BEGIN
             jm_repaint_0__h__cCanvas(this.f_canvas);
             IF jr_exc # NIL THEN RETURN END;
             jm_process_0__h__cDisplayInfoSingleton(DisplayInfoSingleton__s_getInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75702;
+  END jtry_N75816;
 BEGIN
-        jtbrk_N75702 := FALSE; jtcont_N75702 := FALSE; jres_N75702 := NIL;
-        jtry_N75702(); jres_N75702 := jr_takeExc();
-        IF jres_N75702 # NIL THEN
-            jexc_N75702 := jr_excObj(jres_N75702);
+        jtbrk_N75816 := FALSE; jtcont_N75816 := FALSE; jres_N75816 := NIL;
+        jtry_N75816(); jres_N75816 := jr_takeExc();
+        IF jres_N75816 # NIL THEN
+            jexc_N75816 := jr_excObj(jres_N75816);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75702) THEN
-                l_e := jexc_N75702;
+            IF jisa_Exception(jexc_N75816) THEN
+                l_e := jexc_N75816;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_logUtil := LogUtil__s_getInstance_0__h();
@@ -68,7 +68,7 @@ BEGIN
             jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_RUN__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N75702);
+                jr_throw(jres_N75816);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

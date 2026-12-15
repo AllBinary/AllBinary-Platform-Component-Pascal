@@ -40,24 +40,24 @@ BEGIN
 END MotionGestureRecognizer__initFields;
 PROCEDURE MotionGestureRecognizer__init_1__pI*(this: MotionGestureRecognizer; l_id: INTEGER);
   VAR
-    l_motionGesturesHandler: Object;
+    l_motionGesturesHandler_j1: Object;
     l_movedMotionGesturesHandler: Object;
     l_scrolledMotionGesturesHandler: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N70350: Object;
-    jexc_N70350: Object;
-    jtbrk_N70350: BOOLEAN;
-    jtcont_N70350: BOOLEAN;
-  PROCEDURE jtry_N70350();
+    jres_N71705: Object;
+    jexc_N71705: Object;
+    jtbrk_N71705: BOOLEAN;
+    jtcont_N71705: BOOLEAN;
+  PROCEDURE jtry_N71705();
   BEGIN
-            l_motionGesturesHandler := BasicMotionGesturesHandler__s_getInstance_0__h();
+            l_motionGesturesHandler_j1 := BasicMotionGesturesHandler__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_movedMotionGesturesHandler := MovedMotionGesturesHandler__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_scrolledMotionGesturesHandler := ScrolledMotionGesturesHandler__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70350;
+  END jtry_N71705;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -65,28 +65,28 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         this.f_motionEventCircularPool := MotionEventCircularPool__s_createPool_1__hI(l_id);
         IF jr_exc # NIL THEN RETURN END;
-        l_motionGesturesHandler := BasicEventHandler__new_0__h();
+        l_motionGesturesHandler_j1 := BasicEventHandler__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        l_movedMotionGesturesHandler := l_motionGesturesHandler;
-        l_scrolledMotionGesturesHandler := l_motionGesturesHandler;
-        jtbrk_N70350 := FALSE; jtcont_N70350 := FALSE; jres_N70350 := NIL;
-        jtry_N70350(); jres_N70350 := jr_takeExc();
-        IF jres_N70350 # NIL THEN
-            jexc_N70350 := jr_excObj(jres_N70350);
+        l_movedMotionGesturesHandler := l_motionGesturesHandler_j1;
+        l_scrolledMotionGesturesHandler := l_motionGesturesHandler_j1;
+        jtbrk_N71705 := FALSE; jtcont_N71705 := FALSE; jres_N71705 := NIL;
+        jtry_N71705(); jres_N71705 := jr_takeExc();
+        IF jres_N71705 # NIL THEN
+            jexc_N71705 := jr_excObj(jres_N71705);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N70350) THEN
-                l_e := jexc_N70350;
+            IF jisa_Exception(jexc_N71705) THEN
+                l_e := jexc_N71705;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N70350);
+                jr_throw(jres_N71705);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
-        this.f_motionGesturesHandler := jcast_BasicMotionGesturesHandler(l_motionGesturesHandler);
+        this.f_motionGesturesHandler := jcast_BasicMotionGesturesHandler(l_motionGesturesHandler_j1);
         IF jr_exc # NIL THEN RETURN END;
         this.f_movedMotionGesturesHandler := l_movedMotionGesturesHandler;
         this.f_scrolledMotionGesturesHandler := l_scrolledMotionGesturesHandler;

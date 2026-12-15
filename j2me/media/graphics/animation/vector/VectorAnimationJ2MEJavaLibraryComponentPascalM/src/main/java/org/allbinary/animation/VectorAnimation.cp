@@ -165,11 +165,11 @@ PROCEDURE (VAR this: VectorAnimationDesc) m_paintVectors_3__pOII_rV*(l_graphics:
     l_size: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N71195: Object;
-    jexc_N71195: Object;
-    jtbrk_N71195: BOOLEAN;
-    jtcont_N71195: BOOLEAN;
-  PROCEDURE jtry_N71195();
+    jres_N71315: Object;
+    jexc_N71315: Object;
+    jtbrk_N71315: BOOLEAN;
+    jtcont_N71315: BOOLEAN;
+  PROCEDURE jtry_N71315();
   BEGIN
             l_nextPointX := 0;
             l_nextPointY := 0;
@@ -198,19 +198,19 @@ PROCEDURE (VAR this: VectorAnimationDesc) m_paintVectors_3__pOII_rV*(l_graphics:
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71195;
+  END jtry_N71315;
 BEGIN
-        jtbrk_N71195 := FALSE; jtcont_N71195 := FALSE; jres_N71195 := NIL;
-        jtry_N71195(); jres_N71195 := jr_takeExc();
-        IF jres_N71195 # NIL THEN
-            jexc_N71195 := jr_excObj(jres_N71195);
+        jtbrk_N71315 := FALSE; jtcont_N71315 := FALSE; jres_N71315 := NIL;
+        jtry_N71315(); jres_N71315 := jr_takeExc();
+        IF jres_N71315 # NIL THEN
+            jexc_N71315 := jr_excObj(jres_N71315);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71195) THEN
-                l_e := jexc_N71195;
+            IF jisa_Exception(jexc_N71315) THEN
+                l_e := jexc_N71315;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("paintVectors"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71195);
+                jr_throw(jres_N71315);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

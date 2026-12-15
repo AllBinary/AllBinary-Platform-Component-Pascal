@@ -81,7 +81,7 @@ BEGIN
         l_currentLine := this.f_line;
         jm_setBasicColorP3_3__hOOI__cBasicColorSetUtil(this.f_basicSetColorUtil, l_graphics, LineAnimation__u_getBasicColorP_0__h(this.jself), LineAnimation__u_getColor_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN END;
-        jm_drawLine_4__hUUUU__cGraphics(l_graphics, l_currentLine.a[0](JIntArray).a[0], l_currentLine.a[0](JIntArray).a[1], l_currentLine.a[1](JIntArray).a[0], l_currentLine.a[1](JIntArray).a[1]);
+        jm_drawLine_4__hIIII__cGraphics(l_graphics, l_currentLine.a[0](JIntArray).a[0], l_currentLine.a[0](JIntArray).a[1], l_currentLine.a[1](JIntArray).a[0], l_currentLine.a[1](JIntArray).a[1]);
         IF jr_exc # NIL THEN RETURN END;
 END m_paintXY_3__pOII_rV;
 PROCEDURE (VAR this: LineAnimationDesc) m_nextFrame_0__p_rV*(), EXTENSIBLE;

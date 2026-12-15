@@ -95,33 +95,33 @@ PROCEDURE (VAR this: TerrainEventHandlerDesc) m_fireEvent_1__pO_rV*(l_eventObjec
     l_terrainEventListener: Object;
     l_e: Object;
     l_index: INTEGER;
-    jres_N71154: Object;
-    jexc_N71154: Object;
-    jtbrk_N71154: BOOLEAN;
-    jtcont_N71154: BOOLEAN;
-  PROCEDURE jtry_N71154();
+    jres_N71332: Object;
+    jexc_N71332: Object;
+    jtbrk_N71332: BOOLEAN;
+    jtcont_N71332: BOOLEAN;
+  PROCEDURE jtry_N71332();
   BEGIN
                 l_terrainEventListener := jcast_TerrainEventListener(jm_get_1__hI__cBasicArrayList(this.f_list, l_index));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_onTerrainEvent_1__hO__cTerrainEventListener(l_terrainEventListener, jcast_TerrainEvent(l_eventObject));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71154;
+  END jtry_N71332;
 BEGIN
         l_index := jm_size_0__h__cBasicArrayList(this.f_list);
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N71154 := FALSE; jtcont_N71154 := FALSE; jres_N71154 := NIL;
-            jtry_N71154(); jres_N71154 := jr_takeExc();
-            IF jres_N71154 # NIL THEN
-                jexc_N71154 := jr_excObj(jres_N71154);
+            jtbrk_N71332 := FALSE; jtcont_N71332 := FALSE; jres_N71332 := NIL;
+            jtry_N71332(); jres_N71332 := jr_takeExc();
+            IF jres_N71332 # NIL THEN
+                jexc_N71332 := jr_excObj(jres_N71332);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N71154) THEN
-                    l_e := jexc_N71154;
+                IF jisa_Exception(jexc_N71332) THEN
+                    l_e := jexc_N71332;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_FIRE_EVENT__cEventStrings(EventStrings__s_getInstance_0__h()), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N71154);
+                    jr_throw(jres_N71332);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

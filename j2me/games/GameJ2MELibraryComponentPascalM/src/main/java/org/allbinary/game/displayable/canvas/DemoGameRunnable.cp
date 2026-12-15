@@ -47,31 +47,31 @@ PROCEDURE (VAR this: DemoGameRunnableDesc) m_run_0__p_rV*(), EXTENSIBLE;
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N83485: Object;
-    jexc_N83485: Object;
-    jtbrk_N83485: BOOLEAN;
-    jtcont_N83485: BOOLEAN;
-  PROCEDURE jtry_N83485();
+    jres_N83624: Object;
+    jexc_N83624: Object;
+    jtbrk_N83624: BOOLEAN;
+    jtcont_N83624: BOOLEAN;
+  PROCEDURE jtry_N83624();
   BEGIN
             jm_setStartTime_1__hJ__cTimeDelayHelper(jm_getLoopTimeHelperP_0__h__cDemoCanvas(this.f_demoCanvas), jm_setStartTime_0__h__cGameTickTimeDelayHelper(this.f_gameTickTimeDelayHelper));
             IF jr_exc # NIL THEN RETURN END;
             jm_processGame_0__h__cDemoCanvas(this.f_demoCanvas);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N83485;
+  END jtry_N83624;
 BEGIN
-        jtbrk_N83485 := FALSE; jtcont_N83485 := FALSE; jres_N83485 := NIL;
-        jtry_N83485(); jres_N83485 := jr_takeExc();
-        IF jres_N83485 # NIL THEN
-            jexc_N83485 := jr_excObj(jres_N83485);
+        jtbrk_N83624 := FALSE; jtcont_N83624 := FALSE; jres_N83624 := NIL;
+        jtry_N83624(); jres_N83624 := jr_takeExc();
+        IF jres_N83624 # NIL THEN
+            jexc_N83624 := jr_excObj(jres_N83624);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N83485) THEN
-                l_e := jexc_N83485;
+            IF jisa_Exception(jexc_N83624) THEN
+                l_e := jexc_N83624;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_RUN__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N83485);
+                jr_throw(jres_N83624);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

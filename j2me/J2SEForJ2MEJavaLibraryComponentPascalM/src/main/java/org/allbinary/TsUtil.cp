@@ -52,9 +52,9 @@ BEGIN
         RETURN Double__s_longBitsToDouble_1__hJ(l_bits);
     RETURN 0.0E0;
 END m_longBitsToDouble_1__pJ_rD;
-PROCEDURE (VAR this: TsUtilDesc) m_intBitsToFloat_1__pI_rF*(l_bits: INTEGER): SHORTREAL, EXTENSIBLE;
+PROCEDURE (VAR this: TsUtilDesc) m_intBitsToFloat_1__pI_rF*(l_bits_j1: INTEGER): SHORTREAL, EXTENSIBLE;
 BEGIN
-        RETURN Float__s_intBitsToFloat_1__hI(l_bits);
+        RETURN Float__s_intBitsToFloat_1__hI(l_bits_j1);
     RETURN 0.0E0;
 END m_intBitsToFloat_1__pI_rF;
 PROCEDURE (VAR this: TsUtilDesc) m_hashCode_1__pO_rI*(l_anyType: Object): INTEGER, EXTENSIBLE;
@@ -74,10 +74,10 @@ PROCEDURE (VAR this: TsUtilDesc) m_getRecord_2__pOI_rAB*(l_anyType: Object; l_re
   VAR
     l_recordStore: Object;
     l_data: JIntArray;
-  PROCEDURE jif_N76329(): JIntArray;
+  PROCEDURE jif_N77379(): JIntArray;
   BEGIN
     IF (jr_alen(l_data) < 1) THEN RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h()) ELSE RETURN l_data END;
-  END jif_N76329;
+  END jif_N77379;
 BEGIN
         l_recordStore := jcast_RecordStore(l_anyType);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -88,7 +88,7 @@ BEGIN
             jm_getRecord_3__hIABI__cRecordStore(l_recordStore, l_recordId, l_data, 0);
             IF jr_exc # NIL THEN RETURN NIL END;
         END;
-        RETURN jif_N76329();
+        RETURN jif_N77379();
     RETURN NIL;
 END m_getRecord_2__pOI_rAB;
 PROCEDURE (VAR this: TsUtilDesc) m_compareTo_2__pTT_rI*(l_a: Object; l_b: Object): INTEGER, EXTENSIBLE;
@@ -116,9 +116,9 @@ BEGIN
         RETURN l_value;
     RETURN 0;
 END m_toNumberFromChar_1__pC_rI;
-PROCEDURE (VAR this: TsUtilDesc) m_toNumber_1__pI_rI*(l_value: INTEGER): INTEGER, EXTENSIBLE;
+PROCEDURE (VAR this: TsUtilDesc) m_toNumber_1__pI_rI*(l_value_j1: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN l_value;
+        RETURN l_value_j1;
     RETURN 0;
 END m_toNumber_1__pI_rI;
 PROCEDURE (VAR this: TsUtilDesc) m_getByteArray_1__pT_rAB*(l_string: Object): JIntArray, EXTENSIBLE;

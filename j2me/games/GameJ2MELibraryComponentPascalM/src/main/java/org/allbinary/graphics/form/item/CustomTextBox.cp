@@ -81,13 +81,13 @@ PROCEDURE (VAR this: CustomTextBoxDesc) m_keyPressedByDevice_2__pII_rV*(l_keyCod
     l_platformKeyFactory: Object;
     l_input: Object;
     l_e: Object;
-    jres_N85840: Object;
-    jexc_N85840: Object;
-    jtbrk_N85840: BOOLEAN;
-    jtcont_N85840: BOOLEAN;
-  PROCEDURE jtry_N85840();
+    jres_N86006: Object;
+    jexc_N86006: Object;
+    jtbrk_N86006: BOOLEAN;
+    jtcont_N86006: BOOLEAN;
+  PROCEDURE jtry_N86006();
   BEGIN
-            jm_putF_3__hTOU__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), l_keyCode)), this.jself, jgetf_KEY_PRESSED__cGameInputStrings(this.f_gameInputStrings));
+            jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), l_keyCode)), this.jself, jgetf_KEY_PRESSED__cGameInputStrings(this.f_gameInputStrings));
             IF jr_exc # NIL THEN RETURN END;
             l_platformKeyFactory := PlatformKeyFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -101,19 +101,19 @@ PROCEDURE (VAR this: CustomTextBoxDesc) m_keyPressedByDevice_2__pII_rV*(l_keyCod
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N85840;
+  END jtry_N86006;
 BEGIN
-        jtbrk_N85840 := FALSE; jtcont_N85840 := FALSE; jres_N85840 := NIL;
-        jtry_N85840(); jres_N85840 := jr_takeExc();
-        IF jres_N85840 # NIL THEN
-            jexc_N85840 := jr_excObj(jres_N85840);
+        jtbrk_N86006 := FALSE; jtcont_N86006 := FALSE; jres_N86006 := NIL;
+        jtry_N86006(); jres_N86006 := jr_takeExc();
+        IF jres_N86006 # NIL THEN
+            jexc_N86006 := jr_excObj(jres_N86006);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N85840) THEN
-                l_e := jexc_N85840;
-            jm_put_4__hTOUU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_KEY_PRESSED__cGameInputStrings(this.f_gameInputStrings), l_e);
+            IF jisa_Exception(jexc_N86006) THEN
+                l_e := jexc_N86006;
+            jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_KEY_PRESSED__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N85840);
+                jr_throw(jres_N86006);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -134,29 +134,29 @@ PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m_drawCenterString_6__pOTIIII_r
   VAR
     l_width: INTEGER;
     l_e: Object;
-    jres_N70336: Object;
-    jexc_N70336: Object;
-    jtbrk_N70336: BOOLEAN;
-    jtcont_N70336: BOOLEAN;
-  PROCEDURE jtry_N70336();
+    jres_N70456: Object;
+    jexc_N70456: Object;
+    jtbrk_N70456: BOOLEAN;
+    jtcont_N70456: BOOLEAN;
+  PROCEDURE jtry_N70456();
   BEGIN
             jm_drawSubstring_6__hTIIIII__cGraphics(l_graphics, l_string, l_offset, l_length, (l_x - l_width), l_y, this.f_anchor);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70336;
+  END jtry_N70456;
 BEGIN
         l_width := (jr_ishr(jm_substringWidth_3__hTII__cFont(jm_getFont_0__h__cGraphics(l_graphics), l_string, l_offset, l_length), 1));
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N70336 := FALSE; jtcont_N70336 := FALSE; jres_N70336 := NIL;
-        jtry_N70336(); jres_N70336 := jr_takeExc();
-        IF jres_N70336 # NIL THEN
-            jexc_N70336 := jr_excObj(jres_N70336);
+        jtbrk_N70456 := FALSE; jtcont_N70456 := FALSE; jres_N70456 := NIL;
+        jtry_N70456(); jres_N70456 := jr_takeExc();
+        IF jres_N70456 # NIL THEN
+            jexc_N70456 := jr_excObj(jres_N70456);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N70336) THEN
-                l_e := jexc_N70336;
+            IF jisa_Exception(jexc_N70456) THEN
+                l_e := jexc_N70456;
             PreLogUtil__s_put_3__hTOT(jm_toString_0__h__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Exception: stringLength: ")), jm_length_0__h__cString(l_string)), jr_str(" offset: ")), l_offset), jr_str(" currentLength: ")), l_length)), this.jself, jr_str("drawCenterString"));
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N70336);
+                jr_throw(jres_N70456);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -202,7 +202,7 @@ BEGIN
                     END;
                     IF jr_exc # NIL THEN RETURN END;
                     IF ((l_offset + l_currentLength) # l_size) THEN
-                        WHILE ((l_currentLength > 0) & (jm_charAt_1__hI(l_stringArray.a[l_index], (l_offset + l_currentLength)) # 32)) DO
+                        WHILE ((l_currentLength > 0) & (jm_charAt_1__hI__cString(l_stringArray.a[l_index], (l_offset + l_currentLength)) # 32)) DO
                             IF jr_exc # NIL THEN RETURN END;
                             l_currentLength := l_currentLength - 1;
                         END;

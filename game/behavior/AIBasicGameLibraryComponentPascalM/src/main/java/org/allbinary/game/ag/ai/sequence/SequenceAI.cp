@@ -43,7 +43,7 @@ BEGIN
 END SequenceAI__new_3__pAOOO;
 PROCEDURE (VAR this: SequenceAIDesc) m_processAI_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
 BEGIN
-        jm_processAI_1__hO(jr_elemObjArray(SequenceAI__u_getArtificialIntelligenceInterface_0__h(this.jself), this.f_index), l_allBinaryLayerManager);
+        jm_processAI_1__hO__cArtificialIntelligenceInterface(jr_elemObjArray(SequenceAI__u_getArtificialIntelligenceInterface_0__h(this.jself), this.f_index), l_allBinaryLayerManager);
         IF jr_exc # NIL THEN RETURN END;
 END m_processAI_1__pO_rV;
 PROCEDURE (VAR this: SequenceAIDesc) m_next_0__p_rV*(), EXTENSIBLE;

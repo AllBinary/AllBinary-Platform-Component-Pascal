@@ -18,7 +18,7 @@ BEGIN
     IconLayer__sinit := TRUE;
     AllBinaryLayer__clinit();
     IF jr_exc # NIL THEN RETURN END;
-    IconLayer__sv_NULL_ICON_LAYER := IconLayer__new_3__hUII(jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0), 0, 0);
+    IconLayer__sv_NULL_ICON_LAYER := IconLayer__new_3__hOII(jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0), 0, 0);
     IF jr_exc # NIL THEN RETURN END;
 END IconLayer__clinit;
 PROCEDURE IconLayer__initFields*(this: IconLayer);

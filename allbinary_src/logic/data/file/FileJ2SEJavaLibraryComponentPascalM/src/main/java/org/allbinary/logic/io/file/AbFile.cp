@@ -24,11 +24,11 @@ END AbFile__clinit;
 PROCEDURE AbFile__initFields*(this: AbFile);
 BEGIN
 END AbFile__initFields;
-PROCEDURE AbFile__s_createAbFileWithChild_2__pOT*(l_file: Object; l_childPathName: Object): Object;
+PROCEDURE AbFile__s_createAbFileWithChild_2__pOT*(l_file_j1: Object; l_childPathName: Object): Object;
 BEGIN
     AbFile__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN AbFile__new_1__hO(File__new_2__hOT(jm_getFile_0__h__cAbFile(l_file), l_childPathName));
+        RETURN AbFile__new_1__hO(File__new_2__hOT(jm_getFile_0__h__cAbFile(l_file_j1), l_childPathName));
     RETURN NIL;
 END AbFile__s_createAbFileWithChild_2__pOT;
 PROCEDURE AbFile__s_createAbFile_1__pT*(l_filePath: Object): Object;
@@ -207,9 +207,9 @@ BEGIN
         RETURN jr_toObjArray(jm_listFiles_1__hO__cFile(this.f_file, l_filter));
     RETURN NIL;
 END m_listFilesFileNameFilter_1__pO_rAO;
-PROCEDURE (VAR this: AbFileDesc) m_listFilesFileFilter_1__pO_rAO*(l_filter: Object): JObjArray, EXTENSIBLE;
+PROCEDURE (VAR this: AbFileDesc) m_listFilesFileFilter_1__pO_rAO*(l_filter_j1: Object): JObjArray, EXTENSIBLE;
 BEGIN
-        RETURN jr_toObjArray(jm_listFiles_1__hO__cFile(this.f_file, l_filter));
+        RETURN jr_toObjArray(jm_listFiles_1__hO__cFile(this.f_file, l_filter_j1));
     RETURN NIL;
 END m_listFilesFileFilter_1__pO_rAO;
 PROCEDURE (VAR this: AbFileDesc) m_mkdir_0__p_rZ*(): BOOLEAN, EXTENSIBLE;

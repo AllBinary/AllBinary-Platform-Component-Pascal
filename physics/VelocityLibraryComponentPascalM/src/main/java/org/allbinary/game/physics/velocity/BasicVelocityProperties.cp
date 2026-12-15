@@ -153,17 +153,17 @@ BEGIN
         BasicVelocityProperties__u_addVelocityi_3__hJII(this.jself, l_magnitude, jm_getValue_0__h__cAngle(l_angle), jm_getValue_0__h__cAngle(l_otherAngle));
         IF jr_exc # NIL THEN RETURN END;
 END m_addVelocity_3__pJOO_rV;
-PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m_setVelocityi_3__pJII_rV*(l_magnitude: LONGINT; l_angle: INTEGER; l_otherAngle: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m_setVelocityi_3__pJII_rV*(l_magnitude: LONGINT; l_angle_j1: INTEGER; l_otherAngle_j1: INTEGER), EXTENSIBLE;
   VAR
     l_xVector: LONGINT;
     l_yVector: LONGINT;
     l_zVector: LONGINT;
 BEGIN
-        l_xVector := (jr_ldiv(jm_calculateX_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityXBasicDecimal)));
+        l_xVector := (jr_ldiv(jm_calculateX_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle_j1), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityXBasicDecimal)));
         IF jr_exc # NIL THEN RETURN END;
-        l_yVector := (jr_ldiv(jm_calculateY_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityYBasicDecimal)));
+        l_yVector := (jr_ldiv(jm_calculateY_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle_j1), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityYBasicDecimal)));
         IF jr_exc # NIL THEN RETURN END;
-        l_zVector := (jr_ldiv(jm_calculateZ_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_otherAngle), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityZBasicDecimal)));
+        l_zVector := (jr_ldiv(jm_calculateZ_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_otherAngle_j1), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityZBasicDecimal)));
         IF jr_exc # NIL THEN RETURN END;
         jm_setlong_1__hJ__cBasicDecimal(this.f_velocityXBasicDecimal, l_xVector);
         IF jr_exc # NIL THEN RETURN END;
@@ -172,17 +172,17 @@ BEGIN
         jm_setlong_1__hJ__cBasicDecimal(this.f_velocityZBasicDecimal, l_zVector);
         IF jr_exc # NIL THEN RETURN END;
 END m_setVelocityi_3__pJII_rV;
-PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m_addVelocityi_3__pJII_rV*(l_magnitude: LONGINT; l_angle: INTEGER; l_otherAngle: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m_addVelocityi_3__pJII_rV*(l_magnitude: LONGINT; l_angle_j1: INTEGER; l_otherAngle_j1: INTEGER), EXTENSIBLE;
   VAR
     l_xVector: LONGINT;
     l_yVector: LONGINT;
     l_zVector: LONGINT;
 BEGIN
-        l_xVector := (jr_ldiv(jm_calculateX_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityXBasicDecimal)));
+        l_xVector := (jr_ldiv(jm_calculateX_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle_j1), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityXBasicDecimal)));
         IF jr_exc # NIL THEN RETURN END;
-        l_yVector := (jr_ldiv(jm_calculateY_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityYBasicDecimal)));
+        l_yVector := (jr_ldiv(jm_calculateY_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_angle_j1), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityYBasicDecimal)));
         IF jr_exc # NIL THEN RETURN END;
-        l_zVector := (jr_ldiv(jm_calculateZ_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_otherAngle), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityZBasicDecimal)));
+        l_zVector := (jr_ldiv(jm_calculateZ_2__hJI__cAxisMathVectorUtil(this.f_axisMathVectorUtil, l_magnitude, l_otherAngle_j1), jm_getScaledFactorValue_0__h__cBasicDecimal(this.f_velocityZBasicDecimal)));
         IF jr_exc # NIL THEN RETURN END;
         jm_addlong_1__hJ__cBasicDecimal(this.f_velocityXBasicDecimal, l_xVector);
         IF jr_exc # NIL THEN RETURN END;

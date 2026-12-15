@@ -48,33 +48,33 @@ PROCEDURE ApplicationConfiguration__init_0__p*(this: ApplicationConfiguration);
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N68996: Object;
-    jexc_N68996: Object;
-    jtbrk_N68996: BOOLEAN;
-    jtcont_N68996: BOOLEAN;
-  PROCEDURE jtry_N68996();
+    jres_N69116: Object;
+    jexc_N69116: Object;
+    jtbrk_N69116: BOOLEAN;
+    jtcont_N69116: BOOLEAN;
+  PROCEDURE jtry_N69116();
   BEGIN
             ApplicationConfiguration__u_read_0__h(this);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N68996;
+  END jtry_N69116;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     ApplicationConfiguration__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N68996 := FALSE; jtcont_N68996 := FALSE; jres_N68996 := NIL;
-        jtry_N68996(); jres_N68996 := jr_takeExc();
-        IF jres_N68996 # NIL THEN
-            jexc_N68996 := jr_excObj(jres_N68996);
+        jtbrk_N69116 := FALSE; jtcont_N69116 := FALSE; jres_N69116 := NIL;
+        jtry_N69116(); jres_N69116 := jr_takeExc();
+        IF jres_N69116 # NIL THEN
+            jexc_N69116 := jr_excObj(jres_N69116);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N68996) THEN
-                l_e := jexc_N68996;
+            IF jisa_Exception(jexc_N69116) THEN
+                l_e := jexc_N69116;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N68996);
+                jr_throw(jres_N69116);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

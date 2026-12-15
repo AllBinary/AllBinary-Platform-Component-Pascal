@@ -76,10 +76,10 @@ PROCEDURE (VAR this: BasicPopupMenuPaintableDesc) m_updateMeasurement_1__pO_rV*(
     l_features: Object;
     l_isOpenGL: BOOLEAN;
     l_BORDER: INTEGER;
-  PROCEDURE jif_N78959(): INTEGER;
+  PROCEDURE jif_N78971(): INTEGER;
   BEGIN
     IF jm_isJOGL_0__h__cSWTJOGLProcessor(SWTJOGLProcessor__s_getInstance_0__h()) THEN RETURN 4 ELSE RETURN 0 END;
-  END jif_N78959;
+  END jif_N78971;
 BEGIN
         l_font := jm_getFont_0__h__cGraphics(l_graphics);
         IF jr_exc # NIL THEN RETURN END;
@@ -117,7 +117,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        this.f_offset := ((jr_ishr(this.f_heightOffset, 1)) + (jif_N78959()));
+        this.f_offset := ((jr_ishr(this.f_heightOffset, 1)) + (jif_N78971()));
         IF jr_exc # NIL THEN RETURN END;
         this.f_myFontProcessor := MyFontProcessor__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;

@@ -45,11 +45,11 @@ PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m_commandAction_2__pOO_
     l_itemLabel: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N78567: Object;
-    jexc_N78567: Object;
-    jtbrk_N78567: BOOLEAN;
-    jtcont_N78567: BOOLEAN;
-  PROCEDURE jtry_N78567();
+    jres_N79069: Object;
+    jexc_N79069: Object;
+    jtbrk_N79069: BOOLEAN;
+    jtcont_N79069: BOOLEAN;
+  PROCEDURE jtry_N79069();
   BEGIN
             l_itemLabel := jm_getLabel_0__h__cLcduiItem(l_item);
             IF jr_exc # NIL THEN RETURN END;
@@ -60,21 +60,21 @@ PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m_commandAction_2__pOO_
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78567;
+  END jtry_N79069;
 BEGIN
-        jtbrk_N78567 := FALSE; jtcont_N78567 := FALSE; jres_N78567 := NIL;
-        jtry_N78567(); jres_N78567 := jr_takeExc();
-        IF jres_N78567 # NIL THEN
-            jexc_N78567 := jr_excObj(jres_N78567);
+        jtbrk_N79069 := FALSE; jtcont_N79069 := FALSE; jres_N79069 := NIL;
+        jtry_N79069(); jres_N79069 := jr_takeExc();
+        IF jres_N79069 # NIL THEN
+            jexc_N79069 := jr_excObj(jres_N79069);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78567) THEN
-                l_e := jexc_N78567;
+            IF jisa_Exception(jexc_N79069) THEN
+                l_e := jexc_N79069;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_COMMAND_ACTION__cMidletStrings(MidletStrings__s_getInstance_0__h()), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78567);
+                jr_throw(jres_N79069);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

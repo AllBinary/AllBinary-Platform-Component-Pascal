@@ -105,7 +105,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_nextFrame_0__h(this.f_animationInterfaceArray.a[l_index]);
+            jm_nextFrame_0__h__cAnimation(this.f_animationInterfaceArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -120,7 +120,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintXY_3__hOII(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y);
+            jm_paintXY_3__hOII__cAnimation(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;
@@ -136,7 +136,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintThreedXYZ_4__hOIII(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y, l_z);
+            jm_paintThreedXYZ_4__hOIII__cAnimation(this.f_animationInterfaceArray.a[l_index], l_graphics, l_x, l_y, l_z);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;

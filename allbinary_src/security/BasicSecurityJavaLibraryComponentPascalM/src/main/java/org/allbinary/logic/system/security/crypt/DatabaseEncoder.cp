@@ -42,13 +42,13 @@ PROCEDURE DatabaseEncoder__s_encode_1__pAB*(l_value: JIntArray): Object;
     l_index: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N68231: Object;
-    jexc_N68231: Object;
-    jtbrk_N68231: BOOLEAN;
-    jtcont_N68231: BOOLEAN;
+    jres_N69700: Object;
+    jexc_N69700: Object;
+    jtbrk_N69700: BOOLEAN;
+    jtcont_N69700: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N68231();
+  PROCEDURE jtry_N69700();
   BEGIN
             l_array := l_value;
             l_stringBuffer := StringMaker__new_0__h();
@@ -67,24 +67,24 @@ PROCEDURE DatabaseEncoder__s_encode_1__pAB*(l_value: JIntArray): Object;
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := jm_toString_0__h__cStringMaker(l_stringBuffer); jret := TRUE; RETURN;
-  END jtry_N68231;
+  END jtry_N69700;
 BEGIN
     DatabaseEncoder__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68231 := FALSE; jtcont_N68231 := FALSE; jres_N68231 := NIL;
-        jtry_N68231(); jres_N68231 := jr_takeExc();
-        IF jres_N68231 # NIL THEN
-            jexc_N68231 := jr_excObj(jres_N68231);
+        jtbrk_N69700 := FALSE; jtcont_N69700 := FALSE; jres_N69700 := NIL;
+        jtry_N69700(); jres_N69700 := jr_takeExc();
+        IF jres_N69700 # NIL THEN
+            jexc_N69700 := jr_excObj(jres_N69700);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N68231) THEN
-                l_e := jexc_N68231;
+            IF jisa_Exception(jexc_N69700) THEN
+                l_e := jexc_N69700;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             PreLogUtil__s_putOE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), jr_str("DatabaseEncoder"), jr_str("decode"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
             ELSE
-                jr_throw(jres_N68231);
+                jr_throw(jres_N69700);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -92,7 +92,7 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END DatabaseEncoder__s_encode_1__pAB;
-PROCEDURE DatabaseEncoder__s_decode_1__pT*(l_value: Object): JIntArray;
+PROCEDURE DatabaseEncoder__s_decode_1__pT*(l_value_j1: Object): JIntArray;
   VAR
     l_tokenizer: Object;
     l_vector: Object;
@@ -102,17 +102,17 @@ PROCEDURE DatabaseEncoder__s_decode_1__pT*(l_value: Object): JIntArray;
     l_index: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N68815: Object;
-    jexc_N68815: Object;
-    jtbrk_N68815: BOOLEAN;
-    jtcont_N68815: BOOLEAN;
+    jres_N70284: Object;
+    jexc_N70284: Object;
+    jtbrk_N70284: BOOLEAN;
+    jtcont_N70284: BOOLEAN;
     jret: BOOLEAN;
     jretv: JIntArray;
-  PROCEDURE jtry_N68815();
+  PROCEDURE jtry_N70284();
   BEGIN
             l_tokenizer := Tokenizer__new_1__hT(jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h()));
             IF jr_exc # NIL THEN RETURN END;
-            l_vector := jm_getTokensFromString_2__hTO__cTokenizer(l_tokenizer, l_value, BasicArrayListD__new_0__h());
+            l_vector := jm_getTokensFromString_2__hTO__cTokenizer(l_tokenizer, l_value_j1, BasicArrayListD__new_0__h());
             IF jr_exc # NIL THEN RETURN END;
             l_size := jm_size_0__h__cBasicArrayList(l_vector);
             IF jr_exc # NIL THEN RETURN END;
@@ -130,24 +130,24 @@ PROCEDURE DatabaseEncoder__s_decode_1__pT*(l_value: Object): JIntArray;
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_decode; jret := TRUE; RETURN;
-  END jtry_N68815;
+  END jtry_N70284;
 BEGIN
     DatabaseEncoder__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N68815 := FALSE; jtcont_N68815 := FALSE; jres_N68815 := NIL;
-        jtry_N68815(); jres_N68815 := jr_takeExc();
-        IF jres_N68815 # NIL THEN
-            jexc_N68815 := jr_excObj(jres_N68815);
+        jtbrk_N70284 := FALSE; jtcont_N70284 := FALSE; jres_N70284 := NIL;
+        jtry_N70284(); jres_N70284 := jr_takeExc();
+        IF jres_N70284 # NIL THEN
+            jexc_N70284 := jr_excObj(jres_N70284);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N68815) THEN
-                l_e := jexc_N68815;
+            IF jisa_Exception(jexc_N70284) THEN
+                l_e := jexc_N70284;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             PreLogUtil__s_putSE_4__hTTTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), jr_str("DatabaseEncoder"), jr_str("decode"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h());
             ELSE
-                jr_throw(jres_N68815);
+                jr_throw(jres_N70284);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

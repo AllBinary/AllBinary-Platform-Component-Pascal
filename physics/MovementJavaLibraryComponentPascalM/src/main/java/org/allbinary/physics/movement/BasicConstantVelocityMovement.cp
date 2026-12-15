@@ -73,9 +73,9 @@ BEGIN
         jm_moveDXYZ_3__hIII__cAllBinaryLayer(l_layer, l_xVector, l_yVector, l_zVector);
         IF jr_exc # NIL THEN RETURN END;
 END m_moveOutsideRadius_4__pOJII_rV;
-PROCEDURE (VAR this: BasicConstantVelocityMovementDesc) m_process_1__pO_rV*(l_layer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: BasicConstantVelocityMovementDesc) m_process_1__pO_rV*(l_layer_j1: Object), EXTENSIBLE;
 BEGIN
-        jm_moveDXYZ_3__hIII__cAllBinaryGameLayer(l_layer, jm_getScaled_0__h__cBasicDecimal(jm_getVelocityXBasicDecimalP_0__h__cBasicVelocityProperties(this.f_velocityProperties)), jm_getScaled_0__h__cBasicDecimal(jm_getVelocityYBasicDecimalP_0__h__cBasicVelocityProperties(this.f_velocityProperties)), jm_getScaled_0__h__cBasicDecimal(jm_getVelocityZBasicDecimalP_0__h__cBasicVelocityProperties(this.f_velocityProperties)));
+        jm_moveDXYZ_3__hIII__cAllBinaryGameLayer(l_layer_j1, jm_getScaled_0__h__cBasicDecimal(jm_getVelocityXBasicDecimalP_0__h__cBasicVelocityProperties(this.f_velocityProperties)), jm_getScaled_0__h__cBasicDecimal(jm_getVelocityYBasicDecimalP_0__h__cBasicVelocityProperties(this.f_velocityProperties)), jm_getScaled_0__h__cBasicDecimal(jm_getVelocityZBasicDecimalP_0__h__cBasicVelocityProperties(this.f_velocityProperties)));
         IF jr_exc # NIL THEN RETURN END;
 END m_process_1__pO_rV;
 PROCEDURE (VAR this: BasicConstantVelocityMovementDesc) m_toString_0__p_rT*(): Object, EXTENSIBLE;
