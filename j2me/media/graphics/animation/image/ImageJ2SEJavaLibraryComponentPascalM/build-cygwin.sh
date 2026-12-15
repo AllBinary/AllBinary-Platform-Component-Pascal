@@ -4,15 +4,15 @@
 # the Oberon-2 converter's records with type bound procedures made Component Pascal by ComponentPascalDialect).
 # Component Pascal does not allow cyclic imports and Java classes use each other in cycles, so the hand written and
 # converted runtime, the Component Pascal sources of the dependencies (META-INF/componentpascal/src of their jars) and
-# this project are joined into one module jprogram.cp by ComponentPascalProgramGenerator (Oberon2ProgramGenerator and
-# OberonProgramGenerator underneath: it resolves the calls by the kinds of their arguments, binds every method to the
+# this project are joined into one module jprogram.cp by ComponentPascalProgramGenerator (ComponentPascalModuleJoiner and
+# ComponentPascalProgramResolver underneath: it resolves the calls by the kinds of their arguments, binds every method to the
 # root record Object and writes the accessors and type tests). Ofront+ (-C88: Component Pascal, 64 bit) checks it and
 # translates it to C (a main module), which gcc compiles and links with the Ofront+ library. Ofront+ prints "err <n>" lines
 # and exits 1 on an error. A class, method or field the program does not have fails the module (Oberon missing class /
 # unresolved / ambiguous).
 # The generator joins and resolves the files (it would repair a bad one), so every file of this project is also checked
 # on its own, as Oberon-2 does: its Oberon-2 form (joberon2/project, ComponentPascalDialect.fromComponentPascal, written
-# by the generator) by Oberon2LanguageChecker -part (lexical + syntax); an error fails the module.
+# by the generator) by ComponentPascalPartChecker -part (lexical + syntax); an error fails the module.
 # The program (generator -clinits -prune: only the files the project classes reach) runs the static initializer of
 # every class of this project: a Java exception one leaves is printed ("Component Pascal static initializer X left
 # exception ...") and dropped.
@@ -43,7 +43,9 @@ read -r -a compiler_flags <<< "${7:-}"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/componentpascal/ComponentPascalProgramGenerator.java"
-checker="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/oberon2/Oberon2LanguageChecker.java"
+# Component Pascal integration s2 (2026-12-14): Component Pascal's own converter, generator and checker (copies of the
+# Oberon-2 / Oberon+ ones, which are not used any more): the checker is ComponentPascalPartChecker
+checker="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/componentpascal/ComponentPascalPartChecker.java"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Component Pascal sources: $source_dir"
@@ -157,7 +159,7 @@ problem() {
 [ -n "$run_key" ] || problem "generator printed no run key"
 
 # Each file of this project on its own (the generator must not be what makes it valid): its Oberon-2 form, as the
-# generator read it back, checked by Oberon2LanguageChecker -part
+# generator read it back, checked by ComponentPascalPartChecker -part
 find "$source_dir" -type f -name '*.cp' -printf '%P\n' | while IFS= read -r part; do printf '%s\0' "$PWD/joberon2/project/${part%.cp}.Mod"; done | xargs -0 -r cygpath -w > parts.txt
 checker_status=0
 java -Xmx1g -Dallbinary.check=componentpascal "$checker" -part @parts.txt > language.log 2>&1 || checker_status=$?
