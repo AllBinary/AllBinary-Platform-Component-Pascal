@@ -14,9 +14,15 @@
 # on its own, as Oberon-2 does: its Oberon-2 form (joberon2/project, ComponentPascalDialect.fromComponentPascal, written
 # by the generator) by Oberon2LanguageChecker -part (lexical + syntax); an error fails the module.
 # The program (generator -clinits -prune: only the files the project classes reach) runs the static initializer of
-# every class of this project: an exception one leaves is printed ("Component Pascal static initializer X left
-# exception ...") and dropped, and "Component Pascal static initializers run: N (K left an exception)" must be printed;
-# a crash, a hang (120 s), a runtime part that is not converted (HALT) or a missing count line fails the module.
+# every class of this project: a Java exception one leaves is printed ("Component Pascal static initializer X left
+# exception ...") and dropped.
+# Component Pascal integration s1 (2026-12-14, the Teal/C3/Factor run check standard): the generator's output goes to a
+# file and its own exit status is checked; it must print "Component Pascal static initializers to run: N" and the random
+# key line of this generation. The module passes only when the generator, the checker, Ofront+, gcc (compile and link)
+# and the program exit 0 and the last two non-empty run lines (CR stripped) are exactly "Component Pascal static
+# initializers key: <key>" and "Component Pascal static initializers run: N (K left an exception)" with K = the exception
+# report lines printed. A crash or trap, a HALT, an exit inside an initializer, a hang (CP_RUN_TIMEOUT, default 120 s), a
+# runtime part that is not converted or a missing or fake count line fails the module. No retries.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # OFRONT_HOME (default C:/ofrontplus/Target/Win64): the symbol files and C headers; GCC: the C compiler (default the
@@ -112,6 +118,14 @@ mkdir -p "$tree/project"
 cp -R "$source_dir/." "$tree/project/"
 echo "Component Pascal files: $(find "$source_dir" -type f -name '*.cp' | wc -l)"
 
+failed() {
+    echo "Component Pascal build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
+
 # A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
 # short temporary copy of the tree
 short_tree="$(mktemp -d /tmp/cpXXXXXX)"
@@ -119,24 +133,40 @@ trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
 # The classes of this project: the program runs the static initializer of each (jclinitAll)
-grep -h -o -E '^\(\*j(class|interface) [A-Za-z0-9_]+' -r --include='*.cp' "$source_dir" | sed 's/^.* //' | sort -u > clinits.txt
-generated="$(java -Xmx3g -Xss64m "$generator" . jprogram.cp -clinits=clinits.txt -prune)" || { echo "$generated"; exit 1; }
+grep -h -o -E '^\(\*j(class|interface) [A-Za-z0-9_]+' -r --include='*.cp' "$source_dir" | grep -o -E '[A-Za-z0-9_]+$' | sort -u > clinits.txt
+# The generator's output to a file and its own exit status (-Dallbinary.check names this check's processes)
+generator_status=0
+java -Xmx3g -Xss64m -Dallbinary.check=componentpascal "$generator" . jprogram.cp -clinits=clinits.txt -prune > "$object_dir/generator.out" 2>&1 || generator_status=$?
+generated="$(tr -d '\r' < "$object_dir/generator.out")"
 echo "$generated"
+if [ "$generator_status" != "0" ] || [ ! -f jprogram.cp ]; then
+    echo "Component Pascal generator failed: exit $generator_status"
+    failed
+fi
+to_run="$(echo "$generated" | grep -E '^Component Pascal static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$' | head -1)"
+run_key="$(echo "$generated" | grep -E '^Component Pascal static initializers key: [0-9a-f]{32}$' | grep -o -E '[0-9a-f]{32}$' | head -1)"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^\(\*j(class|interface) [A-Za-z0-9_]+" -r --include='*.cp' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^\(\*j(class|interface) [A-Za-z0-9_]+" -r --include='*.cp' . | grep -o -E '[A-Za-z0-9_]+$' | sort -u > "$object_dir/defined.txt"
 cp jprogram.cp "$object_dir/"
 errors="$(echo "$generated" | grep -c -E '^Oberon (missing class|unresolved|ambiguous):')"
+problem() {
+    echo "Component Pascal $1"
+    errors=$((errors + 1))
+}
+[ -n "$to_run" ] || problem "generator printed no to-run count"
+[ -n "$run_key" ] || problem "generator printed no run key"
 
 # Each file of this project on its own (the generator must not be what makes it valid): its Oberon-2 form, as the
 # generator read it back, checked by Oberon2LanguageChecker -part
-find "$source_dir" -type f -name '*.cp' -printf "$PWD/joberon2/project/%P\0" | sed -z 's/\.cp$/.Mod/' | xargs -0 -r cygpath -w > parts.txt
-java -Xmx1g "$checker" -part @parts.txt > language.log 2>&1
+find "$source_dir" -type f -name '*.cp' -printf '%P\n' | while IFS= read -r part; do printf '%s\0' "$PWD/joberon2/project/${part%.cp}.Mod"; done | xargs -0 -r cygpath -w > parts.txt
+checker_status=0
+java -Xmx1g -Dallbinary.check=componentpascal "$checker" -part @parts.txt > language.log 2>&1 || checker_status=$?
 language_errors="$(grep -c ': error: ' language.log)"
 cp language.log "$object_dir/"
-if [ "$language_errors" != "0" ] || [ "$(tr -d "\r" < language.log | grep -c '^Oberon-2 language check: .* 0 errors$')" != "1" ]; then
+if [ "$checker_status" != "0" ] || [ "$language_errors" != "0" ] || [ "$(tr -d "\r" < language.log | grep -c '^Oberon-2 language check: .* 0 errors$')" != "1" ]; then
     grep -E ': error: ' language.log | head -100
     tail -3 language.log
-    echo "Component Pascal language errors (Oberon-2 form): $language_errors"
+    echo "Component Pascal language errors (Oberon-2 form): $language_errors (checker exit $checker_status)"
     errors=$((errors + language_errors + 1))
 else
     echo "Component Pascal language check: $(tr -d "\r" < language.log | grep '^Oberon-2 language check')"
@@ -151,53 +181,57 @@ cp jprogram.cp c/
 ofront_exit=$?
 cp ofront.log "$object_dir/"
 compile_errors="$(grep -c -E '^ +[0-9]+:[0-9]+ +err ' ofront.log)"
+reports=0
 if [ "$ofront_exit" != "0" ] || [ "$compile_errors" != "0" ] || [ ! -f c/jprogram.c ]; then
     grep -E ' err ' ofront.log | head -100 | while read -r position rest; do
         line="${position%%:*}"
-        echo "jprogram.cp $position $rest: $(sed -n "${line}p" jprogram.cp | cut -c1-200)"
+        text="$(head -n "$line" jprogram.cp | tail -n 1)"
+        echo "jprogram.cp $position $rest: ${text:0:200}"
     done
     echo "Component Pascal Ofront+ errors: $compile_errors (exit $ofront_exit, jprogram.c $( [ -f c/jprogram.c ] && echo written || echo missing))"
     errors=$((errors + compile_errors + 1))
 else
     echo "Component Pascal Ofront+: jprogram.cp translated, $(wc -l < jprogram.cp) lines"
     # The C of the program (a main module, -m) compiled and linked with the Ofront+ library, then run: it runs the static
-    # initializer of every class of this project; each exception one leaves is reported and dropped (like Java, where
-    # the class stays unusable) and the count line must be printed (a crash, a hang past the timeout or a runtime part
-    # that is not converted fails)
-    if (cd c && "$gcc_exe" -w -fwrapv -c -I "$(cygpath -w "$ofront_home/../../Mod/Lib")" -I "$(cygpath -w "$ofront_home/Lib/Obj")" jprogram.c -o jprogram.o) > gcc.log 2>&1 && cp c/jprogram.o "$object_dir/"; then
+    # initializer of every class of this project; each Java exception one leaves is reported and dropped (like Java, where
+    # the class stays unusable); the define only names this check's cc1 processes
+    if (cd c && "$gcc_exe" -w -fwrapv -DALLBINARY_COMPONENTPASCAL_CHECK -c -I "$(cygpath -w "$ofront_home/../../Mod/Lib")" -I "$(cygpath -w "$ofront_home/Lib/Obj")" jprogram.c -o jprogram.o) > gcc.log 2>&1 && cp c/jprogram.o "$object_dir/"; then
         echo "Component Pascal C compiled: jprogram.o"
         # The Ofront+ entry: crt1.c's WinMain calls the module's _main (as Examples/Bin/build.bat links a program)
-        if (cd c && "$gcc_exe" -w -nostartfiles "$(cygpath -w "$ofront_home/../../Mod/Lib/crt1.c")" -Wl,-eWinMain jprogram.o "$(cygpath -w "$ofront_home/Lib/Ofront.a")" -o allbinary_componentpascal_clinits.exe) > link.log 2>&1; then
-            (cd c && timeout 120 stdbuf -oL ./allbinary_componentpascal_clinits.exe < /dev/null) > run.log 2>&1
+        if (cd c && "$gcc_exe" -w -nostartfiles "$(cygpath -w "$ofront_home/../../Mod/Lib/crt1.c")" -Wl,-eWinMain jprogram.o "$(cygpath -w "$ofront_home/Lib/Ofront.a")" -o allbinary_componentpascal_clinits.exe) > link.log 2>&1 && [ -f c/allbinary_componentpascal_clinits.exe ]; then
+            (cd c && timeout -k 10 "${CP_RUN_TIMEOUT:-120}" stdbuf -oL ./allbinary_componentpascal_clinits.exe < /dev/null) > run.log 2>&1
             run_status=$?
             tr -d '\r' < run.log > run_lf.log
             cp run_lf.log "$object_dir/clinits_run.log"
-            grep -E '^Component Pascal static initializer(s run:)? ' run_lf.log
-            if ! grep -q -E '^Component Pascal static initializers run: [0-9]+ \([0-9]+ left an exception\)' run_lf.log; then
-                tail -20 run_lf.log
-                echo "Component Pascal static initializers: no count line (run exit $run_status)"
-                errors=$((errors + 1))
-            elif grep -q -E 'runtime: not converted|^HALT\(' run_lf.log; then
-                grep -E 'runtime: not converted|^HALT\(' run_lf.log | sort | uniq -c | head -20
-                echo "Component Pascal static initializers: a runtime part that is not converted ran"
-                errors=$((errors + 1))
+            # Every report line, then the other lines (at most 200)
+            grep -E '^Component Pascal static initializer [A-Za-z0-9_]+ left exception ' run_lf.log
+            grep -v -E '^Component Pascal static initializer [A-Za-z0-9_]+ left exception ' run_lf.log | head -200
+            [ "$run_status" = "0" ] || problem "program exit $run_status (124: timeout ${CP_RUN_TIMEOUT:-120} s)"
+            if grep -q -E 'runtime: not converted|HALT' run_lf.log; then
+                problem "a runtime part that is not converted ran or a HALT"
+            fi
+            # The Java exceptions the initializers left (K, the first line of each report) and the last two non-empty
+            # lines: exactly the key line of this generation and the count line with N = to-run and K = the reports
+            reports="$(grep -c -E '^Component Pascal static initializer [A-Za-z0-9_]+ left exception ' run_lf.log)"
+            last_two="$(grep -v -E '^[[:space:]]*$' run_lf.log | tail -n 2)"
+            expected_two="Component Pascal static initializers key: $run_key
+Component Pascal static initializers run: $to_run ($reports left an exception)"
+            if [ -z "$run_key" ] || [ -z "$to_run" ] || [ "$last_two" != "$expected_two" ]; then
+                problem "the last two run lines are not the key line and \"Component Pascal static initializers run: $to_run ($reports left an exception)\""
             fi
         else
             head -40 link.log
-            errors=$((errors + 1))
+            problem "link failed"
         fi
     else
         head -40 gcc.log
-        errors=$((errors + 1))
+        problem "C compile failed"
     fi
 fi
 if [ "$errors" = "0" ]; then
+    echo "Component Pascal run checked: $artifact $to_run ($reports left an exception)"
     echo "Component Pascal compiled: $artifact"
     exit 0
 fi
 echo "Component Pascal errors: $errors"
-echo "Component Pascal build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
-exit 0
+failed

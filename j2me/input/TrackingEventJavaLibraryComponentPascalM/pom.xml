@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- ComponentPascal: AndroidUtil of J2MEForJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: AndroidUtil of J2MEForJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryComponentPascal</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: Features of GameConfigurationJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: Features of GameConfigurationJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryComponentPascal</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: HardwareFactory of NoHardwareJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: HardwareFactory of NoHardwareJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryComponentPascal</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: LogFormatUtil of LogJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: LogFormatUtil of LogJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryComponentPascal</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: Memory of ApplicationStatisticsJ2MELibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: Memory of ApplicationStatisticsJ2MELibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryComponentPascal</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryComponentPascal</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: OperatingSystemFactory of NoSystemJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: OperatingSystemFactory of NoSystemJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryComponentPascal</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: ThreadObjectUtil of ThreadJ2MELibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: ThreadObjectUtil of ThreadJ2MELibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryComponentPascal</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: ABCustomGaugeItem of NullCustomUIPreJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: ABCustomGaugeItem of NullCustomUIPreJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryComponentPascal</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: ImageCache of ImageCacheJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: ImageCache of ImageCacheJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryComponentPascal</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryComponentPascal</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: MIDPUtil of J2MEOnlyJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: MIDPUtil of J2MEOnlyJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryComponentPascal</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: MultiPlayerGameFeatureFactory of TempJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: MultiPlayerGameFeatureFactory of TempJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryComponentPascal</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: TouchJ2ME of TouchJ2MENoneJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: TouchJ2ME of TouchJ2MENoneJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryComponentPascal</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: GDResources of GameResourceNoneJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: GDResources of GameResourceNoneJavaLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryComponentPascal</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- ComponentPascal: ResourceUtil of PCResourceLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the ComponentPascal check of a module requires every file of its dependencies) -->
+        <!-- Component Pascal: ResourceUtil of PCResourceLibraryComponentPascal is used by a dependency (an optional dependency of a dependency is not transitive, and the Component Pascal check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryComponentPascal</artifactId>
