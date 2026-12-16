@@ -53,8 +53,8 @@ BEGIN
         RETURN (TileLayerPositionIntoViewPosition__super_getZ_0__h(this.jself) - jm_getZP_0__h__cLayer(this.f_tiledLayer));
     RETURN 0;
 END m_getZ_0__p_rI;
-PROCEDURE (VAR this: TileLayerPositionIntoViewPositionDesc) m_setTiledLayer_1__pO_rV*(l_tiledLayer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: TileLayerPositionIntoViewPositionDesc) m_setTiledLayer_1__pO_rV*(l_tiledLayer_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_tiledLayer := l_tiledLayer;
+        this.f_tiledLayer := l_tiledLayer_j1;
 END m_setTiledLayer_1__pO_rV;
 

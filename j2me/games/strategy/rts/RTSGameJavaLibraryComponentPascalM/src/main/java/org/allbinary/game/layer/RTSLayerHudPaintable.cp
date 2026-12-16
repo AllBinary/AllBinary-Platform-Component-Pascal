@@ -106,9 +106,9 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_paint_1__pO_rV;
-PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m_setRtsLayer_1__pO_rV*(l_rtsLayer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m_setRtsLayer_1__pO_rV*(l_rtsLayer_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_rtsLayer := l_rtsLayer;
+        this.f_rtsLayer := l_rtsLayer_j1;
 END m_setRtsLayer_1__pO_rV;
 PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m_getRtsLayer_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN

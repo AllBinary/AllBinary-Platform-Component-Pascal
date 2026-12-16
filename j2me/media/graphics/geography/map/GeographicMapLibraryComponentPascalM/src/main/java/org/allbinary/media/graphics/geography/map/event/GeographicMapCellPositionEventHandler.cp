@@ -77,33 +77,33 @@ PROCEDURE (VAR this: GeographicMapCellPositionEventHandlerDesc) m_fireEvent_1__p
     l_miniMapLayer: Object;
     l_e: Object;
     l_index: INTEGER;
-    jres_N70731: Object;
-    jexc_N70731: Object;
-    jtbrk_N70731: BOOLEAN;
-    jtcont_N70731: BOOLEAN;
-  PROCEDURE jtry_N70731();
+    jres_N70757: Object;
+    jexc_N70757: Object;
+    jtbrk_N70757: BOOLEAN;
+    jtcont_N70757: BOOLEAN;
+  PROCEDURE jtry_N70757();
   BEGIN
                 l_miniMapLayer := jcast_MiniMapLayer(jm_get_1__hI__cBasicArrayList(this.f_list, l_index));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_onGeographicMapCellPositionEvent_1__hO__cMiniMapLayer(l_miniMapLayer, jcast_GeographicMapCellPositionEvent(l_eventObject));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70731;
+  END jtry_N70757;
 BEGIN
         l_index := jm_size_0__h__cBasicArrayList(this.f_list);
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N70731 := FALSE; jtcont_N70731 := FALSE; jres_N70731 := NIL;
-            jtry_N70731(); jres_N70731 := jr_takeExc();
-            IF jres_N70731 # NIL THEN
-                jexc_N70731 := jr_excObj(jres_N70731);
+            jtbrk_N70757 := FALSE; jtcont_N70757 := FALSE; jres_N70757 := NIL;
+            jtry_N70757(); jres_N70757 := jr_takeExc();
+            IF jres_N70757 # NIL THEN
+                jexc_N70757 := jr_excObj(jres_N70757);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N70731) THEN
-                    l_e := jexc_N70731;
+                IF jisa_Exception(jexc_N70757) THEN
+                    l_e := jexc_N70757;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_FIRE_EVENT__cEventStrings(EventStrings__s_getInstance_0__h()), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N70731);
+                    jr_throw(jres_N70757);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -122,24 +122,24 @@ PROCEDURE (VAR this: GeographicMapCellPositionEventHandlerDesc) m_fireRemoveEven
     l_eventListenerInterface: Object;
     l_geographicMapCellPositionEventListenerInterface: Object;
     l_size: INTEGER;
-    jres_N71170: Object;
-    jexc_N71170: Object;
-    jtbrk_N71170: BOOLEAN;
-    jtcont_N71170: BOOLEAN;
-    jres_N71578: Object;
-    jexc_N71578: Object;
-    jtbrk_N71578: BOOLEAN;
-    jtcont_N71578: BOOLEAN;
-  PROCEDURE ^ jtry_N71170();
-  PROCEDURE ^ jtry_N71578();
-  PROCEDURE jtry_N71170();
+    jres_N71196: Object;
+    jexc_N71196: Object;
+    jtbrk_N71196: BOOLEAN;
+    jtcont_N71196: BOOLEAN;
+    jres_N71604: Object;
+    jexc_N71604: Object;
+    jtbrk_N71604: BOOLEAN;
+    jtcont_N71604: BOOLEAN;
+  PROCEDURE ^ jtry_N71196();
+  PROCEDURE ^ jtry_N71604();
+  PROCEDURE jtry_N71196();
   BEGIN
                 l_miniMapLayer := jcast_MiniMapLayer(jm_get_1__hI__cBasicArrayList(this.f_list, l_index));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_onRemoveGeographicMapCellPositionEvent_1__hO__cMiniMapLayer(l_miniMapLayer, jcast_GeographicMapCellPositionEvent(l_eventObject));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71170;
-  PROCEDURE jtry_N71578();
+  END jtry_N71196;
+  PROCEDURE jtry_N71604();
   BEGIN
                 l_eventListenerInterface := jcast_EventListenerInterface(jm_get_1__hI__cBasicArrayList(l_list, l_index));
                 IF jr_exc # NIL THEN RETURN END;
@@ -147,24 +147,24 @@ PROCEDURE (VAR this: GeographicMapCellPositionEventHandlerDesc) m_fireRemoveEven
                 IF jr_exc # NIL THEN RETURN END;
                 jm_onRemoveGeographicMapCellPositionEvent_1__hO__cGeographicMapCellPositionEventListenerInterface(l_geographicMapCellPositionEventListenerInterface, jcast_GeographicMapCellPositionEvent(l_eventObject));
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71578;
+  END jtry_N71604;
 BEGIN
         l_list := this.f_eventListenerInterfaceList;
         l_index := jm_size_0__h__cBasicArrayList(this.f_list);
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N71170 := FALSE; jtcont_N71170 := FALSE; jres_N71170 := NIL;
-            jtry_N71170(); jres_N71170 := jr_takeExc();
-            IF jres_N71170 # NIL THEN
-                jexc_N71170 := jr_excObj(jres_N71170);
+            jtbrk_N71196 := FALSE; jtcont_N71196 := FALSE; jres_N71196 := NIL;
+            jtry_N71196(); jres_N71196 := jr_takeExc();
+            IF jres_N71196 # NIL THEN
+                jexc_N71196 := jr_excObj(jres_N71196);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N71170) THEN
-                    l_e := jexc_N71170;
+                IF jisa_Exception(jexc_N71196) THEN
+                    l_e := jexc_N71196;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_FIRE_EVENT__cEventStrings(EventStrings__s_getInstance_0__h()), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N71170);
+                    jr_throw(jres_N71196);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -178,17 +178,17 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N71578 := FALSE; jtcont_N71578 := FALSE; jres_N71578 := NIL;
-            jtry_N71578(); jres_N71578 := jr_takeExc();
-            IF jres_N71578 # NIL THEN
-                jexc_N71578 := jr_excObj(jres_N71578);
+            jtbrk_N71604 := FALSE; jtcont_N71604 := FALSE; jres_N71604 := NIL;
+            jtry_N71604(); jres_N71604 := jr_takeExc();
+            IF jres_N71604 # NIL THEN
+                jexc_N71604 := jr_excObj(jres_N71604);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N71578) THEN
-                    l_e := jexc_N71578;
+                IF jisa_Exception(jexc_N71604) THEN
+                    l_e := jexc_N71604;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_FIRE_EVENT__cEventStrings(EventStrings__s_getInstance_0__h()), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N71578);
+                    jr_throw(jres_N71604);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

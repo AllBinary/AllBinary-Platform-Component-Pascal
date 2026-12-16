@@ -49,11 +49,11 @@ PROCEDURE (VAR this: EmulatorCustomRendererDesc) m_onSurfaceCreated_2__pOO_rV*(l
     l_initEmulatorFactory: Object;
     l_WAIT_FOR_EMULATOR: Object;
     l_e: Object;
-    jres_N72060: Object;
-    jexc_N72060: Object;
-    jtbrk_N72060: BOOLEAN;
-    jtcont_N72060: BOOLEAN;
-  PROCEDURE jtry_N72060();
+    jres_N72121: Object;
+    jexc_N72121: Object;
+    jtbrk_N72121: BOOLEAN;
+    jtcont_N72121: BOOLEAN;
+  PROCEDURE jtry_N72121();
   BEGIN
                 l_WAIT_FOR_EMULATOR := jr_str("Waiting on Emulator Initialization");
                 IF jr_exc # NIL THEN RETURN END;
@@ -65,24 +65,24 @@ PROCEDURE (VAR this: EmulatorCustomRendererDesc) m_onSurfaceCreated_2__pOO_rV*(l
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N72060;
+  END jtry_N72121;
 BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_SURFACE_CREATED__cRendererStrings(this.f_renderStrings));
         IF jr_exc # NIL THEN RETURN END;
         l_initEmulatorFactory := InitEmulatorFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
         IF (~jm_isInitEmulator_0__h__cInitEmulatorFactory(l_initEmulatorFactory)) THEN
-            jtbrk_N72060 := FALSE; jtcont_N72060 := FALSE; jres_N72060 := NIL;
-            jtry_N72060(); jres_N72060 := jr_takeExc();
-            IF jres_N72060 # NIL THEN
-                jexc_N72060 := jr_excObj(jres_N72060);
+            jtbrk_N72121 := FALSE; jtcont_N72121 := FALSE; jres_N72121 := NIL;
+            jtry_N72121(); jres_N72121 := jr_takeExc();
+            IF jres_N72121 # NIL THEN
+                jexc_N72121 := jr_excObj(jres_N72121);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N72060) THEN
-                    l_e := jexc_N72060;
+                IF jisa_Exception(jexc_N72121) THEN
+                    l_e := jexc_N72121;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_SURFACE_CREATED__cRendererStrings(this.f_renderStrings), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N72060);
+                    jr_throw(jres_N72121);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

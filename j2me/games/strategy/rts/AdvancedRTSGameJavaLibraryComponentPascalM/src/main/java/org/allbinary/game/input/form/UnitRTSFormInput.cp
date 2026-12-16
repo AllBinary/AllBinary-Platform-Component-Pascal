@@ -122,7 +122,7 @@ BEGIN
         UnitRTSFormInput__u_attemptBuild_5__hOOOOI(this.jself, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, jcast_RTSLayer(l_rtsLayer), l_itemIndex);
         IF jr_exc # NIL THEN RETURN END;
 END m_processGameSpecific_5__pOOOOI_rV;
-PROCEDURE (VAR this: UnitRTSFormInputDesc) m_attemptBuild_5__pOOOOI_rV*(l_associatedRtsLayer: Object; l_rtsPlayerLayerInterface: Object; l_layerManager: Object; l_layerInterface: Object; l_itemIndex: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: UnitRTSFormInputDesc) m_attemptBuild_5__pOOOOI_rV*(l_associatedRtsLayer_j1: Object; l_rtsPlayerLayerInterface: Object; l_layerManager: Object; l_layerInterface: Object; l_itemIndex: INTEGER), EXTENSIBLE;
   VAR
     l_cost: INTEGER;
     l_capital: Object;
@@ -159,7 +159,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_removeMoney_1__hI__cCapital(l_capital, l_cost);
             IF jr_exc # NIL THEN RETURN END;
-            jm_set_2__hOO__cAssignWaypointsUtil(AssignWaypointsUtil__s_getInstance_0__h(), jcast_UnitLayer(l_layerInterface), jcast_AdvancedRTSGameLayer(l_associatedRtsLayer));
+            jm_set_2__hOO__cAssignWaypointsUtil(AssignWaypointsUtil__s_getInstance_0__h(), jcast_UnitLayer(l_layerInterface), jcast_AdvancedRTSGameLayer(l_associatedRtsLayer_j1));
             IF jr_exc # NIL THEN RETURN END;
             jm_appendAt_2__hOI__cAllBinaryLayerManager(l_layerManager, l_layerInterface, PlayersSingletonFactory__sget_total());
             IF jr_exc # NIL THEN RETURN END;

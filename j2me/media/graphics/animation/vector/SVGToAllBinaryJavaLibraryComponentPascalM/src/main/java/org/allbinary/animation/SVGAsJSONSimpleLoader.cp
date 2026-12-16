@@ -115,25 +115,25 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m_load_1__pT_rAI2*(l_svgAsJson: 
     l_value: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N71076: Object;
-    jexc_N71076: Object;
-    jtbrk_N71076: BOOLEAN;
-    jtcont_N71076: BOOLEAN;
+    jres_N72060: Object;
+    jexc_N72060: Object;
+    jtbrk_N72060: BOOLEAN;
+    jtcont_N72060: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE ^ jif_N71220(): Object;
-  PROCEDURE ^ jtry_N71076();
-  PROCEDURE jif_N71220(): Object;
+  PROCEDURE ^ jif_N72204(): Object;
+  PROCEDURE ^ jtry_N72060();
+  PROCEDURE jif_N72204(): Object;
   BEGIN
     IF (l_svgValue = NIL) THEN RETURN l_root ELSE RETURN SVGAsJSONSimpleLoader__u_asObject_2__hOT(this.jself, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this.jself)) END;
-  END jif_N71220;
-  PROCEDURE jtry_N71076();
+  END jif_N72204;
+  PROCEDURE jtry_N72060();
   BEGIN
             l_root := JSONObject__new_1__hT(l_svgAsJson);
             IF jr_exc # NIL THEN RETURN END;
             l_svgValue := jm_opt_1__hT__cJSONObject(l_root, SVGAsJSONSimpleLoader__uget_KEY_SVG(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-            l_svg := jif_N71220();
+            l_svg := jif_N72204();
             IF jr_exc # NIL THEN RETURN END;
             l_pointVector := BasicArrayListD__new_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -163,23 +163,23 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m_load_1__pT_rAI2*(l_svgAsJson: 
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := SVGAsJSONSimpleLoader__u_toPoints_1__hO(this.jself, l_pointVector); jret := TRUE; RETURN;
-  END jtry_N71076;
+  END jtry_N72060;
 BEGIN
         IF (l_svgAsJson = NIL) THEN
             RETURN SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this.jself);
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N71076 := FALSE; jtcont_N71076 := FALSE; jres_N71076 := NIL;
-        jtry_N71076(); jres_N71076 := jr_takeExc();
-        IF jres_N71076 # NIL THEN
-            jexc_N71076 := jr_excObj(jres_N71076);
+        jtbrk_N72060 := FALSE; jtcont_N72060 := FALSE; jres_N72060 := NIL;
+        jtry_N72060(); jres_N72060 := jr_takeExc();
+        IF jres_N72060 # NIL THEN
+            jexc_N72060 := jr_excObj(jres_N72060);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_JSONException(jexc_N71076) THEN
-                l_e := jexc_N71076;
+            IF jisa_JSONException(jexc_N72060) THEN
+                l_e := jexc_N72060;
             jr_throw(IllegalArgumentException__new_2__hTU(SVGAsJSONSimpleLoader__uget_ERROR_PARSE_SVG_JSON(this.jself), l_e));
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N71076);
+                jr_throw(jres_N72060);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -327,14 +327,14 @@ END m_readInt_2__pOT_rI;
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m_readInt_3__pOTI_rI*(l_anyType: Object; l_key: Object; l_defaultValue: INTEGER): INTEGER, EXTENSIBLE;
   VAR
     l_value: Object;
-    l_e: Object;
-    jres_N75139: Object;
-    jexc_N75139: Object;
-    jtbrk_N75139: BOOLEAN;
-    jtcont_N75139: BOOLEAN;
+    l_e_j1: Object;
+    jres_N76123: Object;
+    jexc_N76123: Object;
+    jtbrk_N76123: BOOLEAN;
+    jtcont_N76123: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry_N75139();
+  PROCEDURE jtry_N76123();
   BEGIN
             IF jm_has_1__hT__cJSONObject(l_anyType, l_key) THEN
                 l_value := jm_get_1__hT__cJSONObject(l_anyType, l_key);
@@ -342,19 +342,19 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m_readInt_3__pOTI_rI*(l_anyType:
                 jretv := SVGAsJSONSimpleLoader__u_toInt_2__hOT(this.jself, l_value, l_key); jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75139;
+  END jtry_N76123;
 BEGIN
-        jtbrk_N75139 := FALSE; jtcont_N75139 := FALSE; jres_N75139 := NIL;
-        jtry_N75139(); jres_N75139 := jr_takeExc();
-        IF jres_N75139 # NIL THEN
-            jexc_N75139 := jr_excObj(jres_N75139);
+        jtbrk_N76123 := FALSE; jtcont_N76123 := FALSE; jres_N76123 := NIL;
+        jtry_N76123(); jres_N76123 := jr_takeExc();
+        IF jres_N76123 # NIL THEN
+            jexc_N76123 := jr_excObj(jres_N76123);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_Exception(jexc_N75139) THEN
-                l_e := jexc_N75139;
-            jm_printStackTrace_0__h(l_e);
+            IF jisa_Exception(jexc_N76123) THEN
+                l_e_j1 := jexc_N76123;
+            jm_printStackTrace_0__h(l_e_j1);
             IF jr_exc # NIL THEN RETURN 0 END;
             ELSE
-                jr_throw(jres_N75139);
+                jr_throw(jres_N76123);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;
@@ -439,7 +439,7 @@ BEGIN
             l_index2 := 0;
         WHILE (l_index2 < l_size2) DO
             IF jr_exc # NIL THEN RETURN END;
-                jm_appendint_1__hU__cStringMaker(l_stringBuilder, jr_l2i(l_points.a[l_index](JIntArray).a[l_index2]));
+                jm_appendint_1__hI__cStringMaker(l_stringBuilder, l_points.a[l_index](JIntArray).a[l_index2]);
                 IF jr_exc # NIL THEN RETURN END;
                 jm_append_1__hT__cStringMaker(l_stringBuilder, jgetf_COMMA__cCommonSeps(CommonSeps__s_getInstance_0__h()));
                 IF jr_exc # NIL THEN RETURN END;

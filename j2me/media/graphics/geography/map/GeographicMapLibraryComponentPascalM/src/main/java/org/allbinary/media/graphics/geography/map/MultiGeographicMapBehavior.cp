@@ -48,7 +48,7 @@ BEGIN
         l_index := l_size;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_cellType := jm_getCellTypeAt_1__hO(l_geographicMapInterfaceArray.a[l_index], l_geographicMapCellPosition);
+            l_cellType := jm_getCellTypeAt_1__hO__cBasicGeographicMap(l_geographicMapInterfaceArray.a[l_index], l_geographicMapCellPosition);
             IF jr_exc # NIL THEN RETURN NIL END;
             l_geographicMapCellTypeArray.a[l_index] := l_cellType;
         END;

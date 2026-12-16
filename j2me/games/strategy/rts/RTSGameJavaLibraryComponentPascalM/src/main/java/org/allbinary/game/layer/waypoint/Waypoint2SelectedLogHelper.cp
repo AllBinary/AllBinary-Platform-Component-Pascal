@@ -278,7 +278,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" Tracked: "));
         IF jr_exc # NIL THEN RETURN END;
-        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hU__cStringUtil(this.f_stringUtil, jm_getTracked_0__h__cGeographicMapCellHistory(jm_getCurrentGeographicMapCellHistory_0__h__cWaypointBehaviorBase(l_waypointBehaviorBase))));
+        jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(this.f_stringUtil, jm_getTracked_0__h__cGeographicMapCellHistory(jm_getCurrentGeographicMapCellHistory_0__h__cWaypointBehaviorBase(l_waypointBehaviorBase))));
         IF jr_exc # NIL THEN RETURN END;
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(l_stringBuffer), this.jself, jr_str("selected: processWaypoint"));
         IF jr_exc # NIL THEN RETURN END;

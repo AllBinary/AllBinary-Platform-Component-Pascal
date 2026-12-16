@@ -82,7 +82,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_yCellPosition := ((jm_getYP_0__h__cAllBinaryLayer(l_layer) + (-l_y)) + jm_getHeight_0__h__cAllBinaryLayer(l_layer));
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterfaceArray.a[0], l_xCellPosition, l_yCellPosition);
+        RETURN jm_getCellPositionAtXYNoThrow_2__hII__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0], l_xCellPosition, l_yCellPosition);
     RETURN NIL;
 END m_getPosition_4__pAOOII_rO;
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior1Desc) m_getLeftPosition_2__pAOO_rO*(l_geographicMapInterfaceArray: JObjArray; l_layer: Object): Object, EXTENSIBLE;
@@ -94,7 +94,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_yCellPosition := (jm_getYP_0__h__cAllBinaryLayer(l_layer) + jm_getHeight_0__h__cAllBinaryLayer(l_layer));
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterfaceArray.a[0], l_xCellPosition, l_yCellPosition);
+        RETURN jm_getCellPositionAtXYNoThrow_2__hII__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0], l_xCellPosition, l_yCellPosition);
     RETURN NIL;
 END m_getLeftPosition_2__pAOO_rO;
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior1Desc) m_getRightPosition_2__pAOO_rO*(l_geographicMapInterfaceArray: JObjArray; l_layer: Object): Object, EXTENSIBLE;
@@ -106,7 +106,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_yCellPosition := (jm_getYP_0__h__cAllBinaryLayer(l_layer) + jm_getHeight_0__h__cAllBinaryLayer(l_layer));
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterfaceArray.a[0], l_xCellPosition, l_yCellPosition);
+        RETURN jm_getCellPositionAtXYNoThrow_2__hII__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0], l_xCellPosition, l_yCellPosition);
     RETURN NIL;
 END m_getRightPosition_2__pAOO_rO;
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior1Desc) m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAOAOOOII_rO*(l_geographicMapInterfaceArray: JObjArray; l_geographicMapCellTypeArray: JObjArray; l_velocityProperties: Object; l_layer: Object; l_x: INTEGER; l_y: INTEGER): Object, EXTENSIBLE;
@@ -120,7 +120,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         IF ((this.f_previousGeographicMapCellPosition # l_geographicMapCellPosition) & (l_geographicMapCellPosition # SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) THEN
             l_possibleStepGeographicMapCellPosition := l_geographicMapCellPosition;
-            l_tiledLayer := jm_getAllBinaryTiledLayer_0__h(l_geographicMapInterfaceArray.a[0]);
+            l_tiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0]);
             IF jr_exc # NIL THEN RETURN NIL END;
             IF ((((jm_getColumn_0__h__cGeographicMapCellPosition(l_possibleStepGeographicMapCellPosition) > 0) & (jm_getRow_0__h__cGeographicMapCellPosition(l_possibleStepGeographicMapCellPosition) > 0)) & (jm_getColumn_0__h__cGeographicMapCellPosition(l_possibleStepGeographicMapCellPosition) < jm_getColumns_0__h__cAllBinaryTiledLayer(l_tiledLayer))) & (jm_getRow_0__h__cGeographicMapCellPosition(l_possibleStepGeographicMapCellPosition) < jm_getRows_0__h__cAllBinaryTiledLayer(l_tiledLayer))) THEN
                 jm_getCellTypeAt_3__hAOAOO__cMultiGeographicMapBehavior(this.f_geographicMapBehavior, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition);
@@ -185,7 +185,7 @@ BEGIN
         l_geographicMapCellPosition := GeographicMapTopViewGameLayerBehavior1__u_getLeftPosition_2__hAOO(this.jself, l_geographicMapInterfaceArray, l_layer);
         IF jr_exc # NIL THEN RETURN END;
         IF (l_geographicMapCellPosition # SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) THEN
-            l_possibleStepGeographicMapCellPosition := jm_getAt_2__hII(jm_getGeographicMapCellPositionFactory_0__h(l_geographicMapInterfaceArray.a[0]), jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) - 1));
+            l_possibleStepGeographicMapCellPosition := jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0]), jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) - 1));
             IF jr_exc # NIL THEN RETURN END;
             jm_getCellTypeAt_3__hAOAOO__cMultiGeographicMapBehavior(this.f_geographicMapBehavior, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition);
             IF jr_exc # NIL THEN RETURN END;
@@ -220,7 +220,7 @@ BEGIN
         l_geographicMapCellPosition := GeographicMapTopViewGameLayerBehavior1__u_getRightPosition_2__hAOO(this.jself, l_geographicMapInterfaceArray, l_layer);
         IF jr_exc # NIL THEN RETURN END;
         IF (l_geographicMapCellPosition # SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) THEN
-            l_possibleStepGeographicMapCellPosition := jm_getAt_2__hII(jm_getGeographicMapCellPositionFactory_0__h(l_geographicMapInterfaceArray.a[0]), jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) - 1));
+            l_possibleStepGeographicMapCellPosition := jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0]), jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition), (jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) - 1));
             IF jr_exc # NIL THEN RETURN END;
             jm_getCellTypeAt_3__hAOAOO__cMultiGeographicMapBehavior(this.f_geographicMapBehavior, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition);
             IF jr_exc # NIL THEN RETURN END;

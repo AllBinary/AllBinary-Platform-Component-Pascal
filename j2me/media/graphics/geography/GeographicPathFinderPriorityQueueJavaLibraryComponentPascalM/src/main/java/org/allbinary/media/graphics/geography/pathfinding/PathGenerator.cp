@@ -50,22 +50,22 @@ END PathGenerator__new_0__p;
 PROCEDURE (VAR this: PathGeneratorDesc) m_init_2__pOI_rV*(l_geographicMapInterface: Object; l_totalPaths: INTEGER), EXTENSIBLE;
 BEGIN
 END m_init_2__pOI_rV;
-PROCEDURE (VAR this: PathGeneratorDesc) m_getInstanceNoCache_3__pOOI_rO*(l_geographicMapInterface: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER): Object, EXTENSIBLE;
+PROCEDURE (VAR this: PathGeneratorDesc) m_getInstanceNoCache_3__pOOI_rO*(l_geographicMapInterface_j1: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER): Object, EXTENSIBLE;
   VAR
     l_geographicMapCellPositionBasicArrayList: Object;
 BEGIN
-        l_geographicMapCellPositionBasicArrayList := PathGenerator__u_create_3__hOOI(this.jself, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+        l_geographicMapCellPositionBasicArrayList := PathGenerator__u_create_3__hOOI(this.jself, l_geographicMapInterface_j1, l_pathFindingInfo, l_totalPaths);
         IF jr_exc # NIL THEN RETURN NIL END;
         RETURN l_geographicMapCellPositionBasicArrayList;
     RETURN NIL;
 END m_getInstanceNoCache_3__pOOI_rO;
-PROCEDURE (VAR this: PathGeneratorDesc) m_createList_4__pOOOI_rO*(l_geographicMapInterface: Object; l_geographicMapCellHistory: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER): Object, EXTENSIBLE;
+PROCEDURE (VAR this: PathGeneratorDesc) m_createList_4__pOOOI_rO*(l_geographicMapInterface_j1: Object; l_geographicMapCellHistory: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER): Object, EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m_createList_4__pOOOI_rO;
-PROCEDURE (VAR this: PathGeneratorDesc) m_create_3__pOOI_rO*(l_geographicMapInterface: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER): Object, EXTENSIBLE;
+PROCEDURE (VAR this: PathGeneratorDesc) m_create_3__pOOI_rO*(l_geographicMapInterface_j1: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER): Object, EXTENSIBLE;
   VAR
     l_startPathFindingNodeList: Object;
     l_endPathFindingNodeList: Object;
@@ -83,7 +83,7 @@ BEGIN
         RETURN l_geographicMapCellPositionBasicArrayList;
     RETURN NIL;
 END m_create_3__pOOI_rO;
-PROCEDURE (VAR this: PathGeneratorDesc) m_createN_4__pOOIO_rO*(l_geographicMapInterface: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER; l_multipassState: Object): Object, EXTENSIBLE;
+PROCEDURE (VAR this: PathGeneratorDesc) m_createN_4__pOOIO_rO*(l_geographicMapInterface_j1: Object; l_pathFindingInfo: Object; l_totalPaths: INTEGER; l_multipassState: Object): Object, EXTENSIBLE;
   VAR
     l_startPathFindingNodeList: Object;
     l_endPathFindingNodeList: Object;

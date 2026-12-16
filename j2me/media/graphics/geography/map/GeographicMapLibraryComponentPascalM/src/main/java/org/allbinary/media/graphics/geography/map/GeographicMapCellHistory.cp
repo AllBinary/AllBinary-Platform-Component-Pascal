@@ -379,11 +379,11 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m_paintNotVisited_2__pOO_rV*(
     l_index: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N78461: Object;
-    jexc_N78461: Object;
-    jtbrk_N78461: BOOLEAN;
-    jtcont_N78461: BOOLEAN;
-  PROCEDURE jtry_N78461();
+    jres_N78486: Object;
+    jexc_N78486: Object;
+    jtbrk_N78486: BOOLEAN;
+    jtcont_N78486: BOOLEAN;
+  PROCEDURE jtry_N78486();
   BEGIN
             jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);
             IF jr_exc # NIL THEN RETURN END;
@@ -408,21 +408,21 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m_paintNotVisited_2__pOO_rV*(
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N78461;
+  END jtry_N78486;
 BEGIN
-        jtbrk_N78461 := FALSE; jtcont_N78461 := FALSE; jres_N78461 := NIL;
-        jtry_N78461(); jres_N78461 := jr_takeExc();
-        IF jres_N78461 # NIL THEN
-            jexc_N78461 := jr_excObj(jres_N78461);
+        jtbrk_N78486 := FALSE; jtcont_N78486 := FALSE; jres_N78486 := NIL;
+        jtry_N78486(); jres_N78486 := jr_takeExc();
+        IF jres_N78486 # NIL THEN
+            jexc_N78486 := jr_excObj(jres_N78486);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N78461) THEN
-                l_e := jexc_N78461;
+            IF jisa_Exception(jexc_N78486) THEN
+                l_e := jexc_N78486;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("paintNotVisited"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N78461);
+                jr_throw(jres_N78486);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

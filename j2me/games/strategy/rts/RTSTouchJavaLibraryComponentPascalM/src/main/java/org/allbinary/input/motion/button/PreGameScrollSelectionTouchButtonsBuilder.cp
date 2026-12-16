@@ -48,13 +48,13 @@ PROCEDURE (VAR this: PreGameScrollSelectionTouchButtonsBuilderDesc) m_getList_0_
     l_RIGHT: Object;
     l_START: Object;
     l_e: Object;
-    jres_N69309: Object;
-    jexc_N69309: Object;
-    jtbrk_N69309: BOOLEAN;
-    jtcont_N69309: BOOLEAN;
+    jres_N69336: Object;
+    jexc_N69336: Object;
+    jtbrk_N69336: BOOLEAN;
+    jtcont_N69336: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N69309();
+  PROCEDURE jtry_N69336();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_LIST__cCommonStrings(this.f_commonStrings));
             IF jr_exc # NIL THEN RETURN END;
@@ -79,20 +79,20 @@ PROCEDURE (VAR this: PreGameScrollSelectionTouchButtonsBuilderDesc) m_getList_0_
             jm_add_1__hO__cBasicArrayList(l_list, l_START);
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_list; jret := TRUE; RETURN;
-  END jtry_N69309;
+  END jtry_N69336;
 BEGIN
-        jtbrk_N69309 := FALSE; jtcont_N69309 := FALSE; jres_N69309 := NIL;
-        jtry_N69309(); jres_N69309 := jr_takeExc();
-        IF jres_N69309 # NIL THEN
-            jexc_N69309 := jr_excObj(jres_N69309);
+        jtbrk_N69336 := FALSE; jtcont_N69336 := FALSE; jres_N69336 := NIL;
+        jtry_N69336(); jres_N69336 := jr_takeExc();
+        IF jres_N69336 # NIL THEN
+            jexc_N69336 := jr_excObj(jres_N69336);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N69309) THEN
-                l_e := jexc_N69309;
+            IF jisa_Exception(jexc_N69336) THEN
+                l_e := jexc_N69336;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_GET_LIST__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h());
             ELSE
-                jr_throw(jres_N69309);
+                jr_throw(jres_N69336);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

@@ -63,7 +63,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_collide_2__pOO_rV;
-PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m_collideInterface_2__pOO_rV*(l_ownerLayer: Object; l_collidableInterfaceCompositeInterface_j1: Object), EXTENSIBLE;
 BEGIN
         ForcedLogUtil__s_log_2__hTO(jr_str("Don't Use Interface Version It Is Slower"), this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -119,7 +119,7 @@ PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m_collideFriction_1__pO_rV*(
 BEGIN
         l_vehicleFrictionProperties := jm_getVehicleFrictionProperties_0__h__cVehicleProperties(jm_getVehicleProperties_0__h__cVehiclePropertiesCompositeInterface(l_vehiclePropertiesCompositeInterface));
         IF jr_exc # NIL THEN RETURN END;
-        jm_friction_2__hUI__cVehicleFrictionProperties(jm_getVehicleFrictionProperties_0__h__cVehicleProperties(jm_getVehicleProperties_0__h__cVehiclePropertiesCompositeInterface(l_vehiclePropertiesCompositeInterface)), jm_getVelocityProperties_0__h__cVehicleProperties(jm_getVehicleProperties_0__h__cVehiclePropertiesCompositeInterface(l_vehiclePropertiesCompositeInterface)), jm_getCrashFrictionNominator_0__h__cVehicleFrictionProperties(l_vehicleFrictionProperties));
+        jm_friction_2__hOI__cVehicleFrictionProperties(jm_getVehicleFrictionProperties_0__h__cVehicleProperties(jm_getVehicleProperties_0__h__cVehiclePropertiesCompositeInterface(l_vehiclePropertiesCompositeInterface)), jm_getVelocityProperties_0__h__cVehicleProperties(jm_getVehicleProperties_0__h__cVehiclePropertiesCompositeInterface(l_vehiclePropertiesCompositeInterface)), jm_getCrashFrictionNominator_0__h__cVehicleFrictionProperties(l_vehicleFrictionProperties));
         IF jr_exc # NIL THEN RETURN END;
 END m_collideFriction_1__pO_rV;
 

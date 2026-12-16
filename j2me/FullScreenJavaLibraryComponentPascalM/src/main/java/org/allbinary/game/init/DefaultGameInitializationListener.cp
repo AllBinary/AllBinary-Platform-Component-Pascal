@@ -61,11 +61,11 @@ PROCEDURE (VAR this: DefaultGameInitializationListenerDesc) m_onGameInitialized_
     l_ON_GAME_INITIALIZED: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N77831: Object;
-    jexc_N77831: Object;
-    jtbrk_N77831: BOOLEAN;
-    jtcont_N77831: BOOLEAN;
-  PROCEDURE jtry_N77831();
+    jres_N77900: Object;
+    jexc_N77900: Object;
+    jtbrk_N77900: BOOLEAN;
+    jtcont_N77900: BOOLEAN;
+  PROCEDURE jtry_N77900();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(l_commonStrings), this.jself, l_ON_GAME_INITIALIZED);
             IF jr_exc # NIL THEN RETURN END;
@@ -85,23 +85,23 @@ PROCEDURE (VAR this: DefaultGameInitializationListenerDesc) m_onGameInitialized_
                 jm_onSurfaceChanged_0__h__cSWTJOGLProcessor(this.f_swtJOGLProcessor);
                 IF jr_exc # NIL THEN RETURN END;
             END;
-  END jtry_N77831;
+  END jtry_N77900;
 BEGIN
         l_ON_GAME_INITIALIZED := jr_str("onGameInitialized");
         IF jr_exc # NIL THEN RETURN END;
         l_commonStrings := CommonStrings__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N77831 := FALSE; jtcont_N77831 := FALSE; jres_N77831 := NIL;
-        jtry_N77831(); jres_N77831 := jr_takeExc();
-        IF jres_N77831 # NIL THEN
-            jexc_N77831 := jr_excObj(jres_N77831);
+        jtbrk_N77900 := FALSE; jtcont_N77900 := FALSE; jres_N77900 := NIL;
+        jtry_N77900(); jres_N77900 := jr_takeExc();
+        IF jres_N77900 # NIL THEN
+            jexc_N77900 := jr_excObj(jres_N77900);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N77831) THEN
-                l_e := jexc_N77831;
+            IF jisa_Exception(jexc_N77900) THEN
+                l_e := jexc_N77900;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, l_ON_GAME_INITIALIZED, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N77831);
+                jr_throw(jres_N77900);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

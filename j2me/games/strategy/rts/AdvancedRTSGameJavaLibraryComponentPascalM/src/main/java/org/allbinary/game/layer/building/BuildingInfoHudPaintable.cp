@@ -58,11 +58,11 @@ PROCEDURE BuildingInfoHudPaintable__init_0__p*(this: BuildingInfoHudPaintable);
     l_y: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N80168: Object;
-    jexc_N80168: Object;
-    jtbrk_N80168: BOOLEAN;
-    jtcont_N80168: BOOLEAN;
-  PROCEDURE jtry_N80168();
+    jres_N80194: Object;
+    jexc_N80194: Object;
+    jtbrk_N80194: BOOLEAN;
+    jtcont_N80194: BOOLEAN;
+  PROCEDURE jtry_N80194();
   BEGIN
             l_basicHudFactory := BasicHudFactory__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -78,7 +78,7 @@ PROCEDURE BuildingInfoHudPaintable__init_0__p*(this: BuildingInfoHudPaintable);
             IF jr_exc # NIL THEN RETURN END;
             l_maxHealthHud := BuildingNumberHud__new_9__hTIOOIIIIZ(jr_str("/ "), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, (jm_length_0__h__cString(this.f_HEALTH) + 1), FALSE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80168;
+  END jtry_N80194;
 BEGIN
     SelectionHudPaintable__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -94,19 +94,19 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_maxHealthHud := jgetf_NULL_NUMBER_STRING_HUD__cNumberStringHudFactory(l_numberStringHudFactory);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N80168 := FALSE; jtcont_N80168 := FALSE; jres_N80168 := NIL;
-        jtry_N80168(); jres_N80168 := jr_takeExc();
-        IF jres_N80168 # NIL THEN
-            jexc_N80168 := jr_excObj(jres_N80168);
+        jtbrk_N80194 := FALSE; jtcont_N80194 := FALSE; jres_N80194 := NIL;
+        jtry_N80194(); jres_N80194 := jr_takeExc();
+        IF jres_N80194 # NIL THEN
+            jexc_N80194 := jr_excObj(jres_N80194);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N80168) THEN
-                l_e := jexc_N80168;
+            IF jisa_Exception(jexc_N80194) THEN
+                l_e := jexc_N80194;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N80168);
+                jr_throw(jres_N80194);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -197,7 +197,7 @@ BEGIN
 END m_initInputProcessors_0__p_rV;
 PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m_processInputKey_1__pI_rV*(l_key: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_processEvent_2__hOO(this.f_inputProcessorArray.a[l_key], AllBinaryGameLayerManager__s_getNullInstance_0__h(), GameKeyEvent__sget_NONE());
+        jm_processEvent_2__hOO__cGameInputProcessor(this.f_inputProcessorArray.a[l_key], AllBinaryGameLayerManager__s_getNullInstance_0__h(), GameKeyEvent__sget_NONE());
         IF jr_exc # NIL THEN RETURN END;
 END m_processInputKey_1__pI_rV;
 PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m_processInput_1__pO_rV*(l_layerManager: Object), EXTENSIBLE;
@@ -207,11 +207,11 @@ PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m_processInput_1__pO_rV*(l_la
     l_gameKeyEvent: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N83122: Object;
-    jexc_N83122: Object;
-    jtbrk_N83122: BOOLEAN;
-    jtcont_N83122: BOOLEAN;
-  PROCEDURE jtry_N83122();
+    jres_N83247: Object;
+    jexc_N83247: Object;
+    jtbrk_N83247: BOOLEAN;
+    jtcont_N83247: BOOLEAN;
+  PROCEDURE jtry_N83247();
   BEGIN
             l_size := jm_size_0__h__cBasicArrayList(this.f_inputList);
             IF jr_exc # NIL THEN RETURN END;
@@ -235,19 +235,19 @@ PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m_processInput_1__pO_rV*(l_la
                 ScrollMapPlayerGameInput__u_update_0__h(this.jself);
                 IF jr_exc # NIL THEN RETURN END;
             END;
-  END jtry_N83122;
+  END jtry_N83247;
 BEGIN
-        jtbrk_N83122 := FALSE; jtcont_N83122 := FALSE; jres_N83122 := NIL;
-        jtry_N83122(); jres_N83122 := jr_takeExc();
-        IF jres_N83122 # NIL THEN
-            jexc_N83122 := jr_excObj(jres_N83122);
+        jtbrk_N83247 := FALSE; jtcont_N83247 := FALSE; jres_N83247 := NIL;
+        jtry_N83247(); jres_N83247 := jr_takeExc();
+        IF jres_N83247 # NIL THEN
+            jexc_N83247 := jr_excObj(jres_N83247);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N83122) THEN
-                l_e := jexc_N83122;
+            IF jisa_Exception(jexc_N83247) THEN
+                l_e := jexc_N83247;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PROCESS_INPUT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N83122);
+                jr_throw(jres_N83247);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

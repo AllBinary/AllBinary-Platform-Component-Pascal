@@ -354,7 +354,7 @@ BEGIN
         ELSE
             jm_setCurrentScrollSelectionForm_1__hU__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself), jm_getBuildingScrollSelectionForm_0__h__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself)));
             IF jr_exc # NIL THEN RETURN END;
-            HumanRTSPlayerGameInput__u_setSelectedRtsFormInput_1__hU(this.jself, jm_getRTSFormInput_0__h__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself)));
+            HumanRTSPlayerGameInput__u_setSelectedRtsFormInput_1__hO(this.jself, jm_getRTSFormInput_0__h__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself)));
             IF jr_exc # NIL THEN RETURN END;
             jm_setSelectedRTSLayer_1__hO__cSelectedRTSLayersPlayerGameInput(HumanRTSPlayerGameInput__u_getSelectedBuildingPlayerGameInput_0__h(this.jself), CollidableDestroyableDamageableLayer__s_getNullInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;
@@ -420,7 +420,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_setCurrentScrollSelectionForm_1__hU__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself), jm_getBuildingScrollSelectionForm_0__h__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself)));
             IF jr_exc # NIL THEN RETURN END;
-            HumanRTSPlayerGameInput__u_setSelectedRtsFormInput_1__hU(this.jself, jm_getRTSFormInput_0__h__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself)));
+            HumanRTSPlayerGameInput__u_setSelectedRtsFormInput_1__hO(this.jself, jm_getRTSFormInput_0__h__cRTSPlayerLayerInterface(HumanRTSPlayerGameInput__u_getRtsPlayerLayerInterface_0__h(this.jself)));
             IF jr_exc # NIL THEN RETURN END;
             jm_setSelectedRTSLayer_1__hO__cSelectedRTSLayersPlayerGameInput(HumanRTSPlayerGameInput__u_getSelectedBuildingPlayerGameInput_0__h(this.jself), CollidableDestroyableDamageableLayer__s_getNullInstance_0__h());
             IF jr_exc # NIL THEN RETURN END;

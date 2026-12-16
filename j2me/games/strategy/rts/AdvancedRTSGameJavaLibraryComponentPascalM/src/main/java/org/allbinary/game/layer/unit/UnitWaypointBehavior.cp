@@ -262,7 +262,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN FALSE END;
         IF jm_isTimeTNT_0__h__cTimeDelayHelper(this.f_repeatedToLong) THEN
-            l_message := jr_concat(jr_str("Repeating too long: "), jr_strO(UnitWaypointBehavior__u_getMovementLogicAsString_0__h(this.jself)));
+            l_message := jr_concat(jr_str("Repeating too long: "), UnitWaypointBehavior__u_getMovementLogicAsString_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN FALSE END;
             ForcedLogUtil__s_log_2__hTO(l_message, this.f_associatedAdvancedRTSGameLayer);
             IF jr_exc # NIL THEN RETURN FALSE END;

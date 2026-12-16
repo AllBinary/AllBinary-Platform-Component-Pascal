@@ -124,11 +124,11 @@ PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m
     l_geographicMapCellTypeFactory: Object;
     l_commonSeps: Object;
     l_e: Object;
-    jres_N71625: Object;
-    jexc_N71625: Object;
-    jtbrk_N71625: BOOLEAN;
-    jtcont_N71625: BOOLEAN;
-  PROCEDURE jtry_N71625();
+    jres_N71756: Object;
+    jexc_N71756: Object;
+    jtbrk_N71756: BOOLEAN;
+    jtcont_N71756: BOOLEAN;
+  PROCEDURE jtry_N71756();
   BEGIN
                     l_cellTypeId := this.f_mapArray.a[l_row](JIntArray).a[l_column];
                     IF jr_exc # NIL THEN RETURN END;
@@ -141,7 +141,7 @@ PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m
                     IF jr_exc # NIL THEN RETURN END;
                     IF (l_geographicCellType = this.f_finishLineId) THEN
                         IF (l_geographicCellType = this.f_startLineId) THEN
-                            jm_addEndPathFindingNode_2__hOU__cBasePathFindingInfoFactory(this.f_pathFindingInfoFactory, this.f_pathFindingInfo, jm_getInstance_7__hOIIIIII__cGeographicMapCellPositionFactoryInterface(jm_getGeographicMapCellPositionFactoryInterface_0__h__cBasicGeographicMap(this.f_geographicMapInterface), this.f_geographicMapInterface, jm_getColumn_0__h__cGeographicMapCellPosition(l_cellPosition), jm_getRow_0__h__cGeographicMapCellPosition(l_cellPosition), jm_getColumns_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getRows_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getCellHeight_0__h__cAllBinaryTiledLayer(l_tiledLayer)));
+                            jm_addEndPathFindingNode_2__hOO__cBasePathFindingInfoFactory(this.f_pathFindingInfoFactory, this.f_pathFindingInfo, jm_getInstance_7__hOIIIIII__cGeographicMapCellPositionFactoryInterface(jm_getGeographicMapCellPositionFactoryInterface_0__h__cBasicGeographicMap(this.f_geographicMapInterface), this.f_geographicMapInterface, jm_getColumn_0__h__cGeographicMapCellPosition(l_cellPosition), jm_getRow_0__h__cGeographicMapCellPosition(l_cellPosition), jm_getColumns_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getRows_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getCellWidth_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getCellHeight_0__h__cAllBinaryTiledLayer(l_tiledLayer)));
                             IF jr_exc # NIL THEN RETURN END;
                         ELSE
                             jm_addEndPathFindingNode_2__hOO__cBasePathFindingInfoFactory(this.f_pathFindingInfoFactory, this.f_pathFindingInfo, l_cellPosition);
@@ -160,19 +160,19 @@ PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m
                     ELSE
                     END;
                     IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71625;
+  END jtry_N71756;
 BEGIN
                 l_row := jm_getRow_0__h__cGeographicMapCellPosition(l_cellPosition);
                 IF jr_exc # NIL THEN RETURN END;
                 l_column := jm_getColumn_0__h__cGeographicMapCellPosition(l_cellPosition);
                 IF jr_exc # NIL THEN RETURN END;
-                jtbrk_N71625 := FALSE; jtcont_N71625 := FALSE; jres_N71625 := NIL;
-                jtry_N71625(); jres_N71625 := jr_takeExc();
-                IF jres_N71625 # NIL THEN
-                    jexc_N71625 := jr_excObj(jres_N71625);
+                jtbrk_N71756 := FALSE; jtcont_N71756 := FALSE; jres_N71756 := NIL;
+                jtry_N71756(); jres_N71756 := jr_takeExc();
+                IF jres_N71756 # NIL THEN
+                    jexc_N71756 := jr_excObj(jres_N71756);
                     IF jr_exc # NIL THEN RETURN END;
-                    IF jisa_Exception(jexc_N71625) THEN
-                        l_e := jexc_N71625;
+                    IF jisa_Exception(jexc_N71756) THEN
+                        l_e := jexc_N71756;
                     l_commonSeps := CommonSeps__s_getInstance_0__h();
                     IF jr_exc # NIL THEN RETURN END;
                     jm_put_4__hTOTU__cLogUtil(jgetf_logUtil__cBasePathFindingInfoFactory(this.f_pathFindingInfoFactory), jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_BRACKET_OPEN__cCommonSeps(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE__cCommonSeps(l_commonSeps)), jgetf_BRACKET_OPEN__cCommonSeps(l_commonSeps)), l_column), jr_str("] in [")), jr_alen(this.f_mapArray)), jgetf_BRACKET_CLOSE__cCommonSeps(l_commonSeps)), jgetf_BRACKET_OPEN__cCommonSeps(l_commonSeps)), jr_alen(jr_toIntArray(this.f_mapArray.a[0]))), jgetf_BRACKET_CLOSE__cCommonSeps(l_commonSeps))), this.jself, jr_str("visit"), l_e);
@@ -180,7 +180,7 @@ BEGIN
                     jr_throw(l_e);
                     IF jr_exc # NIL THEN RETURN END;
                     ELSE
-                        jr_throw(jres_N71625);
+                        jr_throw(jres_N71756);
                         IF jr_exc # NIL THEN RETURN END;
                     END;
                     IF jr_exc # NIL THEN RETURN END;

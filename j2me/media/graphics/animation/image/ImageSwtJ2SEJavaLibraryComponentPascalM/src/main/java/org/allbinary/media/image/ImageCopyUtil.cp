@@ -407,7 +407,7 @@ BEGIN
         l_image := ImageCopyUtil__u_createImageWH_4__hOIIZ(this.jself, l_originalImage, l_newWidth, l_newHeight, TRUE);
         IF jr_exc # NIL THEN RETURN NIL END;
         IF jm_isMutable_0__h__cImage(l_image) THEN
-            l_originalImageData := jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cImage(l_originalImage))));
+            l_originalImageData := jm_getImageData_0__h__cSwtGraphicsImage((jcast_SwtGraphicsImage(jm_getImage_0__h__cImage(l_originalImage))));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_mutableImage2 := jcast_SwtMutableImage(l_image);
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -445,13 +445,13 @@ BEGIN
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            jm_setPixels_5__hIIIAII(jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cSwtMutableImage(l_mutableImage2)))), 0, 0, jm_getWidth_0__h__cImage(l_image), l_newPixelArray, 0);
+            jm_setPixels_5__hIIIAII__cImageData(jm_getImageData_0__h__cSwtGraphicsImage((jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtMutableImage(l_mutableImage2)))), 0, 0, jm_getWidth_0__h__cImage(l_image), l_newPixelArray, 0);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_image;
         ELSE
             l_originalImmutableImage := jcast_SwtImmutableImage(l_image);
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_originalImageData := jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cImage(l_originalImage))));
+            l_originalImageData := jm_getImageData_0__h__cSwtGraphicsImage((jcast_SwtGraphicsImage(jm_getImage_0__h__cImage(l_originalImage))));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_halfWidthDelta := jr_idiv(((l_newWidth - jm_getWidth_0__h__cImage(l_originalImage))), 2);
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -487,7 +487,7 @@ BEGIN
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            jm_setPixels_5__hIIIAII(jm_getImageData_0__h__cImage((jcast_Image(jm_getImage_0__h__cSwtImmutableImage(l_originalImmutableImage)))), 0, 0, jm_getWidth_0__h__cImage(l_image), l_newPixelArray, 0);
+            jm_setPixels_5__hIIIAII__cImageData(jm_getImageData_0__h__cSwtGraphicsImage((jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtImmutableImage(l_originalImmutableImage)))), 0, 0, jm_getWidth_0__h__cImage(l_image), l_newPixelArray, 0);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_image;
         END;

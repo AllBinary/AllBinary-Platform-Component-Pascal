@@ -42,11 +42,11 @@ BEGIN
         RETURN jm_addImage_1__hO__cOpenGLUtil(l_util, l_image);
     RETURN NIL;
 END SwtOpenGLESImageBridge__s_addImage_2__pOO;
-PROCEDURE SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO*(l_util: Object; l_image: Object): BOOLEAN;
+PROCEDURE SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO*(l_util_j1: Object; l_image: Object): BOOLEAN;
 BEGIN
     SwtOpenGLESImageBridge__clinit();
     IF jr_exc # NIL THEN RETURN FALSE END;
-        RETURN jm_isCustomScaling_1__hO__cOpenGLESImageExclusionUtil(l_util, l_image);
+        RETURN jm_isCustomScaling_1__hO__cOpenGLESImageExclusionUtil(l_util_j1, l_image);
     RETURN FALSE;
 END SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO;
 PROCEDURE SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO*(l_image: Object): Object;
@@ -56,18 +56,18 @@ BEGIN
         RETURN jcast_OpenGLESImage(l_image);
     RETURN NIL;
 END SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO;
-PROCEDURE SwtOpenGLESImageBridge__s_getBitmapImage_1__pO*(l_image: Object): Object;
+PROCEDURE SwtOpenGLESImageBridge__s_getBitmapImage_1__pO*(l_image_j1: Object): Object;
 BEGIN
     SwtOpenGLESImageBridge__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN jm_getImage_0__h__cPlatformBitmapBase(jgetf_openGLBitmap__cOpenGLESImage(l_image));
+        RETURN jm_getImage_0__h__cPlatformBitmapBase(jgetf_openGLBitmap__cOpenGLESImage(l_image_j1));
     RETURN NIL;
 END SwtOpenGLESImageBridge__s_getBitmapImage_1__pO;
-PROCEDURE SwtOpenGLESImageBridge__s_asImage_1__pO*(l_image: Object): Object;
+PROCEDURE SwtOpenGLESImageBridge__s_asImage_1__pO*(l_image_j1: Object): Object;
 BEGIN
     SwtOpenGLESImageBridge__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN l_image;
+        RETURN l_image_j1;
     RETURN NIL;
 END SwtOpenGLESImageBridge__s_asImage_1__pO;
 

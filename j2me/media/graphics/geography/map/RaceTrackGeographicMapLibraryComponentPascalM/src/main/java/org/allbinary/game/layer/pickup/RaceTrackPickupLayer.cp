@@ -28,7 +28,7 @@ BEGIN
 END RaceTrackPickupLayer__initFields;
 PROCEDURE RaceTrackPickupLayer__init_0__p*(this: RaceTrackPickupLayer);
 BEGIN
-        PickupLayer__init_7__hTOIOUOO(this, RaceTrackPickupLayer__uget_NAME(this), RemoteInfo__sget_REMOTE_INFO(), 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0), Rectangle__new_3__hOII(jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h()), 0, 0), TileLayerPositionIntoViewPosition__new_0__h());
+        PickupLayer__init_7__hTOIOOOO(this, RaceTrackPickupLayer__uget_NAME(this), RemoteInfo__sget_REMOTE_INFO(), 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0), Rectangle__new_3__hOII(jgetf_ZERO_ZERO__cPointFactory(PointFactory__s_getInstance_0__h()), 0, 0), TileLayerPositionIntoViewPosition__new_0__h());
         IF jr_exc # NIL THEN RETURN END;
         RaceTrackPickupLayer__initFields(this);
         IF jr_exc # NIL THEN RETURN END;

@@ -55,9 +55,9 @@ BEGIN
         RETURN jr_d2i(((l_val * 65536.0E0)));
     RETURN 0;
 END m_toFixed_1__pD_rI;
-PROCEDURE (VAR this: FixedPointDesc) m_toFixed_1__pF_rI*(l_val: SHORTREAL): INTEGER, EXTENSIBLE;
+PROCEDURE (VAR this: FixedPointDesc) m_toFixed_1__pF_rI*(l_val_j1: SHORTREAL): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jr_d2i(((l_val * 65536.0E0)));
+        RETURN jr_d2i(((l_val_j1 * 65536.0E0)));
     RETURN 0;
 END m_toFixed_1__pF_rI;
 PROCEDURE (VAR this: FixedPointDesc) m_mul_2__pII_rI*(l_a: INTEGER; l_b: INTEGER): INTEGER, EXTENSIBLE;

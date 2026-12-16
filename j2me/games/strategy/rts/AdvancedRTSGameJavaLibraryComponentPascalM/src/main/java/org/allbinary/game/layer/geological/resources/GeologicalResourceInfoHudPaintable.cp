@@ -81,7 +81,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        jm_update_2__hUI__cKeyValueDrawCharArray(this.f_keyvalueDrawString, jm_getCharArray_1__hI__cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable__u_getPrimitiveLongUtil_0__h(this.jself), l_total), jm_getCurrentTotalDigits_0__h__cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable__u_getPrimitiveLongUtil_0__h(this.jself)));
+        jm_update_2__hACI__cKeyValueDrawCharArray(this.f_keyvalueDrawString, jm_getCharArray_1__hI__cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable__u_getPrimitiveLongUtil_0__h(this.jself), l_total), jm_getCurrentTotalDigits_0__h__cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable__u_getPrimitiveLongUtil_0__h(this.jself)));
         IF jr_exc # NIL THEN RETURN END;
 END m_updateSelectionInfo_0__p_rV;
 PROCEDURE (VAR this: GeologicalResourceInfoHudPaintableDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;

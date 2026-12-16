@@ -20,7 +20,7 @@ BEGIN
 END OpenGLESGL10Image__clinit;
 PROCEDURE OpenGLESGL10Image__initFields*(this: OpenGLESGL10Image);
 BEGIN
-    this.f_textureVertexFloatBuffer := jm_asFloatBuffer_0__h(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0__h()));
+    this.f_textureVertexFloatBuffer := jm_asFloatBuffer_0__h__cByteBuffer(jm_order_1__hO__cByteBuffer(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0__h()));
     IF jr_exc # NIL THEN RETURN END;
     this.f_realOpenGLESImageDraw := OpenGLESGL10Image_1__anew(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -67,11 +67,11 @@ BEGIN
         jm_rewind_0__h__cFloatBuffer(this.f_textureVertexFloatBuffer);
         IF jr_exc # NIL THEN RETURN END;
 END m_initVertices_0__p_rV;
-PROCEDURE (VAR this: OpenGLESGL10ImageDesc) m_set_1__pO_rV*(l_gl: Object), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESGL10ImageDesc) m_set_1__pO_rV*(l_gl_j1: Object), EXTENSIBLE;
   VAR
     l_gl10: Object;
 BEGIN
-        l_gl10 := jcast_GL10(l_gl);
+        l_gl10 := jcast_GL10(l_gl_j1);
         IF jr_exc # NIL THEN RETURN END;
         IF OpenGLESGL10Image__super_initTexture_1__hO(this.jself, l_gl10) THEN
             jm_load_6__hOIIOIZ__cPlatformTextureBaseFactory(this.f_textureFactory, l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this.jself, 0, TRUE);
@@ -123,11 +123,11 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     this.f_regionTextureRectangleFloatArray := jr_newFloatArray(8);
     IF jr_exc # NIL THEN RETURN END;
-    this.f_regionTextureVertexFloatBuffer := jm_asFloatBuffer_0__h(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0__h()));
+    this.f_regionTextureVertexFloatBuffer := jm_asFloatBuffer_0__h__cByteBuffer(jm_order_1__hO__cByteBuffer(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0__h()));
     IF jr_exc # NIL THEN RETURN END;
     this.f_regionRectangleFloatArray := jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_putFloat(jr_newFloatArray(12), 0, 0.0E0), 1, 0.0E0), 2, 0.0E0), 3, 0.0E0), 4, 0.0E0), 5, 0.0E0), 6, 0.0E0), 7, 0.0E0), 8, 0.0E0), 9, 0.0E0), 10, 0.0E0), 11, 0.0E0);
     IF jr_exc # NIL THEN RETURN END;
-    this.f_regionRectangleVertexFloatBuffer := jm_asFloatBuffer_0__h(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0__h()));
+    this.f_regionRectangleVertexFloatBuffer := jm_asFloatBuffer_0__h__cByteBuffer(jm_order_1__hO__cByteBuffer(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0__h()));
     IF jr_exc # NIL THEN RETURN END;
     this.f_openGLESImageProperties := jgetf_openGLESImageProperties(this.f_jouter_OpenGLESGL10Image_1);
     IF jr_exc # NIL THEN RETURN END;
@@ -163,15 +163,15 @@ BEGIN
             this.f_regionRectangleFloatArray.a[4] := this.f_regionRectangleFloatArray.a[1];
             this.f_regionRectangleFloatArray.a[9] := this.f_regionRectangleFloatArray.a[3];
             this.f_regionRectangleFloatArray.a[10] := this.f_regionRectangleFloatArray.a[7];
-            this.f_regionTextureRectangleFloatArray.a[0] := jr_idiv(l_x_src, l_imageWidth);
+            this.f_regionTextureRectangleFloatArray.a[0] := (l_x_src / l_imageWidth);
             IF jr_exc # NIL THEN RETURN END;
-            this.f_regionTextureRectangleFloatArray.a[1] := jr_idiv(((l_y_src + l_height)), l_imageHeight);
+            this.f_regionTextureRectangleFloatArray.a[1] := (((l_y_src + l_height)) / l_imageHeight);
             IF jr_exc # NIL THEN RETURN END;
-            this.f_regionTextureRectangleFloatArray.a[2] := jr_idiv(((l_x_src + l_width)), l_imageWidth);
+            this.f_regionTextureRectangleFloatArray.a[2] := (((l_x_src + l_width)) / l_imageWidth);
             IF jr_exc # NIL THEN RETURN END;
             this.f_regionTextureRectangleFloatArray.a[3] := this.f_regionTextureRectangleFloatArray.a[1];
             this.f_regionTextureRectangleFloatArray.a[4] := this.f_regionTextureRectangleFloatArray.a[0];
-            this.f_regionTextureRectangleFloatArray.a[5] := jr_idiv(l_y_src, l_imageHeight);
+            this.f_regionTextureRectangleFloatArray.a[5] := (l_y_src / l_imageHeight);
             IF jr_exc # NIL THEN RETURN END;
             this.f_regionTextureRectangleFloatArray.a[6] := this.f_regionTextureRectangleFloatArray.a[2];
             this.f_regionTextureRectangleFloatArray.a[7] := this.f_regionTextureRectangleFloatArray.a[5];
@@ -185,13 +185,13 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_imageProcessor := jgetf_imageProcessor(this.f_jouter_OpenGLESGL10Image_1);
             IF jr_exc # NIL THEN RETURN END;
-            jm_translate_4__hUOFF__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1, jr_d2f(l_x), jr_d2f((-l_y)));
+            jm_translate_4__hOOFF__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1, jr_d2f(l_x), jr_d2f((-l_y)));
             IF jr_exc # NIL THEN RETURN END;
-            jm_scale_3__hUFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_scaleX__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_scaleY__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+            jm_scale_3__hOFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_scaleX__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_scaleY__cOpenGLESImageProperties(this.f_openGLESImageProperties));
             IF jr_exc # NIL THEN RETURN END;
-            jm_colorMask_5__hUFFFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_redf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_greenf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_bluef__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_alphaf__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+            jm_colorMask_5__hOFFFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_redf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_greenf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_bluef__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_alphaf__cOpenGLESImageProperties(this.f_openGLESImageProperties));
             IF jr_exc # NIL THEN RETURN END;
-            jm_translate2_2__hUO__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1);
+            jm_translate2_2__hOO__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1);
             IF jr_exc # NIL THEN RETURN END;
             jm_put_1__hU(this.f_regionRectangleVertexFloatBuffer, this.f_regionRectangleFloatArray);
             IF jr_exc # NIL THEN RETURN END;
@@ -226,19 +226,19 @@ BEGIN
 END m_drawRegion_9__pOIFFFFIII_rV;
 PROCEDURE (VAR this: OpenGLESGL10Image_1Desc) m_draw_4__pOIII_rV*(l_gl: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
   VAR
-    l_width: INTEGER;
-    l_height: INTEGER;
+    l_width_j1: INTEGER;
+    l_height_j1: INTEGER;
     l_imageProcessor: Object;
 BEGIN
-            l_width := jm_getWidth_0__h(this.f_jouter_OpenGLESGL10Image_1);
+            l_width_j1 := jm_getWidth_0__h(this.f_jouter_OpenGLESGL10Image_1);
             IF jr_exc # NIL THEN RETURN END;
-            l_height := jm_getHeight_0__h(this.f_jouter_OpenGLESGL10Image_1);
+            l_height_j1 := jm_getHeight_0__h(this.f_jouter_OpenGLESGL10Image_1);
             IF jr_exc # NIL THEN RETURN END;
             this.f_regionRectangleFloatArray.a[7] := jr_d2f(jm_getLastHeight_0__h(this.f_displayInfoSingleton));
             IF jr_exc # NIL THEN RETURN END;
-            this.f_regionRectangleFloatArray.a[1] := (this.f_regionRectangleFloatArray.a[7] - l_height);
+            this.f_regionRectangleFloatArray.a[1] := (this.f_regionRectangleFloatArray.a[7] - l_height_j1);
             IF jr_exc # NIL THEN RETURN END;
-            this.f_regionRectangleFloatArray.a[3] := jr_d2f(l_width);
+            this.f_regionRectangleFloatArray.a[3] := jr_d2f(l_width_j1);
             IF jr_exc # NIL THEN RETURN END;
             this.f_regionRectangleFloatArray.a[4] := this.f_regionRectangleFloatArray.a[1];
             this.f_regionRectangleFloatArray.a[9] := this.f_regionRectangleFloatArray.a[3];
@@ -253,15 +253,15 @@ BEGIN
             this.f_regionTextureRectangleFloatArray.a[7] := 0.0E0;
             jm_glPushMatrix_0__h__cGL10(l_gl);
             IF jr_exc # NIL THEN RETURN END;
-            jm_translate_4__hUOFF__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1, jr_d2f(l_x), jr_d2f((-l_y)));
+            jm_translate_4__hOOFF__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1, jr_d2f(l_x), jr_d2f((-l_y)));
             IF jr_exc # NIL THEN RETURN END;
             l_imageProcessor := jgetf_imageProcessor(this.f_jouter_OpenGLESGL10Image_1);
             IF jr_exc # NIL THEN RETURN END;
-            jm_scale_3__hUFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_scaleX__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_scaleY__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+            jm_scale_3__hOFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_scaleX__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_scaleY__cOpenGLESImageProperties(this.f_openGLESImageProperties));
             IF jr_exc # NIL THEN RETURN END;
-            jm_colorMask_5__hUFFFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_redf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_greenf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_bluef__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_alphaf__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+            jm_colorMask_5__hOFFFF__cOpenGLESImageProcessor(l_imageProcessor, l_gl, jgetf_redf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_greenf__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_bluef__cOpenGLESImageProperties(this.f_openGLESImageProperties), jgetf_alphaf__cOpenGLESImageProperties(this.f_openGLESImageProperties));
             IF jr_exc # NIL THEN RETURN END;
-            jm_translate2_2__hUO__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1);
+            jm_translate2_2__hOO__cOpenGLESImageTranslate(jgetf_openGLESImageTranslate(this.f_jouter_OpenGLESGL10Image_1), l_gl, this.f_jouter_OpenGLESGL10Image_1);
             IF jr_exc # NIL THEN RETURN END;
             jm_put_1__hU(this.f_regionRectangleVertexFloatBuffer, this.f_regionRectangleFloatArray);
             IF jr_exc # NIL THEN RETURN END;

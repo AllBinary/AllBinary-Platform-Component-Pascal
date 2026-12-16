@@ -60,11 +60,11 @@ BEGIN
         RETURN (StaticTileLayerIntoPositionViewPosition__super_getZ_0__h(this.jself) - jm_getZP_0__h__cLayer(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
     RETURN 0;
 END m_getZ_0__p_rI;
-PROCEDURE StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO*(l_tiledLayer: Object);
+PROCEDURE StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO*(l_tiledLayer_j1: Object);
 BEGIN
     StaticTileLayerIntoPositionViewPosition__clinit();
     IF jr_exc # NIL THEN RETURN END;
-        jr_setget(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer(), l_tiledLayer);
+        jr_setget(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer(), l_tiledLayer_j1);
         IF jr_exc # NIL THEN RETURN END;
 END StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO;
 

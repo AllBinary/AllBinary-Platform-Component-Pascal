@@ -84,11 +84,11 @@ END OpenGLUtil__s_getInstance_0__p;
 PROCEDURE (VAR this: OpenGLUtilDesc) m_onSurfaceCreated_1__pO_rV*(l_gl: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N88882: Object;
-    jexc_N88882: Object;
-    jtbrk_N88882: BOOLEAN;
-    jtcont_N88882: BOOLEAN;
-  PROCEDURE jtry_N88882();
+    jres_N89048: Object;
+    jexc_N89048: Object;
+    jtbrk_N89048: BOOLEAN;
+    jtcont_N89048: BOOLEAN;
+  PROCEDURE jtry_N89048();
   BEGIN
             IF (~this.f_created) THEN
                 this.f_created := TRUE;
@@ -96,19 +96,19 @@ PROCEDURE (VAR this: OpenGLUtilDesc) m_onSurfaceCreated_1__pO_rV*(l_gl: Object),
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N88882;
+  END jtry_N89048;
 BEGIN
-        jtbrk_N88882 := FALSE; jtcont_N88882 := FALSE; jres_N88882 := NIL;
-        jtry_N88882(); jres_N88882 := jr_takeExc();
-        IF jres_N88882 # NIL THEN
-            jexc_N88882 := jr_excObj(jres_N88882);
+        jtbrk_N89048 := FALSE; jtcont_N89048 := FALSE; jres_N89048 := NIL;
+        jtry_N89048(); jres_N89048 := jr_takeExc();
+        IF jres_N89048 # NIL THEN
+            jexc_N89048 := jr_excObj(jres_N89048);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N88882) THEN
-                l_e := jexc_N88882;
+            IF jisa_Exception(jexc_N89048) THEN
+                l_e := jexc_N89048;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_SURFACE_CREATED__cRendererStrings(this.f_renderStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N88882);
+                jr_throw(jres_N89048);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -117,29 +117,29 @@ END m_onSurfaceCreated_1__pO_rV;
 PROCEDURE (VAR this: OpenGLUtilDesc) m_onSurfaceCreated_2__pOO_rV*(l_gl: Object; l_loadTextures: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N89200: Object;
-    jexc_N89200: Object;
-    jtbrk_N89200: BOOLEAN;
-    jtcont_N89200: BOOLEAN;
-  PROCEDURE jtry_N89200();
+    jres_N89366: Object;
+    jexc_N89366: Object;
+    jtbrk_N89366: BOOLEAN;
+    jtcont_N89366: BOOLEAN;
+  PROCEDURE jtry_N89366();
   BEGIN
             jm_load_1__hO__cLoadTextures(l_loadTextures, l_gl);
             IF jr_exc # NIL THEN RETURN END;
             jm_logError_1__hO__cOpenGLLogUtil(OpenGLLogUtil__s_getInstance_0__h(), l_gl);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N89200;
+  END jtry_N89366;
 BEGIN
-        jtbrk_N89200 := FALSE; jtcont_N89200 := FALSE; jres_N89200 := NIL;
-        jtry_N89200(); jres_N89200 := jr_takeExc();
-        IF jres_N89200 # NIL THEN
-            jexc_N89200 := jr_excObj(jres_N89200);
+        jtbrk_N89366 := FALSE; jtcont_N89366 := FALSE; jres_N89366 := NIL;
+        jtry_N89366(); jres_N89366 := jr_takeExc();
+        IF jres_N89366 # NIL THEN
+            jexc_N89366 := jr_excObj(jres_N89366);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N89200) THEN
-                l_e := jexc_N89200;
+            IF jisa_Exception(jexc_N89366) THEN
+                l_e := jexc_N89366;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_ON_SURFACE_CREATED__cRendererStrings(this.f_renderStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N89200);
+                jr_throw(jres_N89366);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -231,7 +231,7 @@ END m_processRunnables_0__p_rV;
 PROCEDURE (VAR this: OpenGLUtilDesc) m_set_1__pO_rV*(l_gl: Object), EXTENSIBLE;
   VAR
     l_size: INTEGER;
-    l_image: Object;
+    l_image_j1: Object;
     l_index2: INTEGER;
 BEGIN
         l_size := jm_size_0__h__cBasicArrayList(this.f_list);
@@ -240,9 +240,9 @@ BEGIN
         l_index2 := 0;
         WHILE (l_index2 < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            l_image := jcast_OpenGLESImage(jm_get_1__hI__cBasicArrayList(this.f_list, l_index2));
+            l_image_j1 := jcast_OpenGLESImage(jm_get_1__hI__cBasicArrayList(this.f_list, l_index2));
             IF jr_exc # NIL THEN RETURN END;
-            jm_set_1__hO__cOpenGLESImage(l_image, l_gl);
+            jm_set_1__hO__cOpenGLESImage(l_image_j1, l_gl);
             IF jr_exc # NIL THEN RETURN END;
             l_index2 := l_index2 + 1;
         END;

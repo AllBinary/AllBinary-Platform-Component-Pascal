@@ -59,10 +59,10 @@ PROCEDURE (VAR this: TextAnimationDesc) m_updateMeasurement_1__pO_rV*(l_graphics
   VAR
     l_font: Object;
     l_adjustedFontHeight: INTEGER;
-  PROCEDURE jif_N77107(): INTEGER;
+  PROCEDURE jif_N77121(): INTEGER;
   BEGIN
     IF jm_isJOGL_0__h__cSWTJOGLProcessor(SWTJOGLProcessor__s_getInstance_0__h()) THEN RETURN l_adjustedFontHeight ELSE RETURN 0 END;
-  END jif_N77107;
+  END jif_N77121;
 BEGIN
         l_font := jm_getFont_0__h__cGraphics(l_graphics);
         IF jr_exc # NIL THEN RETURN END;
@@ -70,7 +70,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_adjustedFontHeight := jr_d2i((-((jr_d(this.f_fontHeight) * 2.00E0))));
         IF jr_exc # NIL THEN RETURN END;
-        this.f_offsetY := jif_N77107();
+        this.f_offsetY := jif_N77121();
         IF jr_exc # NIL THEN RETURN END;
         jm_onMeasure_0__h__cTextChangeListener(this.f_textChangeListener);
         IF jr_exc # NIL THEN RETURN END;

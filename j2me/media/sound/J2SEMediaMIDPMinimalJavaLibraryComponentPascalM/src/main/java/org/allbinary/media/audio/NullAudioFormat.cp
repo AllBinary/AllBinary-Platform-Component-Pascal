@@ -17,7 +17,7 @@ BEGIN
     NullAudioFormat__sinit := TRUE;
     Object__clinit();
     IF jr_exc # NIL THEN RETURN END;
-    NullAudioFormat__sv_NULL_AUDIO_FORMAT := AudioFormat__new_7__hUFIIIFZ(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), 0.0E0, 0, 0, 0, 0.0E0, FALSE);
+    NullAudioFormat__sv_NULL_AUDIO_FORMAT := AudioFormat__new_7__hOFIIIFZ(AudioFormat_Encoding__sget_PCM_UNSIGNED(), 0.0E0, 0, 0, 0, 0.0E0, FALSE);
     IF jr_exc # NIL THEN RETURN END;
 END NullAudioFormat__clinit;
 PROCEDURE NullAudioFormat__initFields*(this: NullAudioFormat);

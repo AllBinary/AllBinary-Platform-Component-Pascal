@@ -56,7 +56,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathFinder__new_0__p;
-PROCEDURE (VAR this: PathFinderDesc) m_init_1__pO_rV*(l_geographicMapInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PathFinderDesc) m_init_1__pO_rV*(l_geographicMapInterface_j1: Object), EXTENSIBLE;
   VAR
     l_tiledLayer: Object;
     l_basicGeographicMapCellPositionFactory: Object;
@@ -68,12 +68,12 @@ PROCEDURE (VAR this: PathFinderDesc) m_init_1__pO_rV*(l_geographicMapInterface: 
     l_row: INTEGER;
     l_column: INTEGER;
 BEGIN
-        this.f_geographicMapInterface := l_geographicMapInterface;
-        l_tiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        this.f_geographicMapInterface := l_geographicMapInterface_j1;
+        l_tiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
         this.f_costArray := jr_newObjArray2(jm_getColumns_0__h__cAllBinaryTiledLayer(l_tiledLayer), jm_getRows_0__h__cAllBinaryTiledLayer(l_tiledLayer));
         IF jr_exc # NIL THEN RETURN END;
-        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
         
         l_sizeX := jr_alen(this.f_costArray);
@@ -86,7 +86,7 @@ BEGIN
             l_row := 0;
         WHILE (l_row < l_sizeY) DO
             IF jr_exc # NIL THEN RETURN END;
-                l_geographicMapCellType := jm_getCellTypeAt_1__hO__cBasicGeographicMap(l_geographicMapInterface, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_basicGeographicMapCellPositionFactory, l_column, l_row));
+                l_geographicMapCellType := jm_getCellTypeAt_1__hO__cBasicGeographicMap(l_geographicMapInterface_j1, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_basicGeographicMapCellPositionFactory, l_column, l_row));
                 IF jr_exc # NIL THEN RETURN END;
                 l_raceTrackGeographicMapCellType := jcast_RaceTrackGeographicMapCellType(l_geographicMapCellType);
                 IF jr_exc # NIL THEN RETURN END;
@@ -105,31 +105,31 @@ PROCEDURE (VAR this: PathFinderDesc) m_searchTotalPath_3__pOOI_rO*(l_startPathFi
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N74498: Object;
-    jexc_N74498: Object;
-    jtbrk_N74498: BOOLEAN;
-    jtcont_N74498: BOOLEAN;
+    jres_N74641: Object;
+    jexc_N74641: Object;
+    jtbrk_N74641: BOOLEAN;
+    jtcont_N74641: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N74498();
+  PROCEDURE jtry_N74641();
   BEGIN
             jretv := PathFinder__u_search_2__hOO(this.jself, jcast_PathFindingNode(jm_get_1__hI__cBasicArrayList(l_startPathFindingNodeList, 0)), jcast_PathFindingNode(jm_get_1__hI__cBasicArrayList(l_endPathFindingNodeList, 0))); jret := TRUE; RETURN;
-  END jtry_N74498;
+  END jtry_N74641;
 BEGIN
-        jtbrk_N74498 := FALSE; jtcont_N74498 := FALSE; jres_N74498 := NIL;
-        jtry_N74498(); jres_N74498 := jr_takeExc();
-        IF jres_N74498 # NIL THEN
-            jexc_N74498 := jr_excObj(jres_N74498);
+        jtbrk_N74641 := FALSE; jtcont_N74641 := FALSE; jres_N74641 := NIL;
+        jtry_N74641(); jres_N74641 := jr_takeExc();
+        IF jres_N74641 # NIL THEN
+            jexc_N74641 := jr_excObj(jres_N74641);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N74498) THEN
-                l_e := jexc_N74498;
+            IF jisa_Exception(jexc_N74641) THEN
+                l_e := jexc_N74641;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("search"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN jm_getImmutableInstance_0__h__cBasicArrayListUtil(this.f_basicArrayListUtil);
             ELSE
-                jr_throw(jres_N74498);
+                jr_throw(jres_N74641);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -204,7 +204,7 @@ PROCEDURE (VAR this: PathFinderDesc) m_findPath_2__pOO_rO*(l_start: Object; l_ta
     l_row: INTEGER;
     l_column: INTEGER;
     l_startNode: Object;
-    l_geographicMapInterface: Object;
+    l_geographicMapInterface_j1: Object;
     l_basicGeographicMapCellPositionFactory: Object;
     l_allBinaryTiledLayer: Object;
     l_targetNode: Object;
@@ -251,11 +251,11 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_add_1__hO__cABPriorityQueue(this.f_openPriorityQueue, l_startNode);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_geographicMapInterface := jcast_BasicGeographicMap(this.f_geographicMapInterface);
+        l_geographicMapInterface_j1 := jcast_BasicGeographicMap(this.f_geographicMapInterface);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_allBinaryTiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        l_allBinaryTiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_targetNode := this.f_costArray.a[jm_getColumn_0__h__cGeographicMapCellPosition(l_target)](JObjArray).a[jm_getRow_0__h__cGeographicMapCellPosition(l_target)];
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -282,7 +282,7 @@ BEGIN
                     IF ~((l_row < (jm_getRow_0__h__cGeographicMapCellPosition(jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_current)) + 2))) THEN EXIT END;
                     IF jr_exc # NIL THEN RETURN NIL END;
                     LOOP
-                    IF (((((l_column > 0) & (l_row > 0)) & (l_column < jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & (l_row < jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & jm_isOnMap_1__hO__cBasicGeographicMap(l_geographicMapInterface, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_basicGeographicMapCellPositionFactory, l_column, l_row))) THEN
+                    IF (((((l_column > 0) & (l_row > 0)) & (l_column < jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & (l_row < jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & jm_isOnMap_1__hO__cBasicGeographicMap(l_geographicMapInterface_j1, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_basicGeographicMapCellPositionFactory, l_column, l_row))) THEN
                         l_neighbor := this.f_costArray.a[l_column](JObjArray).a[l_row];
                         IF jr_exc # NIL THEN RETURN NIL END;
                         IF jm_contains_1__hO__cABHashSet(this.f_closedSet, l_neighbor) THEN
@@ -299,7 +299,7 @@ BEGIN
                             jr_setget(jgetf_parent__cPathFindingNodeCost(l_neighbor), l_current);
                             IF jr_exc # NIL THEN RETURN NIL END;
                             IF (~jm_contains_1__hO__cABPriorityQueue(this.f_openPriorityQueue, l_neighbor)) THEN
-                                IF jm_isOfFourDirections_2__hOO__cBasicGeographicMap(l_geographicMapInterface, jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_current), jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_neighbor)) THEN
+                                IF jm_isOfFourDirections_2__hOO__cBasicGeographicMap(l_geographicMapInterface_j1, jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_current), jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_neighbor)) THEN
                                     jm_add_1__hO__cABPriorityQueue(this.f_openPriorityQueue, l_neighbor);
                                     IF jr_exc # NIL THEN RETURN NIL END;
                                 END;
@@ -379,7 +379,7 @@ BEGIN
 END m_findPathStart_3__pOOO_rV;
 PROCEDURE (VAR this: PathFinderDesc) m_findPathEnd_3__pOOO_rO*(l_start: Object; l_target: Object; l_multipassState: Object): Object, EXTENSIBLE;
   VAR
-    l_geographicMapInterface: Object;
+    l_geographicMapInterface_j1: Object;
     l_basicGeographicMapCellPositionFactory: Object;
     l_allBinaryTiledLayer: Object;
     l_targetNode: Object;
@@ -391,11 +391,11 @@ PROCEDURE (VAR this: PathFinderDesc) m_findPathEnd_3__pOOO_rO*(l_start: Object; 
     l_row: INTEGER;
     l_column: INTEGER;
 BEGIN
-        l_geographicMapInterface := jcast_BasicGeographicMap(this.f_geographicMapInterface);
+        l_geographicMapInterface_j1 := jcast_BasicGeographicMap(this.f_geographicMapInterface);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_allBinaryTiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        l_allBinaryTiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_targetNode := this.f_costArray.a[jm_getColumn_0__h__cGeographicMapCellPosition(l_target)](JObjArray).a[jm_getRow_0__h__cGeographicMapCellPosition(l_target)];
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -423,7 +423,7 @@ BEGIN
                     IF ~((l_row < (jm_getRow_0__h__cGeographicMapCellPosition(jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_current)) + 2))) THEN EXIT END;
                     IF jr_exc # NIL THEN RETURN NIL END;
                     LOOP
-                    IF (((((l_column > 0) & (l_row > 0)) & (l_column < jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & (l_row < jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & jm_isOnMap_1__hO__cBasicGeographicMap(l_geographicMapInterface, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_basicGeographicMapCellPositionFactory, l_column, l_row))) THEN
+                    IF (((((l_column > 0) & (l_row > 0)) & (l_column < jm_getColumns_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & (l_row < jm_getRows_0__h__cAllBinaryTiledLayer(l_allBinaryTiledLayer))) & jm_isOnMap_1__hO__cBasicGeographicMap(l_geographicMapInterface_j1, jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_basicGeographicMapCellPositionFactory, l_column, l_row))) THEN
                         l_neighbor := this.f_costArray.a[l_column](JObjArray).a[l_row];
                         IF jr_exc # NIL THEN RETURN NIL END;
                         IF jm_contains_1__hO__cABHashSet(this.f_closedSet, l_neighbor) THEN
@@ -440,7 +440,7 @@ BEGIN
                             jr_setget(jgetf_parent__cPathFindingNodeCost(l_neighbor), l_current);
                             IF jr_exc # NIL THEN RETURN NIL END;
                             IF (~jm_contains_1__hO__cABPriorityQueue(this.f_openPriorityQueue, l_neighbor)) THEN
-                                IF jm_isOfFourDirections_2__hOO__cBasicGeographicMap(l_geographicMapInterface, jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_current), jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_neighbor)) THEN
+                                IF jm_isOfFourDirections_2__hOO__cBasicGeographicMap(l_geographicMapInterface_j1, jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_current), jgetf_geographicMapCellPosition__cPathFindingNodeCost(l_neighbor)) THEN
                                     jm_add_1__hO__cABPriorityQueue(this.f_openPriorityQueue, l_neighbor);
                                     IF jr_exc # NIL THEN RETURN NIL END;
                                 END;

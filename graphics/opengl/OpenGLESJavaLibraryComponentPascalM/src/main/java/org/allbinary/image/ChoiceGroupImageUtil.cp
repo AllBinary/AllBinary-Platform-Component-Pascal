@@ -62,7 +62,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_imageArray := jm_getImageArray_0__h__cChoiceGroupImageFactory(l_choiceGroupFactory);
         IF jr_exc # NIL THEN RETURN END;
-        IF jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+        IF jm_isDefault_1__hU__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
             l_preResourceImageUtil := PreResourceImageUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_size := jr_alen(l_imageArray);
@@ -80,6 +80,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_init_0__p_rV;
+(*jparams ChoiceGroupImageUtil__m_update_1__pO_rV GL*)
 PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m_update_1__pO_rV*(l_gl: Object), EXTENSIBLE;
   VAR
     l_features: Object;
@@ -95,7 +96,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_imageArray := jm_getImageArray_0__h__cChoiceGroupImageFactory(l_choiceGroupFactory);
         IF jr_exc # NIL THEN RETURN END;
-        IF jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+        IF jm_isDefault_1__hU__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
             l_preResourceImageUtil := PreResourceImageUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_size := jr_alen(l_imageArray);
@@ -113,7 +114,8 @@ BEGIN
         jm_init_1__hAO__cChoiceGroupImageFactory(l_choiceGroupFactory, l_imageArray);
         IF jr_exc # NIL THEN RETURN END;
 END m_update_1__pO_rV;
-PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m_update_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
+(*jparams ChoiceGroupImageUtil__m_b_update_1__pO_rV Graphics*)
+PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m_b_update_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
   VAR
     l_features: Object;
     l_choiceGroupFactory: Object;
@@ -128,7 +130,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_imageArray := jm_getImageArray_0__h__cChoiceGroupImageFactory(l_choiceGroupFactory);
         IF jr_exc # NIL THEN RETURN END;
-        IF jm_isDefault_1__hO__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
+        IF jm_isDefault_1__hU__cFeatures(l_features, jgetf_OPENGL__cOpenGLFeatureFactory(OpenGLFeatureFactory__s_getInstance_0__h())) THEN
             l_preResourceImageUtil := PreResourceImageUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_size := jr_alen(l_imageArray);
@@ -145,5 +147,5 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_init_1__hAO__cChoiceGroupImageFactory(l_choiceGroupFactory, l_imageArray);
         IF jr_exc # NIL THEN RETURN END;
-END m_update_1__pO_rV;
+END m_b_update_1__pO_rV;
 

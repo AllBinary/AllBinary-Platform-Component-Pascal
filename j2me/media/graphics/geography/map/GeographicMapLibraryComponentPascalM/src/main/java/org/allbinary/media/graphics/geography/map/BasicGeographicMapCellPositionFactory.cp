@@ -101,11 +101,11 @@ PROCEDURE (VAR this: BasicGeographicMapCellPositionFactoryDesc) m_visit_1__pO_rV
     l_column: INTEGER;
     l_commonSeps: Object;
     l_e: Object;
-    jres_N71170: Object;
-    jexc_N71170: Object;
-    jtbrk_N71170: BOOLEAN;
-    jtcont_N71170: BOOLEAN;
-  PROCEDURE jtry_N71170();
+    jres_N71301: Object;
+    jexc_N71301: Object;
+    jtbrk_N71301: BOOLEAN;
+    jtcont_N71301: BOOLEAN;
+  PROCEDURE jtry_N71301();
   BEGIN
             
             l_column := 0;
@@ -124,20 +124,20 @@ PROCEDURE (VAR this: BasicGeographicMapCellPositionFactoryDesc) m_visit_1__pO_rV
                 l_column := l_column + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71170;
+  END jtry_N71301;
 BEGIN
         l_tiledLayer := this.f_tiledLayer;
         l_columns := BasicGeographicMapCellPositionFactory__u_getColumns_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
         l_rows := BasicGeographicMapCellPositionFactory__u_getRows_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N71170 := FALSE; jtcont_N71170 := FALSE; jres_N71170 := NIL;
-        jtry_N71170(); jres_N71170 := jr_takeExc();
-        IF jres_N71170 # NIL THEN
-            jexc_N71170 := jr_excObj(jres_N71170);
+        jtbrk_N71301 := FALSE; jtcont_N71301 := FALSE; jres_N71301 := NIL;
+        jtry_N71301(); jres_N71301 := jr_takeExc();
+        IF jres_N71301 # NIL THEN
+            jexc_N71301 := jr_excObj(jres_N71301);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71170) THEN
-                l_e := jexc_N71170;
+            IF jisa_Exception(jexc_N71301) THEN
+                l_e := jexc_N71301;
             l_commonSeps := CommonSeps__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_appendint_1__hI__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_BRACKET_OPEN__cCommonSeps(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE__cCommonSeps(l_commonSeps)), jgetf_BRACKET_OPEN__cCommonSeps(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE__cCommonSeps(l_commonSeps))), this.jself, jr_str("visit"), l_e);
@@ -145,7 +145,7 @@ BEGIN
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71170);
+                jr_throw(jres_N71301);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

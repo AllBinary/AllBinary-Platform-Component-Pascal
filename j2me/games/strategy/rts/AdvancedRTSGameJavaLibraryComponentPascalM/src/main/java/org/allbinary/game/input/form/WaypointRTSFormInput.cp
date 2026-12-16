@@ -317,7 +317,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m_attemptBuild_4__pOOOI_rZ;
-PROCEDURE (VAR this: WaypointRTSFormInputDesc) m_addWayPoint_1__pO_rV*(l_layerInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: WaypointRTSFormInputDesc) m_addWayPoint_1__pO_rV*(l_layerInterface_j1: Object), EXTENSIBLE;
   VAR
     l_stickyAssociatedAdvandedRtsLayer: Object;
     l_list: Object;
@@ -328,15 +328,15 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_destroyAndClear_1__hO__cRTSLayerUtil(RTSLayerUtil__s_getInstance_0__h(), l_list);
         IF jr_exc # NIL THEN RETURN END;
-        jm_add_1__hO__cBasicArrayList(l_list, l_layerInterface);
+        jm_add_1__hO__cBasicArrayList(l_list, l_layerInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
         IF this.f_isPrimaryWaypointCreator THEN
-            jm_setWaypointLayer_1__hO__cPrimaryWaypointHelper(PrimaryWaypointHelper__s_getInstance_0__h(), l_layerInterface);
+            jm_setWaypointLayer_1__hO__cPrimaryWaypointHelper(PrimaryWaypointHelper__s_getInstance_0__h(), l_layerInterface_j1);
             IF jr_exc # NIL THEN RETURN END;
         END;
-        jm_setRtsLayer_1__hO__cRTSLayerEvent(this.f_WAYPOINT_EVENT, l_layerInterface);
+        jm_setRtsLayer_1__hO__cRTSLayerEvent(this.f_WAYPOINT_EVENT, l_layerInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
-        jm_fireEvent_1__hO__cWaypointEventHandler(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_elemObjArray(jm_getGroupInterface_0__h__cWaypointLayer(l_layerInterface), 0)), this.f_WAYPOINT_EVENT);
+        jm_fireEvent_1__hO__cWaypointEventHandler(WaypointEventHandlerFactory__s_getInstance_1__hO(jr_elemObjArray(jm_getGroupInterface_0__h__cWaypointLayer(l_layerInterface_j1), 0)), this.f_WAYPOINT_EVENT);
         IF jr_exc # NIL THEN RETURN END;
 END m_addWayPoint_1__pO_rV;
 

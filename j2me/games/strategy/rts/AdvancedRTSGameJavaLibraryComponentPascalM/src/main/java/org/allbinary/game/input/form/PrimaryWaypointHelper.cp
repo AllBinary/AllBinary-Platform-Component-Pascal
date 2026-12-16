@@ -55,8 +55,8 @@ BEGIN
         RETURN this.f_waypointLayer;
     RETURN NIL;
 END m_getWaypointLayer_0__p_rO;
-PROCEDURE (VAR this: PrimaryWaypointHelperDesc) m_setWaypointLayer_1__pO_rV*(l_waypointLayer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: PrimaryWaypointHelperDesc) m_setWaypointLayer_1__pO_rV*(l_waypointLayer_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_waypointLayer := l_waypointLayer;
+        this.f_waypointLayer := l_waypointLayer_j1;
 END m_setWaypointLayer_1__pO_rV;
 

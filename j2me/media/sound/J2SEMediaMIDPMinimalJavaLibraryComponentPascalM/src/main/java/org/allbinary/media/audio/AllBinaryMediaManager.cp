@@ -100,33 +100,33 @@ PROCEDURE AllBinaryMediaManager__s_createPlayer_1__pT*(l_resource: Object): Obje
     l_logUtil: Object;
     l_commonString: Object;
     l_e: Object;
-    jres_N78355: Object;
-    jexc_N78355: Object;
-    jtbrk_N78355: BOOLEAN;
-    jtcont_N78355: BOOLEAN;
+    jres_N79163: Object;
+    jexc_N79163: Object;
+    jtbrk_N79163: BOOLEAN;
+    jtcont_N79163: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N78355();
+  PROCEDURE jtry_N79163();
   BEGIN
                 l_inputStream := jm_getResourceAsStream_1__hT__cResourceUtil(ResourceUtil__s_getInstance_0__h(), l_resource);
                 IF jr_exc # NIL THEN RETURN END;
                 l_bufferedInputStream := BufferedInputStream__new_1__hO(l_inputStream);
                 IF jr_exc # NIL THEN RETURN END;
                 jretv := PCClipWavPlayer__new_1__hO(l_bufferedInputStream); jret := TRUE; RETURN;
-  END jtry_N78355;
+  END jtry_N79163;
 BEGIN
     AllBinaryMediaManager__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        IF jm_startsWith_1__hT__cString(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) THEN
+        IF (((l_resource # NIL) & (Manager__sget_TONE_DEVICE_LOCATOR() # NIL)) & jm_startsWith_1__hT__cString(l_resource, Manager__sget_TONE_DEVICE_LOCATOR())) THEN
             RETURN AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOT(ByteArrayInputStream__new_1__hAB(jgetf_NULL_BYTE_ARRAY__cNullUtil(NullUtil__s_getInstance_0__h())), jm_getName_0__h__cAudioContentTypeData(jgetf_MIME_AUDIO_TONE__cAudioContentTypeDataFactory(AudioContentTypeDataFactory__s_getInstance_0__h())));
         ELSIF jm_isFeature_1__hO__cFeatures(Features__s_getInstance_0__h(), jgetf_SOUND__cGameFeatureFactory(GameFeatureFactory__s_getInstance_0__h())) THEN
-            jtbrk_N78355 := FALSE; jtcont_N78355 := FALSE; jres_N78355 := NIL;
-            jtry_N78355(); jres_N78355 := jr_takeExc();
-            IF jres_N78355 # NIL THEN
-                jexc_N78355 := jr_excObj(jres_N78355);
+            jtbrk_N79163 := FALSE; jtcont_N79163 := FALSE; jres_N79163 := NIL;
+            jtry_N79163(); jres_N79163 := jr_takeExc();
+            IF jres_N79163 # NIL THEN
+                jexc_N79163 := jr_excObj(jres_N79163);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                IF jisa_Exception(jexc_N78355) THEN
-                    l_e := jexc_N78355;
+                IF jisa_Exception(jexc_N79163) THEN
+                    l_e := jexc_N79163;
                 l_logUtil := LogUtil__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN NIL END;
                 l_commonString := CommonStrings__s_getInstance_0__h();
@@ -135,7 +135,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
                 RETURN NoPlayer__sget_NO_PLAYER();
                 ELSE
-                    jr_throw(jres_N78355);
+                    jr_throw(jres_N79163);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;

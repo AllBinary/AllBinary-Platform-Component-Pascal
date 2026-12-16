@@ -81,7 +81,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     this.f_pathAnimation := jm_getInstance_1__hI__cNullAnimationFactory(NullAnimationFactory__s_getFactoryInstance_0__h(), 0);
     IF jr_exc # NIL THEN RETURN END;
-    this.f_captionAnimationHelper := CaptionAnimationHelper__new_5__hUIIII(jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_RESOURCE__cLayerCaptionResources(LayerCaptionResources__s_getInstance_0__h())), 0), (-23), (-25), 6, 0);
+    this.f_captionAnimationHelper := CaptionAnimationHelper__new_5__hOIIII(jm_getInstance_1__hI__cAnimationInterfaceFactoryInterface(jm_get_1__hT__cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0__h(), jgetf_RESOURCE__cLayerCaptionResources(LayerCaptionResources__s_getInstance_0__h())), 0), (-23), (-25), 6, 0);
     IF jr_exc # NIL THEN RETURN END;
     this.f_resourceLoad := 0;
     this.f_rtsLogHelper := RTSLayerLogHelper__s_getInstance_0__h();
@@ -95,7 +95,7 @@ BEGIN
     this.f_CAPITAL_EVENT := CapitalEvent__new_1__hO(this);
     IF jr_exc # NIL THEN RETURN END;
 END UnitLayer__initFields;
-PROCEDURE UnitLayer__init_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO*(this: UnitLayer; l_remoteInfo: Object; l_parentLayer: Object; l_advancedRTSProperties: Object; l_groupInterface: JObjArray; l_rootName: Object; l_name: Object; l_vehicleProperties: Object; l_healthInterface: Object; l_maxResourceLoad: Object; l_moveSoundInterface: Object; l_waypointLayerInterfaceFactoryInterface: Object; l_animationInterfaceFactoryInterface: Object; l_emptyAnimationInterfaceFactoryInterface: Object; l_baseAnimationInterfaceFactoryInterface: Object; l_buildAnimationInterfaceFactoryInterface: Object; l_verticleBuildAnimationInterfaceFactoryInterface: Object; l_decalAnimationInterfaceFactoryInterface: Object; l_resourceAnimationInterfaceFactoryInterface: Object; l_proceduralAnimationInterfaceFactoryInterface: Object; l_rectangle: Object; l_direction: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER; l_viewPosition: Object);
+PROCEDURE UnitLayer__init_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO*(this: UnitLayer; l_remoteInfo: Object; l_parentLayer: Object; l_advancedRTSProperties: Object; l_groupInterface: JObjArray; l_rootName: Object; l_name: Object; l_vehicleProperties: Object; l_healthInterface: Object; l_maxResourceLoad_j1: Object; l_moveSoundInterface: Object; l_waypointLayerInterfaceFactoryInterface: Object; l_animationInterfaceFactoryInterface: Object; l_emptyAnimationInterfaceFactoryInterface: Object; l_baseAnimationInterfaceFactoryInterface: Object; l_buildAnimationInterfaceFactoryInterface: Object; l_verticleBuildAnimationInterfaceFactoryInterface: Object; l_decalAnimationInterfaceFactoryInterface: Object; l_resourceAnimationInterfaceFactoryInterface: Object; l_proceduralAnimationInterfaceFactoryInterface: Object; l_rectangle: Object; l_direction: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER; l_viewPosition: Object);
 BEGIN
         AdvancedRTSGameLayer__init_18__hOOOAOTTOOOOOOOOOIIO(this, l_remoteInfo, l_parentLayer, l_advancedRTSProperties, l_groupInterface, l_rootName, l_name, l_healthInterface, WaypointRTSFormInput__new_2__hAOZ(l_groupInterface, TRUE), l_animationInterfaceFactoryInterface, l_emptyAnimationInterfaceFactoryInterface, l_baseAnimationInterfaceFactoryInterface, l_buildAnimationInterfaceFactoryInterface, l_verticleBuildAnimationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, l_viewPosition);
         IF jr_exc # NIL THEN RETURN END;
@@ -104,7 +104,7 @@ BEGIN
         UnitLayer__u_setCollidableInferface_1__hO(this, CollidableUnitBehavior__new_1__hZ(TRUE));
         IF jr_exc # NIL THEN RETURN END;
         this.f_waypointLayerInterfaceFactoryInterface := l_waypointLayerInterfaceFactoryInterface;
-        this.f_maxResourceLoad := jm_shortValue_0__h__cInteger(l_maxResourceLoad);
+        this.f_maxResourceLoad := jm_shortValue_0__h__cInteger(l_maxResourceLoad_j1);
         IF jr_exc # NIL THEN RETURN END;
         this.f_moveSoundInterface := l_moveSoundInterface;
         IF jm_isFeature_1__hO__cFeatures(Features__s_getInstance_0__h(), jgetf_DAMAGE_FLOATERS__cGameFeatureFactory(GameFeatureFactory__s_getInstance_0__h())) THEN
@@ -146,13 +146,13 @@ BEGIN
         this.f_initPathAnimation := PathAnimation__new_2__hOO(this, LinePathRelativeAnimation__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
 END UnitLayer__init_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO;
-PROCEDURE UnitLayer__new_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO*(l_remoteInfo: Object; l_parentLayer: Object; l_advancedRTSProperties: Object; l_groupInterface: JObjArray; l_rootName: Object; l_name: Object; l_vehicleProperties: Object; l_healthInterface: Object; l_maxResourceLoad: Object; l_moveSoundInterface: Object; l_waypointLayerInterfaceFactoryInterface: Object; l_animationInterfaceFactoryInterface: Object; l_emptyAnimationInterfaceFactoryInterface: Object; l_baseAnimationInterfaceFactoryInterface: Object; l_buildAnimationInterfaceFactoryInterface: Object; l_verticleBuildAnimationInterfaceFactoryInterface: Object; l_decalAnimationInterfaceFactoryInterface: Object; l_resourceAnimationInterfaceFactoryInterface: Object; l_proceduralAnimationInterfaceFactoryInterface: Object; l_rectangle: Object; l_direction: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER; l_viewPosition: Object): Object;
+PROCEDURE UnitLayer__new_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO*(l_remoteInfo: Object; l_parentLayer: Object; l_advancedRTSProperties: Object; l_groupInterface: JObjArray; l_rootName: Object; l_name: Object; l_vehicleProperties: Object; l_healthInterface: Object; l_maxResourceLoad_j1: Object; l_moveSoundInterface: Object; l_waypointLayerInterfaceFactoryInterface: Object; l_animationInterfaceFactoryInterface: Object; l_emptyAnimationInterfaceFactoryInterface: Object; l_baseAnimationInterfaceFactoryInterface: Object; l_buildAnimationInterfaceFactoryInterface: Object; l_verticleBuildAnimationInterfaceFactoryInterface: Object; l_decalAnimationInterfaceFactoryInterface: Object; l_resourceAnimationInterfaceFactoryInterface: Object; l_proceduralAnimationInterfaceFactoryInterface: Object; l_rectangle: Object; l_direction: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER; l_viewPosition: Object): Object;
   VAR this: UnitLayer;
 BEGIN
     UnitLayer__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UnitLayer__init_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO(this, l_remoteInfo, l_parentLayer, l_advancedRTSProperties, l_groupInterface, l_rootName, l_name, l_vehicleProperties, l_healthInterface, l_maxResourceLoad, l_moveSoundInterface, l_waypointLayerInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_emptyAnimationInterfaceFactoryInterface, l_baseAnimationInterfaceFactoryInterface, l_buildAnimationInterfaceFactoryInterface, l_verticleBuildAnimationInterfaceFactoryInterface, l_decalAnimationInterfaceFactoryInterface, l_resourceAnimationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_direction, l_x, l_y, l_z, l_viewPosition);
+    UnitLayer__init_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO(this, l_remoteInfo, l_parentLayer, l_advancedRTSProperties, l_groupInterface, l_rootName, l_name, l_vehicleProperties, l_healthInterface, l_maxResourceLoad_j1, l_moveSoundInterface, l_waypointLayerInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_emptyAnimationInterfaceFactoryInterface, l_baseAnimationInterfaceFactoryInterface, l_buildAnimationInterfaceFactoryInterface, l_verticleBuildAnimationInterfaceFactoryInterface, l_decalAnimationInterfaceFactoryInterface, l_resourceAnimationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_direction, l_x, l_y, l_z, l_viewPosition);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UnitLayer__new_25__pOOOAOTTOOOOOOOOOOOOOOOIIIO;
@@ -168,10 +168,10 @@ PROCEDURE (VAR this: UnitLayerDesc) m_updateWaypointBehavior_1__pO_rV*(l_geograp
     l_hashtable: Object;
     l_features: Object;
     l_waypoint: Object;
-  PROCEDURE jif_N105310(): Object;
+  PROCEDURE jif_N105668(): Object;
   BEGIN
     IF J2MEUtil__s_isHTML_0__h() THEN RETURN MultipassNoCacheWaypoint__new_2__hOO(this.jself, AttackSound__s_getInstance_0__h()) ELSE RETURN NoCacheWaypoint__new_2__hOO(this.jself, AttackSound__s_getInstance_0__h()) END;
-  END jif_N105310;
+  END jif_N105668;
 BEGIN
         l_hashtable := jm_createHashtable_0__h__cStdUtil(StdUtil__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
@@ -185,7 +185,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_features := Features__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        l_waypoint := jif_N105310();
+        l_waypoint := jif_N105668();
         IF jr_exc # NIL THEN RETURN END;
         jm_setWaypoint_1__hO__cWaypointBehaviorBase(UnitLayer__u_getWaypointBehavior_0__h(this.jself), l_waypoint);
         IF jr_exc # NIL THEN RETURN END;
@@ -200,7 +200,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_addListenerInterface_1__hO__cTrackingEventHandler(TrackingEventHandler__s_getInstance_0__h(), this.jself);
         IF jr_exc # NIL THEN RETURN END;
-        jm_addListenerInterface_1__hO__cWaypointEventHandler(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_elemObjArray(UnitLayer__u_getGroupInterface_0__h(this.jself), 0)), UnitLayer__u_getUnitWaypointBehavior_0__h(this.jself));
+        jm_addListenerInterface_1__hO__cWaypointEventHandler(WaypointEventHandlerFactory__s_getInstance_1__hO(jr_elemObjArray(UnitLayer__u_getGroupInterface_0__h(this.jself), 0)), UnitLayer__u_getUnitWaypointBehavior_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN END;
         jm_addListenerInterface_1__hO__cBuildingEventHandler(BuildingEventHandler__s_getInstance_0__h(), this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -395,11 +395,11 @@ PROCEDURE (VAR this: UnitLayerDesc) m_onMovement_1__pO_rV*(l_trackingEvent: Obje
   VAR
     l_layerInterface: Object;
     l_e: Object;
-    jres_N108765: Object;
-    jexc_N108765: Object;
-    jtbrk_N108765: BOOLEAN;
-    jtcont_N108765: BOOLEAN;
-  PROCEDURE jtry_N108765();
+    jres_N109123: Object;
+    jexc_N109123: Object;
+    jtbrk_N109123: BOOLEAN;
+    jtcont_N109123: BOOLEAN;
+  PROCEDURE jtry_N109123();
   BEGIN
             l_layerInterface := jcast_AdvancedRTSGameLayer(jm_getLayerInterface_0__h__cTrackingEvent(l_trackingEvent));
             IF jr_exc # NIL THEN RETURN END;
@@ -410,19 +410,19 @@ PROCEDURE (VAR this: UnitLayerDesc) m_onMovement_1__pO_rV*(l_trackingEvent: Obje
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N108765;
+  END jtry_N109123;
 BEGIN
-        jtbrk_N108765 := FALSE; jtcont_N108765 := FALSE; jres_N108765 := NIL;
-        jtry_N108765(); jres_N108765 := jr_takeExc();
-        IF jres_N108765 # NIL THEN
-            jexc_N108765 := jr_excObj(jres_N108765);
+        jtbrk_N109123 := FALSE; jtcont_N109123 := FALSE; jres_N109123 := NIL;
+        jtry_N109123(); jres_N109123 := jr_takeExc();
+        IF jres_N109123 # NIL THEN
+            jexc_N109123 := jr_excObj(jres_N109123);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N108765) THEN
-                l_e := jexc_N108765;
+            IF jisa_Exception(jexc_N109123) THEN
+                l_e := jexc_N109123;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onMovement"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N108765);
+                jr_throw(jres_N109123);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -629,7 +629,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
             IF jr_exc # NIL THEN RETURN END;
-            jm_processEvent_2__hOO(this.f_inputProcessorArray.a[l_key], l_layerManager, GameKeyEvent__sget_NONE());
+            jm_processEvent_2__hOO__cGameInputProcessor(this.f_inputProcessorArray.a[l_key], l_layerManager, GameKeyEvent__sget_NONE());
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;
@@ -656,7 +656,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_angle := jr_l2i(((jm_getAngle_0__h__cAngleInfo(l_angleInfo) + this.f_slightAngle)));
         IF jr_exc # NIL THEN RETURN END;
-        jm_put_2__hOO__cABHashtable(this.f_hashtable, jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), 1), jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), jr_l2i(jm_getValue_0__h__cAngle(jm_getAt_1__hI__cAngleFactory(AngleFactory__s_getInstance_0__h(), l_angle)))));
+        jm_put_2__hOO__cABHashtable(this.f_hashtable, jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), 1), jm_getAt_1__hI__cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory__s_getInstance_0__h(), jm_getValue_0__h__cAngle(jm_getAt_1__hI__cAngleFactory(AngleFactory__s_getInstance_0__h(), l_angle))));
         IF jr_exc # NIL THEN RETURN END;
         l_salvoInterface := jcast_SalvoInterface(jr_elemObjArray(UnitLayer__u_getPartInterfaceArray_0__h(this.jself), 0));
         IF jr_exc # NIL THEN RETURN END;
@@ -952,11 +952,11 @@ PROCEDURE (VAR this: UnitLayerDesc) m_move_0__p_rV*(), EXTENSIBLE;
     l_x: INTEGER;
     l_y: INTEGER;
     l_e: Object;
-    jres_N118402: Object;
-    jexc_N118402: Object;
-    jtbrk_N118402: BOOLEAN;
-    jtcont_N118402: BOOLEAN;
-  PROCEDURE jtry_N118402();
+    jres_N118760: Object;
+    jexc_N118760: Object;
+    jtbrk_N118760: BOOLEAN;
+    jtcont_N118760: BOOLEAN;
+  PROCEDURE jtry_N118760();
   BEGIN
             l_velocityProperties := jm_getVelocityProperties_0__h__cVehicleProperties(UnitLayer__u_getVehicleProperties_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
@@ -1016,19 +1016,19 @@ PROCEDURE (VAR this: UnitLayerDesc) m_move_0__p_rV*(), EXTENSIBLE;
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N118402;
+  END jtry_N118760;
 BEGIN
-        jtbrk_N118402 := FALSE; jtcont_N118402 := FALSE; jres_N118402 := NIL;
-        jtry_N118402(); jres_N118402 := jr_takeExc();
-        IF jres_N118402 # NIL THEN
-            jexc_N118402 := jr_excObj(jres_N118402);
+        jtbrk_N118760 := FALSE; jtcont_N118760 := FALSE; jres_N118760 := NIL;
+        jtry_N118760(); jres_N118760 := jr_takeExc();
+        IF jres_N118760 # NIL THEN
+            jexc_N118760 := jr_excObj(jres_N118760);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N118402) THEN
-                l_e := jexc_N118402;
+            IF jisa_Exception(jexc_N118760) THEN
+                l_e := jexc_N118760;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("move"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N118402);
+                jr_throw(jres_N118760);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -1119,7 +1119,7 @@ BEGIN
         UnitLayer__super_setDestroyed_1__hZ(this.jself, l_destroyed);
         IF jr_exc # NIL THEN RETURN END;
         IF UnitLayer__u_isDestroyed_0__h(this.jself) THEN
-            jm_removeListener_1__hO__cWaypointEventHandler(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_elemObjArray(UnitLayer__u_getGroupInterface_0__h(this.jself), 0)), UnitLayer__u_getUnitWaypointBehavior_0__h(this.jself));
+            jm_removeListener_1__hO__cWaypointEventHandler(WaypointEventHandlerFactory__s_getInstance_1__hO(jr_elemObjArray(UnitLayer__u_getGroupInterface_0__h(this.jself), 0)), UnitLayer__u_getUnitWaypointBehavior_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
             jm_removeListener_1__hO__cTrackingEventHandler(TrackingEventHandler__s_getInstance_0__h(), this.jself);
             IF jr_exc # NIL THEN RETURN END;
@@ -1199,7 +1199,7 @@ PROCEDURE (VAR this: UnitLayerDesc) m_createHudPaintable_0__p_rO*(): Object, EXT
 BEGIN
         l_rtsLayerHudPaintable := RTSLayerHudPaintable__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_setBasicColorP_1__hU__cRTSLayerHudPaintable(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(this.f_allBinaryGameLayerManagerP));
+        jm_setBasicColorP_1__hO__cRTSLayerHudPaintable(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(this.f_allBinaryGameLayerManagerP));
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_setRtsLayer_1__hO__cRTSLayerHudPaintable(l_rtsLayerHudPaintable, this.jself);
         IF jr_exc # NIL THEN RETURN NIL END;

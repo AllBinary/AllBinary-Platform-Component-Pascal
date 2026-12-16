@@ -58,27 +58,27 @@ END m_paint_1__pO_rV;
 PROCEDURE (VAR this: WaypointLayerDesc) m_processTick_1__pO_rV*(l_allBinaryLayerManager: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81652: Object;
-    jexc_N81652: Object;
-    jtbrk_N81652: BOOLEAN;
-    jtcont_N81652: BOOLEAN;
-  PROCEDURE jtry_N81652();
+    jres_N81728: Object;
+    jexc_N81728: Object;
+    jtbrk_N81728: BOOLEAN;
+    jtcont_N81728: BOOLEAN;
+  PROCEDURE jtry_N81728();
   BEGIN
             jm_nextFrame_0__h__cIndexedAnimation(this.f_indexedButShouldBeRotationAnimationInterface);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81652;
+  END jtry_N81728;
 BEGIN
-        jtbrk_N81652 := FALSE; jtcont_N81652 := FALSE; jres_N81652 := NIL;
-        jtry_N81652(); jres_N81652 := jr_takeExc();
-        IF jres_N81652 # NIL THEN
-            jexc_N81652 := jr_excObj(jres_N81652);
+        jtbrk_N81728 := FALSE; jtcont_N81728 := FALSE; jres_N81728 := NIL;
+        jtry_N81728(); jres_N81728 := jr_takeExc();
+        IF jres_N81728 # NIL THEN
+            jexc_N81728 := jr_excObj(jres_N81728);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81652) THEN
-                l_e := jexc_N81652;
+            IF jisa_Exception(jexc_N81728) THEN
+                l_e := jexc_N81728;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("processTick"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81652);
+                jr_throw(jres_N81728);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

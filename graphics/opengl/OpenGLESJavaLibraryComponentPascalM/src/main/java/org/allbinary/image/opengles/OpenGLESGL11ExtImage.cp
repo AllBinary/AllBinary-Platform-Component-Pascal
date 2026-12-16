@@ -47,29 +47,29 @@ END OpenGLESGL11ExtImage__new_3__pOOO;
 PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m_onDisplayChangeEvent_1__pO_rV*(l_displayChangeEvent: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N76401: Object;
-    jexc_N76401: Object;
-    jtbrk_N76401: BOOLEAN;
-    jtcont_N76401: BOOLEAN;
-  PROCEDURE jtry_N76401();
+    jres_N76440: Object;
+    jexc_N76440: Object;
+    jtbrk_N76440: BOOLEAN;
+    jtcont_N76440: BOOLEAN;
+  PROCEDURE jtry_N76440();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onResize"));
             IF jr_exc # NIL THEN RETURN END;
             this.f_a := (jm_getLastHeight_0__h__cDisplayInfoSingleton(DisplayInfoSingleton__s_getInstance_0__h()) - OpenGLESGL11ExtImage__u_getHeight_0__h(this.jself));
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N76401;
+  END jtry_N76440;
 BEGIN
-        jtbrk_N76401 := FALSE; jtcont_N76401 := FALSE; jres_N76401 := NIL;
-        jtry_N76401(); jres_N76401 := jr_takeExc();
-        IF jres_N76401 # NIL THEN
-            jexc_N76401 := jr_excObj(jres_N76401);
+        jtbrk_N76440 := FALSE; jtcont_N76440 := FALSE; jres_N76440 := NIL;
+        jtry_N76440(); jres_N76440 := jr_takeExc();
+        IF jres_N76440 # NIL THEN
+            jexc_N76440 := jr_excObj(jres_N76440);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N76401) THEN
-                l_e := jexc_N76401;
+            IF jisa_Exception(jexc_N76440) THEN
+                l_e := jexc_N76440;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onResize"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N76401);
+                jr_throw(jres_N76440);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -95,19 +95,19 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_set_1__pO_rV;
-PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m_draw_4__pOIII_rV*(l_gl: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m_draw_4__pOIII_rV*(l_gl_j1: Object; l_x: INTEGER; l_y: INTEGER; l_z: INTEGER), EXTENSIBLE;
   VAR
     l_gl11Ext: Object;
 BEGIN
-        jm_glEnable_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D());
+        jm_glEnable_1__hI__cGL10(l_gl_j1, GL10__sget_GL_TEXTURE_2D());
         IF jr_exc # NIL THEN RETURN END;
-        jm_glBindTexture_2__hII__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID__cOpenGLESImageProperties(this.f_openGLESImageProperties));
+        jm_glBindTexture_2__hII__cGL10(l_gl_j1, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID__cOpenGLESImageProperties(this.f_openGLESImageProperties));
         IF jr_exc # NIL THEN RETURN END;
-        l_gl11Ext := jcast_GL11Ext(l_gl);
+        l_gl11Ext := jcast_GL11Ext(l_gl_j1);
         IF jr_exc # NIL THEN RETURN END;
         jm_glDrawTexfOES_5__hFFFFF__cGL11Ext(l_gl11Ext, jr_d2f(l_x), jr_d2f(((this.f_a - l_y))), jr_d2f(l_z), jr_d2f(OpenGLESGL11ExtImage__u_getWidth_0__h(this.jself)), jr_d2f(OpenGLESGL11ExtImage__u_getHeight_0__h(this.jself)));
         IF jr_exc # NIL THEN RETURN END;
-        jm_glDisable_1__hI__cGL10(l_gl, GL10__sget_GL_TEXTURE_2D());
+        jm_glDisable_1__hI__cGL10(l_gl_j1, GL10__sget_GL_TEXTURE_2D());
         IF jr_exc # NIL THEN RETURN END;
 END m_draw_4__pOIII_rV;
 

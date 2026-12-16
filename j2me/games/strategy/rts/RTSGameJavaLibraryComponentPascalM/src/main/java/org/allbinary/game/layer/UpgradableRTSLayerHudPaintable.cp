@@ -106,24 +106,24 @@ BEGIN
 END m_update_0__p_rV;
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m_updateSelectionInfo_0__p_rV*(), EXTENSIBLE;
   VAR
-    l_rtsLayer: Object;
+    l_rtsLayer_j1: Object;
 BEGIN
-        l_rtsLayer := jcast_RTSLayer(UpgradableRTSLayerHudPaintable__u_getRtsLayer_0__h(this.jself));
+        l_rtsLayer_j1 := jcast_RTSLayer(UpgradableRTSLayerHudPaintable__u_getRtsLayer_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN END;
-        jm_update_1__hO__cRTSLayerCompositePaintable(this.f_rtsLayerCompositePaintableLateInit, l_rtsLayer);
+        jm_update_1__hO__cRTSLayerCompositePaintable(this.f_rtsLayerCompositePaintableLateInit, l_rtsLayer_j1);
         IF jr_exc # NIL THEN RETURN END;
-        UpgradableRTSLayerHudPaintable__u_setAnimationInterface_1__hO(this.jself, jm_getVerticleBuildAnimationInterface_0__h__cRTSLayer(l_rtsLayer));
+        UpgradableRTSLayerHudPaintable__u_setAnimationInterface_1__hO(this.jself, jm_getVerticleBuildAnimationInterface_0__h__cRTSLayer(l_rtsLayer_j1));
         IF jr_exc # NIL THEN RETURN END;
-        UpgradableRTSLayerHudPaintable__u_setName_1__hT(this.jself, jm_getName_0__h__cRTSLayer(l_rtsLayer));
+        UpgradableRTSLayerHudPaintable__u_setName_1__hT(this.jself, jm_getName_0__h__cRTSLayer(l_rtsLayer_j1));
         IF jr_exc # NIL THEN RETURN END;
 END m_updateSelectionInfo_0__p_rV;
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m_updateInfo_0__p_rV*(), EXTENSIBLE;
   VAR
-    l_rtsLayer: Object;
+    l_rtsLayer_j1: Object;
 BEGIN
-        l_rtsLayer := jcast_RTSLayer(UpgradableRTSLayerHudPaintable__u_getRtsLayer_0__h(this.jself));
+        l_rtsLayer_j1 := jcast_RTSLayer(UpgradableRTSLayerHudPaintable__u_getRtsLayer_0__h(this.jself));
         IF jr_exc # NIL THEN RETURN END;
-        this.f_percentComplete := jm_getPercentComplete_0__h__cRTSLayer(l_rtsLayer);
+        this.f_percentComplete := jm_getPercentComplete_0__h__cRTSLayer(l_rtsLayer_j1);
         IF jr_exc # NIL THEN RETURN END;
         IF (this.f_percentComplete < 10) THEN
             this.f_percentCompleteX := 32;
@@ -151,9 +151,9 @@ BEGIN
         jm_paintXY_3__hOUU__cAnimation(UpgradableRTSLayerHudPaintable__u_getAnimationInterface_0__h(this.jself), l_graphics, this.f_imageX, this.f_y);
         IF jr_exc # NIL THEN RETURN END;
 END m_paint_1__pO_rV;
-PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m_setRtsLayer_1__pO_rV*(l_rtsLayer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m_setRtsLayer_1__pO_rV*(l_rtsLayer_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_rtsLayer := l_rtsLayer;
+        this.f_rtsLayer := l_rtsLayer_j1;
 END m_setRtsLayer_1__pO_rV;
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m_getRtsLayer_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN

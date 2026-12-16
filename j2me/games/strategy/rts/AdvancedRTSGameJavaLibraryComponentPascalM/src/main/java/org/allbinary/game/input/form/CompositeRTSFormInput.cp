@@ -64,7 +64,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_setAllBinaryGameLayerManager_1__hO(this.f_rtsFormInputArray.a[l_index], l_allBinaryGameLayerManager);
+            jm_setAllBinaryGameLayerManager_1__hO__cRTSFormInput(this.f_rtsFormInputArray.a[l_index], l_allBinaryGameLayerManager);
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index + 1;
         END;
@@ -81,12 +81,12 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         IF (CompositeRTSFormInput__u_isStickyItemSelected_0__h(this.jself) & (l_associatedRtsLayer = CollidableDestroyableDamageableLayer__s_getNullInstance_0__h())) THEN
             IF (CompositeRTSFormInput__u_getSelectedStickyItemIndex_0__h(this.jself) <= this.f_itemIndex.a[0]) THEN
-                jm_processAtPoint_4__hOOOO(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
+                jm_processAtPoint_4__hOOOO__cRTSFormInput(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         ELSIF (l_index > this.f_itemIndex.a[0]) THEN
-            jm_processAtPoint_4__hOOOO(this.f_rtsFormInputArray.a[1], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
+            jm_processAtPoint_4__hOOOO__cRTSFormInput(this.f_rtsFormInputArray.a[1], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -101,49 +101,49 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         IF (CompositeRTSFormInput__u_isStickyItemSelected_0__h(this.jself) & (l_associatedRtsLayer = CollidableDestroyableDamageableLayer__s_getNullInstance_0__h())) THEN
             IF (CompositeRTSFormInput__u_getSelectedStickyItemIndex_0__h(this.jself) <= this.f_itemIndex.a[0]) THEN
-                jm_processGameSpecific_5__hOOOOI(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+                jm_processGameSpecific_5__hOOOOI__cRTSFormInput(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         ELSIF (l_index > this.f_itemIndex.a[0]) THEN
-            jm_processGameSpecific_5__hOOOOI(this.f_rtsFormInputArray.a[1], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+            jm_processGameSpecific_5__hOOOOI__cRTSFormInput(this.f_rtsFormInputArray.a[1], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_processGameSpecific_5__pOOOOI_rV;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_processSticky_4__pOOOO_rZ*(l_associatedRtsLayer: Object; l_rtsPlayerLayerInterface: Object; l_layerManager: Object; l_point: Object): BOOLEAN, EXTENSIBLE;
 BEGIN
-        RETURN jm_processSticky_4__hOOOO(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
+        RETURN jm_processSticky_4__hOOOO__cRTSFormInput(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
     RETURN FALSE;
 END m_processSticky_4__pOOOO_rZ;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_processStickyGameSpecific_5__pOOOOI_rV*(l_associatedRtsLayer: Object; l_rtsPlayerLayerInterface: Object; l_layerManager: Object; l_item: Object; l_index: INTEGER), EXTENSIBLE;
 BEGIN
-        jm_processStickyGameSpecific_5__hOOOOI(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+        jm_processStickyGameSpecific_5__hOOOOI__cRTSFormInput(this.f_rtsFormInputArray.a[0], l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
         IF jr_exc # NIL THEN RETURN END;
 END m_processStickyGameSpecific_5__pOOOOI_rV;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_getSelectedStickyItemIndex_0__p_rI*(): INTEGER, EXTENSIBLE;
 BEGIN
-        RETURN jm_getSelectedStickyItemIndex_0__h(this.f_rtsFormInputArray.a[0]);
+        RETURN jm_getSelectedStickyItemIndex_0__h__cRTSFormInput(this.f_rtsFormInputArray.a[0]);
     RETURN 0;
 END m_getSelectedStickyItemIndex_0__p_rI;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_isStickyItemSelected_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
 BEGIN
-        RETURN jm_isStickyItemSelected_0__h(this.f_rtsFormInputArray.a[0]);
+        RETURN jm_isStickyItemSelected_0__h__cRTSFormInput(this.f_rtsFormInputArray.a[0]);
     RETURN FALSE;
 END m_isStickyItemSelected_0__p_rZ;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_setStickyItemSelected_1__pZ_rV*(l_stickyItemSelected: BOOLEAN), EXTENSIBLE;
 BEGIN
-        jm_setStickyItemSelected_1__hZ(this.f_rtsFormInputArray.a[0], l_stickyItemSelected);
+        jm_setStickyItemSelected_1__hZ__cRTSFormInput(this.f_rtsFormInputArray.a[0], l_stickyItemSelected);
         IF jr_exc # NIL THEN RETURN END;
 END m_setStickyItemSelected_1__pZ_rV;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_getSelectedStickyItem_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
-        RETURN jm_getSelectedStickyItem_0__h(this.f_rtsFormInputArray.a[0]);
+        RETURN jm_getSelectedStickyItem_0__h__cRTSFormInput(this.f_rtsFormInputArray.a[0]);
     RETURN NIL;
 END m_getSelectedStickyItem_0__p_rO;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m_setSelectedStickyItem_1__pO_rV*(l_selectedStickyItem: Object), EXTENSIBLE;
 BEGIN
-        jm_setSelectedStickyItem_1__hO(this.f_rtsFormInputArray.a[0], l_selectedStickyItem);
+        jm_setSelectedStickyItem_1__hO__cRTSFormInput(this.f_rtsFormInputArray.a[0], l_selectedStickyItem);
         IF jr_exc # NIL THEN RETURN END;
 END m_setSelectedStickyItem_1__pO_rV;
 

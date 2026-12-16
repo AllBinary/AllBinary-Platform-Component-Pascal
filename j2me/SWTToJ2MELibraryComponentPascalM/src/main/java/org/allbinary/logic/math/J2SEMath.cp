@@ -53,21 +53,21 @@ BEGIN
     RETURN 0;
 END m_round_1__pF_rI;
 PROCEDURE (VAR this: J2SEMathDesc) m_abs_1__pF_rF*(l_value: SHORTREAL): SHORTREAL, EXTENSIBLE;
-  PROCEDURE jif_N66128(): SHORTREAL;
+  PROCEDURE jif_N66134(): SHORTREAL;
   BEGIN
     IF ((l_value < 0.0E0)) THEN RETURN (-l_value) ELSE RETURN l_value END;
-  END jif_N66128;
+  END jif_N66134;
 BEGIN
-        RETURN jif_N66128();
+        RETURN jif_N66134();
     RETURN 0.0E0;
 END m_abs_1__pF_rF;
-PROCEDURE (VAR this: J2SEMathDesc) m_absdouble_1__pD_rD*(l_value: REAL): REAL, EXTENSIBLE;
-  PROCEDURE jif_N66220(): REAL;
+PROCEDURE (VAR this: J2SEMathDesc) m_absdouble_1__pD_rD*(l_value_j1: REAL): REAL, EXTENSIBLE;
+  PROCEDURE jif_N66226(): REAL;
   BEGIN
-    IF ((l_value < 0.0E0)) THEN RETURN (-l_value) ELSE RETURN l_value END;
-  END jif_N66220;
+    IF ((l_value_j1 < 0.0E0)) THEN RETURN (-l_value_j1) ELSE RETURN l_value_j1 END;
+  END jif_N66226;
 BEGIN
-        RETURN jif_N66220();
+        RETURN jif_N66226();
     RETURN 0.0E0;
 END m_absdouble_1__pD_rD;
 

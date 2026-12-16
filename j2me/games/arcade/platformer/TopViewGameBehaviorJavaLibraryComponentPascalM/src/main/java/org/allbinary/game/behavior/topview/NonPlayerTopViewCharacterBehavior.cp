@@ -49,12 +49,12 @@ PROCEDURE (VAR this: NonPlayerTopViewCharacterBehaviorDesc) m_terrainEvent_7__pO
     l_hasSolidBlock: BOOLEAN;
     l_terrainEvent: Object;
 BEGIN
-        l_maxColumns := jm_getColumns_0__h(jm_getAllBinaryTiledLayer_0__h(l_geographicMapInterfaceArray.a[0]));
+        l_maxColumns := jm_getColumns_0__h__cAllBinaryTiledLayer(jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0]));
         IF jr_exc # NIL THEN RETURN END;
         IF ((jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) > 0) & (jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) < l_maxColumns)) THEN
             l_nextTerrainGeographicMapCellPosition := SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
             IF jr_exc # NIL THEN RETURN END;
-            l_geographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h(l_geographicMapInterfaceArray.a[0]);
+            l_geographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterfaceArray.a[0]);
             IF jr_exc # NIL THEN RETURN END;
             IF (l_direction = jgetf_LEFT__cDirectionFactory(DirectionFactory__s_getInstance_0__h())) THEN
                 l_nextTerrainGeographicMapCellPosition := jm_getAt_2__hII__cBasicGeographicMapCellPositionFactory(l_geographicMapCellPositionFactory, (jm_getColumn_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition) - 1), jm_getRow_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition));

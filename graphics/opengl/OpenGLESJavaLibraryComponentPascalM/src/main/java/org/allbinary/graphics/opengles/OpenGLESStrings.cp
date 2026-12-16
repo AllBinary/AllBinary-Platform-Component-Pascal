@@ -76,7 +76,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m_charWidth_1__pC_rI;
-PROCEDURE (VAR this: OpenGLESStringsDesc) m_charsWidth_3__pACII_rI*(l_ch: JIntArray; l_offset: INTEGER; l_length: INTEGER): INTEGER, EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLESStringsDesc) m_charsWidth_3__pACII_rI*(l_ch_j1: JIntArray; l_offset: INTEGER; l_length: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN 0 END;

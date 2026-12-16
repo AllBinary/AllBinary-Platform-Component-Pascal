@@ -65,7 +65,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN FALSE END;
-            l_totalVisited := jm_getTotalVisited_0__h(this.f_geographicMapCellHistoryArray.a[l_index]);
+            l_totalVisited := jm_getTotalVisited_0__h__cGeographicMapCellHistory(this.f_geographicMapCellHistoryArray.a[l_index]);
             IF jr_exc # NIL THEN RETURN FALSE END;
             l_currentTotalVisited := this.f_totalVisitedArray.a[l_index];
             IF (l_currentTotalVisited < l_totalVisited) THEN

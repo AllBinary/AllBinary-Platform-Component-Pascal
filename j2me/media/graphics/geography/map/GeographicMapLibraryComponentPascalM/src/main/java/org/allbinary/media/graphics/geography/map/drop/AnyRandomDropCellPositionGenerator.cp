@@ -41,7 +41,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AnyRandomDropCellPositionGenerator__new_0__p;
-PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m_update_2__pOO_rV*(l_allBinaryGameLayerManager: Object; l_geographicMapInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m_update_2__pOO_rV*(l_allBinaryGameLayerManager: Object; l_geographicMapInterface_j1: Object), EXTENSIBLE;
   VAR
     l_basicGeographicMapCellPositionFactory: Object;
     l_randomFactory: Object;
@@ -52,12 +52,12 @@ PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m_update_2__pOO_rV*
     l_geographicMapCellPosition: Object;
     l_index: INTEGER;
 BEGIN
-        this.f_geographicMapInterface := l_geographicMapInterface;
-        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        this.f_geographicMapInterface := l_geographicMapInterface_j1;
+        l_basicGeographicMapCellPositionFactory := jm_getGeographicMapCellPositionFactory_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
         l_randomFactory := MyRandomFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        l_tiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface);
+        l_tiledLayer := jm_getAllBinaryTiledLayer_0__h__cBasicGeographicMap(l_geographicMapInterface_j1);
         IF jr_exc # NIL THEN RETURN END;
         l_total := (jm_getColumns_0__h__cAllBinaryTiledLayer(l_tiledLayer) * jm_getRows_0__h__cAllBinaryTiledLayer(l_tiledLayer));
         IF jr_exc # NIL THEN RETURN END;

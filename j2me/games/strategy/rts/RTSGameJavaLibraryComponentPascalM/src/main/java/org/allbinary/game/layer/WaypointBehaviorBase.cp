@@ -154,12 +154,12 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m_getWaypointPathsList_0__p_rO;
-PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m_setTarget_1__pO_rV*(l_layerInterface: Object), EXTENSIBLE;
+PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m_setTarget_1__pO_rV*(l_layerInterface_j1: Object), EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN END;
 END m_setTarget_1__pO_rV;
-PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m_setTargetWithDistance_2__pOI_rV*(l_layerInterface: Object; l_anotherTargetDistance: INTEGER), EXTENSIBLE;
+PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m_setTargetWithDistance_2__pOI_rV*(l_layerInterface_j1: Object; l_anotherTargetDistance: INTEGER), EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN END;

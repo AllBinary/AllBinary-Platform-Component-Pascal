@@ -25,7 +25,7 @@ END GLUtil__clinit;
 PROCEDURE GLUtil__initFields*(this: GLUtil);
 BEGIN
     this.f_BYTES_PER_FLOAT := 4;
-    this.f_NULL_FLOAT_BUFFER := jm_asFloatBuffer_0__h(ByteBuffer__s_allocateDirect_1__hI(0));
+    this.f_NULL_FLOAT_BUFFER := jm_asFloatBuffer_0__h__cByteBuffer(ByteBuffer__s_allocateDirect_1__hI(0));
     IF jr_exc # NIL THEN RETURN END;
 END GLUtil__initFields;
 PROCEDURE GLUtil__init_0__p*(this: GLUtil);
@@ -59,7 +59,7 @@ PROCEDURE (VAR this: GLUtilDesc) m_makeFloatBuffer3_3__pFFF_rO*(l_p_a: SHORTREAL
 BEGIN
         l_b := ByteBuffer__s_allocateDirect_1__hI((3 * this.f_BYTES_PER_FLOAT));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_order_1__hU__cByteBuffer(l_b, ByteOrder__s_nativeOrder_0__h());
+        jm_order_1__hO__cByteBuffer(l_b, ByteOrder__s_nativeOrder_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
         l_buffer := jm_asFloatBuffer_0__h__cByteBuffer(l_b);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -81,7 +81,7 @@ PROCEDURE (VAR this: GLUtilDesc) m_makeFloatBuffer4_4__pFFFF_rO*(l_p_a: SHORTREA
 BEGIN
         l_b := ByteBuffer__s_allocateDirect_1__hI((4 * this.f_BYTES_PER_FLOAT));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_order_1__hU__cByteBuffer(l_b, ByteOrder__s_nativeOrder_0__h());
+        jm_order_1__hO__cByteBuffer(l_b, ByteOrder__s_nativeOrder_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
         l_buffer := jm_asFloatBuffer_0__h__cByteBuffer(l_b);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -105,9 +105,9 @@ PROCEDURE (VAR this: GLUtilDesc) m_makeFloatBuffer_1__pO_rO*(l_byteBuffer: Objec
     l_unsigned: INTEGER;
     l_v: SHORTREAL;
 BEGIN
-        l_b := ByteBuffer__s_allocateDirect_1__hU((jm_limit_0__h__cByteBuffer(l_byteBuffer) * this.f_BYTES_PER_FLOAT));
+        l_b := ByteBuffer__s_allocateDirect_1__hI((jm_limit_0__h__cByteBuffer(l_byteBuffer) * this.f_BYTES_PER_FLOAT));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_order_1__hU__cByteBuffer(l_b, ByteOrder__s_nativeOrder_0__h());
+        jm_order_1__hO__cByteBuffer(l_b, ByteOrder__s_nativeOrder_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
         l_buffer := jm_asFloatBuffer_0__h__cByteBuffer(l_b);
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -115,7 +115,7 @@ BEGIN
         
         WHILE jm_hasRemaining_0__h__cByteBuffer(l_byteBuffer) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_unsigned := jr_bandI((jr_l2i(jm_get_0__h__cByteBuffer(l_byteBuffer))), 255);
+            l_unsigned := jr_bandI((jm_get_0__h__cByteBuffer(l_byteBuffer)), 255);
             IF jr_exc # NIL THEN RETURN NIL END;
             l_v := ((jr_d2f(l_unsigned)) / 255.0E0);
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -128,9 +128,9 @@ BEGIN
         RETURN l_buffer;
     RETURN NIL;
 END m_makeFloatBuffer_1__pO_rO;
-PROCEDURE (VAR this: GLUtilDesc) m_position_2__pOI_rO*(l_buffer: Object; l_newPosition: INTEGER): Object, EXTENSIBLE;
+PROCEDURE (VAR this: GLUtilDesc) m_position_2__pOI_rO*(l_buffer_j1: Object; l_newPosition: INTEGER): Object, EXTENSIBLE;
 BEGIN
-        RETURN jm_position_1__hI__cBuffer(l_buffer, l_newPosition);
+        RETURN jm_position_1__hI__cBuffer(l_buffer_j1, l_newPosition);
     RETURN NIL;
 END m_position_2__pOI_rO;
 PROCEDURE (VAR this: GLUtilDesc) m_rotateUVs_4__pAFFFF_rV*(l_uvs: JFloatArray; l_angleDegrees: SHORTREAL; l_pivotU: SHORTREAL; l_pivotV: SHORTREAL), EXTENSIBLE;

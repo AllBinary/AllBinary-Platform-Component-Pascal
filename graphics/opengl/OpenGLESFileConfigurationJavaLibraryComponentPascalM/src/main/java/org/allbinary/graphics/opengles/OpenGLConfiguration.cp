@@ -64,11 +64,11 @@ END OpenGLConfiguration__s_getInstance_0__p;
 PROCEDURE OpenGLConfiguration__init_0__p*(this: OpenGLConfiguration);
   VAR
     l_e: Object;
-    jres_N73340: Object;
-    jexc_N73340: Object;
-    jtbrk_N73340: BOOLEAN;
-    jtcont_N73340: BOOLEAN;
-  PROCEDURE jtry_N73340();
+    jres_N73640: Object;
+    jexc_N73640: Object;
+    jtbrk_N73640: BOOLEAN;
+    jtcont_N73640: BOOLEAN;
+  PROCEDURE jtry_N73640();
   BEGIN
             IF jm_isFile_1__hT__cFileFactory(FileFactory__s_getInstance_0__h(), this.f_FILE) THEN
                 OpenGLConfiguration__u_read_0__h(this);
@@ -78,23 +78,23 @@ PROCEDURE OpenGLConfiguration__init_0__p*(this: OpenGLConfiguration);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N73340;
+  END jtry_N73640;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
     OpenGLConfiguration__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N73340 := FALSE; jtcont_N73340 := FALSE; jres_N73340 := NIL;
-        jtry_N73340(); jres_N73340 := jr_takeExc();
-        IF jres_N73340 # NIL THEN
-            jexc_N73340 := jr_excObj(jres_N73340);
+        jtbrk_N73640 := FALSE; jtcont_N73640 := FALSE; jres_N73640 := NIL;
+        jtry_N73640(); jres_N73640 := jr_takeExc();
+        IF jres_N73640 # NIL THEN
+            jexc_N73640 := jr_excObj(jres_N73640);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N73340) THEN
-                l_e := jexc_N73340;
+            IF jisa_Exception(jexc_N73640) THEN
+                l_e := jexc_N73640;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N73340);
+                jr_throw(jres_N73640);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -118,9 +118,9 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m_read_0__p_rV*(), EXTENSIBLE;
     l_dataInputStream: Object;
     l_openGLValue: INTEGER;
     l_version: Object;
-    l_type: Object;
-    l_imageColor: Object;
-    l_color: Object;
+    l_type_j1: Object;
+    l_imageColor_j1: Object;
+    l_color_j1: Object;
 BEGIN
         l_openGLFeatureFactory := OpenGLFeatureFactory__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
@@ -156,12 +156,12 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        l_type := jm_readUTF_0__h__cDataInputStream(l_dataInputStream);
+        l_type_j1 := jm_readUTF_0__h__cDataInputStream(l_dataInputStream);
         IF jr_exc # NIL THEN RETURN END;
-        IF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_type, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_AS_GAME_THREAD__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        IF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_type_j1, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_AS_GAME_THREAD__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setType_1__hO(this.jself, jgetf_OPENGL_AS_GAME_THREAD__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
-        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_type, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_type_j1, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setType_1__hO(this.jself, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
         ELSE
@@ -169,35 +169,35 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        l_imageColor := jm_readUTF_0__h__cDataInputStream(l_dataInputStream);
+        l_imageColor_j1 := jm_readUTF_0__h__cDataInputStream(l_dataInputStream);
         IF jr_exc # NIL THEN RETURN END;
-        IF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_imageColor, jm_getName_0__h__cOpenGLFeature(jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        IF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_imageColor_j1, jm_getName_0__h__cOpenGLFeature(jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setImageColor_1__hO(this.jself, jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
-        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_imageColor, jm_getName_0__h__cOpenGLFeature(jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_imageColor_j1, jm_getName_0__h__cOpenGLFeature(jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setImageColor_1__hO(this.jself, jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
-        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_imageColor, jm_getName_0__h__cOpenGLFeature(jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_imageColor_j1, jm_getName_0__h__cOpenGLFeature(jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setImageColor_1__hO(this.jself, jgetf_IMAGE_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
         ELSE
-            jr_throw(Exception__new_1__hT(jr_concat(jr_str("OpenGLConfiguration: Error reading image color: "), l_imageColor)));
+            jr_throw(Exception__new_1__hT(jr_concat(jr_str("OpenGLConfiguration: Error reading image color: "), l_imageColor_j1)));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        l_color := jm_readUTF_0__h__cDataInputStream(l_dataInputStream);
+        l_color_j1 := jm_readUTF_0__h__cDataInputStream(l_dataInputStream);
         IF jr_exc # NIL THEN RETURN END;
-        IF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_color, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        IF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_color_j1, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setColor_1__hO(this.jself, jgetf_OPENGL_COLOR_DEPTH_4444__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
-        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_color, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_COLOR_DEPTH_565__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_color_j1, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_COLOR_DEPTH_565__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setColor_1__hO(this.jself, jgetf_OPENGL_COLOR_DEPTH_565__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
-        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_color, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_COLOR_DEPTH_8888__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm_compareTo_2__hTT__cTsUtil(this.f_tsUtil, l_color_j1, jm_getName_0__h__cOpenGLFeature(jgetf_OPENGL_COLOR_DEPTH_8888__cOpenGLFeatureFactory(l_openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration__u_setColor_1__hO(this.jself, jgetf_OPENGL_COLOR_DEPTH_8888__cOpenGLFeatureFactory(l_openGLFeatureFactory));
             IF jr_exc # NIL THEN RETURN END;
         ELSE
-            jr_throw(Exception__new_1__hT(jr_concat(jr_str("OpenGLConfiguration: Error reading color: "), l_color)));
+            jr_throw(Exception__new_1__hT(jr_concat(jr_str("OpenGLConfiguration: Error reading color: "), l_color_j1)));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -211,11 +211,11 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m_write_0__p_rV*(), EXTENSIBLE;
     l_fileOutputStream: Object;
     l_dataOutputStream: Object;
     l_e: Object;
-    jres_N75558: Object;
-    jexc_N75558: Object;
-    jtbrk_N75558: BOOLEAN;
-    jtcont_N75558: BOOLEAN;
-  PROCEDURE jtry_N75558();
+    jres_N75858: Object;
+    jexc_N75858: Object;
+    jtbrk_N75858: BOOLEAN;
+    jtcont_N75858: BOOLEAN;
+  PROCEDURE jtry_N75858();
   BEGIN
             PreLogUtil__s_put_3__hTOT(jr_concat(jr_str("Write Configuration: "), OpenGLConfiguration__u_toString_0__h(this.jself)), this.jself, jr_str("write"));
             IF jr_exc # NIL THEN RETURN END;
@@ -244,23 +244,23 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m_write_0__p_rV*(), EXTENSIBLE;
             IF jr_exc # NIL THEN RETURN END;
             jm_flush_0__h__cAbDataOutputStream(l_dataOutputStream);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75558;
+  END jtry_N75858;
 BEGIN
         l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N75558 := FALSE; jtcont_N75558 := FALSE; jres_N75558 := NIL;
-        jtry_N75558(); jres_N75558 := jr_takeExc();
-        IF jres_N75558 # NIL THEN
-            jexc_N75558 := jr_excObj(jres_N75558);
+        jtbrk_N75858 := FALSE; jtcont_N75858 := FALSE; jres_N75858 := NIL;
+        jtry_N75858(); jres_N75858 := jr_takeExc();
+        IF jres_N75858 # NIL THEN
+            jexc_N75858 := jr_excObj(jres_N75858);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75558) THEN
-                l_e := jexc_N75558;
+            IF jisa_Exception(jexc_N75858) THEN
+                l_e := jexc_N75858;
             jr_throw(l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
             jm_close_1__hO__cStreamUtil(StreamUtil__s_getInstance_0__h(), l_closeable);
             IF jr_exc # NIL THEN RETURN END;
-                jr_throw(jres_N75558);
+                jr_throw(jres_N75858);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

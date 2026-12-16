@@ -60,13 +60,13 @@ END m_init_0__p_rV;
 PROCEDURE (VAR this: RaceTrackDropCellPositionGeneratorDesc) m_isDropAllowedAt_1__pO_rZ*(l_geographicMapCellPosition: Object): BOOLEAN, EXTENSIBLE;
   VAR
     l_raceTrackGeographicMapCellType: Object;
-    l_raceTrackGeographicMapCellTypeFactory: Object;
+    l_raceTrackGeographicMapCellTypeFactory_j1: Object;
 BEGIN
         l_raceTrackGeographicMapCellType := jcast_RaceTrackGeographicMapCellType(jm_getCellTypeAt_1__hO__cRaceTrackGeographicMapInterface(this.f_raceTrackGeographicMap, l_geographicMapCellPosition));
         IF jr_exc # NIL THEN RETURN FALSE END;
-        l_raceTrackGeographicMapCellTypeFactory := jcast_RaceTrackGeographicMapCellTypeFactory(this.f_raceTrackGeographicMapCellTypeFactory);
+        l_raceTrackGeographicMapCellTypeFactory_j1 := jcast_RaceTrackGeographicMapCellTypeFactory(this.f_raceTrackGeographicMapCellTypeFactory);
         IF jr_exc # NIL THEN RETURN FALSE END;
-        IF ((l_raceTrackGeographicMapCellType = jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE__cRaceTrackGeographicMapCellTypeFactory(l_raceTrackGeographicMapCellTypeFactory)) OR (l_raceTrackGeographicMapCellType = jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE__cRaceTrackGeographicMapCellTypeFactory(l_raceTrackGeographicMapCellTypeFactory))) THEN
+        IF ((l_raceTrackGeographicMapCellType = jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE__cRaceTrackGeographicMapCellTypeFactory(l_raceTrackGeographicMapCellTypeFactory_j1)) OR (l_raceTrackGeographicMapCellType = jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE__cRaceTrackGeographicMapCellTypeFactory(l_raceTrackGeographicMapCellTypeFactory_j1))) THEN
             RETURN TRUE;
         END;
         IF jr_exc # NIL THEN RETURN FALSE END;

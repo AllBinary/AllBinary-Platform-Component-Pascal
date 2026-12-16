@@ -53,7 +53,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN FALSE END;
-            l_basicTopViewGeographicMapCellTypeFactory := jcast_BasicTopViewGeographicMapCellTypeFactory(jm_getGeographicMapCellTypeFactory_0__h(l_geographicMapInterfaceArray.a[l_index]));
+            l_basicTopViewGeographicMapCellTypeFactory := jcast_BasicTopViewGeographicMapCellTypeFactory(jm_getGeographicMapCellTypeFactory_0__h__cBasicGeographicMap(l_geographicMapInterfaceArray.a[l_index]));
             IF jr_exc # NIL THEN RETURN FALSE END;
             IF jm_isType_1__hO__cBasicTopViewGeographicMapCellType(jgetf_BLOCK_CELL_TYPE__cBasicTopViewGeographicMapCellTypeFactory(l_basicTopViewGeographicMapCellTypeFactory), l_geographicMapCellTypeArray.a[l_index]) THEN
                 RETURN TRUE;

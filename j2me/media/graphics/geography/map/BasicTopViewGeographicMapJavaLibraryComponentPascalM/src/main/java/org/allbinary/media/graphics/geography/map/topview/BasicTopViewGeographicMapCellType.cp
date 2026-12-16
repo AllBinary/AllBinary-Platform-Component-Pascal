@@ -26,18 +26,18 @@ BEGIN
 END BasicTopViewGeographicMapCellType__initFields;
 PROCEDURE BasicTopViewGeographicMapCellType__s_createType_3__pTII*(l_name: Object; l_type: INTEGER; l_cost: INTEGER): Object;
   VAR
-    l_types: Object;
+    l_types_j1: Object;
 BEGIN
     BasicTopViewGeographicMapCellType__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
-        l_types := BasicArrayListS__new_1__hI(1);
+        l_types_j1 := BasicArrayListS__new_1__hI(1);
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_add_1__hI__cBasicArrayList(l_types, l_type);
+        jm_add_1__hI__cBasicArrayList(l_types_j1, l_type);
         IF jr_exc # NIL THEN RETURN NIL END;
-        RETURN BasicTopViewGeographicMapCellType__new_3__hTOI(l_name, l_types, l_cost);
+        RETURN BasicTopViewGeographicMapCellType__new_3__hTOI(l_name, l_types_j1, l_cost);
     RETURN NIL;
 END BasicTopViewGeographicMapCellType__s_createType_3__pTII;
-PROCEDURE BasicTopViewGeographicMapCellType__init_3__pTOI*(this: BasicTopViewGeographicMapCellType; l_name: Object; l_types: Object; l_cost: INTEGER);
+PROCEDURE BasicTopViewGeographicMapCellType__init_3__pTOI*(this: BasicTopViewGeographicMapCellType; l_name: Object; l_types_j1: Object; l_cost: INTEGER);
   VAR
     l_size: INTEGER;
     l_typeArray: JIntArray;
@@ -49,7 +49,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
     BasicTopViewGeographicMapCellType__initFields(this);
     IF jr_exc # NIL THEN RETURN END;
-        l_size := jm_size_0__h__cBasicArrayList(l_types);
+        l_size := jm_size_0__h__cBasicArrayList(l_types_j1);
         IF jr_exc # NIL THEN RETURN END;
         l_typeArray := jr_newIntArray(l_size);
         IF jr_exc # NIL THEN RETURN END;
@@ -58,7 +58,7 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN END;
-            l_typeAsInteger := (jcast_Integer(jm_get_1__hI__cBasicArrayList(l_types, l_index)));
+            l_typeAsInteger := (jcast_Integer(jm_get_1__hI__cBasicArrayList(l_types_j1, l_index)));
             IF jr_exc # NIL THEN RETURN END;
             l_type := jm_intValue_0__h__cInteger(l_typeAsInteger);
             IF jr_exc # NIL THEN RETURN END;
@@ -76,19 +76,19 @@ BEGIN
         this.f_cost := l_cost;
         this.f_types := l_typeArray;
 END BasicTopViewGeographicMapCellType__init_3__pTOI;
-PROCEDURE BasicTopViewGeographicMapCellType__new_3__pTOI*(l_name: Object; l_types: Object; l_cost: INTEGER): Object;
+PROCEDURE BasicTopViewGeographicMapCellType__new_3__pTOI*(l_name: Object; l_types_j1: Object; l_cost: INTEGER): Object;
   VAR this: BasicTopViewGeographicMapCellType;
 BEGIN
     BasicTopViewGeographicMapCellType__clinit();
     IF jr_exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    BasicTopViewGeographicMapCellType__init_3__pTOI(this, l_name, l_types, l_cost);
+    BasicTopViewGeographicMapCellType__init_3__pTOI(this, l_name, l_types_j1, l_cost);
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicTopViewGeographicMapCellType__new_3__pTOI;
-PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeDesc) m_isType_1__pO_rZ*(l_type: Object): BOOLEAN, EXTENSIBLE;
+PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeDesc) m_isType_1__pO_rZ*(l_type_j1: Object): BOOLEAN, EXTENSIBLE;
 BEGIN
-        RETURN BasicTopViewGeographicMapCellType__u_hasType_1__hI(this.jself, jm_getType_0__h__cGeographicMapCellType(l_type));
+        RETURN BasicTopViewGeographicMapCellType__u_hasType_1__hI(this.jself, jm_getType_0__h__cGeographicMapCellType(l_type_j1));
     RETURN FALSE;
 END m_isType_1__pO_rZ;
 PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeDesc) m_hasType_1__pI_rZ*(l_type: INTEGER): BOOLEAN, EXTENSIBLE;

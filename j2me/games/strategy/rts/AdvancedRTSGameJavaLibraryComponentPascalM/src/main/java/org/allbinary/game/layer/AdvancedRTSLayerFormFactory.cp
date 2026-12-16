@@ -28,17 +28,17 @@ PROCEDURE AdvancedRTSLayerFormFactory__init_2__pTO*(this: AdvancedRTSLayerFormFa
     l_items: JObjArray;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N81707: Object;
-    jexc_N81707: Object;
-    jtbrk_N81707: BOOLEAN;
-    jtcont_N81707: BOOLEAN;
-  PROCEDURE jtry_N81707();
+    jres_N81783: Object;
+    jexc_N81783: Object;
+    jtbrk_N81783: BOOLEAN;
+    jtcont_N81783: BOOLEAN;
+  PROCEDURE jtry_N81783();
   BEGIN
             l_items := jm_getItems_0__h__cItemArraySingletonFactoryInterface(l_itemArrayFactoryInterface);
             IF jr_exc # NIL THEN RETURN END;
             l_scrollSelectionForm := RTSScrollSelectionFormFactory__s_getInstance_2__hTAO(l_label, l_items);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81707;
+  END jtry_N81783;
 BEGIN
     RTSLayerFormFactory__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -46,19 +46,19 @@ BEGIN
     IF jr_exc # NIL THEN RETURN END;
         l_scrollSelectionForm := ScrollSelectionForm__s_getNullScrollSelectionForm_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N81707 := FALSE; jtcont_N81707 := FALSE; jres_N81707 := NIL;
-        jtry_N81707(); jres_N81707 := jr_takeExc();
-        IF jres_N81707 # NIL THEN
-            jexc_N81707 := jr_excObj(jres_N81707);
+        jtbrk_N81783 := FALSE; jtcont_N81783 := FALSE; jres_N81783 := NIL;
+        jtry_N81783(); jres_N81783 := jr_takeExc();
+        IF jres_N81783 # NIL THEN
+            jexc_N81783 := jr_excObj(jres_N81783);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81707) THEN
-                l_e := jexc_N81707;
+            IF jisa_Exception(jexc_N81783) THEN
+                l_e := jexc_N81783;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81707);
+                jr_throw(jres_N81783);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

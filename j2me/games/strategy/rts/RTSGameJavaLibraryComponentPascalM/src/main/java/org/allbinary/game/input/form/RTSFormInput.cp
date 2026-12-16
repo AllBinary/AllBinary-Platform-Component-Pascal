@@ -163,13 +163,13 @@ BEGIN
 END m_getIndexAt_2__pOO_rI;
 PROCEDURE (VAR this: RTSFormInputDesc) m_getInstance_3__pOOO_rO*(l_layerManager: Object; l_aItem: Object; l_geographicMapCellPosition: Object): Object, EXTENSIBLE;
   VAR
-    l_item: Object;
+    l_item_j1: Object;
     l_layerInterfaceFactoryInterface: Object;
     l_cellPoint: Object;
 BEGIN
-        l_item := jcast_LayerInterfaceFactoryImageItem(l_aItem);
+        l_item_j1 := jcast_LayerInterfaceFactoryImageItem(l_aItem);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_layerInterfaceFactoryInterface := jm_getLayerInterfaceFactoryInterface_0__h__cLayerInterfaceFactoryImageItem(l_item);
+        l_layerInterfaceFactoryInterface := jm_getLayerInterfaceFactoryInterface_0__h__cLayerInterfaceFactoryImageItem(l_item_j1);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_cellPoint := jm_getPoint_0__h__cGeographicMapCellPosition(l_geographicMapCellPosition);
         IF jr_exc # NIL THEN RETURN NIL END;

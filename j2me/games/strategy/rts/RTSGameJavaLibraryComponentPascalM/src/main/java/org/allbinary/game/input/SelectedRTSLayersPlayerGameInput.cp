@@ -213,7 +213,7 @@ END m_initInputProcessors_0__p_rV;
 PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m_processInputKey_1__pI_rV*(l_key: INTEGER), EXTENSIBLE;
 BEGIN
         IF (this.f_selectedRTSLayersList # NIL) THEN
-            jm_processEvent_2__hOO(this.f_inputProcessorArray.a[l_key], AllBinaryGameLayerManager__s_getNullInstance_0__h(), GameKeyEvent__sget_NONE());
+            jm_processEvent_2__hOO__cGameInputProcessor(this.f_inputProcessorArray.a[l_key], AllBinaryGameLayerManager__s_getNullInstance_0__h(), GameKeyEvent__sget_NONE());
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -225,11 +225,11 @@ PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m_processInput_1__pO_
     l_gameKeyEvent: Object;
     l_index: INTEGER;
     l_e: Object;
-    jres_N93961: Object;
-    jexc_N93961: Object;
-    jtbrk_N93961: BOOLEAN;
-    jtcont_N93961: BOOLEAN;
-  PROCEDURE jtry_N93961();
+    jres_N94115: Object;
+    jexc_N94115: Object;
+    jtbrk_N94115: BOOLEAN;
+    jtcont_N94115: BOOLEAN;
+  PROCEDURE jtry_N94115();
   BEGIN
             l_size := jm_size_0__h__cBasicArrayList(this.f_list);
             IF jr_exc # NIL THEN RETURN END;
@@ -253,19 +253,19 @@ PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m_processInput_1__pO_
                 SelectedRTSLayersPlayerGameInput__u_update_0__h(this.jself);
                 IF jr_exc # NIL THEN RETURN END;
             END;
-  END jtry_N93961;
+  END jtry_N94115;
 BEGIN
-        jtbrk_N93961 := FALSE; jtcont_N93961 := FALSE; jres_N93961 := NIL;
-        jtry_N93961(); jres_N93961 := jr_takeExc();
-        IF jres_N93961 # NIL THEN
-            jexc_N93961 := jr_excObj(jres_N93961);
+        jtbrk_N94115 := FALSE; jtcont_N94115 := FALSE; jres_N94115 := NIL;
+        jtry_N94115(); jres_N94115 := jr_takeExc();
+        IF jres_N94115 # NIL THEN
+            jexc_N94115 := jr_excObj(jres_N94115);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N93961) THEN
-                l_e := jexc_N93961;
+            IF jisa_Exception(jexc_N94115) THEN
+                l_e := jexc_N94115;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_PROCESS_INPUT__cGameInputStrings(this.f_gameInputStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N93961);
+                jr_throw(jres_N94115);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -295,7 +295,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_paintSelectedRTSLayersList := this.f_selectedRTSLayersList;
 END m_addSelectedRTSLayer_1__pO_rV;
-PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m_setSelectedRTSLayer_1__pO_rV*(l_selectedLayer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m_setSelectedRTSLayer_1__pO_rV*(l_selectedLayer_j1: Object), EXTENSIBLE;
   VAR
     l_stringBuffer: Object;
     l_tempList: Object;
@@ -304,8 +304,8 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str("Selected Layer: "));
         IF jr_exc # NIL THEN RETURN END;
-        IF (l_selectedLayer # NIL) THEN
-            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cCollidableDestroyableDamageableLayer(l_selectedLayer));
+        IF (l_selectedLayer_j1 # NIL) THEN
+            jm_append_1__hT__cStringMaker(l_stringBuffer, jm_getName_0__h__cCollidableDestroyableDamageableLayer(l_selectedLayer_j1));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -313,7 +313,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         this.f_paintSelectedRTSLayersList := jm_getImmutableInstance_0__h__cBasicArrayListUtil(BasicArrayListUtil__s_getInstance_0__h());
         IF jr_exc # NIL THEN RETURN END;
-        jm_visit_1__hO__cVisitor(this.f_selectRTSLayerVisitorInterface, l_selectedLayer);
+        jm_visit_1__hO__cVisitor(this.f_selectRTSLayerVisitorInterface, l_selectedLayer_j1);
         IF jr_exc # NIL THEN RETURN END;
         SelectedRTSLayersPlayerGameInput__u_deselectAll_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
@@ -328,8 +328,8 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        IF (l_selectedLayer # CollidableDestroyableDamageableLayer__s_getNullInstance_0__h()) THEN
-            jm_add_1__hO__cBasicArrayList(this.f_selectedRTSLayersList, l_selectedLayer);
+        IF (l_selectedLayer_j1 # CollidableDestroyableDamageableLayer__s_getNullInstance_0__h()) THEN
+            jm_add_1__hO__cBasicArrayList(this.f_selectedRTSLayersList, l_selectedLayer_j1);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

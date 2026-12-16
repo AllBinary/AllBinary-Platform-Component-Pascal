@@ -41,7 +41,7 @@ PROCEDURE (VAR this: ResourceWaypointLayerDesc) m_createHudPaintable_0__p_rO*():
 BEGIN
         l_rtsLayerHudPaintable := GeologicalResourceInfoHudPaintableSingleton__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_setBasicColorP_1__hU__cGeologicalResourceInfoHudPaintable(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(this.f_allBinaryGameLayerManagerP));
+        jm_setBasicColorP_1__hO__cGeologicalResourceInfoHudPaintable(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(this.f_allBinaryGameLayerManagerP));
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_setRtsLayer_1__hO__cGeologicalResourceInfoHudPaintable(l_rtsLayerHudPaintable, this.jself);
         IF jr_exc # NIL THEN RETURN NIL END;

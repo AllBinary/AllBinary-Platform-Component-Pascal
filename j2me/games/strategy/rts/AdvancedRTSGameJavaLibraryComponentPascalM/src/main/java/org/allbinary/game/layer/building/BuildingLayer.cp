@@ -115,11 +115,11 @@ PROCEDURE (VAR this: BuildingLayerDesc) m_onMovement_1__pO_rV*(l_trackingEvent: 
   VAR
     l_layerInterface: Object;
     l_e: Object;
-    jres_N89223: Object;
-    jexc_N89223: Object;
-    jtbrk_N89223: BOOLEAN;
-    jtcont_N89223: BOOLEAN;
-  PROCEDURE jtry_N89223();
+    jres_N89470: Object;
+    jexc_N89470: Object;
+    jtbrk_N89470: BOOLEAN;
+    jtcont_N89470: BOOLEAN;
+  PROCEDURE jtry_N89470();
   BEGIN
             l_layerInterface := jcast_AdvancedRTSGameLayer(jm_getLayerInterface_0__h__cTrackingEvent(l_trackingEvent));
             IF jr_exc # NIL THEN RETURN END;
@@ -128,19 +128,19 @@ PROCEDURE (VAR this: BuildingLayerDesc) m_onMovement_1__pO_rV*(l_trackingEvent: 
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N89223;
+  END jtry_N89470;
 BEGIN
-        jtbrk_N89223 := FALSE; jtcont_N89223 := FALSE; jres_N89223 := NIL;
-        jtry_N89223(); jres_N89223 := jr_takeExc();
-        IF jres_N89223 # NIL THEN
-            jexc_N89223 := jr_excObj(jres_N89223);
+        jtbrk_N89470 := FALSE; jtcont_N89470 := FALSE; jres_N89470 := NIL;
+        jtry_N89470(); jres_N89470 := jr_takeExc();
+        IF jres_N89470 # NIL THEN
+            jexc_N89470 := jr_excObj(jres_N89470);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N89223) THEN
-                l_e := jexc_N89223;
+            IF jisa_Exception(jexc_N89470) THEN
+                l_e := jexc_N89470;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onMovement"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N89223);
+                jr_throw(jres_N89470);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -465,7 +465,7 @@ PROCEDURE (VAR this: BuildingLayerDesc) m_createHudPaintable_0__p_rO*(): Object,
 BEGIN
         l_buildingInfoHudPaintable := BuildingInfoHudPaintable__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
-        jm_setBasicColorP_1__hU__cBuildingInfoHudPaintable(l_buildingInfoHudPaintable, jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(this.f_allBinaryGameLayerManagerP));
+        jm_setBasicColorP_1__hO__cBuildingInfoHudPaintable(l_buildingInfoHudPaintable, jm_getForegroundBasicColor_0__h__cAllBinaryGameLayerManager(this.f_allBinaryGameLayerManagerP));
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_setRtsLayer_1__hO__cBuildingInfoHudPaintable(l_buildingInfoHudPaintable, this.jself);
         IF jr_exc # NIL THEN RETURN NIL END;

@@ -62,11 +62,11 @@ PROCEDURE (VAR this: AssignWaypointsUtilDesc) m_set_2__pOO_rV*(l_unitLayer: Obje
     l_waypointLayer: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N79378: Object;
-    jexc_N79378: Object;
-    jtbrk_N79378: BOOLEAN;
-    jtcont_N79378: BOOLEAN;
-  PROCEDURE jtry_N79378();
+    jres_N79404: Object;
+    jexc_N79404: Object;
+    jtbrk_N79404: BOOLEAN;
+    jtcont_N79404: BOOLEAN;
+  PROCEDURE jtry_N79404();
   BEGIN
             l_list := jm_getOwnedWaypointList_0__h__cWaypointBehaviorBase(jm_getWaypointBehavior_0__h__cAdvancedRTSGameLayer(l_ownerAdvancedRTSGameLayer));
             IF jr_exc # NIL THEN RETURN END;
@@ -94,21 +94,21 @@ PROCEDURE (VAR this: AssignWaypointsUtilDesc) m_set_2__pOO_rV*(l_unitLayer: Obje
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79378;
+  END jtry_N79404;
 BEGIN
-        jtbrk_N79378 := FALSE; jtcont_N79378 := FALSE; jres_N79378 := NIL;
-        jtry_N79378(); jres_N79378 := jr_takeExc();
-        IF jres_N79378 # NIL THEN
-            jexc_N79378 := jr_excObj(jres_N79378);
+        jtbrk_N79404 := FALSE; jtcont_N79404 := FALSE; jres_N79404 := NIL;
+        jtry_N79404(); jres_N79404 := jr_takeExc();
+        IF jres_N79404 # NIL THEN
+            jexc_N79404 := jr_excObj(jres_N79404);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N79378) THEN
-                l_e := jexc_N79378;
+            IF jisa_Exception(jexc_N79404) THEN
+                l_e := jexc_N79404;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("set"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N79378);
+                jr_throw(jres_N79404);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

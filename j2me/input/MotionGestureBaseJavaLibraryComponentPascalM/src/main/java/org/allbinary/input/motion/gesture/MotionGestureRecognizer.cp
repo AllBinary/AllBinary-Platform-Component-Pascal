@@ -45,11 +45,11 @@ PROCEDURE MotionGestureRecognizer__init_1__pI*(this: MotionGestureRecognizer; l_
     l_scrolledMotionGesturesHandler: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N71705: Object;
-    jexc_N71705: Object;
-    jtbrk_N71705: BOOLEAN;
-    jtcont_N71705: BOOLEAN;
-  PROCEDURE jtry_N71705();
+    jres_N74594: Object;
+    jexc_N74594: Object;
+    jtbrk_N74594: BOOLEAN;
+    jtcont_N74594: BOOLEAN;
+  PROCEDURE jtry_N74594();
   BEGIN
             l_motionGesturesHandler_j1 := BasicMotionGesturesHandler__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -57,7 +57,7 @@ PROCEDURE MotionGestureRecognizer__init_1__pI*(this: MotionGestureRecognizer; l_
             IF jr_exc # NIL THEN RETURN END;
             l_scrolledMotionGesturesHandler := ScrolledMotionGesturesHandler__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N71705;
+  END jtry_N74594;
 BEGIN
     Object__init_0__h(this);
     IF jr_exc # NIL THEN RETURN END;
@@ -69,19 +69,19 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_movedMotionGesturesHandler := l_motionGesturesHandler_j1;
         l_scrolledMotionGesturesHandler := l_motionGesturesHandler_j1;
-        jtbrk_N71705 := FALSE; jtcont_N71705 := FALSE; jres_N71705 := NIL;
-        jtry_N71705(); jres_N71705 := jr_takeExc();
-        IF jres_N71705 # NIL THEN
-            jexc_N71705 := jr_excObj(jres_N71705);
+        jtbrk_N74594 := FALSE; jtcont_N74594 := FALSE; jres_N74594 := NIL;
+        jtry_N74594(); jres_N74594 := jr_takeExc();
+        IF jres_N74594 # NIL THEN
+            jexc_N74594 := jr_excObj(jres_N74594);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N71705) THEN
-                l_e := jexc_N71705;
+            IF jisa_Exception(jexc_N74594) THEN
+                l_e := jexc_N74594;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this, jgetf_CONSTRUCTOR__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N71705);
+                jr_throw(jres_N74594);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

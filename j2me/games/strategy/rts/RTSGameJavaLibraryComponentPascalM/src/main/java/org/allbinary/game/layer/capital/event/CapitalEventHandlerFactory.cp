@@ -72,7 +72,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (l_index >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_removeAllListeners_0__h(jr_elemObjArray(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index));
+            jm_removeAllListeners_0__h__cCapitalEventHandler(jr_elemObjArray(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index));
             IF jr_exc # NIL THEN RETURN END;
             l_index := l_index - 1;
         END;

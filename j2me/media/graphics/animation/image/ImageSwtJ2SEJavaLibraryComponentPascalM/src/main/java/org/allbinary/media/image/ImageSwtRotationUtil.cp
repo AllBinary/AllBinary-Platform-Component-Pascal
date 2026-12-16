@@ -100,7 +100,7 @@ END m_getRotatedImageSWT_4__pOOOI_rO;
 PROCEDURE (VAR this: ImageSwtRotationUtilDesc) m_getRotatedImages_3__pOII_rAO*(l_bufferedImage: Object; l_numberOfFrames: INTEGER; l_totalAngle: INTEGER): JObjArray, EXTENSIBLE;
   VAR
     l_bufferedImageArray: JObjArray;
-    l_angle: INTEGER;
+    l_angle_j1: INTEGER;
     l_size: INTEGER;
     l_index: INTEGER;
 BEGIN
@@ -112,9 +112,9 @@ BEGIN
         l_index := 0;
         WHILE (l_index < l_size) DO
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_angle := ((jr_idiv(l_totalAngle, l_size)) * l_index);
+            l_angle_j1 := ((jr_idiv(l_totalAngle, l_size)) * l_index);
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_bufferedImageArray.a[l_index] := ImageSwtRotationUtil__u_getRotatedImage_2__hOI(this.jself, l_bufferedImage, l_angle);
+            l_bufferedImageArray.a[l_index] := ImageSwtRotationUtil__u_getRotatedImage_2__hOI(this.jself, l_bufferedImage, l_angle_j1);
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;
         END;
@@ -151,7 +151,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN NIL END;
         l_firstBufferedImage := l_bufferedImageArray.a[0];
-        l_imageData := jm_getImageData_0__h__cImage(l_firstBufferedImage);
+        l_imageData := jm_getImageData_0__h__cSwtGraphicsImage(l_firstBufferedImage);
         IF jr_exc # NIL THEN RETURN NIL END;
         l_bufferedImage := jm_create_2__hII__cImageUtil(this.f_imageUtil, (jgetf_width__cImageData(l_imageData) * l_columns), (jgetf_height__cImageData(l_imageData) * l_rows));
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -173,9 +173,9 @@ BEGIN
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             l_nextBufferedImage := l_bufferedImageArray.a[l_index];
-            l_imageData := jm_getImageData_0__h__cImage(l_nextBufferedImage);
+            l_imageData := jm_getImageData_0__h__cSwtGraphicsImage(l_nextBufferedImage);
             IF jr_exc # NIL THEN RETURN NIL END;
-            jm_drawImage_9__hOIIUIIIII__cGC(l_gc, l_bufferedImage, 0, 0, jgetf_width__cRectangle(jm_getBounds_0__h__cImage(l_bufferedImage)), jgetf_height__cRectangle(jm_getBounds_0__h__cImage(l_bufferedImage)), (jgetf_width__cImageData(l_imageData) * l_columnIndex), (jgetf_height__cImageData(l_imageData) * l_rowIndex), jgetf_width__cImageData(l_imageData), jgetf_height__cImageData(l_imageData));
+            jm_drawImage_9__hOIIIIIIII__cGC(l_gc, l_bufferedImage, 0, 0, jgetf_width__cRectangle(jm_getBounds_0__h__cSwtGraphicsImage(l_bufferedImage)), jgetf_height__cRectangle(jm_getBounds_0__h__cSwtGraphicsImage(l_bufferedImage)), (jgetf_width__cImageData(l_imageData) * l_columnIndex), (jgetf_height__cImageData(l_imageData) * l_rowIndex), jgetf_width__cImageData(l_imageData), jgetf_height__cImageData(l_imageData));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_columnIndex := l_columnIndex + 1;
             l_index := l_index + 1;

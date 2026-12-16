@@ -54,7 +54,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jm_paintXY_3__hOII(this.f_animationArray.a[l_index], l_graphics, l_x, l_y);
+            jm_paintXY_3__hOII__cAnimation(this.f_animationArray.a[l_index], l_graphics, l_x, l_y);
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;

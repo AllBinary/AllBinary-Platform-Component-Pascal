@@ -52,10 +52,10 @@ PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m_updateRTSLayerInfoInit_1__pO_r
 BEGIN
         this.f_initUpdatePaintable := l_hudPaintable;
 END m_updateRTSLayerInfoInit_1__pO_rV;
-PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m_updateRTSLayerInfoSelection_1__pO_rV*(l_hudPaintable: Object), EXTENSIBLE;
+PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m_updateRTSLayerInfoSelection_1__pO_rV*(l_hudPaintable_j1: Object), EXTENSIBLE;
 BEGIN
-        jm_updateSelectionInfo_0__h__cSelectionHudPaintable(l_hudPaintable);
+        jm_updateSelectionInfo_0__h__cSelectionHudPaintable(l_hudPaintable_j1);
         IF jr_exc # NIL THEN RETURN END;
-        this.f_initUpdatePaintable := l_hudPaintable;
+        this.f_initUpdatePaintable := l_hudPaintable_j1;
 END m_updateRTSLayerInfoSelection_1__pO_rV;
 

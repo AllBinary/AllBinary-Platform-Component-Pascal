@@ -44,9 +44,9 @@ BEGIN
         GeographicMapCellPositionEvent__u_setSource_1__hO(this.jself, l_anyType);
         IF jr_exc # NIL THEN RETURN END;
 END m_init_1__pO_rV;
-PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m_setGeographicMapCellPosition_1__pO_rV*(l_geographicMapCellPosition: Object), EXTENSIBLE;
+PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m_setGeographicMapCellPosition_1__pO_rV*(l_geographicMapCellPosition_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_geographicMapCellPosition := l_geographicMapCellPosition;
+        this.f_geographicMapCellPosition := l_geographicMapCellPosition_j1;
 END m_setGeographicMapCellPosition_1__pO_rV;
 PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m_getGeographicMapCellPosition_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN

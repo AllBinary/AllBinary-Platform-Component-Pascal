@@ -39,10 +39,10 @@ BEGIN
     RETURN NIL;
 END TrueTypeFontUtil__s_getInstance_0__p;
 PROCEDURE TrueTypeFontUtil__init_0__p*(this: TrueTypeFontUtil);
-  PROCEDURE jif_N81699(): SHORTREAL;
+  PROCEDURE jif_N81866(): SHORTREAL;
   BEGIN
     IF ((this.f_scale = 2)) THEN RETURN 1.2E0 ELSE RETURN 1.0E0 END;
-  END jif_N81699;
+  END jif_N81866;
 BEGIN
         TrueTypeFontUtilBase__init_1__hI(this, 2);
         IF jr_exc # NIL THEN RETURN END;
@@ -56,7 +56,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        this.f_widthScale := jif_N81699();
+        this.f_widthScale := jif_N81866();
         IF jr_exc # NIL THEN RETURN END;
 END TrueTypeFontUtil__init_0__p;
 PROCEDURE TrueTypeFontUtil__new_0__p*(): Object;
@@ -69,7 +69,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TrueTypeFontUtil__new_0__p;
-PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmapGL_4__pOTIO_rO*(l_gl: Object; l_filename: Object; l_cellSize: INTEGER; l_basicColor: Object): Object, EXTENSIBLE;
+PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmapGL_4__pOTIO_rO*(l_gl: Object; l_filename: Object; l_cellSize_j1: INTEGER; l_basicColor: Object): Object, EXTENSIBLE;
   VAR
     l_canvasStrings: Object;
     l_openGLCapabilities: Object;
@@ -78,13 +78,13 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmapGL_4__pOTIO_rO*(l_gl: 
     l_FONT_ATLAS_1024: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N81759: Object;
-    jexc_N81759: Object;
-    jtbrk_N81759: BOOLEAN;
-    jtcont_N81759: BOOLEAN;
+    jres_N81926: Object;
+    jexc_N81926: Object;
+    jtbrk_N81926: BOOLEAN;
+    jtcont_N81926: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N81759();
+  PROCEDURE jtry_N81926();
   BEGIN
             IF (this.f_fontImage = OpenGLESImage__sget_NULL_OPENGL_IMAGE()) THEN
                 l_canvasStrings := CanvasStrings__s_getInstance_0__h();
@@ -125,15 +125,15 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmapGL_4__pOTIO_rO*(l_gl: 
                 jretv := this.f_fontImage; jret := TRUE; RETURN;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81759;
+  END jtry_N81926;
 BEGIN
-        jtbrk_N81759 := FALSE; jtcont_N81759 := FALSE; jres_N81759 := NIL;
-        jtry_N81759(); jres_N81759 := jr_takeExc();
-        IF jres_N81759 # NIL THEN
-            jexc_N81759 := jr_excObj(jres_N81759);
+        jtbrk_N81926 := FALSE; jtcont_N81926 := FALSE; jres_N81926 := NIL;
+        jtry_N81926(); jres_N81926 := jr_takeExc();
+        IF jres_N81926 # NIL THEN
+            jexc_N81926 := jr_excObj(jres_N81926);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N81759) THEN
-                l_e := jexc_N81759;
+            IF jisa_Exception(jexc_N81926) THEN
+                l_e := jexc_N81926;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), l_e);
@@ -141,7 +141,7 @@ BEGIN
             jr_throw(RuntimeException__new_0__h());
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N81759);
+                jr_throw(jres_N81926);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
@@ -160,7 +160,7 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_saveFontAtlasAsFile_0__p_rV*(), EXT
     l_index: INTEGER;
     l_row: INTEGER;
 BEGIN
-        l_image := TrueTypeFontUtil__u_getFontBitmap_3__hNUO(this.jself, NIL, TrueTypeFontUtil__uget_cellSize(this.jself), jgetf_WHITE__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h()));
+        l_image := TrueTypeFontUtil__u_getFontBitmap_3__hNIO(this.jself, NIL, TrueTypeFontUtil__uget_cellSize(this.jself), jgetf_WHITE__cBasicColorFactory(BasicColorFactory__s_getInstance_0__h()));
         IF jr_exc # NIL THEN RETURN END;
         l_imageLoader := ImageLoader__new_0__h();
         IF jr_exc # NIL THEN RETURN END;
@@ -197,7 +197,7 @@ BEGIN
         jm_save_2__hTI__cImageLoader(l_imageLoader, jr_concat(jgetf_PERIOD__cCommonSeps(CommonSeps__s_getInstance_0__h()), jgetf_FONT_ATLAS__cCanvasStrings(CanvasStrings__s_getInstance_0__h())), SWT__sget_IMAGE_PNG());
         IF jr_exc # NIL THEN RETURN END;
 END m_saveFontAtlasAsFile_0__p_rV;
-PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmap_3__pTIO_rO*(l_filename: Object; l_cellSize: INTEGER; l_basicColor: Object): Object, EXTENSIBLE;
+PROCEDURE (VAR this: TrueTypeFontUtilDesc) m_getFontBitmap_3__pTIO_rO*(l_filename: Object; l_cellSize_j1: INTEGER; l_basicColor: Object): Object, EXTENSIBLE;
   VAR
     l_cellsPerRow2: INTEGER;
     l_cellsPerRow3: INTEGER;
@@ -225,14 +225,14 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         l_cellsPerRow7 := (this.f_CELLS_PER_ROW * 7);
         IF jr_exc # NIL THEN RETURN NIL END;
-        l_image := Image__s_createImageWH_2__hUU(TrueTypeFontUtil__uget_textureSize(this.jself), TrueTypeFontUtil__uget_textureSize(this.jself));
+        l_image := Image__s_createImageWH_2__hII(TrueTypeFontUtil__uget_textureSize(this.jself), TrueTypeFontUtil__uget_textureSize(this.jself));
         IF jr_exc # NIL THEN RETURN NIL END;
         l_graphics := jm_getGraphics_0__h__cImage(l_image);
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_setColor_1__hI__cGraphics(l_graphics, jm_intValue_0__h__cBasicColor(l_basicColor));
         IF jr_exc # NIL THEN RETURN NIL END;
         l_biggestHeight := 0;
-        l_bounds := Rectangle__new_3__hOII(jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), 0, 0), l_cellSize, l_cellSize);
+        l_bounds := Rectangle__new_3__hOII(jm_createXY_2__hII__cPointFactory(PointFactory__s_getInstance_0__h(), 0, 0), l_cellSize_j1, l_cellSize_j1);
         IF jr_exc # NIL THEN RETURN NIL END;
         
         
@@ -248,54 +248,54 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_x := ((jr_irem(l_index, this.f_CELLS_PER_ROW)) * l_cellSize);
+            l_x := ((jr_irem(l_index, this.f_CELLS_PER_ROW)) * l_cellSize_j1);
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_x := (l_x + (jr_ishr(l_cellSize, 1)));
+            l_x := (l_x + (jr_ishr(l_cellSize_j1, 1)));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_x := (l_x - (jr_ishr(TrueTypeFontUtil__uget__characterWidth(this.jself).a[l_index], 1)));
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_y := (-(jr_ishr(l_cellSize, 1)));
+            l_y := (-(jr_ishr(l_cellSize_j1, 1)));
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= this.f_CELLS_PER_ROW) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= l_cellsPerRow2) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= l_cellsPerRow3) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= l_cellsPerRow4) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= l_cellsPerRow5) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= l_cellsPerRow6) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
             IF (l_index >= l_cellsPerRow7) THEN
-                l_y := (l_y + l_cellSize);
+                l_y := (l_y + l_cellSize_j1);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_y := (l_y + l_cellSize);
+            l_y := (l_y + l_cellSize_j1);
             IF jr_exc # NIL THEN RETURN NIL END;
-            l_y := (l_y - (jr_ishr(l_cellSize, 2)));
+            l_y := (l_y - (jr_ishr(l_cellSize_j1, 2)));
             IF jr_exc # NIL THEN RETURN NIL END;
-            jm_drawChar_4__hUIII__cGraphics(l_graphics, this.f_characterArray.a[0], l_x, l_y, 0);
+            jm_drawChar_4__hCIII__cGraphics(l_graphics, this.f_characterArray.a[0], l_x, l_y, 0);
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;
         END;
@@ -321,7 +321,7 @@ BEGIN
                 TrueTypeFontUtil__uget__characterWidth(this.jself).a[l_index] := (jr_idiv(l_fontSize, 4));
                 IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                l_shortPatternIndex := jm_indexOf_1__hU__cString(this.f_shortPattern, this.f_characterArray.a[0]);
+                l_shortPatternIndex := jm_indexOf_1__hC__cString(this.f_shortPattern, this.f_characterArray.a[0]);
                 IF jr_exc # NIL THEN RETURN NIL END;
                 l_w := (jr_d2i(((this.f_widthFloatArray.a[l_shortPatternIndex] / 75.0E0))) + 19);
                 IF jr_exc # NIL THEN RETURN NIL END;
@@ -359,7 +359,7 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;
-            TrueTypeFontUtil__uget__characterWidth(this.jself).a[l_index] := jr_l2i(((TrueTypeFontUtil__uget__characterWidth(this.jself).a[l_index] * this.f_widthScale)));
+            TrueTypeFontUtil__uget__characterWidth(this.jself).a[l_index] := jr_d2i(((TrueTypeFontUtil__uget__characterWidth(this.jself).a[l_index] * this.f_widthScale)));
             IF jr_exc # NIL THEN RETURN NIL END;
             l_index := l_index + 1;
         END;

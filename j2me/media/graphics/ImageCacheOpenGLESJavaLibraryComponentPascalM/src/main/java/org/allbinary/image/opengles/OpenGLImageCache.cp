@@ -53,9 +53,9 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLImageCache__new_0__p;
-PROCEDURE (VAR this: OpenGLImageCacheDesc) m_addListener_1__pO_rV*(l_renderer: Object), EXTENSIBLE;
+PROCEDURE (VAR this: OpenGLImageCacheDesc) m_addListener_1__pO_rV*(l_renderer_j1: Object), EXTENSIBLE;
 BEGIN
-        this.f_renderer := jcast_AllBinaryRendererBase3(l_renderer);
+        this.f_renderer := jcast_AllBinaryRendererBase3(l_renderer_j1);
         IF jr_exc # NIL THEN RETURN END;
 END m_addListener_1__pO_rV;
 PROCEDURE (VAR this: OpenGLImageCacheDesc) m_update_1__pO_rV*(l_gl: Object), EXTENSIBLE;
@@ -140,11 +140,11 @@ END m_getGlP_0__p_rO;
 PROCEDURE (VAR this: OpenGLImageCacheDesc) m_init_1__pO_rV*(l_image: Object), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N79303: Object;
-    jexc_N79303: Object;
-    jtbrk_N79303: BOOLEAN;
-    jtcont_N79303: BOOLEAN;
-  PROCEDURE jtry_N79303();
+    jres_N79540: Object;
+    jexc_N79540: Object;
+    jtbrk_N79540: BOOLEAN;
+    jtcont_N79540: BOOLEAN;
+  PROCEDURE jtry_N79540();
   BEGIN
             IF TRUE THEN
                 IF jm_contains_1__hO__cBasicArrayList(this.f_list, l_image) THEN
@@ -157,19 +157,19 @@ PROCEDURE (VAR this: OpenGLImageCacheDesc) m_init_1__pO_rV*(l_image: Object), EX
             END;
             jm_add_1__hO__cAllBinaryRendererBase3(this.f_renderer, l_image);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79303;
+  END jtry_N79540;
 BEGIN
-        jtbrk_N79303 := FALSE; jtcont_N79303 := FALSE; jres_N79303 := NIL;
-        jtry_N79303(); jres_N79303 := jr_takeExc();
-        IF jres_N79303 # NIL THEN
-            jexc_N79303 := jr_excObj(jres_N79303);
+        jtbrk_N79540 := FALSE; jtcont_N79540 := FALSE; jres_N79540 := NIL;
+        jtry_N79540(); jres_N79540 := jr_takeExc();
+        IF jres_N79540 # NIL THEN
+            jexc_N79540 := jr_excObj(jres_N79540);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N79303) THEN
-                l_e := jexc_N79303;
+            IF jisa_Exception(jexc_N79540) THEN
+                l_e := jexc_N79540;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_INIT__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N79303);
+                jr_throw(jres_N79540);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

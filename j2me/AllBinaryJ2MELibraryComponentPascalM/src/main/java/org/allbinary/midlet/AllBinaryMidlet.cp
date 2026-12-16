@@ -131,11 +131,11 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional
   VAR
     l_METHOD_NAME: Object;
     l_e: Object;
-    jres_N90015: Object;
-    jexc_N90015: Object;
-    jtbrk_N90015: BOOLEAN;
-    jtcont_N90015: BOOLEAN;
-  PROCEDURE jtry_N90015();
+    jres_N90029: Object;
+    jexc_N90029: Object;
+    jtbrk_N90029: BOOLEAN;
+    jtcont_N90029: BOOLEAN;
+  PROCEDURE jtry_N90029();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, l_METHOD_NAME);
             IF jr_exc # NIL THEN RETURN END;
@@ -143,21 +143,21 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional
             IF jr_exc # NIL THEN RETURN END;
             AllBinaryMidlet__u_setDestroyed_1__hZ(this.jself, TRUE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N90015;
+  END jtry_N90029;
 BEGIN
         l_METHOD_NAME := jr_str("AllBinaryMidlet::destroyApp");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N90015 := FALSE; jtcont_N90015 := FALSE; jres_N90015 := NIL;
-        jtry_N90015(); jres_N90015 := jr_takeExc();
-        IF jres_N90015 # NIL THEN
-            jexc_N90015 := jr_excObj(jres_N90015);
+        jtbrk_N90029 := FALSE; jtcont_N90029 := FALSE; jres_N90029 := NIL;
+        jtry_N90029(); jres_N90029 := jr_takeExc();
+        IF jres_N90029 # NIL THEN
+            jexc_N90029 := jr_excObj(jres_N90029);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N90015) THEN
-                l_e := jexc_N90015;
+            IF jisa_Exception(jexc_N90029) THEN
+                l_e := jexc_N90029;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, l_METHOD_NAME, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N90015);
+                jr_throw(jres_N90029);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

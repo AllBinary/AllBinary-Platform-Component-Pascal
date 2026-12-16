@@ -68,17 +68,17 @@ BEGIN
 END m_setTargetLayer_1__pO_rV;
 PROCEDURE (VAR this: WaypointPathRunnableBaseDesc) m_setPriority_0__p_rV*(), EXTENSIBLE;
   VAR
-    l_pathFindingLayer: Object;
+    l_pathFindingLayer_j1: Object;
     l_targetLayer: Object;
     l_distance: INTEGER;
     l_distanceCategory: INTEGER;
 BEGIN
-        l_pathFindingLayer := jcast_AllBinaryLayer(this.f_pathFindingLayer);
+        l_pathFindingLayer_j1 := jcast_AllBinaryLayer(this.f_pathFindingLayer);
         IF jr_exc # NIL THEN RETURN END;
         l_targetLayer := jcast_AllBinaryLayer(this.f_targetPathFindingLayer);
         IF jr_exc # NIL THEN RETURN END;
         IF (l_targetLayer # NIL) THEN
-            l_distance := jm_getDistance_2__hOO__cLayerDistanceUtil(this.f_layerDistanceUtil, l_targetLayer, l_pathFindingLayer);
+            l_distance := jm_getDistance_2__hOO__cLayerDistanceUtil(this.f_layerDistanceUtil, l_targetLayer, l_pathFindingLayer_j1);
             IF jr_exc # NIL THEN RETURN END;
             l_distanceCategory := jr_idiv(l_distance, 70);
             IF jr_exc # NIL THEN RETURN END;

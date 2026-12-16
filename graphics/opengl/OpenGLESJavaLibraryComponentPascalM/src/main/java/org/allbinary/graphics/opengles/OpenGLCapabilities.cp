@@ -140,17 +140,17 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_initCapabilities_1__pO_rV*(l_gl: 
     l_e: Object;
     l_stringUtil: Object;
     l_maxTextureSizeArray: JIntArray;
-    jres_N74704: Object;
-    jexc_N74704: Object;
-    jtbrk_N74704: BOOLEAN;
-    jtcont_N74704: BOOLEAN;
-    jres_N75117: Object;
-    jexc_N75117: Object;
-    jtbrk_N75117: BOOLEAN;
-    jtcont_N75117: BOOLEAN;
-  PROCEDURE ^ jtry_N74704();
-  PROCEDURE ^ jtry_N75117();
-  PROCEDURE jtry_N74704();
+    jres_N76293: Object;
+    jexc_N76293: Object;
+    jtbrk_N76293: BOOLEAN;
+    jtcont_N76293: BOOLEAN;
+    jres_N76706: Object;
+    jexc_N76706: Object;
+    jtbrk_N76706: BOOLEAN;
+    jtcont_N76706: BOOLEAN;
+  PROCEDURE ^ jtry_N76293();
+  PROCEDURE ^ jtry_N76706();
+  PROCEDURE jtry_N76293();
   BEGIN
             l_features := Features__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
@@ -170,19 +170,19 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_initCapabilities_1__pO_rV*(l_gl: 
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N75117 := FALSE; jtcont_N75117 := FALSE; jres_N75117 := NIL;
-            jtry_N75117(); jres_N75117 := jr_takeExc();
-            IF jres_N75117 # NIL THEN
-                jexc_N75117 := jr_excObj(jres_N75117);
+            jtbrk_N76706 := FALSE; jtcont_N76706 := FALSE; jres_N76706 := NIL;
+            jtry_N76706(); jres_N76706 := jr_takeExc();
+            IF jres_N76706 # NIL THEN
+                jexc_N76706 := jr_excObj(jres_N76706);
                 IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75117) THEN
-                    l_e := jexc_N75117;
+            IF jisa_Exception(jexc_N76706) THEN
+                    l_e := jexc_N76706;
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN END;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, l_METHOD_NAME, l_e);
                 IF jr_exc # NIL THEN RETURN END;
             ELSE
-                    jr_throw(jres_N75117);
+                    jr_throw(jres_N76706);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
@@ -299,8 +299,8 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_initCapabilities_1__pO_rV*(l_gl: 
             IF jr_exc # NIL THEN RETURN END;
             this.f_maxTextureSize := l_maxTextureSizeArray.a[0];
             this.f_initialized := TRUE;
-  END jtry_N74704;
-  PROCEDURE jtry_N75117();
+  END jtry_N76293;
+  PROCEDURE jtry_N76706();
   BEGIN
                 IF ((this.f_glShaderVersionString # NIL) & (jm_indexOf_1__hC__cString(this.f_glShaderVersionString, 46) >= 0)) THEN
                     l_startIndex := jm_lastIndexOf_1__hC__cString(this.f_glShaderVersionString, 32);
@@ -314,23 +314,23 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_initCapabilities_1__pO_rV*(l_gl: 
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75117;
+  END jtry_N76706;
 BEGIN
         l_METHOD_NAME := jr_str("initGLCapabilities");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N74704 := FALSE; jtcont_N74704 := FALSE; jres_N74704 := NIL;
-        jtry_N74704(); jres_N74704 := jr_takeExc();
-        IF jres_N74704 # NIL THEN
-            jexc_N74704 := jr_excObj(jres_N74704);
+        jtbrk_N76293 := FALSE; jtcont_N76293 := FALSE; jres_N76293 := NIL;
+        jtry_N76293(); jres_N76293 := jr_takeExc();
+        IF jres_N76293 # NIL THEN
+            jexc_N76293 := jr_excObj(jres_N76293);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74704) THEN
-                l_e := jexc_N74704;
+            IF jisa_Exception(jexc_N76293) THEN
+                l_e := jexc_N76293;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, l_METHOD_NAME, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N74704);
+                jr_throw(jres_N76293);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -432,11 +432,11 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_toString_0__p_rT*(): Object, EXTE
     l_index: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N79581: Object;
-    jexc_N79581: Object;
-    jtbrk_N79581: BOOLEAN;
-    jtcont_N79581: BOOLEAN;
-  PROCEDURE jtry_N79581();
+    jres_N81170: Object;
+    jexc_N81170: Object;
+    jtbrk_N81170: BOOLEAN;
+    jtcont_N81170: BOOLEAN;
+  PROCEDURE jtry_N81170();
   BEGIN
             l_tokenizer := Tokenizer__new_1__hT(jgetf_SPACE__cCommonSeps(l_commonSeps));
             IF jr_exc # NIL THEN RETURN END;
@@ -449,12 +449,12 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m_toString_0__p_rT*(): Object, EXTE
                 IF jr_exc # NIL THEN RETURN END;
                 jm_append_1__hT__cStringMaker(l_stringBuffer, jgetf_NEW_LINE__cCommonSeps(l_commonSeps));
                 IF jr_exc # NIL THEN RETURN END;
-                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hU__cStringUtil(this.f_stringUtil, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index)));
+                jm_append_1__hT__cStringMaker(l_stringBuffer, jm_toString_1__hO__cStringUtil(this.f_stringUtil, jr_elemObjArray(jgetf_objectArray__cBasicArrayList(l_list), l_index)));
                 IF jr_exc # NIL THEN RETURN END;
                 l_index := l_index + 1;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N79581;
+  END jtry_N81170;
 BEGIN
         l_commonSeps := CommonSeps__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN NIL END;
@@ -498,19 +498,19 @@ BEGIN
         IF jr_exc # NIL THEN RETURN NIL END;
         jm_append_1__hT__cStringMaker(l_stringBuffer, jr_str(" GL_EXTENSIONS: "));
         IF jr_exc # NIL THEN RETURN NIL END;
-        jtbrk_N79581 := FALSE; jtcont_N79581 := FALSE; jres_N79581 := NIL;
-        jtry_N79581(); jres_N79581 := jr_takeExc();
-        IF jres_N79581 # NIL THEN
-            jexc_N79581 := jr_excObj(jres_N79581);
+        jtbrk_N81170 := FALSE; jtcont_N81170 := FALSE; jres_N81170 := NIL;
+        jtry_N81170(); jres_N81170 := jr_takeExc();
+        IF jres_N81170 # NIL THEN
+            jexc_N81170 := jr_excObj(jres_N81170);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N79581) THEN
-                l_e := jexc_N79581;
+            IF jisa_Exception(jexc_N81170) THEN
+                l_e := jexc_N81170;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_TOSTRING__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             ELSE
-                jr_throw(jres_N79581);
+                jr_throw(jres_N81170);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

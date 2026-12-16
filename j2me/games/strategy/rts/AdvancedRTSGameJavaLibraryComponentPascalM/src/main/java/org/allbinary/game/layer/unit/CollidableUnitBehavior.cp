@@ -257,13 +257,13 @@ PROCEDURE (VAR this: SimpleSteeringVisitorDesc) m_visit_1__pO_rO*(l_anyType: Obj
     l_clear: BOOLEAN;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N88406: Object;
-    jexc_N88406: Object;
-    jtbrk_N88406: BOOLEAN;
-    jtcont_N88406: BOOLEAN;
+    jres_N88672: Object;
+    jexc_N88672: Object;
+    jtbrk_N88672: BOOLEAN;
+    jtcont_N88672: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N88406();
+  PROCEDURE jtry_N88672();
   BEGIN
                 l_ownerLayer := jcast_CollidableCompositeLayer(l_anyType);
                 IF jr_exc # NIL THEN RETURN END;
@@ -281,24 +281,24 @@ PROCEDURE (VAR this: SimpleSteeringVisitorDesc) m_visit_1__pO_rO*(l_anyType: Obj
                 END;
                 IF jr_exc # NIL THEN RETURN END;
                 jretv := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h()); jret := TRUE; RETURN;
-  END jtry_N88406;
+  END jtry_N88672;
 BEGIN
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N88406 := FALSE; jtcont_N88406 := FALSE; jres_N88406 := NIL;
-            jtry_N88406(); jres_N88406 := jr_takeExc();
-            IF jres_N88406 # NIL THEN
-                jexc_N88406 := jr_excObj(jres_N88406);
+            jtbrk_N88672 := FALSE; jtcont_N88672 := FALSE; jres_N88672 := NIL;
+            jtry_N88672(); jres_N88672 := jr_takeExc();
+            IF jres_N88672 # NIL THEN
+                jexc_N88672 := jr_excObj(jres_N88672);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                IF jisa_Exception(jexc_N88406) THEN
-                    l_e := jexc_N88406;
+                IF jisa_Exception(jexc_N88672) THEN
+                    l_e := jexc_N88672;
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN NIL END;
                 jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("visit"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
                 RETURN jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
                 ELSE
-                    jr_throw(jres_N88406);
+                    jr_throw(jres_N88672);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;

@@ -99,27 +99,27 @@ END m_setTimeBase_1__pO_rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m_prefetch_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N80770: Object;
-    jexc_N80770: Object;
-    jtbrk_N80770: BOOLEAN;
-    jtcont_N80770: BOOLEAN;
-  PROCEDURE jtry_N80770();
+    jres_N80792: Object;
+    jexc_N80792: Object;
+    jtbrk_N80792: BOOLEAN;
+    jtcont_N80792: BOOLEAN;
+  PROCEDURE jtry_N80792();
   BEGIN
             jm_prefetch_0__h__cPlayer(this.f_player);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80770;
+  END jtry_N80792;
 BEGIN
-        jtbrk_N80770 := FALSE; jtcont_N80770 := FALSE; jres_N80770 := NIL;
-        jtry_N80770(); jres_N80770 := jr_takeExc();
-        IF jres_N80770 # NIL THEN
-            jexc_N80770 := jr_excObj(jres_N80770);
+        jtbrk_N80792 := FALSE; jtcont_N80792 := FALSE; jres_N80792 := NIL;
+        jtry_N80792(); jres_N80792 := jr_takeExc();
+        IF jres_N80792 # NIL THEN
+            jexc_N80792 := jr_excObj(jres_N80792);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N80770) THEN
-                l_e := jexc_N80770;
+            IF jisa_Exception(jexc_N80792) THEN
+                l_e := jexc_N80792;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("prefetch"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N80770);
+                jr_throw(jres_N80792);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -128,27 +128,27 @@ END m_prefetch_0__p_rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m_realize_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N80920: Object;
-    jexc_N80920: Object;
-    jtbrk_N80920: BOOLEAN;
-    jtcont_N80920: BOOLEAN;
-  PROCEDURE jtry_N80920();
+    jres_N80942: Object;
+    jexc_N80942: Object;
+    jtbrk_N80942: BOOLEAN;
+    jtcont_N80942: BOOLEAN;
+  PROCEDURE jtry_N80942();
   BEGIN
             jm_realize_0__h__cPlayer(this.f_player);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N80920;
+  END jtry_N80942;
 BEGIN
-        jtbrk_N80920 := FALSE; jtcont_N80920 := FALSE; jres_N80920 := NIL;
-        jtry_N80920(); jres_N80920 := jr_takeExc();
-        IF jres_N80920 # NIL THEN
-            jexc_N80920 := jr_excObj(jres_N80920);
+        jtbrk_N80942 := FALSE; jtcont_N80942 := FALSE; jres_N80942 := NIL;
+        jtry_N80942(); jres_N80942 := jr_takeExc();
+        IF jres_N80942 # NIL THEN
+            jexc_N80942 := jr_excObj(jres_N80942);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N80920) THEN
-                l_e := jexc_N80920;
+            IF jisa_Exception(jexc_N80942) THEN
+                l_e := jexc_N80942;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("realize"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N80920);
+                jr_throw(jres_N80942);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -167,29 +167,29 @@ END m_setLoopCount_1__pI_rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m_setMediaTime_1__pJ_rJ*(l_now: LONGINT): LONGINT, EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81194: Object;
-    jexc_N81194: Object;
-    jtbrk_N81194: BOOLEAN;
-    jtcont_N81194: BOOLEAN;
+    jres_N81216: Object;
+    jexc_N81216: Object;
+    jtbrk_N81216: BOOLEAN;
+    jtcont_N81216: BOOLEAN;
     jret: BOOLEAN;
     jretv: LONGINT;
-  PROCEDURE jtry_N81194();
+  PROCEDURE jtry_N81216();
   BEGIN
             jretv := jm_setMediaTime_1__hJ__cPlayer(this.f_player, l_now); jret := TRUE; RETURN;
-  END jtry_N81194;
+  END jtry_N81216;
 BEGIN
-        jtbrk_N81194 := FALSE; jtcont_N81194 := FALSE; jres_N81194 := NIL;
-        jtry_N81194(); jres_N81194 := jr_takeExc();
-        IF jres_N81194 # NIL THEN
-            jexc_N81194 := jr_excObj(jres_N81194);
+        jtbrk_N81216 := FALSE; jtcont_N81216 := FALSE; jres_N81216 := NIL;
+        jtry_N81216(); jres_N81216 := jr_takeExc();
+        IF jres_N81216 # NIL THEN
+            jexc_N81216 := jr_excObj(jres_N81216);
             IF jr_exc # NIL THEN RETURN 0 END;
-            IF jisa_Exception(jexc_N81194) THEN
-                l_e := jexc_N81194;
+            IF jisa_Exception(jexc_N81216) THEN
+                l_e := jexc_N81216;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("setMediaTime"), l_e);
             IF jr_exc # NIL THEN RETURN 0 END;
             RETURN (-1);
             ELSE
-                jr_throw(jres_N81194);
+                jr_throw(jres_N81216);
                 IF jr_exc # NIL THEN RETURN 0 END;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;
@@ -200,30 +200,30 @@ END m_setMediaTime_1__pJ_rJ;
 PROCEDURE (VAR this: PlayerCompositeDesc) m_start_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81439: Object;
-    jexc_N81439: Object;
-    jtbrk_N81439: BOOLEAN;
-    jtcont_N81439: BOOLEAN;
-  PROCEDURE jtry_N81439();
+    jres_N81461: Object;
+    jexc_N81461: Object;
+    jtbrk_N81461: BOOLEAN;
+    jtcont_N81461: BOOLEAN;
+  PROCEDURE jtry_N81461();
   BEGIN
             IF jm_isTime_1__hJ__cTimeDelayHelper(this.f_timeElapsedHelper, jgetf_startTime__cGameTickTimeDelayHelper(this.f_gameTickTimeDelayHelper)) THEN
                 jm_start_0__h__cPlayer(this.f_player);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81439;
+  END jtry_N81461;
 BEGIN
-        jtbrk_N81439 := FALSE; jtcont_N81439 := FALSE; jres_N81439 := NIL;
-        jtry_N81439(); jres_N81439 := jr_takeExc();
-        IF jres_N81439 # NIL THEN
-            jexc_N81439 := jr_excObj(jres_N81439);
+        jtbrk_N81461 := FALSE; jtcont_N81461 := FALSE; jres_N81461 := NIL;
+        jtry_N81461(); jres_N81461 := jr_takeExc();
+        IF jres_N81461 # NIL THEN
+            jexc_N81461 := jr_excObj(jres_N81461);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81439) THEN
-                l_e := jexc_N81439;
+            IF jisa_Exception(jexc_N81461) THEN
+                l_e := jexc_N81461;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_START_METHOD_NAME__cCommonStrings(this.f_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81439);
+                jr_throw(jres_N81461);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -232,27 +232,27 @@ END m_start_0__p_rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m_stop_0__p_rV*(), EXTENSIBLE;
   VAR
     l_e: Object;
-    jres_N81660: Object;
-    jexc_N81660: Object;
-    jtbrk_N81660: BOOLEAN;
-    jtcont_N81660: BOOLEAN;
-  PROCEDURE jtry_N81660();
+    jres_N81682: Object;
+    jexc_N81682: Object;
+    jtbrk_N81682: BOOLEAN;
+    jtcont_N81682: BOOLEAN;
+  PROCEDURE jtry_N81682();
   BEGIN
             jm_stop_0__h__cPlayer(this.f_player);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N81660;
+  END jtry_N81682;
 BEGIN
-        jtbrk_N81660 := FALSE; jtcont_N81660 := FALSE; jres_N81660 := NIL;
-        jtry_N81660(); jres_N81660 := jr_takeExc();
-        IF jres_N81660 # NIL THEN
-            jexc_N81660 := jr_excObj(jres_N81660);
+        jtbrk_N81682 := FALSE; jtcont_N81682 := FALSE; jres_N81682 := NIL;
+        jtry_N81682(); jres_N81682 := jr_takeExc();
+        IF jres_N81682 # NIL THEN
+            jexc_N81682 := jr_excObj(jres_N81682);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N81660) THEN
-                l_e := jexc_N81660;
+            IF jisa_Exception(jexc_N81682) THEN
+                l_e := jexc_N81682;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("stop"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N81660);
+                jr_throw(jres_N81682);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

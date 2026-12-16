@@ -333,11 +333,11 @@ PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m_onDestroyed_1__pO_rV*(l_destroy
     l_layerInterface: Object;
     l_waypoint: Object;
     l_e: Object;
-    jres_N99158: Object;
-    jexc_N99158: Object;
-    jtbrk_N99158: BOOLEAN;
-    jtcont_N99158: BOOLEAN;
-  PROCEDURE jtry_N99158();
+    jres_N99352: Object;
+    jexc_N99352: Object;
+    jtbrk_N99352: BOOLEAN;
+    jtcont_N99352: BOOLEAN;
+  PROCEDURE jtry_N99352();
   BEGIN
             l_layerInterface := jm_getLayerInterface_0__h__cDestroyedEvent(l_destroyedEvent);
             IF jr_exc # NIL THEN RETURN END;
@@ -350,19 +350,19 @@ PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m_onDestroyed_1__pO_rV*(l_destroy
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N99158;
+  END jtry_N99352;
 BEGIN
-        jtbrk_N99158 := FALSE; jtcont_N99158 := FALSE; jres_N99158 := NIL;
-        jtry_N99158(); jres_N99158 := jr_takeExc();
-        IF jres_N99158 # NIL THEN
-            jexc_N99158 := jr_excObj(jres_N99158);
+        jtbrk_N99352 := FALSE; jtcont_N99352 := FALSE; jres_N99352 := NIL;
+        jtry_N99352(); jres_N99352 := jr_takeExc();
+        IF jres_N99352 # NIL THEN
+            jexc_N99352 := jr_excObj(jres_N99352);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N99158) THEN
-                l_e := jexc_N99158;
+            IF jisa_Exception(jexc_N99352) THEN
+                l_e := jexc_N99352;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("onDestroyed"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N99158);
+                jr_throw(jres_N99352);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

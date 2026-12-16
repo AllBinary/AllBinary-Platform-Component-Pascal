@@ -76,11 +76,11 @@ PROCEDURE (VAR this: PathAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object
     l_start: INTEGER;
     l_index: INTEGER;
     l_e: Object;
-    jres_N77994: Object;
-    jexc_N77994: Object;
-    jtbrk_N77994: BOOLEAN;
-    jtcont_N77994: BOOLEAN;
-  PROCEDURE jtry_N77994();
+    jres_N78032: Object;
+    jexc_N78032: Object;
+    jtbrk_N78032: BOOLEAN;
+    jtcont_N78032: BOOLEAN;
+  PROCEDURE jtry_N78032();
   BEGIN
             l_waypointBehaviorBase := jm_getWaypointBehavior_0__h__cPathFindingLayerInterface(this.f_pathFindingLayer);
             IF jr_exc # NIL THEN RETURN END;
@@ -141,19 +141,19 @@ PROCEDURE (VAR this: PathAnimationDesc) m_paintXY_3__pOII_rV*(l_graphics: Object
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N77994;
+  END jtry_N78032;
 BEGIN
-        jtbrk_N77994 := FALSE; jtcont_N77994 := FALSE; jres_N77994 := NIL;
-        jtry_N77994(); jres_N77994 := jr_takeExc();
-        IF jres_N77994 # NIL THEN
-            jexc_N77994 := jr_excObj(jres_N77994);
+        jtbrk_N78032 := FALSE; jtcont_N78032 := FALSE; jres_N78032 := NIL;
+        jtry_N78032(); jres_N78032 := jr_takeExc();
+        IF jres_N78032 # NIL THEN
+            jexc_N78032 := jr_excObj(jres_N78032);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N77994) THEN
-                l_e := jexc_N77994;
+            IF jisa_Exception(jexc_N78032) THEN
+                l_e := jexc_N78032;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jr_str("Cleared Target"), this.jself, jgetf_PAINT__cCanvasStrings(CanvasStrings__s_getInstance_0__h()));
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N77994);
+                jr_throw(jres_N78032);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

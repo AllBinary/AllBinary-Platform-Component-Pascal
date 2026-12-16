@@ -76,7 +76,7 @@ BEGIN
             l_index2 := l_startIndex2;
         WHILE (l_index2 >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-                this.f_customMapArray.a[l_index](JIntArray).a[l_index2] := CustomMapGenerator__u_getCustomType_3__hIIU(this.jself, l_index2, l_index, l_mapArray.a[l_index](JIntArray).a[l_index2]);
+                this.f_customMapArray.a[l_index](JIntArray).a[l_index2] := CustomMapGenerator__u_getCustomType_3__hIII(this.jself, l_index2, l_index, l_mapArray.a[l_index](JIntArray).a[l_index2]);
                 IF jr_exc # NIL THEN RETURN END;
             l_index2 := l_index2 - 1;
             END;

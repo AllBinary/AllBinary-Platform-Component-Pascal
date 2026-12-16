@@ -17,7 +17,7 @@ BEGIN
     NullClip__sinit := TRUE;
     Object__clinit();
     IF jr_exc # NIL THEN RETURN END;
-    NullClip__sv_NULL_CONTROL := NullJ2SEControl__new_1__hU(jgetf_MUTE(BooleanControl__sget_Type()));
+    NullClip__sv_NULL_CONTROL := NullJ2SEControl__new_1__hO(BooleanControl_Type__sget_MUTE());
     IF jr_exc # NIL THEN RETURN END;
 END NullClip__clinit;
 PROCEDURE NullClip__initFields*(this: NullClip);
@@ -127,7 +127,7 @@ BEGIN
 END m_getLevel_0__p_rF;
 PROCEDURE (VAR this: NullClipDesc) m_getLineInfo_0__p_rO*(): Object, EXTENSIBLE;
 BEGIN
-        RETURN Info__new_2__hUO(jr_classOf(this.jself), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
+        RETURN DataLine_Info__new_2__hUO(jr_classOf(this.jself), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
     RETURN NIL;
 END m_getLineInfo_0__p_rO;
 PROCEDURE (VAR this: NullClipDesc) m_open_0__p_rV*(), EXTENSIBLE;

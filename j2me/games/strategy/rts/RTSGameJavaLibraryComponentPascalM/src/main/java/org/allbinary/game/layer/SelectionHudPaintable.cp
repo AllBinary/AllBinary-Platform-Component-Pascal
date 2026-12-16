@@ -75,7 +75,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_font := jm_getFont_0__h__cGraphics(l_graphics);
         IF jr_exc # NIL THEN RETURN END;
-        SelectionHudPaintable__u_setHeight_1__hU(this.jself, (jgetf_STANDARD_BUTTON_SIZE__cCommonButtons(l_commonButtons) + jm_getHeight_0__h__cFont(l_font)));
+        SelectionHudPaintable__u_setHeight_1__hI(this.jself, (jgetf_STANDARD_BUTTON_SIZE__cCommonButtons(l_commonButtons) + jm_getHeight_0__h__cFont(l_font)));
         IF jr_exc # NIL THEN RETURN END;
         this.f_myFontProcessor := MyFontProcessor__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;

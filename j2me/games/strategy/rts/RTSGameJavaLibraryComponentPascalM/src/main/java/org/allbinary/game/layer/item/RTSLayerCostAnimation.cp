@@ -82,29 +82,29 @@ PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m_onTechEvent_1__pO_rV*(l_event:
   VAR
     l_commonStrings: Object;
     l_e: Object;
-    jres_N75289: Object;
-    jexc_N75289: Object;
-    jtbrk_N75289: BOOLEAN;
-    jtcont_N75289: BOOLEAN;
-  PROCEDURE jtry_N75289();
+    jres_N75442: Object;
+    jexc_N75442: Object;
+    jtbrk_N75442: BOOLEAN;
+    jtcont_N75442: BOOLEAN;
+  PROCEDURE jtry_N75442();
   BEGIN
             RTSLayerCostAnimation__u_update_0__h(this.jself);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N75289;
+  END jtry_N75442;
 BEGIN
-        jtbrk_N75289 := FALSE; jtcont_N75289 := FALSE; jres_N75289 := NIL;
-        jtry_N75289(); jres_N75289 := jr_takeExc();
-        IF jres_N75289 # NIL THEN
-            jexc_N75289 := jr_excObj(jres_N75289);
+        jtbrk_N75442 := FALSE; jtcont_N75442 := FALSE; jres_N75442 := NIL;
+        jtry_N75442(); jres_N75442 := jr_takeExc();
+        IF jres_N75442 # NIL THEN
+            jexc_N75442 := jr_excObj(jres_N75442);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N75289) THEN
-                l_e := jexc_N75289;
+            IF jisa_Exception(jexc_N75442) THEN
+                l_e := jexc_N75442;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("onTechEvent"), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N75289);
+                jr_throw(jres_N75442);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;

@@ -77,14 +77,14 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        l_originalSwtImage := (jcast_Image(jm_getImage_0__h__cImage(l_originalImage2)));
+        l_originalSwtImage := (jcast_SwtGraphicsImage(jm_getImage_0__h__cImage(l_originalImage2)));
         IF jr_exc # NIL THEN RETURN END;
         l_gc := NIL;
         l_copySwtImage := NIL;
         IF jm_isMutable_0__h__cImage(l_image) THEN
             l_swtImage := jcast_SwtMutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_copySwtImage := jcast_Image(jm_getImage_0__h__cSwtMutableImage(l_swtImage));
+            l_copySwtImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtMutableImage(l_swtImage));
             IF jr_exc # NIL THEN RETURN END;
             l_gc := jm_getGc_0__h__cSwtMutableImage(l_swtImage);
             IF jr_exc # NIL THEN RETURN END;

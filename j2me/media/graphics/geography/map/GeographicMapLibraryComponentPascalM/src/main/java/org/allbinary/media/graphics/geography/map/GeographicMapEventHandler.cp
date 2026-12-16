@@ -77,33 +77,33 @@ PROCEDURE (VAR this: GeographicMapEventHandlerDesc) m_fireEvent_0__p_rV*(), EXTE
     l_gameLayer: Object;
     l_e: Object;
     l_index: INTEGER;
-    jres_N70180: Object;
-    jexc_N70180: Object;
-    jtbrk_N70180: BOOLEAN;
-    jtcont_N70180: BOOLEAN;
-  PROCEDURE jtry_N70180();
+    jres_N70206: Object;
+    jexc_N70206: Object;
+    jtbrk_N70206: BOOLEAN;
+    jtcont_N70206: BOOLEAN;
+  PROCEDURE jtry_N70206();
   BEGIN
                 l_gameLayer := jcast_AllBinaryGameLayer(jm_get_1__hI__cBasicArrayList(this.f_list, l_index));
                 IF jr_exc # NIL THEN RETURN END;
                 jm_move_0__h__cAllBinaryGameLayer(l_gameLayer);
                 IF jr_exc # NIL THEN RETURN END;
-  END jtry_N70180;
+  END jtry_N70206;
 BEGIN
         l_index := jm_size_0__h__cBasicArrayList(this.f_list);
         IF jr_exc # NIL THEN RETURN END;
         WHILE (jr_predecI(l_index) >= 0) DO
             IF jr_exc # NIL THEN RETURN END;
-            jtbrk_N70180 := FALSE; jtcont_N70180 := FALSE; jres_N70180 := NIL;
-            jtry_N70180(); jres_N70180 := jr_takeExc();
-            IF jres_N70180 # NIL THEN
-                jexc_N70180 := jr_excObj(jres_N70180);
+            jtbrk_N70206 := FALSE; jtcont_N70206 := FALSE; jres_N70206 := NIL;
+            jtry_N70206(); jres_N70206 := jr_takeExc();
+            IF jres_N70206 # NIL THEN
+                jexc_N70206 := jr_excObj(jres_N70206);
                 IF jr_exc # NIL THEN RETURN END;
-                IF jisa_Exception(jexc_N70180) THEN
-                    l_e := jexc_N70180;
+                IF jisa_Exception(jexc_N70206) THEN
+                    l_e := jexc_N70206;
                 jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jgetf_FIRE_EVENT__cEventStrings(EventStrings__s_getInstance_0__h()), l_e);
                 IF jr_exc # NIL THEN RETURN END;
                 ELSE
-                    jr_throw(jres_N70180);
+                    jr_throw(jres_N70206);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

@@ -94,7 +94,7 @@ BEGIN
 END PathParser__s_tokenize_1__pT;
 PROCEDURE PathParser__s_parsePath_4__pTAIAII*(l_d: Object; l_outX: JIntArray; l_outY: JIntArray; l_maxPoints: INTEGER): INTEGER;
   VAR
-    l_tokens: JObjArray;
+    l_tokens_j1: JObjArray;
     l_count: JIntArray;
     l_fixedPoint: Object;
     l_curX: INTEGER;
@@ -115,7 +115,7 @@ PROCEDURE PathParser__s_parsePath_4__pTAIAII*(l_d: Object; l_outX: JIntArray; l_
 BEGIN
     PathParser__clinit();
     IF jr_exc # NIL THEN RETURN 0 END;
-        l_tokens := PathParser__u_tokenize_1__hT(NIL, l_d);
+        l_tokens_j1 := PathParser__u_tokenize_1__hT(NIL, l_d);
         IF jr_exc # NIL THEN RETURN 0 END;
         l_count := jr_putInt(jr_newIntArray(1), 0, 0);
         IF jr_exc # NIL THEN RETURN 0 END;
@@ -126,16 +126,16 @@ BEGIN
         l_startX := 0;
         l_startY := 0;
         l_idx := 0;
-        WHILE (l_idx < jr_alen(l_tokens)) DO
+        WHILE (l_idx < jr_alen(l_tokens_j1)) DO
             IF jr_exc # NIL THEN RETURN 0 END;
-            l_tok := l_tokens.a[jr_postincI(l_idx)];
+            l_tok := l_tokens_j1.a[jr_postincI(l_idx)];
             IF jr_exc # NIL THEN RETURN 0 END;
             l_cmd := jm_charAt_1__hI__cString(l_tok, 0);
             IF jr_exc # NIL THEN RETURN 0 END;
             IF ((l_cmd = 77) OR (l_cmd = 109)) THEN
-                l_x := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_x := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
                 IF (l_cmd = 109) THEN
                     l_x := (l_x + l_curX);
@@ -152,9 +152,9 @@ BEGIN
                 l_outY.a[l_count.a[0]] := l_curY;
                 l_count.a[0] := l_count.a[0] + 1;
             ELSIF ((l_cmd = 76) OR (l_cmd = 108)) THEN
-                l_x := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_x := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
                 IF (l_cmd = 108) THEN
                     l_x := (l_x + l_curX);
@@ -169,7 +169,7 @@ BEGIN
                 l_outY.a[l_count.a[0]] := l_curY;
                 l_count.a[0] := l_count.a[0] + 1;
             ELSIF ((l_cmd = 86) OR (l_cmd = 118)) THEN
-                l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
                 IF (l_cmd = 118) THEN
                     l_y := (l_y + l_curY);
@@ -181,17 +181,17 @@ BEGIN
                 l_outY.a[l_count.a[0]] := l_curY;
                 l_count.a[0] := l_count.a[0] + 1;
             ELSIF ((l_cmd = 67) OR (l_cmd = 99)) THEN
-                l_x1 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_x1 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_y1 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_y1 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_x2 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_x2 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_y2 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_y2 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_x3 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_x3 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
-                l_y3 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                l_y3 := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                 IF jr_exc # NIL THEN RETURN 0 END;
                 IF (l_cmd = 99) THEN
                     l_x1 := (l_x1 + l_curX);
@@ -220,12 +220,12 @@ BEGIN
                 l_count.a[0] := l_count.a[0] + 1;
             END;
             IF jr_exc # NIL THEN RETURN 0 END;
-            WHILE ((l_idx < jr_alen(l_tokens)) & (~PathParser__u_isCommand_1__hT(NIL, l_tokens.a[l_idx]))) DO
+            WHILE ((l_idx < jr_alen(l_tokens_j1)) & (~PathParser__u_isCommand_1__hT(NIL, l_tokens_j1.a[l_idx]))) DO
                 IF jr_exc # NIL THEN RETURN 0 END;
                 IF ((((l_cmd = 77) OR (l_cmd = 109)) OR (l_cmd = 76)) OR (l_cmd = 108)) THEN
-                    l_x := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                    l_x := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                     IF jr_exc # NIL THEN RETURN 0 END;
-                    l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                    l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                     IF jr_exc # NIL THEN RETURN 0 END;
                     IF ((l_cmd = 109) OR (l_cmd = 108)) THEN
                         l_x := (l_x + l_curX);
@@ -240,7 +240,7 @@ BEGIN
                     l_outY.a[l_count.a[0]] := l_curY;
                     l_count.a[0] := l_count.a[0] + 1;
                 ELSIF ((l_cmd = 86) OR (l_cmd = 118)) THEN
-                    l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens.a[jr_postincI(l_idx)]));
+                    l_y := jm_toFixed_1__hD__cFixedPoint(l_fixedPoint, Double__s_parseDouble_1__hT(l_tokens_j1.a[jr_postincI(l_idx)]));
                     IF jr_exc # NIL THEN RETURN 0 END;
                     IF (l_cmd = 118) THEN
                         l_y := (l_y + l_curY);

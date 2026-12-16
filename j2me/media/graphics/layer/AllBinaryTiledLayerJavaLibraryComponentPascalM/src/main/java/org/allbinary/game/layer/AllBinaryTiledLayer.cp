@@ -97,7 +97,7 @@ BEGIN
             l_row := 0;
         WHILE (l_row < l_rows) DO
             IF jr_exc # NIL THEN RETURN END;
-                AllBinaryTiledLayer__u_setCell_3__hIIU(this.jself, l_col, l_row, l_mapTwoDArray.a[l_row](JIntArray).a[l_col]);
+                AllBinaryTiledLayer__u_setCell_3__hIII(this.jself, l_col, l_row, l_mapTwoDArray.a[l_row](JIntArray).a[l_col]);
                 IF jr_exc # NIL THEN RETURN END;
             l_row := l_row + 1;
             END;
@@ -126,7 +126,7 @@ BEGIN
                 IF (l_fromTileId = l_mapTwoDArray.a[l_row](JIntArray).a[l_col]) THEN
                     l_mapTwoDArray.a[l_row](JIntArray).a[l_col] := l_toTileId;
                     IF jr_exc # NIL THEN RETURN END;
-                    AllBinaryTiledLayer__u_setCell_3__hIIU(this.jself, l_col, l_row, l_mapTwoDArray.a[l_row](JIntArray).a[l_col]);
+                    AllBinaryTiledLayer__u_setCell_3__hIII(this.jself, l_col, l_row, l_mapTwoDArray.a[l_row](JIntArray).a[l_col]);
                     IF jr_exc # NIL THEN RETURN END;
                 END;
                 IF jr_exc # NIL THEN RETURN END;

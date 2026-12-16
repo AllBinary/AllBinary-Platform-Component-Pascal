@@ -47,20 +47,23 @@ BEGIN
         RETURN OpenGLGLUUtils__sget_instance();
     RETURN NIL;
 END OpenGLGLUUtils__s_getInstance_0__p;
+(*jparams OpenGLGLUUtils__m_makeByteBuffer_2__pOZ_rO OpenGLBitmap,_*)
 PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m_makeByteBuffer_2__pOZ_rO*(l_bmp: Object; l_flip: BOOLEAN): Object, EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m_makeByteBuffer_2__pOZ_rO;
+(*jparams OpenGLGLUUtils__m_texImage2D_8__pOTIIZOIZ_rV GL10,String,_,_,_,OpenGLESImage,_,_*)
 PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m_texImage2D_8__pOTIIZOIZ_rV*(l_gl: Object; l_glVersion: Object; l_target: INTEGER; l_level: INTEGER; l_generateMipMap: BOOLEAN; l_openGLESImage: Object; l_border: INTEGER; l_flip: BOOLEAN), EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN END;
 END m_texImage2D_8__pOTIIZOIZ_rV;
-PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m_texImage2D_8__pOTIIZOIZ_rV*(l_gl: Object; l_glVersion: Object; l_target: INTEGER; l_level: INTEGER; l_generateMipMap: BOOLEAN; l_bitmap: Object; l_border: INTEGER; l_flip: BOOLEAN), EXTENSIBLE;
+(*jparams OpenGLGLUUtils__m_b_texImage2D_8__pOTIIZOIZ_rV GL10,String,_,_,_,OpenGLBitmap,_,_*)
+PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m_b_texImage2D_8__pOTIIZOIZ_rV*(l_gl: Object; l_glVersion: Object; l_target: INTEGER; l_level: INTEGER; l_generateMipMap: BOOLEAN; l_bitmap: Object; l_border: INTEGER; l_flip: BOOLEAN), EXTENSIBLE;
 BEGIN
         jr_throw(RuntimeException__new_0__h());
         IF jr_exc # NIL THEN RETURN END;
-END m_texImage2D_8__pOTIIZOIZ_rV;
+END m_b_texImage2D_8__pOTIIZOIZ_rV;
 

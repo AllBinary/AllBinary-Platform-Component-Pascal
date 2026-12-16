@@ -63,6 +63,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_setColor_4__pOOIO_rV*(l_unusedOrig
   VAR
     l_newBufferedImage: Object;
     l_swtImage: Object;
+    l_swtImage_j1: Object;
     l_r: INTEGER;
     l_g: INTEGER;
     l_b: INTEGER;
@@ -78,14 +79,14 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_setColor_4__pOOIO_rV*(l_unusedOrig
 BEGIN
         
         IF jm_isMutable_0__h__cImage(l_image) THEN
-            l_swtImage := jcast_SwtMutableImage(l_image);
+            l_swtImage_j1 := jcast_SwtMutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_newBufferedImage := jcast_Image(jm_getImage_0__h__cSwtMutableImage(l_swtImage));
+            l_newBufferedImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtMutableImage(l_swtImage_j1));
             IF jr_exc # NIL THEN RETURN END;
         ELSE
             l_swtImage := jcast_SwtImmutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_newBufferedImage := jcast_Image(jm_getImage_0__h__cSwtImmutableImage(l_swtImage));
+            l_newBufferedImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtImmutableImage(l_swtImage));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
@@ -99,7 +100,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_height := jm_getHeight_0__h__cImage(l_image);
         IF jr_exc # NIL THEN RETURN END;
-        l_imageData := jm_getImageData_0__h__cImage(l_newBufferedImage);
+        l_imageData := jm_getImageData_0__h__cSwtGraphicsImage(l_newBufferedImage);
         IF jr_exc # NIL THEN RETURN END;
         IF (jgetf_depth__cImageData(l_imageData) = 24) THEN
             
@@ -143,10 +144,11 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_changeColor_4__pOOIO_rV*(l_unusedO
     l_openGLESImage: Object;
     l_newBufferedImage: Object;
     l_swtImage: Object;
+    l_swtImage_j1: Object;
     l_MAX: SHORTREAL;
-    l_r: SHORTREAL;
-    l_g: SHORTREAL;
-    l_b: SHORTREAL;
+    l_r_j1: SHORTREAL;
+    l_g_j1: SHORTREAL;
+    l_b_j1: SHORTREAL;
     l_rx: INTEGER;
     l_gx: INTEGER;
     l_bx: INTEGER;
@@ -173,28 +175,28 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         
         IF jm_isMutable_0__h__cImage(l_image) THEN
-            l_swtImage := jcast_SwtMutableImage(l_image);
+            l_swtImage_j1 := jcast_SwtMutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_newBufferedImage := jcast_Image(jm_getImage_0__h__cSwtMutableImage(l_swtImage));
+            l_newBufferedImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtMutableImage(l_swtImage_j1));
             IF jr_exc # NIL THEN RETURN END;
         ELSE
             l_swtImage := jcast_SwtImmutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_newBufferedImage := jcast_Image(jm_getImage_0__h__cSwtImmutableImage(l_swtImage));
+            l_newBufferedImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtImmutableImage(l_swtImage));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
         l_MAX := 255.0E0;
-        l_r := ((jr_d2f(jgetf_red__cBasicColor(l_basicColor))) / l_MAX);
+        l_r_j1 := ((jr_d2f(jgetf_red__cBasicColor(l_basicColor))) / l_MAX);
         IF jr_exc # NIL THEN RETURN END;
-        l_g := ((jr_d2f(jgetf_green__cBasicColor(l_basicColor))) / l_MAX);
+        l_g_j1 := ((jr_d2f(jgetf_green__cBasicColor(l_basicColor))) / l_MAX);
         IF jr_exc # NIL THEN RETURN END;
-        l_b := ((jr_d2f(jgetf_blue__cBasicColor(l_basicColor))) / l_MAX);
+        l_b_j1 := ((jr_d2f(jgetf_blue__cBasicColor(l_basicColor))) / l_MAX);
         IF jr_exc # NIL THEN RETURN END;
         
         
         
-        l_imageData := jm_getImageData_0__h__cImage(l_newBufferedImage);
+        l_imageData := jm_getImageData_0__h__cSwtGraphicsImage(l_newBufferedImage);
         IF jr_exc # NIL THEN RETURN END;
         IF (jgetf_depth__cImageData(l_imageData) = 24) THEN
             l_size := jr_alen(jgetf_data__cImageData(l_imageData));
@@ -208,11 +210,11 @@ BEGIN
                 IF jr_exc # NIL THEN RETURN END;
                 l_bx := (jr_bandI(jr_elemIntArray(jgetf_data__cImageData(l_imageData), (l_index + 2)), 255));
                 IF jr_exc # NIL THEN RETURN END;
-                l_rx := jr_d2i((l_rx * l_r));
+                l_rx := jr_d2i((l_rx * l_r_j1));
                 IF jr_exc # NIL THEN RETURN END;
-                l_gx := jr_d2i((l_gx * l_g));
+                l_gx := jr_d2i((l_gx * l_g_j1));
                 IF jr_exc # NIL THEN RETURN END;
-                l_bx := jr_d2i((l_bx * l_b));
+                l_bx := jr_d2i((l_bx * l_b_j1));
                 IF jr_exc # NIL THEN RETURN END;
                 jr_asetIntArray(jgetf_data__cImageData(l_imageData), l_index, jr_i8(l_rx));
                 IF jr_exc # NIL THEN RETURN END;
@@ -252,23 +254,24 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_setAlphaSWT_2__pOI_rV*(l_image: Ob
     l_alpha: INTEGER;
     l_newBufferedImage: Object;
     l_swtImage: Object;
+    l_swtImage_j1: Object;
 BEGIN
         l_alpha := jr_i8(l_alphaInt);
         IF jr_exc # NIL THEN RETURN END;
         
         IF jm_isMutable_0__h__cImage(l_image) THEN
-            l_swtImage := jcast_SwtMutableImage(l_image);
+            l_swtImage_j1 := jcast_SwtMutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_newBufferedImage := jcast_Image(jm_getImage_0__h__cSwtMutableImage(l_swtImage));
+            l_newBufferedImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtMutableImage(l_swtImage_j1));
             IF jr_exc # NIL THEN RETURN END;
         ELSE
             l_swtImage := jcast_SwtImmutableImage(l_image);
             IF jr_exc # NIL THEN RETURN END;
-            l_newBufferedImage := jcast_Image(jm_getImage_0__h__cSwtImmutableImage(l_swtImage));
+            l_newBufferedImage := jcast_SwtGraphicsImage(jm_getImage_0__h__cSwtImmutableImage(l_swtImage));
             IF jr_exc # NIL THEN RETURN END;
         END;
         IF jr_exc # NIL THEN RETURN END;
-        jr_setget(jgetf_alpha(jm_getImageData_0__h__cImage(l_newBufferedImage)), l_alpha);
+        jr_setget(jgetf_alpha__cImageData(jm_getImageData_0__h__cSwtGraphicsImage(l_newBufferedImage)), l_alpha);
         IF jr_exc # NIL THEN RETURN END;
 END m_setAlphaSWT_2__pOI_rV;
 PROCEDURE (VAR this: ImageModifierUtilDesc) m_getImageArray_1__pAO_rAO*(l_originalImageArray: JObjArray): JObjArray, EXTENSIBLE;
@@ -280,13 +283,13 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_getImageArray_1__pAO_rAO*(l_origin
     l_index: INTEGER;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N78506: Object;
-    jexc_N78506: Object;
-    jtbrk_N78506: BOOLEAN;
-    jtcont_N78506: BOOLEAN;
+    jres_N78764: Object;
+    jexc_N78764: Object;
+    jtbrk_N78764: BOOLEAN;
+    jtcont_N78764: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE jtry_N78506();
+  PROCEDURE jtry_N78764();
   BEGIN
             l_newImageArray := jr_newObjArray(jr_alen(l_originalImageArray));
             IF jr_exc # NIL THEN RETURN END;
@@ -304,22 +307,22 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m_getImageArray_1__pAO_rAO*(l_origin
             END;
             IF jr_exc # NIL THEN RETURN END;
             jretv := l_newImageArray; jret := TRUE; RETURN;
-  END jtry_N78506;
+  END jtry_N78764;
 BEGIN
-        jtbrk_N78506 := FALSE; jtcont_N78506 := FALSE; jres_N78506 := NIL;
-        jtry_N78506(); jres_N78506 := jr_takeExc();
-        IF jres_N78506 # NIL THEN
-            jexc_N78506 := jr_excObj(jres_N78506);
+        jtbrk_N78764 := FALSE; jtcont_N78764 := FALSE; jres_N78764 := NIL;
+        jtry_N78764(); jres_N78764 := jr_takeExc();
+        IF jres_N78764 # NIL THEN
+            jexc_N78764 := jr_excObj(jres_N78764);
             IF jr_exc # NIL THEN RETURN NIL END;
-            IF jisa_Exception(jexc_N78506) THEN
-                l_e := jexc_N78506;
+            IF jisa_Exception(jexc_N78764) THEN
+                l_e := jexc_N78764;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
             PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("getImageArray"), l_e);
             IF jr_exc # NIL THEN RETURN NIL END;
             RETURN l_originalImageArray;
             ELSE
-                jr_throw(jres_N78506);
+                jr_throw(jres_N78764);
                 IF jr_exc # NIL THEN RETURN NIL END;
             END;
             IF jr_exc # NIL THEN RETURN NIL END;

@@ -72,10 +72,10 @@ END UnitWaypointBehavior2__initFields;
 PROCEDURE UnitWaypointBehavior2__init_2__pOO*(this: UnitWaypointBehavior2; l_ownerAdvancedRTSGameLayer: Object; l_fakeWaypoint: Object);
   VAR
     l_features: Object;
-  PROCEDURE jif_N84090(): Object;
+  PROCEDURE jif_N84254(): Object;
   BEGIN
     IF J2MEUtil__s_isHTML_0__h() THEN RETURN MultipassWaypointPathRunnable__new_0__h() ELSE RETURN WaypointPathRunnable__new_0__h() END;
-  END jif_N84090;
+  END jif_N84254;
 BEGIN
         UnitWaypointBehavior__init_2__hOO(this, l_ownerAdvancedRTSGameLayer, l_fakeWaypoint);
         IF jr_exc # NIL THEN RETURN END;
@@ -87,7 +87,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_features := Features__s_getInstance_0__h();
         IF jr_exc # NIL THEN RETURN END;
-        this.f_waypointPathRunnable := jif_N84090();
+        this.f_waypointPathRunnable := jif_N84254();
         IF jr_exc # NIL THEN RETURN END;
 END UnitWaypointBehavior2__init_2__pOO;
 PROCEDURE UnitWaypointBehavior2__new_2__pOO*(l_ownerAdvancedRTSGameLayer: Object; l_fakeWaypoint: Object): Object;
@@ -380,7 +380,7 @@ BEGIN
             IF jr_exc # NIL THEN RETURN END;
             jm_clear_0__h__cBasicArrayList(this.f_wanderPathsList);
             IF jr_exc # NIL THEN RETURN END;
-            jm_add_1__hU__cBasicArrayList(this.f_wanderPathsList, jm_getSurroundingGeographicMapCellPositionList_0__h__cUnitLayer(this.f_associatedAdvancedRTSGameLayer));
+            jm_add_1__hO__cBasicArrayList(this.f_wanderPathsList, jm_getSurroundingGeographicMapCellPositionList_0__h__cUnitLayer(this.f_associatedAdvancedRTSGameLayer));
             IF jr_exc # NIL THEN RETURN END;
             UnitWaypointBehavior2__u_setRandomGeographicMapCellHistory_1__hO(this.jself, this.f_wanderPathsList);
             IF jr_exc # NIL THEN RETURN END;
@@ -591,15 +591,15 @@ BEGIN
         jm_runTask_1__hO__cThreadPool(this.f_pathFindingThreadPool, this.f_waypointPathRunnable);
         IF jr_exc # NIL THEN RETURN END;
 END m_runWaypointPathTask_1__pO_rV;
-PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m_removeWaypoint_2__pOT_rV*(l_waypointLayer: Object; l_reason: Object), EXTENSIBLE;
+PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m_removeWaypoint_2__pOT_rV*(l_waypointLayer_j1: Object; l_reason: Object), EXTENSIBLE;
 BEGIN
-        jm_removeWaypoint_4__hUOOT__cWaypoint2LogHelper(jgetf_waypoint2LogHelperP__cUnitLayer(this.f_associatedAdvancedRTSGameLayer), this.f_associatedAdvancedRTSGameLayer, this.jself, l_waypointLayer, l_reason);
+        jm_removeWaypoint_4__hUOOT__cWaypoint2LogHelper(jgetf_waypoint2LogHelperP__cUnitLayer(this.f_associatedAdvancedRTSGameLayer), this.f_associatedAdvancedRTSGameLayer, this.jself, l_waypointLayer_j1, l_reason);
         IF jr_exc # NIL THEN RETURN END;
-        jm_remove_1__hO__cBasicArrayList(this.f_targetList, l_waypointLayer);
+        jm_remove_1__hO__cBasicArrayList(this.f_targetList, l_waypointLayer_j1);
         IF jr_exc # NIL THEN RETURN END;
         jm_removeWaypointList_3__hUOU__cWaypoint2LogHelper(jgetf_waypoint2LogHelperP__cUnitLayer(this.f_associatedAdvancedRTSGameLayer), this.f_associatedAdvancedRTSGameLayer, this.jself, this.f_targetList);
         IF jr_exc # NIL THEN RETURN END;
-        IF (this.f_currentTargetLayerInterfaceP = l_waypointLayer) THEN
+        IF (this.f_currentTargetLayerInterfaceP = l_waypointLayer_j1) THEN
             jm_removeWaypointClear_1__hU__cWaypoint2LogHelper(jgetf_waypoint2LogHelperP__cUnitLayer(this.f_associatedAdvancedRTSGameLayer), this.f_associatedAdvancedRTSGameLayer);
             IF jr_exc # NIL THEN RETURN END;
             UnitWaypointBehavior2__u_clearTarget_0__h(this.jself);
@@ -621,7 +621,7 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         UnitWaypointBehavior2__u_setCurrentTargetDistance_1__hI(this.jself, l_MAX);
         IF jr_exc # NIL THEN RETURN END;
-        jm_fireEvent_1__hU__cTrackingEventHandler(TrackingEventHandler__s_getInstance_0__h(), jm_getTrackingEvent_0__h__cUnitLayer(this.f_associatedAdvancedRTSGameLayer));
+        jm_fireEvent_1__hO__cTrackingEventHandler(TrackingEventHandler__s_getInstance_0__h(), jm_getTrackingEvent_0__h__cUnitLayer(this.f_associatedAdvancedRTSGameLayer));
         IF jr_exc # NIL THEN RETURN END;
 END m_clearTarget_0__p_rV;
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m_isWaypointListEmptyOrOnlyTargets_0__p_rZ*(): BOOLEAN, EXTENSIBLE;
@@ -656,9 +656,9 @@ BEGIN
         RETURN (l_targetDistance < (this.f_closeRange + jm_getHalfHeight_0__h__cAdvancedRTSGameLayer(l_layerInterface)));
     RETURN FALSE;
 END m_isCloseRange_2__pOI_rZ;
-PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m_isInSensorRange_2__pOI_rZ*(l_layerInterface: Object; l_targetDistance: INTEGER): BOOLEAN, EXTENSIBLE;
+PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m_isInSensorRange_2__pOI_rZ*(l_layerInterface_j1: Object; l_targetDistance: INTEGER): BOOLEAN, EXTENSIBLE;
 BEGIN
-        RETURN (l_targetDistance < (this.f_sensorRange + jm_getHalfHeight_0__h__cCollidableDestroyableDamageableLayer(l_layerInterface)));
+        RETURN (l_targetDistance < (this.f_sensorRange + jm_getHalfHeight_0__h__cCollidableDestroyableDamageableLayer(l_layerInterface_j1)));
     RETURN FALSE;
 END m_isInSensorRange_2__pOI_rZ;
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m_getCurrentTargetingStateString_0__p_rT*(): Object, EXTENSIBLE;
@@ -772,13 +772,13 @@ PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m_visit_1__pO_rO*(l_anyType: O
     l_clear: BOOLEAN;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N95173: Object;
-    jexc_N95173: Object;
-    jtbrk_N95173: BOOLEAN;
-    jtcont_N95173: BOOLEAN;
+    jres_N95337: Object;
+    jexc_N95337: Object;
+    jtbrk_N95337: BOOLEAN;
+    jtcont_N95337: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry_N95173();
+  PROCEDURE jtry_N95337();
   BEGIN
                 IF (jm_size_0__h__cBasicArrayList(BuildingSteeringVisitor__u_getList_0__h(this.jself)) > 0) THEN
                     l_allbinaryLayer := jcast_AllBinaryLayer(jm_get_1__hI__cBasicArrayList(BuildingSteeringVisitor__u_getList_0__h(this.jself), 0));
@@ -798,24 +798,24 @@ PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m_visit_1__pO_rO*(l_anyType: O
                 END;
                 IF jr_exc # NIL THEN RETURN END;
                 jretv := jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h()); jret := TRUE; RETURN;
-  END jtry_N95173;
+  END jtry_N95337;
 BEGIN
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN NIL END;
-            jtbrk_N95173 := FALSE; jtcont_N95173 := FALSE; jres_N95173 := NIL;
-            jtry_N95173(); jres_N95173 := jr_takeExc();
-            IF jres_N95173 # NIL THEN
-                jexc_N95173 := jr_excObj(jres_N95173);
+            jtbrk_N95337 := FALSE; jtcont_N95337 := FALSE; jres_N95337 := NIL;
+            jtry_N95337(); jres_N95337 := jr_takeExc();
+            IF jres_N95337 # NIL THEN
+                jexc_N95337 := jr_excObj(jres_N95337);
                 IF jr_exc # NIL THEN RETURN NIL END;
-                IF jisa_Exception(jexc_N95173) THEN
-                    l_e := jexc_N95173;
+                IF jisa_Exception(jexc_N95337) THEN
+                    l_e := jexc_N95337;
                 l_commonStrings := CommonStrings__s_getInstance_0__h();
                 IF jr_exc # NIL THEN RETURN NIL END;
                 jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jr_str("visit"), l_e);
                 IF jr_exc # NIL THEN RETURN NIL END;
                 RETURN jgetf_NULL_OBJECT__cNullUtil(NullUtil__s_getInstance_0__h());
                 ELSE
-                    jr_throw(jres_N95173);
+                    jr_throw(jres_N95337);
                     IF jr_exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr_exc # NIL THEN RETURN NIL END;
