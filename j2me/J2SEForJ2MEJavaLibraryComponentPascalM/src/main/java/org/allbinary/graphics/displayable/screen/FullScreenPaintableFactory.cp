@@ -23,7 +23,7 @@ BEGIN
 END FullScreenPaintableFactory__clinit;
 PROCEDURE FullScreenPaintableFactory__initFields*(this: FullScreenPaintableFactory);
 BEGIN
-    this.f_paintable := NullPaintable__s_getInstance_0__h();
+    this.f_paintable := FullScreenPaintable__s_getInstance_0__h();
     IF jr_exc # NIL THEN RETURN END;
 END FullScreenPaintableFactory__initFields;
 PROCEDURE FullScreenPaintableFactory__init_0__p*(this: FullScreenPaintableFactory);

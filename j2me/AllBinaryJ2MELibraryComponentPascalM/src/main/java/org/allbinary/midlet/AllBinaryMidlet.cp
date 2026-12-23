@@ -76,6 +76,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryMidlet__new_0__p;
+(*jparams AllBinaryMidlet__m_setDisplay_1__pO_rV Displayable*)
 PROCEDURE (VAR this: AllBinaryMidletDesc) m_setDisplay_1__pO_rV*(l_newDisplay: Object), EXTENSIBLE;
   VAR
     l_title: Object;
@@ -85,6 +86,11 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         IF (l_newDisplay # NullCanvas__sget_NULL_CANVAS()) THEN
             l_title := jm_getTitle_0__h__cDisplayable(l_newDisplay);
+            IF jr_exc # NIL THEN RETURN END;
+            IF (l_title = NIL) THEN
+                l_title := jgetf_EMPTY_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+                IF jr_exc # NIL THEN RETURN END;
+            END;
             IF jr_exc # NIL THEN RETURN END;
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), this.f_SETTING_), l_title), this.f__DISPLAY_), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_newDisplay))), this.jself, this.f_SET_DISPLAY);
             IF jr_exc # NIL THEN RETURN END;
@@ -131,11 +137,11 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional
   VAR
     l_METHOD_NAME: Object;
     l_e: Object;
-    jres_N90029: Object;
-    jexc_N90029: Object;
-    jtbrk_N90029: BOOLEAN;
-    jtcont_N90029: BOOLEAN;
-  PROCEDURE jtry_N90029();
+    jres_N88260: Object;
+    jexc_N88260: Object;
+    jtbrk_N88260: BOOLEAN;
+    jtcont_N88260: BOOLEAN;
+  PROCEDURE jtry_N88260();
   BEGIN
             jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jgetf_START__cCommonStrings(this.f_commonStrings), this.jself, l_METHOD_NAME);
             IF jr_exc # NIL THEN RETURN END;
@@ -143,26 +149,27 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m_destroyApp_1__pZ_rV*(l_unconditional
             IF jr_exc # NIL THEN RETURN END;
             AllBinaryMidlet__u_setDestroyed_1__hZ(this.jself, TRUE);
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N90029;
+  END jtry_N88260;
 BEGIN
         l_METHOD_NAME := jr_str("AllBinaryMidlet::destroyApp");
         IF jr_exc # NIL THEN RETURN END;
-        jtbrk_N90029 := FALSE; jtcont_N90029 := FALSE; jres_N90029 := NIL;
-        jtry_N90029(); jres_N90029 := jr_takeExc();
-        IF jres_N90029 # NIL THEN
-            jexc_N90029 := jr_excObj(jres_N90029);
+        jtbrk_N88260 := FALSE; jtcont_N88260 := FALSE; jres_N88260 := NIL;
+        jtry_N88260(); jres_N88260 := jr_takeExc();
+        IF jres_N88260 # NIL THEN
+            jexc_N88260 := jr_excObj(jres_N88260);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N90029) THEN
-                l_e := jexc_N90029;
+            IF jisa_Exception(jexc_N88260) THEN
+                l_e := jexc_N88260;
             jm_put_4__hTOTU__cLogUtil(this.f_logUtil, jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, l_METHOD_NAME, l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N90029);
+                jr_throw(jres_N88260);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
         END;
 END m_destroyApp_1__pZ_rV;
+(*jparams AllBinaryMidlet__m_setStartStateHashtable_1__pO_rV ABHashtable*)
 PROCEDURE (VAR this: AllBinaryMidletDesc) m_setStartStateHashtable_1__pO_rV*(l_hashtable: Object), EXTENSIBLE;
 BEGIN
         jm_putF_3__hTOT__cLogUtil(this.f_logUtil, jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jgetf_START_LABEL__cCommonLabels(CommonLabels__s_getInstance_0__h())), jm_toString_1__hO__cStringUtil(StringUtil__s_getInstance_0__h(), l_hashtable))), this.jself, jr_str("setStartStateHashtable"));
@@ -183,6 +190,7 @@ BEGIN
         RETURN jgetf_NULL_TABLE__cStdUtil(StdUtil__s_getInstance_0__h());
     RETURN NIL;
 END m_getCurrentStateHashtable_0__p_rO;
+(*jparams AllBinaryMidlet__m_commandAction_2__pOO_rV Command,Displayable*)
 PROCEDURE (VAR this: AllBinaryMidletDesc) m_commandAction_2__pOO_rV*(l_command: Object; l_displayable: Object), EXTENSIBLE;
 BEGIN
 END m_commandAction_2__pOO_rV;

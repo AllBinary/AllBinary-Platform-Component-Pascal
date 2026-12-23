@@ -10,12 +10,16 @@ TYPE
   END;
 VAR
   CommandCurrentSelectionForm__sinit: BOOLEAN;
+  CommandCurrentSelectionForm__sv_BUTTON_GAP*: INTEGER;
+PROCEDURE CommandCurrentSelectionForm__sget_BUTTON_GAP*(): INTEGER; BEGIN CommandCurrentSelectionForm__clinit(); RETURN CommandCurrentSelectionForm__sv_BUTTON_GAP END CommandCurrentSelectionForm__sget_BUTTON_GAP;
+PROCEDURE CommandCurrentSelectionForm__sset_BUTTON_GAP*(v: INTEGER): INTEGER; BEGIN CommandCurrentSelectionForm__clinit(); CommandCurrentSelectionForm__sv_BUTTON_GAP := v; RETURN v END CommandCurrentSelectionForm__sset_BUTTON_GAP;
 PROCEDURE CommandCurrentSelectionForm__clinit*();
 BEGIN
     IF CommandCurrentSelectionForm__sinit THEN RETURN END;
     CommandCurrentSelectionForm__sinit := TRUE;
     ScrollCurrentSelectionForm__clinit();
     IF jr_exc # NIL THEN RETURN END;
+    CommandCurrentSelectionForm__sv_BUTTON_GAP := 3;
 END CommandCurrentSelectionForm__clinit;
 PROCEDURE CommandCurrentSelectionForm__initFields*(this: CommandCurrentSelectionForm);
 BEGIN
@@ -24,6 +28,27 @@ BEGIN
     this.f_unSelectedAnimationArray := jr_newObjArray(16);
     IF jr_exc # NIL THEN RETURN END;
 END CommandCurrentSelectionForm__initFields;
+PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_centeredLeft_1__pI_rI*(l_width: INTEGER): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN jr_idiv(((jm_getMaxX_0__h__cRectangle(this.f_rectangle) - l_width)), 2);
+    RETURN 0;
+END m_centeredLeft_1__pI_rI;
+(*jparams CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII_rI _,ABCustomItem,_,_*)
+PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_getXVerticalForm_4__pIOII_rI*(l_index: INTEGER; l_item: Object; l_dx: INTEGER; l_dy: INTEGER): INTEGER, EXTENSIBLE;
+  VAR
+    l_buttonWidth: INTEGER;
+BEGIN
+        l_buttonWidth := ((jm_getMinimumWidth_0__h__cABCustomItem(l_item) + this.f_border) - CommandCurrentSelectionForm__sget_BUTTON_GAP());
+        IF jr_exc # NIL THEN RETURN 0 END;
+        RETURN (((CommandCurrentSelectionForm__u_centeredLeft_1__hI(this.jself, l_buttonWidth) - l_dx) + this.f_halfBorder) + CommandCurrentSelectionForm__sget_BUTTON_GAP());
+    RETURN 0;
+END m_getXVerticalForm_4__pIOII_rI;
+(*jparams CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII_rI _,ABCustomItem,_,_*)
+PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_getSelectedIndexForPointVerticalDx_4__pIOII_rI*(l_index: INTEGER; l_item: Object; l_dx: INTEGER; l_dy: INTEGER): INTEGER, EXTENSIBLE;
+BEGIN
+        RETURN CommandCurrentSelectionForm__u_centeredLeft_1__hU(this.jself, (jm_getMinimumWidth_0__h__cABCustomItem(l_item) + this.f_border));
+    RETURN 0;
+END m_getSelectedIndexForPointVerticalDx_4__pIOII_rI;
 PROCEDURE CommandCurrentSelectionForm__init_6__pTAOIZOO*(this: CommandCurrentSelectionForm; l_title: Object; l_items: JObjArray; l_border: INTEGER; l_moveForSmallScreen: BOOLEAN; l_backgroundBasicColor: Object; l_foregroundBasicColor: Object);
 BEGIN
         ScrollCurrentSelectionForm__init_8__hTAOOIIZOO(this, l_title, l_items, ItemPaintableFactory__s_getInstance_0__h(), l_border, (-3), l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
@@ -45,6 +70,7 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CommandCurrentSelectionForm__new_6__pTAOIZOO;
+(*jparams CommandCurrentSelectionForm__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_updateMeasurement_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
 BEGIN
         CommandCurrentSelectionForm__u_updateAll_2__hOAO(this.jself, l_graphics, CommandCurrentSelectionForm__u_getAllitems_0__h(this.jself));
@@ -87,6 +113,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_addAll_1__pAO_rV;
+(*jparams CommandCurrentSelectionForm__m_addAt_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_addAt_2__pIO_rV*(l_index: INTEGER; l_item: Object), EXTENSIBLE;
   VAR
     l_basicColorFactory: Object;
@@ -109,7 +136,8 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_height := jm_getMinimumHeight_0__h__cABCustomItem(l_item);
         IF jr_exc # NIL THEN RETURN END;
-        l_adjustedBorder := 3;
+        l_adjustedBorder := CommandCurrentSelectionForm__sget_BUTTON_GAP();
+        IF jr_exc # NIL THEN RETURN END;
         l_offset := (-((this.f_halfBorder + l_adjustedBorder)));
         IF jr_exc # NIL THEN RETURN END;
         l_rectWidth := ((l_width + this.f_border) - l_adjustedBorder);
@@ -134,6 +162,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_addAt_2__pIO_rV;
+(*jparams CommandCurrentSelectionForm__m_updateAll_2__pOAO_rV Graphics,_*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_updateAll_2__pOAO_rV*(l_graphics: Object; l_items: JObjArray), EXTENSIBLE;
   VAR
     l_index: INTEGER;
@@ -149,6 +178,7 @@ BEGIN
         END;
         IF jr_exc # NIL THEN RETURN END;
 END m_updateAll_2__pOAO_rV;
+(*jparams CommandCurrentSelectionForm__m_updateAt_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_updateAt_2__pIO_rV*(l_index: INTEGER; l_item: Object), EXTENSIBLE;
   VAR
     l_basicColorFactory: Object;
@@ -173,7 +203,8 @@ BEGIN
         IF jr_exc # NIL THEN RETURN END;
         l_height := jm_getMinimumHeight_0__h__cABCustomItem(l_item);
         IF jr_exc # NIL THEN RETURN END;
-        l_adjustedBorder := 3;
+        l_adjustedBorder := CommandCurrentSelectionForm__sget_BUTTON_GAP();
+        IF jr_exc # NIL THEN RETURN END;
         l_offset := (-((this.f_halfBorder + l_adjustedBorder)));
         IF jr_exc # NIL THEN RETURN END;
         l_rectWidth := ((l_width + this.f_border) - l_adjustedBorder);
@@ -250,6 +281,7 @@ BEGIN
         RETURN jm_getCommand_0__h__cCommandTextItem(l_commandTextItem);
     RETURN NIL;
 END m_getSelectedCommand_0__p_rO;
+(*jparams CommandCurrentSelectionForm__m_append_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_append_1__pO_rI*(l_item: Object): INTEGER, EXTENSIBLE;
   VAR
     l_result: INTEGER;
@@ -273,16 +305,19 @@ BEGIN
         CommandCurrentSelectionForm__super_deleteAll_0__h(this.jself);
         IF jr_exc # NIL THEN RETURN END;
 END m_deleteAll_0__p_rV;
+(*jparams CommandCurrentSelectionForm__m_insert_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_insert_2__pIO_rV*(l_itemNum: INTEGER; l_item: Object), EXTENSIBLE;
 BEGIN
         CommandCurrentSelectionForm__super_insert_2__hIO(this.jself, l_itemNum, l_item);
         IF jr_exc # NIL THEN RETURN END;
 END m_insert_2__pIO_rV;
+(*jparams CommandCurrentSelectionForm__m_set_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_set_2__pIO_rV*(l_itemNum: INTEGER; l_item: Object), EXTENSIBLE;
 BEGIN
         CommandCurrentSelectionForm__super_set_2__hIO(this.jself, l_itemNum, l_item);
         IF jr_exc # NIL THEN RETURN END;
 END m_set_2__pIO_rV;
+(*jparams CommandCurrentSelectionForm__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
 BEGIN
         jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);
@@ -290,6 +325,7 @@ BEGIN
         CommandCurrentSelectionForm__super_paint_1__hO(this.jself, l_graphics);
         IF jr_exc # NIL THEN RETURN END;
 END m_paint_1__pO_rV;
+(*jparams CommandCurrentSelectionForm__m_paintItem_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_paintItem_5__pOIOII_rI*(l_graphics: Object; l_index: INTEGER; l_item: Object; l_x: INTEGER; l_y: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
         jm_paintXY_3__hOII__cAnimation(this.f_selectedAnimationArray.a[l_index], l_graphics, l_x, l_y);
@@ -297,6 +333,7 @@ BEGIN
         RETURN CommandCurrentSelectionForm__super_paintItem_5__hOIOII(this.jself, l_graphics, l_index, l_item, l_x, l_y);
     RETURN 0;
 END m_paintItem_5__pOIOII_rI;
+(*jparams CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m_paintUnselectedItem_5__pOIOII_rI*(l_graphics: Object; l_index: INTEGER; l_item: Object; l_x: INTEGER; l_y: INTEGER): INTEGER, EXTENSIBLE;
 BEGIN
         jm_paintXY_3__hOII__cAnimation(this.f_unSelectedAnimationArray.a[l_index], l_graphics, l_x, l_y);

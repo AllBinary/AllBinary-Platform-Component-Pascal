@@ -85,17 +85,18 @@ BEGIN
     IF jr_exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlayerGameNotificationHud__new_4__pIIIO;
+(*jparams PlayerGameNotificationHud__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_updateMeasurement_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
   VAR
     l_font: Object;
     l_logUtil: Object;
     l_commonStrings: Object;
     l_e: Object;
-    jres_N74589: Object;
-    jexc_N74589: Object;
-    jtbrk_N74589: BOOLEAN;
-    jtcont_N74589: BOOLEAN;
-  PROCEDURE jtry_N74589();
+    jres_N72864: Object;
+    jexc_N72864: Object;
+    jtbrk_N72864: BOOLEAN;
+    jtcont_N72864: BOOLEAN;
+  PROCEDURE jtry_N72864();
   BEGIN
             PlayerGameNotificationHud__super_updateMeasurement_1__hO(this.jself, l_graphics);
             IF jr_exc # NIL THEN RETURN END;
@@ -107,15 +108,15 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_updateMeasurement_1__pO_rV
             IF jr_exc # NIL THEN RETURN END;
             this.f_processor := Processor__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
-  END jtry_N74589;
+  END jtry_N72864;
 BEGIN
-        jtbrk_N74589 := FALSE; jtcont_N74589 := FALSE; jres_N74589 := NIL;
-        jtry_N74589(); jres_N74589 := jr_takeExc();
-        IF jres_N74589 # NIL THEN
-            jexc_N74589 := jr_excObj(jres_N74589);
+        jtbrk_N72864 := FALSE; jtcont_N72864 := FALSE; jres_N72864 := NIL;
+        jtry_N72864(); jres_N72864 := jr_takeExc();
+        IF jres_N72864 # NIL THEN
+            jexc_N72864 := jr_excObj(jres_N72864);
             IF jr_exc # NIL THEN RETURN END;
-            IF jisa_Exception(jexc_N74589) THEN
-                l_e := jexc_N74589;
+            IF jisa_Exception(jexc_N72864) THEN
+                l_e := jexc_N72864;
             l_logUtil := LogUtil__s_getInstance_0__h();
             IF jr_exc # NIL THEN RETURN END;
             l_commonStrings := CommonStrings__s_getInstance_0__h();
@@ -123,7 +124,7 @@ BEGIN
             jm_put_4__hTOTU__cLogUtil(l_logUtil, jgetf_EXCEPTION__cCommonStrings(l_commonStrings), this.jself, jgetf_UPDATE__cCommonStrings(l_commonStrings), l_e);
             IF jr_exc # NIL THEN RETURN END;
             ELSE
-                jr_throw(jres_N74589);
+                jr_throw(jres_N72864);
                 IF jr_exc # NIL THEN RETURN END;
             END;
             IF jr_exc # NIL THEN RETURN END;
@@ -140,6 +141,7 @@ BEGIN
         RETURN this.f_point;
     RETURN NIL;
 END m_getPoint_2__pII_rO;
+(*jparams PlayerGameNotificationHud__m_add_4__pTOOO_rV String,Integer,BasicColor,Boolean*)
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_add_4__pTOOO_rV*(l_string: Object; l_seconds: Object; l_basicColor: Object; l_permanent: Object), EXTENSIBLE;
 BEGIN
         IF jm_booleanValue_0__h__cBoolean(l_permanent) THEN
@@ -191,6 +193,7 @@ BEGIN
         this.f_string := jcast_String(jm_removeAt_1__hI__cBasicArrayList(jgetf_stringList__cGameNotification(this.f_gameNotification), 0));
         IF jr_exc # NIL THEN RETURN END;
         this.f_processor := this.f_setAndRemoveProcessor;
+        this.f_myFontProcessor := this.f_updateMyFontProcessor;
 END m_setAndRemove_0__p_rV;
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_setAndRemoveProcess_0__p_rV*(), EXTENSIBLE;
   VAR
@@ -225,6 +228,7 @@ BEGIN
         this.f_string := jcast_String(jr_elemObjArray(jgetf_objectArray__cBasicArrayList(jgetf_stringList__cGameNotification(this.f_permanentGameNotification)), l_index));
         IF jr_exc # NIL THEN RETURN END;
         this.f_processor := this.f_nextUnremoveableProcessor;
+        this.f_myFontProcessor := this.f_updateMyFontProcessor;
 END m_setNextUnremoveable_0__p_rV;
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_setNextUnremoveableProcess_0__p_rV*(), EXTENSIBLE;
   VAR
@@ -255,6 +259,7 @@ BEGIN
         jm_clear_0__h__cGameNotification(this.f_permanentGameNotification);
         IF jr_exc # NIL THEN RETURN END;
 END m_clear_0__p_rV;
+(*jparams PlayerGameNotificationHud__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m_paint_1__pO_rV*(l_graphics: Object), EXTENSIBLE;
 BEGIN
         jm_process_1__hO__cMyFontProcessor(this.f_myFontProcessor, l_graphics);

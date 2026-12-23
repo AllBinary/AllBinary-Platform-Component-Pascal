@@ -5,6 +5,7 @@
 TYPE
   SystemProperties* = POINTER TO SystemPropertiesDesc;
   SystemPropertiesDesc* = EXTENSIBLE RECORD (ObjectDesc)
+    f_commonStrings*: Object;
     f_OS_NAME*: Object;
     f_OS_ARCH*: Object;
     f_OS_VERSION*: Object;
@@ -26,6 +27,8 @@ BEGIN
 END SystemProperties__clinit;
 PROCEDURE SystemProperties__initFields*(this: SystemProperties);
 BEGIN
+    this.f_commonStrings := CommonStrings__s_getInstance_0__h();
+    IF jr_exc # NIL THEN RETURN END;
     this.f_OS_NAME := jr_str("os.name");
     IF jr_exc # NIL THEN RETURN END;
     this.f_OS_ARCH := jr_str("os.arch");
@@ -79,4 +82,208 @@ BEGIN
         RETURN System__s_getProperty_1__hT(this.f_USER_HOME);
     RETURN NIL;
 END m_getUserHomePath_0__p_rT;
+PROCEDURE (VAR this: SystemPropertiesDesc) m_getJavaHome_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N67907: Object;
+    jexc_N67907: Object;
+    jtbrk_N67907: BOOLEAN;
+    jtcont_N67907: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N67907();
+  BEGIN
+            jretv := System__s_getProperty_1__hT(jr_str("java.java.home")); jret := TRUE; RETURN;
+  END jtry_N67907;
+BEGIN
+        jtbrk_N67907 := FALSE; jtcont_N67907 := FALSE; jres_N67907 := NIL;
+        jtry_N67907(); jres_N67907 := jr_takeExc();
+        IF jres_N67907 # NIL THEN
+            jexc_N67907 := jr_excObj(jres_N67907);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N67907) THEN
+                l_e := jexc_N67907;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getJavaHome()"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N67907);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getJavaHome_0__p_rT;
+PROCEDURE (VAR this: SystemPropertiesDesc) m_getTempDir_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N68108: Object;
+    jexc_N68108: Object;
+    jtbrk_N68108: BOOLEAN;
+    jtcont_N68108: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N68108();
+  BEGIN
+            jretv := System__s_getProperty_1__hT(jr_str("java.io.tmpdir")); jret := TRUE; RETURN;
+  END jtry_N68108;
+BEGIN
+        jtbrk_N68108 := FALSE; jtcont_N68108 := FALSE; jres_N68108 := NIL;
+        jtry_N68108(); jres_N68108 := jr_takeExc();
+        IF jres_N68108 # NIL THEN
+            jexc_N68108 := jr_excObj(jres_N68108);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N68108) THEN
+                l_e := jexc_N68108;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getTempDir()"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N68108);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getTempDir_0__p_rT;
+PROCEDURE (VAR this: SystemPropertiesDesc) m_getLibraryPath_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N68296: Object;
+    jexc_N68296: Object;
+    jtbrk_N68296: BOOLEAN;
+    jtcont_N68296: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N68296();
+  BEGIN
+            jretv := System__s_getProperty_1__hT(jr_str("java.library.path")); jret := TRUE; RETURN;
+  END jtry_N68296;
+BEGIN
+        jtbrk_N68296 := FALSE; jtcont_N68296 := FALSE; jres_N68296 := NIL;
+        jtry_N68296(); jres_N68296 := jr_takeExc();
+        IF jres_N68296 # NIL THEN
+            jexc_N68296 := jr_excObj(jres_N68296);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N68296) THEN
+                l_e := jexc_N68296;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getLibraryPath()"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N68296);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getLibraryPath_0__p_rT;
+PROCEDURE (VAR this: SystemPropertiesDesc) m_getClassPath_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N68493: Object;
+    jexc_N68493: Object;
+    jtbrk_N68493: BOOLEAN;
+    jtcont_N68493: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N68493();
+  BEGIN
+            jretv := System__s_getProperty_1__hT(jr_str("java.class.path")); jret := TRUE; RETURN;
+  END jtry_N68493;
+BEGIN
+        jtbrk_N68493 := FALSE; jtcont_N68493 := FALSE; jres_N68493 := NIL;
+        jtry_N68493(); jres_N68493 := jr_takeExc();
+        IF jres_N68493 # NIL THEN
+            jexc_N68493 := jr_excObj(jres_N68493);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N68493) THEN
+                l_e := jexc_N68493;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getClassPath()"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N68493);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getClassPath_0__p_rT;
+PROCEDURE (VAR this: SystemPropertiesDesc) m_getUserHome_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N68686: Object;
+    jexc_N68686: Object;
+    jtbrk_N68686: BOOLEAN;
+    jtcont_N68686: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N68686();
+  BEGIN
+            jretv := System__s_getProperty_1__hT(jr_str("user.home")); jret := TRUE; RETURN;
+  END jtry_N68686;
+BEGIN
+        jtbrk_N68686 := FALSE; jtcont_N68686 := FALSE; jres_N68686 := NIL;
+        jtry_N68686(); jres_N68686 := jr_takeExc();
+        IF jres_N68686 # NIL THEN
+            jexc_N68686 := jr_excObj(jres_N68686);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N68686) THEN
+                l_e := jexc_N68686;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getUserHome()"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N68686);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getUserHome_0__p_rT;
+PROCEDURE (VAR this: SystemPropertiesDesc) m_getUserDir_0__p_rT*(): Object, EXTENSIBLE;
+  VAR
+    l_e: Object;
+    jres_N68883: Object;
+    jexc_N68883: Object;
+    jtbrk_N68883: BOOLEAN;
+    jtcont_N68883: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry_N68883();
+  BEGIN
+            jretv := System__s_getProperty_1__hT(jr_str("user.dir")); jret := TRUE; RETURN;
+  END jtry_N68883;
+BEGIN
+        jtbrk_N68883 := FALSE; jtcont_N68883 := FALSE; jres_N68883 := NIL;
+        jtry_N68883(); jres_N68883 := jr_takeExc();
+        IF jres_N68883 # NIL THEN
+            jexc_N68883 := jr_excObj(jres_N68883);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            IF jisa_Exception(jexc_N68883) THEN
+                l_e := jexc_N68883;
+            PreLogUtil__s_putOE_4__hTOTU(jgetf_EXCEPTION__cCommonStrings(this.f_commonStrings), this.jself, jr_str("getUserDir()"), l_e);
+            IF jr_exc # NIL THEN RETURN NIL END;
+            RETURN jgetf_NULL_STRING__cStringUtil(StringUtil__s_getInstance_0__h());
+            ELSE
+                jr_throw(jres_N68883);
+                IF jr_exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr_exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m_getUserDir_0__p_rT;
+(*jparams SystemProperties__m_printUsage_1__pO_rV Object*)
+PROCEDURE (VAR this: SystemPropertiesDesc) m_printUsage_1__pO_rV*(l_anyType: Object), EXTENSIBLE;
+BEGIN
+        jm_println_1__hT__cPrintStream(System__sget_out(), jm_toString_0__h__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hT__cStringMaker(jm_append_1__hO__cStringMaker(jm_append_1__hT__cStringMaker(StringMaker__new_0__h(), jr_str("Usage: java -cp ")), SystemProperties__u_getClassPath_0__h(this.jself)), jgetf_SPACE__cCommonSeps(CommonSeps__s_getInstance_0__h())), jm_getName_0__h(jr_classOf(l_anyType)))));
+        IF jr_exc # NIL THEN RETURN END;
+END m_printUsage_1__pO_rV;
 
